@@ -13,4 +13,6 @@ JET has a lot of overhead created by using `char[]`, the interface is clunky, et
 * Flexible language: http://freemarker.org/docs/dgui_template_overallstructure.html
 * Actively developed: https://github.com/freemarker/freemarker
 
+* JDT Code Formatter: https://ssscripting.wordpress.com/2009/06/10/how-to-use-the-eclipse-code-formatter-from-your-code/
+
 
