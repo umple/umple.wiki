@@ -9,9 +9,9 @@ Umpr consists of a simple interface for viewing Umple models and showcasing Umpl
 Umpr is split into two components: umpr.core and umpr.ui.
 
 <dl>
-<dt>[umpr.core](https://github.com/umple-ucosp/umpr.core)</a></dt>
+<dt>[umpr.core](https://github.com/umple/umpr.core)</a></dt>
 <dd> Consists of all importing facilities, including repositories, resolution strategies, and workflows. </dd>
-<dt>[umpr.ui](https://github.com/umple-ucosp/umpr.ui)</a></dt>
+<dt>[umpr.ui](https://github.com/umple/umpr.ui)</a></dt>
 <dd> Consists of a web front-end with accessible links for downloading content and viewing models on UmpleOnline.</dd>
 </dl>
 

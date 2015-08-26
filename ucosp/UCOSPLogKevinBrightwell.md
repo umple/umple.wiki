@@ -6,9 +6,9 @@ Each UCOSP participant is asked to log all the difficulties they have getting se
 
 ## 1/2 April 2015
 
-Added new repository for data for Umpr, submitted [PR#11](https://github.com/umple-ucosp/umpr.ui/pull/11) for upgrading the Umpr PHP code and adding information. Further, I added better "ignore" and "merging" support for output folders (required for using the git repository): [PR#15](https://github.com/umple-ucosp/umpr.core/pull/15).
+Added new repository for data for Umpr, submitted [PR#11](https://github.com/umple/umpr.ui/pull/11) for upgrading the Umpr PHP code and adding information. Further, I added better "ignore" and "merging" support for output folders (required for using the git repository): [PR#15](https://github.com/umple/umpr.core/pull/15).
 
-All umpr's data is stored in [umple-ucosp/umpr.data](https://github.com/umple-ucosp/umpr.data) currently, but is subject to change.
+All umpr's data is stored in [umple-ucosp/umpr.data](https://github.com/umple/umpr.data) currently, but is subject to change.
 
 I lost a lot of time trying to make the application automatically download the umpr.data repository, but I gave up after a lot of attempts and it being extremely slow for page loads.
 
@@ -20,7 +20,7 @@ I submitted a patch to add a link to umpr.a4word.com within UmpleOnline.
 
 I've created a tutorial page on my project, [Umpr](Umpr.md) and on how to create a new UmprCoreRepositories.
 
-I also refactored my projects core naming to be `cruise.umple.umpr.core` instead of `cruise.umple.sample.downloader`. See [PR#13](https://github.com/umple-ucosp/umpr.core/pull/13).
+I also refactored my projects core naming to be `cruise.umple.umpr.core` instead of `cruise.umple.sample.downloader`. See [PR#13](https://github.com/umple/umpr.core/pull/13).
 
 ## 26 March 2015
 
@@ -39,9 +39,9 @@ I did find today that there is a test case in Umple that causes the build to fai
 
 ## 25 March 2015
 
-Improved output table [PR#9](https://github.com/umple-ucosp/umple.sample.downloader.www/pull/9).
+Improved output table [PR#9](https://github.com/umple/umple.sample.downloader.www/pull/9).
 
-Improved output files and generation: [PR#12](https://github.com/umple-ucosp/umple.sample.downloader/pull/12).
+Improved output files and generation: [PR#12](https://github.com/umple/umple.sample.downloader/pull/12).
 
 ## 25 March 2015
 
@@ -53,17 +53,17 @@ Fixed Issue 691 (on Google Code) and 692 and submitted a patch to Andrew.
 
 Started implementing the changes from the two issues into the downloader.
 
-The downloader now uses an State Machine to run the import process, really cleaning up some of the ugly code. The State Machine is a single state order, i.e. on creation it runs the process and when completed the constructor will return. This behaviour is perfect because this code is simple [now](https://github.com/umple-ucosp/umple.sample.downloader/blob/FSMAdjust/src/main/java/cruise/umple/sample/downloader/ConsoleMain.java#L130-L133) compared to the [older version](https://github.com/umple-ucosp/umple.sample.downloader/blob/master/src/main/java/cruise/umple/sample/downloader/ConsoleMain.java#L132-L196).
+The downloader now uses an State Machine to run the import process, really cleaning up some of the ugly code. The State Machine is a single state order, i.e. on creation it runs the process and when completed the constructor will return. This behaviour is perfect because this code is simple [now](https://github.com/umple/umple.sample.downloader/blob/FSMAdjust/src/main/java/cruise/umple/sample/downloader/ConsoleMain.java#L130-L133) compared to the [older version](https://github.com/umple/umple.sample.downloader/blob/master/src/main/java/cruise/umple/sample/downloader/ConsoleMain.java#L132-L196).
 
 ## 23 March 2015
 
 Fixed up a patch for adding an importer handler factory for Andrew.
 
-  * Added SCXML import facilities via a repository: [PR#10](https://github.com/umple-ucosp/umple.sample.downloader/pull/10)
-  * Opened [PR#9](https://github.com/umple-ucosp/umple.sample.downloader/pull/9) to add improvements suggested by Andrew and Tim previously discussed in other entries (e.g. adding model verification)
-  * Opened [www-PR#2](https://github.com/umple-ucosp/umple.sample.downloader.www/pull/2) which adds better viewing of imported content
+  * Added SCXML import facilities via a repository: [PR#10](https://github.com/umple/umple.sample.downloader/pull/10)
+  * Opened [PR#9](https://github.com/umple/umple.sample.downloader/pull/9) to add improvements suggested by Andrew and Tim previously discussed in other entries (e.g. adding model verification)
+  * Opened [www-PR#2](https://github.com/umple/umple.sample.downloader.www/pull/2) which adds better viewing of imported content
   * Fixed backend to use Umple's new UmpleImportType instead of my own hand-rolled version
-  * Added better error messages depending when things go bad when importing, however I opened [#11](https://github.com/umple-ucosp/umple.sample.downloader/issues/11) to give better inference to when bad things happened
+  * Added better error messages depending when things go bad when importing, however I opened [#11](https://github.com/umple/umple.sample.downloader/issues/11) to give better inference to when bad things happened
 
 ## 19 March 2015
 
@@ -78,15 +78,15 @@ I wrote two patches:
 
 ## 18 March 2015
 
-Add proper packaging so the jar can be run from the command line. See [PR#4](https://github.com/umple-ucosp/umple.sample.downloader/pull/4).
+Add proper packaging so the jar can be run from the command line. See [PR#4](https://github.com/umple/umple.sample.downloader/pull/4).
 
-Did some initial work on a front end, it parses a preloaded JSON fromat from the backend. See [PR#1](https://github.com/umple-ucosp/umple.sample.downloader.www/pull/1). This is a PoC, however it does show some features talked about in the meeting today (e.g. UmpleOnline links for showing the files directly--they will only work once the code is hosted somewhere).
+Did some initial work on a front end, it parses a preloaded JSON fromat from the backend. See [PR#1](https://github.com/umple/umple.sample.downloader.www/pull/1). This is a PoC, however it does show some features talked about in the meeting today (e.g. UmpleOnline links for showing the files directly--they will only work once the code is hosted somewhere).
 
 ## 17 March 2015
 
 I've finished the serializers, I need to do the deserializers. I'm writing unit tests using [jayway/JsonPath](https://github.com/jayway/JsonPath) and they are quite simple and elegant. I'm pleasantly surprised by this.
 
-I've prepared a [PR #3](https://github.com/umple-ucosp/umple.sample.downloader/pull/3), I'll merge it when the build confirmed passage.
+I've prepared a [PR #3](https://github.com/umple/umple.sample.downloader/pull/3), I'll merge it when the build confirmed passage.
 
 Addressed a bunch of comments from Andrew, I'll open an issue for Annotations. I'm uncertain if I'll have time to complete this in addition to my current work before end of term. That being said, I can formulate a grammar spec and propose it.
 
@@ -110,7 +110,7 @@ I've now added a proper test repository since I don't trust my current code to w
 
 I added test cases to my project and finally fixed the build to work correctly. Unfortunately, I have to compile umple from source everytime I compile the project. This is because I have made changes to the API that did not make it into the most recent release.
 
-You can see how I did this via travis [here](https://github.com/umple-ucosp/umple.sample.downloader/blob/OutputRefactor/.travis.yml#L12). This is a bit of an irritation, ideally the Ivy dependency management could just pull this information from a repository with "latest" it'd never be a concern!
+You can see how I did this via travis [here](https://github.com/umple/umple.sample.downloader/blob/OutputRefactor/.travis.yml#L12). This is a bit of an irritation, ideally the Ivy dependency management could just pull this information from a repository with "latest" it'd never be a concern!
 
 ## 4 March 2015
 
@@ -143,7 +143,7 @@ I submitted a second patch which exposes the Import API in a cleaner and more co
 
 I also further extracted a lot of functionality on my term project. I now have my project running tests in [Travis-CI](https://travis-ci.org/umple-ucosp/umple.sample.downloader), however the build currently fails because it needs the Import patches to work. I considered butchering the build to get it working via my branch, but I considered that poor practice and choose to let the build fail for now. This involved getting the project building via Ant.
 
-The Ant build structure I've used will download and install Apache Ivy and load it at [build time](https://github.com/umple-ucosp/umple.sample.downloader/blob/master/build.xml#L37), there-in removing the requirement of having an unmanaged dependency in the build chain. I would like to use this as a PoC for bringing in the same into the Umple build chain.
+The Ant build structure I've used will download and install Apache Ivy and load it at [build time](https://github.com/umple/umple.sample.downloader/blob/master/build.xml#L37), there-in removing the requirement of having an unmanaged dependency in the build chain. I would like to use this as a PoC for bringing in the same into the Umple build chain.
 
 My next step on the project is to introduce a test repository that I can use to verify the repositories work without the intense downloads (against the slow webpage..) and with guaranteed consistency.
 
@@ -211,11 +211,11 @@ I further extracted functionality into components to be used. The initial "repos
 
 After travelling for a few days, and now fighting a flu, I'm rather "under the weather," but been working.
 
-From the PoC, I started extracting functionality into a workable and more flexible architecture. I started working on unit tests and separation of components. My progress is being kept in the [RefactorMain](https://github.com/umple-ucosp/umple.sample.downloader/tree/RefactorMain) branch.
+From the PoC, I started extracting functionality into a workable and more flexible architecture. I started working on unit tests and separation of components. My progress is being kept in the [RefactorMain](https://github.com/umple/umple.sample.downloader/tree/RefactorMain) branch.
 
 Thus far, there will be a collection of "Repositories" which house collections of importable files to download. These files are then pumped into the UmpleConsoleMain and create .ump files if successful. These files are currently not compiled, but could be in future iterations.
 
-I also created a new repository for a [front-end](https://github.com/umple-ucosp/umple.sample.downloader.www). There is nothing there, but my plan is to clone out the [UmplifyOnline](https://github.com/umple-ucosp/umplifyonline) front end and modify it to my needs. For now, the plan will be to display static tables of information, perhaps serving the imported umple files as raw content for now. Time will tell.
+I also created a new repository for a [front-end](https://github.com/umple/umple.sample.downloader.www). There is nothing there, but my plan is to clone out the [UmplifyOnline](https://github.com/umple/umplifyonline) front end and modify it to my needs. For now, the plan will be to display static tables of information, perhaps serving the imported umple files as raw content for now. Time will tell.
 
 ## 18 February 2015
 

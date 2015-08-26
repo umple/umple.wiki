@@ -4,7 +4,7 @@ This page will act as a tutorial for creating a new Repository for Umpr. All cod
 
 ## Requirements
 
-To complete this tutorial you must have the Umpr source checked out from [here](https://github.com/umple-ucosp/umpr.core).
+To complete this tutorial you must have the Umpr source checked out from [here](https://github.com/umple/umpr.core).
 
 Additionally, this tutorial expects the user to use [Eclipse](http://eclipse.org/)--however the code could easily be completed via any text editor and the command-line. umpr.core is tested via [TestNG](http://testng.org/doc/index.html) and their [Eclipse Plugin](http://testng.org/doc/eclipse.html) should be installed (if using Eclipse). TestNG is optional because Ant Tasks will automatically install TestNG for command-line testing.
 
@@ -34,7 +34,7 @@ Within the Umpr repository, all repositories reside in the `cruise.umple.umpr.co
 
 Now the eclipse has generated an implementation, we must complete the implementations.
 
-In [Repository.java](https://github.com/umple-ucosp/umpr.core/blob/master/src/main/java/cruise/umple/umpr/core/Repository.java), all definitions and requirements are laid out for each method.
+In [Repository.java](https://github.com/umple/umpr.core/blob/master/src/main/java/cruise/umple/umpr/core/Repository.java), all definitions and requirements are laid out for each method.
 
 ## Descriptive Methods
 
@@ -48,7 +48,7 @@ All of the "static" description methods are described below:
 <dd>This method must return a non-<code>null</code> description of the Repository, this has no uniqueness requirement.</dd>
 
 <dt><code>public DiagramType getDiagramType()</code></dt>
-<dd>This method must return one of the static instances associated with <a href='https://github.com/umple-ucosp/umpr.core/blob/Rename/src/main/umple/DiagramType.ump#L10'>DiagramType</a>, e.g. <code>CLASS</code>, or <code>STATE</code>.</dd>
+<dd>This method must return one of the static instances associated with <a href='https://github.com/umple/umpr.core/blob/Rename/src/main/umple/DiagramType.ump#L10'>DiagramType</a>, e.g. <code>CLASS</code>, or <code>STATE</code>.</dd>
 </dl>
 
 In our example, we will implement these methods by returning static values for simplicity.

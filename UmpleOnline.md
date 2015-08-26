@@ -11,4 +11,4 @@ To set up UmpleOnline in your own environment, look at the following page: [Sett
 
 ## Source
 
-UmpleOnline is written mostly in PHP and JavaScript. It can be found in [umpleonline/](https://github.com/umple-ucosp/umple/umpleonline). Most code is found in the [scripts/](https://github.com/umple-ucosp/umple/umpleonline/scripts) subdirectory.
+UmpleOnline is written mostly in PHP and JavaScript. It can be found in [umpleonline/](https://github.com/umple/umple/umpleonline). Most code is found in the [scripts/](https://github.com/umple/umple/umpleonline/scripts) subdirectory.

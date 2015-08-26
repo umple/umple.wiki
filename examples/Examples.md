@@ -99,15 +99,15 @@ Please http://try.umple.org.  Umple is available online (no installation require
 
 If you are interested in seeing Umple used to its fullest extent, then take a look at its test cases:
 
-+ [Umple basic syntax testcases](https://github.com/umple-ucosp/umple/umpleonline/ump)
++ [Umple basic syntax testcases](https://github.com/umple/umple/umpleonline/ump)
 
-+ [More test cases, including systems written with the examples in UmpleOnline](https://github.com/umple-ucosp/umple/cruise.umple%2Ftest/data)
++ [More test cases, including systems written with the examples in UmpleOnline](https://github.com/umple/umple/cruise.umple%2Ftest/data)
 
-+ [State machine tests](https://github.com/umple-ucosp/umple/cruise.umple%2Ftest%2Fcruise%2Fumple%2Fstatemachine/implementation)
++ [State machine tests](https://github.com/umple/umple/cruise.umple%2Ftest%2Fcruise%2Fumple%2Fstatemachine/implementation)
 
-+ [The Umple compiler itself written in Umple](https://github.com/umple-ucosp/umple/cruise.umple/src)
++ [The Umple compiler itself written in Umple](https://github.com/umple/umple/cruise.umple/src)
 
-See the [UmpleOnline source code](https://github.com/umple-ucosp/umple/umpleonline)
+See the [UmpleOnline source code](https://github.com/umple/umple/umpleonline)
 
 
 ## More Examples

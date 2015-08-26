@@ -2,7 +2,7 @@
 
 This is an incomplete list of semantic errors and warnings that Umple should catch at runtime. If you're about to add a new entry, please provide a high-level description of the error, and give a code-oriented example.
 
-Note: These will become test cases for the errors. Error messages for these= will be added to the [en.error file](https://github.com/umple-ucosp/umple/cruise.umple/src/en.error)
+Note: These will become test cases for the errors. Error messages for these= will be added to the [en.error file](https://github.com/umple/umple/cruise.umple/src/en.error)
 
 For example:
 

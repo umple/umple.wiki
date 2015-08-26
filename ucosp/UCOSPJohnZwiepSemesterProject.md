@@ -20,7 +20,7 @@ This semester my work was focused around the Umplificator and various services t
   * Copy the Umplificator from the _dist_ directory the desired destination directory on the target machine
 
 #### 4. Setup the Web UI
-  * Grab the code: ` git clone https://github.com/umple-ucosp/umplifyonline.git `
+  * Grab the code: ` git clone https://github.com/umple/umplifyonline.git `
   * Use your preferred web server to serve up the public directory
     * For testing I use PHP's builtin server: ` php -S localhost:8080 `
 
@@ -44,11 +44,11 @@ This semester my work was focused around the Umplificator and various services t
     * Issue686 (on Google Code) -- https://code.google.com/p/umple/source/detail?r=4949
   * dlproj
     * Umple (java) service to download projects from github to the local system with a specific directory structure (`<org>/<proj>/<version>`)
-    * https://github.com/umple-ucosp/dlproj -- for full list of commits
+    * https://github.com/umple/dlproj -- for full list of commits
     * [UmplifyProjectList](UmplifyProjectList.md) (My project list, and project downloading script)
   * Umplifyonline
     * Web interface to represent projects, umplifcator scores, and other data to do with comverting java projects into umple. Gathers this data from the local filesystem and displays it to end-users for analysis
-    * https://github.com/umple-ucosp/umplifyonline -- for full list of commits
+    * https://github.com/umple/umplifyonline -- for full list of commits
   * Improvements to the Umplificator (core)
     * Made a few usability improvements, stability improvements, and acted as a 'test subject' for the application
     * Issue 686 (on Google Code) -- https://code.google.com/p/umple/source/detail?r=5240

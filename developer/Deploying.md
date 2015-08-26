@@ -38,7 +38,7 @@ The user manual is generated based on a set of simple text documents that allow 
 
 ### Editing the User Manual
 
-The user manual is located within [trunk/build/reference](https://github.com/umple-ucosp/umple/build/reference)
+The user manual is located within [trunk/build/reference](https://github.com/umple/umple/build/reference)
 
 Organize the left hand table of content by editing the order.group file
 
