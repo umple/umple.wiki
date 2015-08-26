@@ -32,7 +32,7 @@ The following links will help you get started.
 
   * [Read our publications and theses about Umple](Publications.md)
 
-# For open-source contributors, those interested in improving Umple
+# For Umple developers or open-source contributors
 
   * Read everything above aimed at modelers and programmers of Umple, and use Umple to model and program a few examples.
 
