@@ -2,7 +2,7 @@
 
 The entries below are for _users_of Umple , i.e. those who want to model or program various types of systems using Umple.
 
-  * [How to install the Eclipse Plugin for Umple. Note that we have developed an XText based plugin that will soon supercede this.](Install_Eclipse_Plugin.md)
+  * [How to install the Eclipse Plugin for Umple. Note that we have developed an XText based plugin that will soon supercede this.](Install_Eclipse_Plugin)
 
   * [Representing basic attributes and associations (Umple tutorial 1 from Tim Lethbridge's Blog)](http://tims-ideas.blogspot.com/2010/11/umple-tutorial-1-basic-attributes-and.html)
 
@@ -10,7 +10,7 @@ The entries below are for _users_of Umple , i.e. those who want to model or prog
 
   * [Umple mixins. (Umple tutorial 3 from Tim Lethbridge's Blog)](http://tims-ideas.blogspot.com/2011/06/umple-tutorial-3-mixins.html)
 
-  * [A wide variety of examples](Examples.md)
+  * [A wide variety of examples](Examples)
 
   * [VIDEO A: Using UmpleOnline](http://www.youtube.com/watch?v=welHeEqEM7Q) Tim Lethbridge walks you through the features of the UmpleOnline website, including editing models textually and graphically, and generating Java code.
 
@@ -20,7 +20,7 @@ The entries below are for _users_of Umple , i.e. those who want to model or prog
 
   * [VIDEO D: An in-depth look at state machines, both in UML and Umple](http://www.youtube.com/watch?v=mFczzVkTZ9g) This video explores a UML state machine for a garage door, and its Umple equivalent. It illustrates concepts such as events, transitions, guards, entry actions, exit actions and do activities.
 
-  * [umplerun](umplerun.md)(.jar) A command line tool for executing commands against an umple model.
+  * [umplerun](umplerun)(.jar) A command line tool for executing commands against an umple model.
 
 # Help for those developing and improving Umple
 
@@ -36,15 +36,15 @@ We suggest that the first thing you do is to learn to use Umple, as described ab
 
   * Previous version [VIDEO 1: Setting up Eclipse so that you can become a developer of Umple.](http://www.site.uottawa.ca/~tcl/video/SettingUpEclipseToDevUmple.mp4) Andrew Forward demonstrates the first steps of setting up your development environment in order to make some changes to the language. It illustrates pointing Eclipse at the checked-out subversion repository, setting up an Eclipse project pointing to relevant directories in that project. It is suggested that you copy this URL and point your video player, such as QuickTime to it so it will stream to you. Total download file size 215MB. Run time 28 minutes.
 
-  * [Development Setup](DevelopmentSetUp.md)
+  * [Development Setup](DevelopmentSetUp)
 
   * [VIDEO 2: Installing the Eclipse Umple Plugin. This allows you to compile Umple from within Eclipse. File size 50 MB. Run time 9 minutes.](http://www.site.uottawa.ca/~tcl/video/InstallingUmpleEclipsePlugin.mp4)
 
-  * [Installing the Eclipse Plugin](Install_Eclipse_Plugin.md)
+  * [Installing the Eclipse Plugin](Install_Eclipse_Plugin)
 
-  * [Compiling Umple against the Correct Version of Umple](CompilingUmpleAgainstCorrectUmple.md)
+  * [Compiling Umple against the Correct Version of Umple](CompilingUmpleAgainstCorrectUmple)
 
-  * [Building your project](BuildingYourProject.md)
+  * [Building your project](BuildingYourProject)
 
   * [VIDEO 3: Setting up Ant.](http://www.youtube.com/watch?v=SfKU_NZJRms) Ant is used to build Umple, however it is important to have the right version and plugins. If you have trouble, this video will show you some of the steps we took to get the right version of ant and certain plugins installed.  YouTube video. Run time 8:40.
 
@@ -52,21 +52,21 @@ We suggest that the first thing you do is to learn to use Umple, as described ab
 
   * [VIDEO 4: Extending the Umple Grammar and Populating the Metamodel.](http://www.site.uottawa.ca/~tcl/video/ExtendingUmpleGrammarAndPopulatingMetamodel.mp4) This shows, in particular our rigorous adherence to test-driven development. Size 330MB. Run time 59 minutes.
 
-  * [How to run automatic test suites for Umple](HowToRunAutomateTestSuitesForUmple.md)
+  * [How to run automatic test suites for Umple](HowToRunAutomateTestSuitesForUmple)
 
-  * [EditingGenericJetTemplates](EditingGenericJetTemplates.md)
+  * [EditingGenericJetTemplates](EditingGenericJetTemplates)
 
-  * [Configuring Jet Projects](ConfigureJetProjects.md)
+  * [Configuring Jet Projects](ConfigureJetProjects)
 
 ## SVN Help
 
 SVN (Subversion) is the version control tool that we use with this Google Code website. The following are some advanced tips that have been found useful by developers of Umple.
 
-  * [IgnoreFilesWithSvn](IgnoreFilesWithSvn.md)
+  * [IgnoreFilesWithSvn](IgnoreFilesWithSvn)
 
-  * [OnlyAddCurrentDirectoryAndNotRecursiveInSvn](OnlyAddCurrentDirectoryAndNotRecursiveInSvn.md)
+  * [OnlyAddCurrentDirectoryAndNotRecursiveInSvn](OnlyAddCurrentDirectoryAndNotRecursiveInSvn)
 
-  * [MakeEclipseIgnoreSvnDirectories](MakeEclipseIgnoreSvnDirectories.md)
+  * [MakeEclipseIgnoreSvnDirectories](MakeEclipseIgnoreSvnDirectories)
 
 ## Git Help
 
