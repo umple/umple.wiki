@@ -5,9 +5,9 @@ The following are the key best practice for those who will  be using Umple to mo
 
 ## Part 1: General
 
-**U1.1. When modeling in Umple, make sure you are following good UML modeling practice**. Umple will actually help you do this, since it will at least force your syntax to be correct, otherwise the Umple won't compile. It will also help you get the semantics of your UML model right, because otherwise the generated code won't work the way you intend. However, you will find it a lot easier to work with Umple if you have a reasonable understanding of UML class diagrams and state diagrams first. Looking at Umple [examples](Examples.md) and [tutorials](Tutorials.md) can help with this.
+**U1.1. When modeling in Umple, make sure you are following good UML modeling practice**. Umple will actually help you do this, since it will at least force your syntax to be correct, otherwise the Umple won't compile. It will also help you get the semantics of your UML model right, because otherwise the generated code won't work the way you intend. However, you will find it a lot easier to work with Umple if you have a reasonable understanding of UML class diagrams and state diagrams first. Looking at Umple [examples](Examples) and [tutorials](Tutorials) can help with this.
 
-**U1.2. Understand and adhere to the [philosophy and vision of Umple](PhilosophyAndVision.md) when using it to model or program.**
+**U1.2. Understand and adhere to the [philosophy and vision of Umple](PhilosophyAndVision) when using it to model or program.**
 
 **U1.3. Start small.** Create little pieces of your model or system and make them work by themselves. You can always combine these pieces later.
 
