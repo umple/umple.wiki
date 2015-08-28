@@ -12,8 +12,8 @@
 ## Developers
 
 * [Contribution Process](ContributionProcessToUmple)
-* [Developer Setup](developer/DevelopmentSetUp)
-* [Architecture](architecture/Architecture)
+* [Developer Setup](DevelopmentSetUp)
+* [Architecture](Architecture)
 * [Planned development](ProjectPortfolio)
 * [DraftManualPages](DraftManualPages)
 * [Cheat sheet](CheatSheet)
