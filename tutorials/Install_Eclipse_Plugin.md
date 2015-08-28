@@ -23,7 +23,7 @@ You will need to obtain 64 bit Eclipse if you have 64 bit Java, or 32 bit Eclips
 
 The instructions below apply to the Kepler release of Eclipse (as of May 14th 2014), although they may still work in earlier Eclipse versions.
 
-When you initially run eclipse you will be prompted to choose a workspace. This is simply the location at which you would like to save all your projects now and in the future. (If you are planning to modify umple itself, then see [DevelopmentSetUp](DevelopmentSetUp.md) for suggestions regarding this)
+When you initially run eclipse you will be prompted to choose a workspace. This is simply the location at which you would like to save all your projects now and in the future. (If you are planning to modify umple itself, then see [DevelopmentSetUp](DevelopmentSetUp) for suggestions regarding this)
 
 ## Step 2 Manually installing the needed components for Umple
 
@@ -57,7 +57,7 @@ PREREQUISITE: Eclipse Kepler version with Modeling tools running, as described a
 
 ## You want to become a developer of Umple?
 
-If you want to contribute changes to Umple you would now want to look at page [DevelopmentSetUp](DevelopmentSetUp.md) to learn how to edit and compile Umple itself.
+If you want to contribute changes to Umple you would now want to look at page [DevelopmentSetUp](DevelopmentSetUp) to learn how to edit and compile Umple itself.
 
 
 ## Problems?
