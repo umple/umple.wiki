@@ -1,6 +1,6 @@
 # The following are links to relevant files in Umple related to tracing
 
-This is one of the pages describing Umple [Architecture](Architecture.md)
+This is one of the pages describing Umple [Architecture](Architecture)
 
 Tracing in Umple is a capability that allows code to be generate that outputs data at runtime about various events of importance. These may include setting of attributes, linking or unlinking of associaition links, state transitions, etc.
 
