@@ -1,5 +1,7 @@
 **FIXME**
 
+This page is now out of date since we have cut over from svn to GIT in August 2015. Soon this page will be refreshed with detailed instructions that are once again correct.
+
 # Introduction
 
 The instructions below describe how to set up your environment if you want to contribute
