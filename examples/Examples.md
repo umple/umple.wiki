@@ -95,7 +95,7 @@ Please http://try.umple.org.  Umple is available online (no installation require
 + [Dr. Lethbridge's full set of Blog entries on Umple.](http://tims-ideas.blogspot.com/search/label/Umple)
 
 
-## Examples from our [JUnit Test Cases](UmpleArchitectureTestingView.md)
+## Examples from our [JUnit Test Cases](UmpleArchitectureTestingView)
 
 If you are interested in seeing Umple used to its fullest extent, then take a look at its test cases:
 
@@ -111,7 +111,7 @@ See the [UmpleOnline source code](https://github.com/umple/umple/umpleonline)
 
 
 ## More Examples
-+ [ElevatorPhp](ElevatorPhp.md)
-+ [TracingExamples](TracingExamples.md)
-+ [Election System Case Study](ElectionSystemCaseStudy.md)
++ [ElevatorPhp](ElevatorPhp)
++ [TracingExamples](TracingExamples)
++ [Election System Case Study](ElectionSystemCaseStudy)
 
