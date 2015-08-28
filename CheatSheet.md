@@ -40,7 +40,7 @@ Doing a quick test (this is still not a full build)
 ant -Dmyenv=local -f build.umple.xml template.test
 ```
 
-Running a *full build.  See [DevelopmentSetUp](DevelopmentSetUp.md)
+Running a *full build.  See [DevelopmentSetUp](DevelopmentSetUp)
 
 ```
 ant -Dmyenv=local
@@ -58,11 +58,11 @@ If you made changes to `*.ump` and are working in the `cruise.umple/` project, t
 ant -f build.umple.xml -Dmyenv=local umpleSelf compile packageMainJar
 ```
 
-Path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject.md): `dist/qa/cruise.umple/index.html`
+Path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
 
 Test results on the server http://qa.umple.org
 
-Packaging the *User Manual* after making changes [Deploying](Deploying.md)
+Packaging the *User Manual* after making changes [Deploying](Deploying)
 
 ```
 cd build/
@@ -81,7 +81,7 @@ ant -Dmyenv=local -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf c
 
 ## Setting up a local UmpleOnline Web Server
 
-Local **UmpleOnline web server** path (on Mac OS) [SettingUpLocalUmpleOnlineWebServer](SettingUpLocalUmpleOnlineWebServer.md) `/etc/apache2`
+Local **UmpleOnline web server** path (on Mac OS) [SettingUpLocalUmpleOnlineWebServer](SettingUpLocalUmpleOnlineWebServer) `/etc/apache2`
 
 Moving jars to local UmpleOnline after a build so you can manually test:
 
