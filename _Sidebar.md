@@ -22,8 +22,8 @@
 * [ServerMaintenance](ServerMaintenance)
 
 ## External
-* [Team Members](https://github.com/orgs/umple-ucosp/teams)
+* [Team Members](https://github.com/orgs/umple/teams)
 * [Subdomains of umple.org](WebSubdomainsUmpleOrg)
 
 ## Other
-* [UCOSP and FBOA](ucosp/UCOSP)
+* [UCOSP and FBOA](UCOSP)
