@@ -1,29 +1,29 @@
 
 ## General
 
-* [Umple](Home.md)
-* [Examples](examples/Examples.md) 
-* [Tutorials](tutorials/Tutorials.md)
-* [PhilosophyAndVision](PhilosophyAndVision.md)
-* [Best practices for using Umple](BestUmpleUsePractices.md)
-* [Publications and presentations](Publications.md)
-* [Installing Eclipse plugin](Install_Eclipse_Plugin.md)
+* [Umple](Home)
+* [Examples](examples/Examples) 
+* [Tutorials](tutorials/Tutorials)
+* [PhilosophyAndVision](PhilosophyAndVision)
+* [Best practices for using Umple](BestUmpleUsePractices)
+* [Publications and presentations](Publications)
+* [Installing Eclipse plugin](Install_Eclipse_Plugin)
 
 ## Developers
 
-* [Contribution Process](ContributionProcessToUmple.md)
-* [Developer Setup](developer/DevelopmentSetUp.md)
-* [Architecture](architecture/Architecture.md)
-* [Planned development](ProjectPortfolio.md)
-* [DraftManualPages](DraftManualPages.md)
-* [Cheat sheet](CheatSheet.md)
+* [Contribution Process](ContributionProcessToUmple)
+* [Developer Setup](developer/DevelopmentSetUp)
+* [Architecture](architecture/Architecture)
+* [Planned development](ProjectPortfolio)
+* [DraftManualPages](DraftManualPages)
+* [Cheat sheet](CheatSheet)
 
-## Server maitenance
-* [ServerMaintenance](ServerMaintenance.md)
+## Server maintenance
+* [ServerMaintenance](ServerMaintenance)
 
 ## External
 * [Team Members](https://github.com/orgs/umple-ucosp/teams)
-* [Subdomains of umple.org](WebSubdomainsUmpleOrg.md)
+* [Subdomains of umple.org](WebSubdomainsUmpleOrg)
 
 ## Other
-* [UCOSP and FBOA](ucosp/UCOSP.md)
+* [UCOSP and FBOA](ucosp/UCOSP)
