@@ -11,38 +11,38 @@ The following links will help you get started.
 
   * **To get going quickly**: First familiarize youself with Umple using [UmpleOnline](http://cruise.site.uottawa.ca/umpleonline/). Load the examples and see UML models rendered diagrammatically and textually. Then generate code in Java, PHP, and Ruby, or else generate various other data formats such as Ecore models
 
-  * Read the Umple [Philosophy and Vision](PhilosophyAndVision.md)
+  * Read the Umple [Philosophy and Vision](PhilosophyAndVision)
 
   * Browse the Umple [User manual](http://www.umple.org/GettingStarted.html)
 
-  * Look at a wide variety of Umple [Examples](examples/Examples.md)
+  * Look at a wide variety of Umple [Examples](examples/Examples)
 
-  * Understand the [best practices](BestUmpleUsePractices.md) for modeling or programming in Umple
+  * Understand the [best practices](BestUmpleUsePractices) for modeling or programming in Umple
 
   * View the Umple [home page](http://cruise.site.uottawa.ca/umple/)
 
-  * To get started developing a significant project: [Install the Eclipse plugin](tutorials/Install_Eclipse_Plugin.md)
+  * To get started developing a significant project: [Install the Eclipse plugin](tutorials/Install_Eclipse_Plugin)
 
-  * Read our [tutorials](tutorials/Tutorials.md)
+  * Read our [tutorials](tutorials/Tutorials)
 
 
 # For Educators and Researchers
 
   * Look at [UmpleOnline](http://cruise.site.uottawa.ca/umpleonline/) and the [Umple home page](http://cruise.site.uottawa.ca/umple/)
 
-  * [Read our publications and theses about Umple](Publications.md)
+  * [Read our publications and theses about Umple](Publications)
 
 # For Umple developers or open-source contributors
 
   * Read everything above aimed at modelers and programmers of Umple, and use Umple to model and program a few examples.
 
-  * Read about the [best practices](ContributionProcessToUmple.md) for contributing to Umple
+  * Read about the [best practices](ContributionProcessToUmple) for contributing to Umple
 
-  * Setup your environment: [New Developer Setup](developer/DevelopmentSetUp.md)
+  * Setup your environment: [New Developer Setup](developer/DevelopmentSetUp)
 
-  * Bookmark the [Cheat Sheet](CheatSheet.md)
+  * Bookmark the [Cheat Sheet](CheatSheet)
 
-  * Check the [Umple Subdomains](WebSubdomainsUmpleOrg.md)
+  * Check the [Umple Subdomains](WebSubdomainsUmpleOrg)
 
 **FIXME**
   * [See the complete set of wiki pages aimed at contributors](http://code.google.com/p/umple/w/list?can=2&q=readers=2Contributors)
@@ -52,11 +52,11 @@ The following links will help you get started.
 
   * Learn how to perform test driven development, by editing the tests, building to get a failed test, then editing the code, and building to see the tests now pass.
 
-  * Once you have made changes, [learn how to deploy](developer/Deploying.md). You initially won't have authority to do all the steps, but you should understand the process.
+  * Once you have made changes, [learn how to deploy](developer/Deploying). You initially won't have authority to do all the steps, but you should understand the process.
 
-  * See our [Development Tutorials](tutorials/Tutorials.md#Help_for_those_developing_and_improving_Umple)
+  * See our [Development Tutorials](tutorials/Tutorials#Help_for_those_developing_and_improving_Umple)
 
 # UCOSP CheatSheet
 
-  * [UCOSP Notes](ucosp/UCospNotes.md)
-  * [Developer CheckList](ucosp/UCOSP_DeveloperCheckList.md)
+  * [UCOSP Notes](ucosp/UCospNotes)
+  * [Developer CheckList](ucosp/UCOSP_DeveloperCheckList)
