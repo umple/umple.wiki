@@ -8,15 +8,15 @@ The instructions below describe how to set up your environment if you want to co
 changes to the Umple project using Eclipse. You can work with Umple using another IDE, but most
 people will use Eclpse.
 
-The following is a discussion of the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple.md)
+The following is a discussion of the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple)
 
-If your environment gets messed up, check the following page: [AvoidingMessInDevelopmentEnvironment](AvoidingMessInDevelopmentEnvironment.md)
+If your environment gets messed up, check the following page: [AvoidingMessInDevelopmentEnvironment](AvoidingMessInDevelopmentEnvironment)
 
 ## Step 1: Set up Eclipse and install Umple
 
-Follow the instructions on the page [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin.md)
+Follow the instructions on the page [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin)
 
-You will also need to install Java7 or greater as well as a Ant.  We are using the [ant-contrib tasks](http://ant-contrib.sourceforge.net/) so please be sure to properly [install ant and ant-contrib dependencies](InstallAntWithAntContribs.md)
+You will also need to install Java7 or greater as well as a Ant.  We are using the [ant-contrib tasks](http://ant-contrib.sourceforge.net/) so please be sure to properly [install ant and ant-contrib dependencies](InstallAntWithAntContribs)
 
 ## Step 2a: Set up your svn repository and set this as your Eclipse workspace
 
@@ -340,7 +340,7 @@ In the Command prompt type ant -version and enter
 
 ## Next steps
 
-You may want to [set up a local version of Umple Online](SettingUpLocalUmpleOnlineWebServer.md) so you can test your changes to UmpleOnline, and also test your compiler changes manually]
+You may want to [set up a local version of Umple Online](SettingUpLocalUmpleOnlineWebServer) so you can test your changes to UmpleOnline, and also test your compiler changes manually]
 
 Here are some other technical topics that will help you as you work with the Umple development environment:
 
@@ -348,10 +348,10 @@ Here are some other technical topics that will help you as you work with the Ump
   * [Working with Jet templates](https://code.google.com/p/umple/w/list?q=label:Jet)
   * [Working with Ant](https://code.google.com/p/umple/w/list?q=label:Ant)
   * [Build issues](https://code.google.com/p/umple/w/list?q=label:Build)
-  * [Architecture](Architecture.md) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView.md)
+  * [Architecture](Architecture) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView)
 
-Remember to read and understand the [process to follow to contribute to Umple](ContributionProcessToUmple.md)
+Remember to read and understand the [process to follow to contribute to Umple](ContributionProcessToUmple)
 
-Once you have got your environment set up, you can create patches and send them in to help improve Umple, [Details of how to do that are here](CreatingAndApplyingPatches.md).
+Once you have got your environment set up, you can create patches and send them in to help improve Umple, [Details of how to do that are here](CreatingAndApplyingPatches).
 
 [Many other important topics are discussed in these wiki pages](http://code.google.com/p/umple/w/list?can=2&q=readers=2Contributors)
