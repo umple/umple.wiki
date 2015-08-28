@@ -81,8 +81,8 @@ Generation for 'specialty' outputs such as Ecore and YUML can be found in [cruis
 
 ## Umple Architecture: Pages for specific features or subsystems
 
-+ [Tracing - the MOTL sublanguage](UmpleArchitectureMOTLTracingSubsystem.md)
-+ [State Machines](UmpleArchitectureStateMachines.md)
++ [Tracing - the MOTL sublanguage](UmpleArchitectureMOTLTracingSubsystem)
++ [State Machines](UmpleArchitectureStateMachines)
 
 
 ## Umple Architecture: Package View
@@ -130,7 +130,7 @@ Systems with Umple at their core. They serve as additional testing for Umple
 
 This is for people who have used Umple, and have agreed to have the examples open-sourced here, so that we can compile them whenever we update the compiler, as extra test cases.
 
-### [umpleonline/](UmpleOnline.md): The website found at http://try.umple.org
+### [umpleonline/](UmpleOnline): The website found at http://try.umple.org
 
 
 ## Processing view
@@ -139,4 +139,4 @@ Diagrams will be placed here showing the flow among the various components: What
 
 ## Testing view
 
-Umple uses several levels of tests. It tests the tokenization in the parser, it tests that the metamodel is properly instantiated, and it tests that the resulting systems have code that looks correct and works correctly. In all cases, the tests are set up before the code is written. [Umple testing architecture](UmpleArchitectureTestingView.md)
+Umple uses several levels of tests. It tests the tokenization in the parser, it tests that the metamodel is properly instantiated, and it tests that the resulting systems have code that looks correct and works correctly. In all cases, the tests are set up before the code is written. [Umple testing architecture](UmpleArchitectureTestingView)
