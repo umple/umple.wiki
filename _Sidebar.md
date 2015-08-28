@@ -2,8 +2,8 @@
 ## General
 
 * [Umple](Home)
-* [Examples](examples/Examples) 
-* [Tutorials](tutorials/Tutorials)
+* [Examples](Examples) 
+* [Tutorials](Tutorials)
 * [PhilosophyAndVision](PhilosophyAndVision)
 * [Best practices for using Umple](BestUmpleUsePractices)
 * [Publications and presentations](Publications)
