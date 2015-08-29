@@ -38,25 +38,24 @@ The following links will help you get started.
 
   * Read about the [best practices](ContributionProcessToUmple) for contributing to Umple
 
-  * Setup your environment: [New Developer Setup](developer/DevelopmentSetUp)
+  * Setup your environment: [New Developer Setup](DevelopmentSetUp)
 
   * Bookmark the [Cheat Sheet](CheatSheet)
 
   * Check the [Umple Subdomains](WebSubdomainsUmpleOrg)
 
-**FIXME**
-  * [See the complete set of wiki pages aimed at contributors](http://code.google.com/p/umple/w/list?can=2&q=readers=2Contributors)
+  * See the complete set of wiki pages aimed at contributors by looking at the sidebar on the right.
 
 
   * See the [Issues List](https://github.com/umple-ucosp/umple/issues) or [the subset](https://github.com/umple-ucosp/umple/issues?q=is%3Aopen+is%3Aissue+label%3AcontribSought) for which we require contributors
 
   * Learn how to perform test driven development, by editing the tests, building to get a failed test, then editing the code, and building to see the tests now pass.
 
-  * Once you have made changes, [learn how to deploy](developer/Deploying). You initially won't have authority to do all the steps, but you should understand the process.
+  * Once you have made changes, [learn how to deploy](Deploying). You initially won't have authority to do all the steps, but you should understand the process.
 
-  * See our [Development Tutorials](tutorials/Tutorials#Help_for_those_developing_and_improving_Umple)
+  * See our [Development Tutorials](Tutorials#Help_for_those_developing_and_improving_Umple)
 
 # UCOSP CheatSheet
 
-  * [UCOSP Notes](ucosp/UCospNotes)
-  * [Developer CheckList](ucosp/UCOSP_DeveloperCheckList)
+  * [UCOSP Notes](UCospNotes)
+  * [Developer CheckList](UCOSP_DeveloperCheckList)
