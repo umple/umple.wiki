@@ -74,7 +74,7 @@ Updates from Java 6 to Java 7 have caused some issues; as my current development
 
 It's looking unlikely that I will be able to move on to step 2. I am focussing remaining work on recording what I have learned and describing recommendations for next steps. Perhaps I will be able to continue work on this project in coming semesters.
 
-Documentation on using new features to create Papyrus has also been written. [PapyrusGeneration](PapyrusGeneration.md).
+Documentation on using new features to create Papyrus has also been written. [PapyrusGeneration](PapyrusGeneration).
 
 ### Dec 5th 2012
 Proceeding with work on step 1 as described in previous log entry. (That is to say, making the Papyrus Generator put newly generated .uml files in their own folder, ready to be imported as a papyrus project.) The actual modifications to the code base seem simple, and I've been able to get them created rather easily.
