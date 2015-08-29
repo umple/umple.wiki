@@ -18,7 +18,7 @@ I submitted a patch to add a link to umpr.a4word.com within UmpleOnline.
 
 ## 31 March 2015
 
-I've created a tutorial page on my project, [Umpr](Umpr.md) and on how to create a new UmprCoreRepositories.
+I've created a tutorial page on my project, [Umpr](Umpr) and on how to create a new UmprCoreRepositories.
 
 I also refactored my projects core naming to be `cruise.umple.umpr.core` instead of `cruise.umple.sample.downloader`. See [PR#13](https://github.com/umple/umpr.core/pull/13).
 
