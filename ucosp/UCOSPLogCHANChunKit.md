@@ -313,14 +313,14 @@ Unknown end tag for &lt;/ecore&gt;
 ## Jan 29 2014
   * Followed instructions on Wiki but cannot build in command line. It is because Ant target "pre\_build" does not create required directories
   * Sent emails to mentors for the issue
-  * Timothy changed the content in [DevelopmentSetUp](DevelopmentSetUp.md) so that new command is suggested for initial compilation
+  * Timothy changed the content in [DevelopmentSetUp](DevelopmentSetUp) so that new command is suggested for initial compilation
 
 ## Jan 28 2014
   * Had initial Hangouts with Timothy Lethbtridge and Miguel Garzon
   * Tried to use SVN plugin in Eclipse
 
 ## Jan 27 2014
-  * Setting up development environment on Mac OS according to Wiki pages [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin.md) and [DevelopmentSetUp](DevelopmentSetUp.md)
+  * Setting up development environment on Mac OS according to Wiki pages [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin) and [DevelopmentSetUp](DevelopmentSetUp)
   * Used svnX to checkout code
 
 ## Jan 6 2014
