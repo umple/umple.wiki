@@ -46,7 +46,7 @@ Each UCOSP participant is asked to log all the difficulties they have getting se
 
 ## 5 April 2015
 
-  * Outlined my semester's work: [UCOSPJohnZwiepSemesterProject](UCOSPJohnZwiepSemesterProject.md)
+  * Outlined my semester's work: [UCOSPJohnZwiepSemesterProject](UCOSPJohnZwiepSemesterProject)
 
 ## 26 March 2015
 
@@ -156,7 +156,7 @@ tracer log4j root=debug (info)=(rollingFile:3:50, console);
 
   * Worked on dlproj
     * To separate the source and 'meta' files in each downloaded projects, I changed dlproj and the score script to both use /{org}/{proj}/{ver}/src as the source directory.
-    * Tested and pushed my changes for dlproj, and tested and updated the [UmplifyProjectList](UmplifyProjectList.md) wiki with my changes to the score script
+    * Tested and pushed my changes for dlproj, and tested and updated the [UmplifyProjectList](UmplifyProjectList) wiki with my changes to the score script
   * Worked on Issue686 (on Google Code)
     * Added a 'P' for pending score to denote that the umplificator is still being run against a project
     * Looked into adding an 'E' score to denote unexpected umplificator failures (to distinguish it from an expected failure) but it doesn't look like the umplificator makes any distinction between them
@@ -191,7 +191,7 @@ tracer log4j root=debug (info)=(rollingFile:3:50, console);
 ## 8 March 2015
 
   * Worked on umplifyonline
-    * Wrote a script to crawl the project directory and umplify all un-umplified projects. For now I'm keeping it on the [UmplifyProjectList](UmplifyProjectList.md) page. It's 90% finished, it just needs to make the actual call to the umplifier.
+    * Wrote a script to crawl the project directory and umplify all un-umplified projects. For now I'm keeping it on the [UmplifyProjectList](UmplifyProjectList) page. It's 90% finished, it just needs to make the actual call to the umplifier.
     * Using Miguel's feedback (and changes), I'm trying the umplificator again, hopefully getting umplify successes to test my script with.
 
 ## 4 March 2015
@@ -235,14 +235,14 @@ tracer log4j root=debug (info)=(rollingFile:3:50, console);
 
 ## l7 February 2015
 
-  * Added my project list script to the Umple wiki [UmplifyProjectList](UmplifyProjectList.md)
-  * Updated my task list at [UCOSPUmplificatrix](UCOSPUmplificatrix.md)
+  * Added my project list script to the Umple wiki [UmplifyProjectList](UmplifyProjectList)
+  * Updated my task list at [UCOSPUmplificatrix](UCOSPUmplificatrix)
 
 ## 15 February 2015
 
   * Compiled a list of 100 java projects from GitHub. I just took the top 100 starred projects, removing any 'projects' that weren't actually code. Otherwise I haven't curated the list.
   * Wrote a glue script in bash to download each of the 100 projects using dlproj jar. Tested it in my local setup. I'll commit it once I've cleaned up the output a little bit
-  * Looking into [UmplificatorUsage](UmplificatorUsage.md) for my second task.
+  * Looking into [UmplificatorUsage](UmplificatorUsage) for my second task.
     * Built the Umplificator and Umplevalidator locally with ` ant -Dmyenv=local -f build.umple.xml build-umplificator `
     * Ran the Umplificator against a recent copy of JHotDraw (a project that has passed all 3 levels in the past). It ran for about 40min before eventually hitting a null pointer exception:
 ```
@@ -309,7 +309,7 @@ java.lang.NullPointerException
 
 ## 12 February 2015
 
-  * Updated the [UCOSPUmplificatrix](UCOSPUmplificatrix.md) page with the tasks Andrew and I talked about yesterday. The goal is to get the first 3 done by the end of this weekend.
+  * Updated the [UCOSPUmplificatrix](UCOSPUmplificatrix) page with the tasks Andrew and I talked about yesterday. The goal is to get the first 3 done by the end of this weekend.
 
 ## 11 February 2015
 
@@ -356,7 +356,7 @@ java.lang.NullPointerException
 ## 28 January 2015
 
   * Joined the Umple GitHub org
-  * Tried using PHP's built-in web server like Andrew requested, but I have PHP 5.3.10 and the web server requires PHP 5.4+. I'll leave my environment as-is for now, if I look at anything related to UmpleOnline I'll update my PHP. I updated the [SettingUpLocalUmpleOnlineWebServer](SettingUpLocalUmpleOnlineWebServer.md) page with the version info.
+  * Tried using PHP's built-in web server like Andrew requested, but I have PHP 5.3.10 and the web server requires PHP 5.4+. I'll leave my environment as-is for now, if I look at anything related to UmpleOnline I'll update my PHP. I updated the [SettingUpLocalUmpleOnlineWebServer](SettingUpLocalUmpleOnlineWebServer) page with the version info.
   * Started the _dlproj_ in the Umple GitHub group
   * Made my first push to _dlproj_
 
@@ -372,11 +372,11 @@ I finally switched my development environment over from Windows to an Ubuntu fla
 
 ## 21 January 2015
 
-  * Updated my project overview page ([UCOSPUmplificatrix](UCOSPUmplificatrix.md)) based on suggestions from Andrew
+  * Updated my project overview page ([UCOSPUmplificatrix](UCOSPUmplificatrix)) based on suggestions from Andrew
 
 ## 19 January 2015
 
-  * Started off my project overview page: [UCOSPUmplificatrix](UCOSPUmplificatrix.md)
+  * Started off my project overview page: [UCOSPUmplificatrix](UCOSPUmplificatrix)
 
 ## 18 January 2015
 
@@ -407,7 +407,7 @@ I finally switched my development environment over from Windows to an Ubuntu fla
 
 ## 15 January 2015
 
-  * Updated [InstallAntWithAntContribs](InstallAntWithAntContribs.md) with my steps for my specific environment. The process isn't any different than I read from other student's logs, but now at least it's there explicitly.
+  * Updated [InstallAntWithAntContribs](InstallAntWithAntContribs) with my steps for my specific environment. The process isn't any different than I read from other student's logs, but now at least it's there explicitly.
   * Ran a successful build using ` ant -Dmyenv=wlocal `
   * Still seeing 11 unit tests failing due to extra white-space
 
@@ -427,10 +427,10 @@ I finally switched my development environment over from Windows to an Ubuntu fla
 
 ## 12 January 2015
   * Installed Ant, following these instructions: http://ant.apache.org/manual/install.html
-  * Built Umple using ant following the [DevelopmentSetUp](DevelopmentSetUp.md) page
+  * Built Umple using ant following the [DevelopmentSetUp](DevelopmentSetUp) page
     * Just a note here, Step 2b could really use more detail. It doesn't get into how you should get ant, nor does it really talk about what that first ant command does.
 
 ## 6 January 2015
   * Played with a few Umple Online examples
   * Read over a few Umple tutorials
-  * Setup Eclipse, JDK, SVN, and the Umple plugin on my windows environment   (following [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin.md))
+  * Setup Eclipse, JDK, SVN, and the Umple plugin on my windows environment   (following [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin))
