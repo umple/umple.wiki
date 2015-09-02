@@ -38,7 +38,7 @@ Run the following in the 'build' directory in the trunk
 
   * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously compiled. From now on, you normally just do this
 
-On Windows replace 'local' above with 'local', so
+On Windows replace 'local' above with 'wlocal', so
 
   * `ant -Dmyenv=wlocal`
 
