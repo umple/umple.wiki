@@ -1,53 +1,46 @@
-**FIXME**
-
-This page is now out of date since we have cut over from svn to GIT in August 2015. Soon this page will be refreshed with detailed instructions that are once again correct.
-
 # Introduction
 
 The instructions below describe how to set up your environment if you want to contribute
 changes to the Umple project using Eclipse. You can work with Umple using another IDE, but most
-people will use Eclpse.
+people will use Eclipse or the command line.
 
 The following is a discussion of the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple)
 
-If your environment gets messed up, check the following page: [AvoidingMessInDevelopmentEnvironment](AvoidingMessInDevelopmentEnvironment)
 
-## Step 1: Set up Eclipse and install Umple
+## Step 1: Set up Eclipse and install pre-requisites
 
 Follow the instructions on the page [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin)
 
-You will also need to install Java7 or greater as well as a Ant.  We are using the [ant-contrib tasks](http://ant-contrib.sourceforge.net/) so please be sure to properly [install ant and ant-contrib dependencies](InstallAntWithAntContribs)
+  * Install Java 8 or greater
 
-## Step 2a: Set up your svn repository and set this as your Eclipse workspace
+  * Install Apache Ant if not installed already
 
-  * Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Google Code repository -  https://code.google.com/p/umple/source/checkout. This is referred to as your Working Copy.
+  * Install the latest Ruby
 
-  * If you do not have commit status instead run `svn checkout http://umple.googlecode.com/svn/trunk/ umple-read-only`
+  * Install the latest PhP 5+  
 
-If you are not familiar with SVN, the following links may be useful: For binary packages that allow you to run svn from the command line: http://subversion.apache.org/packages.html . A good GUI tool for MacOS: http://www.syncrosvnclient.com/ (not free). A good tool for Windows: http://tortoisesvn.net/
+## Step 2a: Set up your configuration management repository
+
+  * Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository - https://github.com/umple/umple.git
 
 
-## Step 2b. Ensure Umple compiles on the command line. Learn to use the command line to use build Umple and verify your environment
 
-  * Run the following to do an initial build of the compiler, and create the generated code. If you ever mess up your environment by creating a bad compiler, this can also be used to help restore it by compiling with a 'known good' compiler.
+  * If you are not familiar with Git, the following links may be useful: https://www.atlassian.com/git/tutorials/ or https://guides.github.com/activities/hello-world/
 
-```
-  ant -Dmyenv=local -f build.umple.xml first-build
-```
 
-  * Run a full build to make sure your environment has everything as needed. Verify the word 'failed' doesn't appear anywhere in the output even if it says 'SUCCESS' at the end
+## Step 2b. Do a command-line build.
 
-On Mac or linux
+Run the following in the 'build' directory in the trunk
 
-```
-ant -Dmyenv=local
-```
+  * Run: `ant -Dmyenv=local bootstrap`, this installs Ivy and Ant contrib. This is only required once ever (however, it is idempotent and causes no problems with more invocations)
 
-On Windows
+  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself. You only need to do this if you want to grab the latest release. Otherwise builds will be done from
 
-```
-ant -Dmyenv=wlocal
-```
+  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously compiled. From now on, you normally just do this
+
+On Windows replace 'local' above with 'local', so
+
+  * `ant -Dmyenv=wlocal`
 
   * See the instructions at the end entitled 'Command Line building of Umple using Ant' for more command line options, if you plan to regularly use the command line.
 
@@ -232,29 +225,27 @@ For more details, the first-build uses the target **resetUmpleSelf**, which will
 
 ### Useful Ant Commands
 
-To quickly compile and build:
+To quickly compile and build, but skip the tests temporarily:
 
 ```
 ant -Dmyenv=local -f build.umple.xml umpleSelf compile packageMainJar
 ```
 
-or to build all jar files
+or to build all jar files, including the ones used in UmpleOnline
 
 ```
 ant -Dmyenv=local -f build.umple.xml umpleSelf compile packageJars
 ```
 
-If the above fails, check that JAVA\_HOME is set to your JDK1.7 folder.
+If the above fails, check that JAVA\_HOME is set to your JDK1.8 folder.
 
 ```
 echo $JAVA_HOME
-/Library/Java/JavaVirtualMachines/jdk1.7.0_25.jdk/Contents/Home
 ```
 
-To set it, figure out where your JDK1.7 folder is
+To set it, figure out where your JDK1.8 folder is
 ```
- /usr/libexec/java_home -v 1.7
-/Library/Java/JavaVirtualMachines/jdk1.7.0_25.jdk/Contents/Home
+ /usr/libexec/java_home -v 1.8
 ```
 
 Set this in your ~/.bashrc (if you are using bash, otherwise the correct rc file for your shell), restart your terminal, and try a quick build again
@@ -290,7 +281,7 @@ Those in the Windows environment should use the following command due to issues 
 ant -Dmyenv=wlocal
 ```
 
-Once again, don't rely on BULD SUCCESSFUL. Search for the word 'build'
+Once again, don't rely on BUILD SUCCESSFUL. Search for the word 'fail'
 
 The above will not copy the jars to your local UmpleOnline. If you want to do that, then do the following
 
@@ -300,7 +291,7 @@ ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpl
 
 ## Troubleshooting
 
-### Upgrading to Java 1.7 on Mac OSX
+### Upgrading to Java 1.8 on Mac OSX
 
 Check your Java version
 
@@ -308,9 +299,8 @@ Check your Java version
   java -version
 ```
 
-If you don't have at least 1.7 then please upgrade.
+If you don't have at least 1.8 then please upgrade by downloading the JDK from the Oracle site
 
-http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 ### Obtaining Ant on Windows machines
 
@@ -344,6 +334,7 @@ You may want to [set up a local version of Umple Online](SettingUpLocalUmpleOnli
 
 Here are some other technical topics that will help you as you work with the Umple development environment:
 
+  * THE FOLLOWING NEEDS UPDATING
   * [Working with Subversion](https://code.google.com/p/umple/w/list?q=label:Svn)
   * [Working with Jet templates](https://code.google.com/p/umple/w/list?q=label:Jet)
   * [Working with Ant](https://code.google.com/p/umple/w/list?q=label:Ant)
@@ -354,4 +345,4 @@ Remember to read and understand the [process to follow to contribute to Umple](C
 
 Once you have got your environment set up, you can create patches and send them in to help improve Umple, [Details of how to do that are here](CreatingAndApplyingPatches).
 
-[Many other important topics are discussed in these wiki pages](http://code.google.com/p/umple/w/list?can=2&q=readers=2Contributors)
+Many other important topics are discussed in various wiki page
