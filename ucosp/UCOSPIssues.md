@@ -11,16 +11,18 @@ When you take on one of these issues, please:
 
 The following gives the list of issues suggested to be suitable for UCOSP. Pick an 'easy' issue first, then tackle one that is less easy.
 
-http://code.google.com/p/umple/issues/list?q=label%3Aucosp
+https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp+sort%3Aupdated-desc
 
 Other issues of the deeper kind after you have tackled an easier issue:
 
-[the list of suggested projects](http://projects.umple.org).
+https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp+sort%3Aupdated-desc+label%3AType-ProjectUG
 
 
-issue 195 (on Google Code). Examples of systems build using Umple. _most students are encouraged to build an example systems_
+An issue to build examples
+https://github.com/umple/umple/issues/97
 
-issue 197 (on Google Code). Much more extensively comment the code.
+Much more extensively comment the code.
+https://github.com/umple/umple/issues/99
 
 ## In addition
 
