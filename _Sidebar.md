@@ -11,12 +11,12 @@
 
 ## Developers
 
-* [Contribution Process](ContributionProcessToUmple)
 * [Developer Setup](DevelopmentSetUp)
+* [Contribution Process](ContributionProcessToUmple)
 * [Architecture](Architecture)
+* [Cheat sheet](CheatSheet)
 * [Planned development](ProjectPortfolio)
 * [DraftManualPages](DraftManualPages)
-* [Cheat sheet](CheatSheet)
 
 ## Server maintenance
 * [ServerMaintenance](ServerMaintenance)
