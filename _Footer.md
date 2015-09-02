@@ -1,1 +1,1 @@
-[Umple.org](http://www.umple.org)
+[Umple.org](http://www.umple.org) [User Manual](http:manual.umple.org) [UmpleOnline](http://try.umple.org)
