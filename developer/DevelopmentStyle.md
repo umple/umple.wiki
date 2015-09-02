@@ -1,6 +1,6 @@
 **FIXME** **REVIEW**
 
-1) Before you start working, "svn up"
+1) Before you start working, create a git branch to work in.
 
 2) Run all existing tests - they should all pass.
   * If not, see if there are local issue (i.e. not using the latest version of umple internally, a "refresh" F5 issue with Eclipse, etc)
@@ -14,17 +14,15 @@
 
 6) Make sure your test cases no longer fail
 
-7) When ready to commit, "svn up" again and merge any changes
+7) When you are done, "git pull" again and merge any changes
 
 8) Run all tests yet again
 
-9) [Create a patch](CreatingAndApplyingPatches.md) for your work and post it on the issue page for the
+9) Create a pull request for your work and post it on the issue page for the
 change, and also ask people to do a code review via Umple-dev.
 
 See also [ContributionProcessToUmple](ContributionProcessToUmple.md) for a list of best practices to follow when following the above stems.
 
 10) Iterate the above as needed.
 
-11) If you are a committer, then commit "everything" required to keep the repository in a valid state.  [TortoiseSVN](http://tortoisesvn.tigris.org/) works great for Windows and [SyncroSVNClient](http://www.syncrosvnclient.com/) for Mac. See [CommitterResponsibilities](CommitterResponsibilities.md) for details.
-
-If your environment gets messed up, see the following: [AvoidingMessInDevelopmentEnvironment](AvoidingMessInDevelopmentEnvironment.md)
+11) If you are a committer, then merge "everything" required to keep the repository in a valid state.  
