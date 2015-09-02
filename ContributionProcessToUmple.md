@@ -8,7 +8,7 @@ See also a [sequential list of steps to follow](DevelopmentStyle) when contribut
 
 And read the [user manual](http://manual.umple.org) and learn about the [Architecture](Architecture) of Umple before attempting to contribute.
 
-You will want to read the [instructions for downloading the command line and Eclipse versions of Umple](http://dl.umple.org), as well as reading [instructions to get set up to develop using Eclipse.](http://code.google.com/p/umple/wiki/DevelopmentSetUp)
+You will want to read the [instructions for downloading the command line and Eclipse versions of Umple](http://dl.umple.org), as well as reading [instructions to get set up to develop.](DevelopmentSetUp)
 
 
 # Best Practices
@@ -34,7 +34,7 @@ You will want to read the [instructions for downloading the command line and Ecl
 
 **E9. Use proper [issue tracking](http://bugs.umple.org).** This includes categorizing all issues properly, closing them out when done, and opening issues or assigning them to yourself before making any changes.
 
-**E10. Seek code reviews of commits, and review the work of others.** Subscribing to [umpleupdates](https://groups.google.com/forum/#!forum/umpleupdates) will help you achieve this.
+**E10. Seek code reviews of pull requests, and review the work of others.**
 
 **E11. Strive to make the design and code of Umple ever more understandable to others.**
 
