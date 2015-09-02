@@ -1,7 +1,7 @@
 
 ## General
 
-* [Umple](Home)
+* [Wiki Home and News](Home)
 * [Examples](Examples) 
 * [Tutorials](Tutorials)
 * [PhilosophyAndVision](PhilosophyAndVision)
