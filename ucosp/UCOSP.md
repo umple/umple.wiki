@@ -6,20 +6,22 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
 ### This Semester's group: Sep-Dec 2015 (Code Sprint in Vancouver)
 
-  * To do when students are known
-
+  * [UCOSPLogCurtisMeerkerk](UCOSPLogCurtisMeerkerk) Curtis Meerkerk, Simon Fraser University
+  * [UCOSPLogAdamKereliuk](UCOSPLogAdamKereliuk) Adam Kereliuk, University of Windsor
+  * [UCOSPLogMatthewFritze](UCOSPLogMatthewFritze) Matthew Fritze, University of Alberta
+  * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
 
 ### Resources for UCOSP Students
 
   * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](UmpleHome), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and [CreatingAndApplyingPatches](CreatingAndApplyingPatches). Follow links to see other pages.
 
-  * Your development environment must have: Ant, PhP, Java 7, Eclipse up to date version. Minimum OS configuration in general is Mac OS Lion, recent Linux or WIndows 7. Unix flavors are suggested over Windows.
+  * Your development environment must have: Ant, PhP 5, Java 8, Ruby, Eclipse up to date version. Minimum OS configuration in general is Mac OS Mavericks, recent Linux or WIndows 8. Unix flavors are suggested over Windows.
 
   * A page of sample Umple/UML modeling problems students can try to model in at [SampleModelingProblems](SampleModelingProblems). Actually doing some modelling is a great way to learn the strengths of Umple, and to find things that need improvement.
 
-  * The page of tasks suggested for Ucosp students this semester is at: [Issues tagged ucosp](https://code.google.com/p/umple/issues/list?can=2&q=label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
+  * The page of tasks suggested for Ucosp students this semester is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
 
-  * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://code.google.com/p/umple/issues/list?can=2&q=Type%3DProjectUG)
+  * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
 
 The page [UCOSPIssues](UCOSPIssues) expands on the above.
 
@@ -27,7 +29,7 @@ The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give furt
 
 ## Logs from former groups of students
 
-### ThisJan-Apr 2015 (Code Sprint in Vancouver)
+### Jan-Apr 2015 (Code Sprint in Vancouver)
 
   * [UCOSPLogKevinBrightwell](UCOSPLogKevinBrightwell) Kevin Brightwell, Western University
   * [UCOSPLogWarrenMarivel](UCOSPLogWarrenMarivel) Warren Marivel, University of Toronto
@@ -61,10 +63,6 @@ The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give furt
   * [UCOSPLogMarcAntoineGosselinLavigne](UCOSPLogMarcAntoineGosselinLavigne) Marc Antoine Gosselin-Lavigne - UNB
   * [UCOSPLogGregHysen](UCOSPLogGregHysen) Greg Hysen - U. Waterloo
   * [UCOSPLogFiodarKazhamiaka](UCOSPLogFiodarKazhamiaka) Fiodar Kazhamiaka - U. Waterloo
-
-[Open issues assigned to Sep 2013 students](http://code.google.com/p/umple/issues/list?can=2&q=owner%3ATianyuan.Chu.gmail.com%2Ckkigunda.gmail.com%2Cglkleenstar.gmail.com%2Cfkazhamiaka.gmail.com%2Cgreg.hysen.gmail.com%2Cjc.jaysee314.gmail.com&colspec=ID+Type+Component+Diffic+Status+Priority+Owner+Summary&x=type&y=priority&cells=tiles)
-
-[Completed Issues from 2013 students](http://code.google.com/p/umple/issues/list?can=1&q=closed-before:today%20owner:Tianyuan.Chu.gmail.com,kkigunda.gmail.com,glkleenstar.gmail.com,fkazhamiaka.gmail.com,greg.hysen.gmail.com,jc.jaysee314.gmail.com&sort=-owner&colspec=ID%20Type%20Component%20Diffic%20Status%20Priority%20Owner%20Summary)
 
 ### Jan - April 2013 (Code Sprint at Facebook in Palo Alto)
 
