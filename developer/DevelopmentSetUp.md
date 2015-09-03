@@ -9,7 +9,7 @@ The following is a discussion of the technical setup. You will also need to [und
 
 ## Step 1: Set up Eclipse and install pre-requisites
 
-Follow the instructions on the page [Install\_Eclipse\_Plugin](Install_Eclipse_Plugin)
+Follow the instructions on the page [Install Eclipse Plugin](Install_Eclipse_Plugin)
 
   * Install Java 8 or greater
 
@@ -22,11 +22,7 @@ Follow the instructions on the page [Install\_Eclipse\_Plugin](Install_Eclipse_P
 ## Step 2a: Set up your configuration management repository
 
   * Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository - https://github.com/umple/umple.git
-
-
-
-  * If you are not familiar with Git, the following links may be useful: https://www.atlassian.com/git/tutorials/ or https://guides.github.com/activities/hello-world/
-
+    * If you are not familiar with Git, the following links may be useful: [Atlassian Git](https://www.atlassian.com/git/tutorials/) or [Github Guides](https://guides.github.com/activities/hello-world/)
 
 ## Step 2b. Do a command-line build.
 
@@ -34,7 +30,7 @@ Run the following in the 'build' directory in the trunk
 
   * Run: `ant -Dmyenv=local bootstrap`, this installs Ivy and Ant contrib. This is only required once ever (however, it is idempotent and causes no problems with more invocations)
 
-  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself. You only need to do this if you want to grab the latest release. Otherwise builds will be done from
+  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself. You only need to do this if you want to grab the latest release. Otherwise builds will be done from...
 
   * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously compiled. From now on, you normally just do this
 
@@ -46,20 +42,24 @@ On Windows replace 'local' above with 'wlocal', so
 
 ## Step 3a: Start up Eclipse
 
-  * As your workspace for Eclipse, choose the trunk of your checked-out working copy of Umple. Using the Working Copy directory as your Eclipse workspace is not mandatory. but will simplify some steps.   _(When you declare a directory to be your workspace, Eclipse places a hidden file there called. .metadata to keep track of various Eclipse properties.)._
+* As your workspace for Eclipse, choose the trunk of your checked-out working copy of Umple. Using the Working Copy directory as your Eclipse workspace is not mandatory, but will simplify some steps.  
+* Install [IvyDE](https://ant.apache.org/ivy/ivyde/download.html)
+
+_When you declare a directory to be your workspace, Eclipse places a hidden file there called `.metadata` to keep track of various Eclipse properties._
 
 ## Step 3b: Create a new java project called cruise.umple as follows:
+
+**Eclipse instructions are out of date, please update as available**
 
 This will be the first of several project pointing to your checked-out code.
 
   * Select New / Java Project...
 
-  * Enter the Project name: cruise.umple (If you have followed the directions above and are using the Working Copy directory as your workspace, then leave 'Use default location' checked, otherwise uncheck the "Use default location" and point the location to the correct directory.)
-
+  * Enter the Project name: `cruise.umple` (If you have followed the directions above and are using the Working Copy directory as your workspace, then leave 'Use default location' checked, otherwise uncheck the "Use default location" and point the location to the correct directory.)
 
 ## Step 4: Additional projects
 
-Next, you need to add other subdirectories of the umple trunk as projects. You can repeat the above process or do the following. At the very least you need to add lib, jopt-simple, and cruise.umple.nebula.
+Next, you need to add other subdirectories of the umple trunk as projects. You can repeat the above process or do the following. At the very least you need to add cruise.umple.nebula.
 
   * Right click on the cruise.umple project
 
@@ -69,9 +69,9 @@ Next, you need to add other subdirectories of the umple trunk as projects. You c
 
   * Browse for your working copy directory (as soon as you do this, it should select your Working Copy directory)
 
-  * De-select projects that you have no involvement with.  The most important ones you will need are are cruise.umple.nebula, jopt-simple, and lib. Ensure any other projects in which your are planning to work remain selected. Press Finish.
+  * De-select projects that you have no involvement with.  The most important ones you will need are cruise.umple.nebula. Ensure any other projects in which your are planning to work remain selected. Press Finish.
 
-  * Right click the cruise.umple project and choose Properties -> "Java Build Path" -> "Libraries" tab and import the libraries [junit, hamcrest, ant, ant-launcher, joda-time] in your cruise.umple project. These jars can be found in the lib project.
+  * Right click the cruise.umple project and choose 
 
 ![http://umple.googlecode.com/svn/wiki/images/libraries_eclipse.png](http://umple.googlecode.com/svn/wiki/images/libraries_eclipse.png)
 
