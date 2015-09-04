@@ -4,4 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## Date
+## September 4 2015
+Going through the [development set up](https://github.com/umple/umple/wiki/DevelopmentSetUp) on a Macbook Pro OSX Yosemite I had a few issues: 
+* The file structure of Eclipse Mars didn't seem to have a plugins folder for the Umple-Epclipse plugin, so I installed Eclipse Kepler which worked.
+* Though I may have missed the step, I couldn't build  `ant -Dmyenv=local` because of the missing  `umple.jar` file in  `umple/dist/`. However, downloading it and adding it to that folder worked.
