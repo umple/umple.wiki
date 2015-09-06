@@ -63,8 +63,7 @@ This will be the first of several project pointing to your checked-out code.
   * Right click the `cruise.umple` project, select `Configure -> Add Ivy Dependency Management`
     ![Add Ivy Dependency Management](img/tutorials/development-setup/add_ivy_mgmt.png)
 
-  * Right click the project again, select `Build Path -> Add Libraries...` 
-    ![Select Add Libraries...](img/tutorials/development-setup/select_add_libs.png)
+  * Right click the project again, select `Build Path -> Add Libraries...`
     - Choose `IvyDE Managed Dependencies`
       ![Select Add Libraries...](img/tutorials/development-setup/select_ivyde.png)
     - Click `Next`, this displays the Ivy configuration dialog
