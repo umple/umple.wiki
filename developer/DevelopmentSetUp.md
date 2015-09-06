@@ -57,6 +57,11 @@ This will be the first of several project pointing to your checked-out code.
 
   * Enter the Project name: `cruise.umple` (If you have followed the directions above and are using the Working Copy directory as your workspace, then leave 'Use default location' checked, otherwise uncheck the "Use default location" and point the location to the correct directory.)
 
+  * Right click the new project, select "Configure -> Add 
+
+
+dist/libs/[conf]/[artifact].[ext]
+
 ## Step 4: Additional projects
 
 Next, you need to add other subdirectories of the umple trunk as projects. You can repeat the above process or do the following. At the very least you need to add cruise.umple.nebula.
