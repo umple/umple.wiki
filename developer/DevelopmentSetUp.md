@@ -61,17 +61,17 @@ This will be the first of several project pointing to your checked-out code.
   * Enter the Project name: `cruise.umple` (If you have followed the directions above and are using the Working Copy directory as your workspace, then leave 'Use default location' checked, otherwise uncheck the "Use default location" and point the location to the correct directory.)
 
   * Right click the `cruise.umple` project, select `Configure -> Add Ivy Dependency Management`
-    !(Add Ivy Dependency Management)[img/tutorials/development-setup/add_ivy_mgmt.png]
+    ![Add Ivy Dependency Management](img/tutorials/development-setup/add_ivy_mgmt.png)
 
   * Right click the project again, select `Build Path -> Add Libraries...` 
-    !(Select Add Libraries...)[img/tutorials/development-setup/select_add_libs.png]
+    ![Select Add Libraries...](img/tutorials/development-setup/select_add_libs.png)
     - Choose `IvyDE Managed Dependencies`
-      !(Select Add Libraries...)[img/tutorials/development-setup/select_ivyde.png]
+      ![Select Add Libraries...](img/tutorials/development-setup/select_ivyde.png)
     - Click `Next`, this displays the Ivy configuration dialog
-      !(Configure Ivy Dialog)[img/tutorials/development-setup/ivy_dialog.png]
+      ![Configure Ivy Dialog](img/tutorials/development-setup/ivy_dialog.png)
     - Using the "File System..." button for the Ivy File, select `build/ivy.xml`
     - For "Configurations," select the following: 
-      !(Ivy Configurations)[img/tutorials/development-setup/conf_list.png]
+      ![Ivy Configurations](img/tutorials/development-setup/conf_list.png)
     - Close the dialog
 
 ## Step 4: Additional projects
