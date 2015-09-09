@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ## September 8 2015
 
-I read through the suggested wiki pages and made some examples using UmpleOnline. I then begun working on the [development setup]https://github.com/umple/umple/wiki/DevelopmentSetUp . I first had to install VirtualBox to run Ubuntu since I have Windows 7 on my laptop. The virtual machine runs quite slow on my laptop, so I might need to look into an alternative solution.
+I read through the suggested wiki pages and made some examples using UmpleOnline. I then begun working on the [development setup](https://github.com/umple/umple/wiki/DevelopmentSetUp). I first had to install VirtualBox to run Ubuntu since I have Windows 7 on my laptop. The virtual machine runs quite slow on my laptop, so I might need to look into an alternative solution.
 
 I ran into problems on Step 2b. of the Development Setup. I received the error:
 Unable to locate tools.jar. Expected to find it in /usr/lib/jvm/java-7-openjdk-amd64/lib/tools.jar
