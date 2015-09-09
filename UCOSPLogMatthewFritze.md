@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## September 8 2015
-I have been unable to build umple.cruise in eclipse after following the steps on the [development set up](https://github.com/umple/umple/wiki/DevelopmentSetUp). After finishing step 3b, I get 12000 errors, which start with `'<>' operator is not allowed for source level below 1.7`. My eclipse version was targeting 1.4, and it would not support 1.8. So I downloaded Eclipse Mars, set it up, and it now builds successfully.
+I have been unable to build umple.cruise in eclipse after following the steps on the [development set up](https://github.com/umple/umple/wiki/DevelopmentSetUp). After finishing step 3b, I get 12000 errors, which start with `'<>' operator is not allowed for source level below 1.7`. My eclipse version was targeting 1.4, and it would not support 1.8 without additional plugins (which were subsequently installed). Though Eclipse Mars has support far Java 8 on a new install, I was unable to install the Umple Plugin, so I'm staying with Eclipse Kepler.
 
 I have read through the Umple Best Practices, the Vision and other wiki pages. I have looked at different umple online examples, and made [this one](http://cruise.site.uottawa.ca/umpleonline/umple.php?model=150909703054). 
 
