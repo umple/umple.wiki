@@ -6,3 +6,6 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Sept. 10, 2015
+Setup Eclipse and commandline version of Umple as per the instructions on the [Install Eclipse Plugin](https://github.com/umple/Umple/wiki/Install_Eclipse_Plugin) and [Development Setup](https://github.com/umple/Umple/wiki/DevelopmentSetUp) pages. 
+
