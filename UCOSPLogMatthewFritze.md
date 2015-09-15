@@ -18,11 +18,13 @@ The error came from UmpleConsoleMainTest and UmpleConsoleConfigTest, all for
         Type 'java/lang/Object' (current frame, stack[0]) is not assignable to 'java/lang/String' (from method signature)
 
 The test that fails is builder.builderTest, on executeSimpleAntScript:      
+
     Assert.assertTrue("Ant failed to run successfully", builder.runAnt("mybuild.xml"));
----
+
 
 Upon further searching, it turns out that I have two separate paths to Ant. That may be the cause.
 
+I tried removing some the Ant dependancies but I broke it in a way that I couldn't fix, so I'm trying again from a clean repo.
 
 ## September 12 2015
 I have been continuing to look at examples of Umple and play around with them.
