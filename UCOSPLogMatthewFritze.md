@@ -4,6 +4,31 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## September 15th 2015
+I switched my approach and ran an incremental build for umple, using the command `ant -Dmyenv=local -f build.umple.xml umpleSelf compile packageMainJar`, followed by running the tests on the command line with `ant -Dmyenv=local -f build.umple.xml template.test`. Both of these gave me a BUILD SUCCESSFUL message. Further, when I looked at `dist/qa/umple.cruise/index.html` it told me that all of my tests passed, except the 166 that it skipped. 
+
+I proceeded to try the eclipse test suite again. I get 3999 passes, 13 errors, and 1 failure.
+The error came from UmpleConsoleMainTest and UmpleConsoleConfigTest, all for 
+
+    java.lang.VerifyError: Bad return type
+    Exception Details:
+      Location:
+         cruise/umple/UmpleConsoleConfig.lambda$0(Ljava/lang/Object;)Ljava/lang/String; @1: areturn
+      Reason:
+        Type 'java/lang/Object' (current frame, stack[0]) is not assignable to 'java/lang/String' (from method signature)
+
+The test that fails is builder.builderTest, on executeSimpleAntScript:      
+    Assert.assertTrue("Ant failed to run successfully", builder.runAnt("mybuild.xml"));
+---
+
+Upon further searching, it turns out that I have two separate paths to Ant. That may be the cause.
+
+
+## September 12 2015
+I have been continuing to look at examples of Umple and play around with them.
+
+I have had trouble with running tests in eclipse. I set up a test configuration in eclipse, but most of the tests gave errors. I tried pulling, rebuilding and refreshing the project in eclipse, but it hasn't worked for me yet.
+
 ## September 8 2015
 I have been unable to build umple.cruise in eclipse after following the steps on the [development set up](https://github.com/umple/umple/wiki/DevelopmentSetUp). After finishing step 3b, I get 12000 errors, which start with `'<>' operator is not allowed for source level below 1.7`. My eclipse version was targeting 1.4, and it would not support 1.8 without additional plugins (which were subsequently installed). Though Eclipse Mars has support far Java 8 on a new install, I was unable to install the Umple Plugin, so I'm staying with Eclipse Kepler.
 
