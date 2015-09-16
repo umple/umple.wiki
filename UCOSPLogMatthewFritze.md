@@ -3,6 +3,8 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## September 16 2015
+Unsure of how serious my issue with the multiple Ant paths are, so I have temporarily stopped working on it. I have been trying to expand my Student UML class diagram example using Umple Online to add to [Issue #97](https://github.com/umple/umple/issues/97).
 
 ## September 15th 2015
 I switched my approach and ran an incremental build for umple, using the command `ant -Dmyenv=local -f build.umple.xml umpleSelf compile packageMainJar`, followed by running the tests on the command line with `ant -Dmyenv=local -f build.umple.xml template.test`. Both of these gave me a BUILD SUCCESSFUL message. Further, when I looked at `dist/qa/umple.cruise/index.html` it told me that all of my tests passed, except the 166 that it skipped. 
