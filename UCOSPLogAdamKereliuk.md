@@ -12,6 +12,8 @@ BUILD FAILED
 /home/adam/Documents/umple/umple/build/build.umple.xml:486: The following error occurred while executing this line:
 /home/adam/Documents/umple/umple/build/build.deps.xml:107: java.lang.UnsupportedClassVersionError: cruise/umple/util/UmplecAntTask : Unsupported major.minor version 52.0
 
+I pulled the latest repository files and tried the bootstrap command again. Still, when running the first build command I receive the same errors.
+
 ## September 8 2015
 
 I read through the suggested wiki pages and made some examples using UmpleOnline. I then begun working on the [development setup](https://github.com/umple/umple/wiki/DevelopmentSetUp). I first had to install VirtualBox to run Ubuntu since I have Windows 7 on my laptop. The virtual machine runs quite slow on my laptop, so I might need to look into an alternative solution.
