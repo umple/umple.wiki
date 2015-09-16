@@ -22,9 +22,12 @@ The test that fails is builder.builderTest, on executeSimpleAntScript:
     Assert.assertTrue("Ant failed to run successfully", builder.runAnt("mybuild.xml"));
 
 
-Upon further searching, it turns out that I have two separate paths to Ant. That may be the cause.
+Upon further searching, it turns out that I have two separate paths to Ant. The two paths of Ant are:
 
-I tried removing some the Ant dependancies but I broke it in a way that I couldn't fix, so I'm trying again from a clean repo.
+    jar:file:/usr/local/Cellar/ant/1.9.6/libexec/lib/ant.jar!/org/apache/tools/ant/Project.class
+    jar:file:/Users/matthewfritze/umple/dist/libs/core/ant.jar!/org/apache/tools/ant/Project.class
+
+The first reference comes from the extended step 2b in the dev setup, and I assume that the second is a reference to something can comes with Umple. I tried removing some the Ant dependancies but I broke it in a way that I couldn't fix, so I'm trying again from a clean repo.
 
 ## September 12 2015
 I have been continuing to look at examples of Umple and play around with them.
