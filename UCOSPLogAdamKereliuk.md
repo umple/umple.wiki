@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ## September 16 2015
 
-Timothy explained that the error I received below is indicative of running an older version of java with the newer version of ant. Sure enough, I checked my Java version and it was still Java 7. When I updated to Java 8 and compiled in Java 8, the build ran successfully. I did receive an error about rake not being found, but after I installed rake it went away, so that was a minor setback. I will attempt to build with eclipse later tonight and report the results.
+Timothy explained that the error I received below is indicative of running an older version of java with the newer version of ant. Sure enough, I checked my Java version and it was still Java 7. When I compiled in Java 8, the build ran successfully. I did receive an error about rake not being found, but after I installed rake it went away, so that was a minor setback. I will attempt to build with eclipse later tonight and report the results.
 
 ## September 16 2015
 
