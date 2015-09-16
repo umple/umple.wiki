@@ -4,6 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## September 16 2015
+
+I managed to fix the issue I've been having by updating JDK. However, after running the first build on the command line I receive these errors:
+
+BUILD FAILED
+/home/adam/Documents/umple/umple/build/build.umple.xml:486: The following error occurred while executing this line:
+/home/adam/Documents/umple/umple/build/build.deps.xml:107: java.lang.UnsupportedClassVersionError: cruise/umple/util/UmplecAntTask : Unsupported major.minor version 52.0
+
 ## September 8 2015
 
 I read through the suggested wiki pages and made some examples using UmpleOnline. I then begun working on the [development setup](https://github.com/umple/umple/wiki/DevelopmentSetUp). I first had to install VirtualBox to run Ubuntu since I have Windows 7 on my laptop. The virtual machine runs quite slow on my laptop, so I might need to look into an alternative solution.
