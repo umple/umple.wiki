@@ -4,4 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## Date
+## September 7 2015
+- Read about Umple at http://www.umple.org.
+- Explored examples and features of UmpleOnline and modified some of the examples to get familiar with it.
+- Downloaded the Eclipse plug-in from http://cruise.eecs.uottawa.ca/umpleonline/download_eclipse_umple_plugin.shtml, and tried some examples of it which worked.
+- Had problems compiling umple on the command-line, but fixed it after changing the location of the "umple.jar" file.
+- Downloaded the command-line compiler but could not install, since ant is not installed yet.
