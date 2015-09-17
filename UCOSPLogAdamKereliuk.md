@@ -8,6 +8,14 @@ Please record entries in reverse chronological order
 
 Timothy explained that the error I received below is indicative of running an older version of java with the newer version of ant. Sure enough, I checked my Java version and it was still Java 7. When I compiled in Java 8, the build ran successfully. I did receive an error about rake not being found, but after I installed rake it went away, so that was a minor setback. I will attempt to build with eclipse later tonight and report the results.
 
+Edit: Attempted to set up Eclipse. On Step 4, where the Development Setup page says:
+
+Go to the "Projects" Tab and add the project (1) cruise.umple.nebula and (2) jopt-simple.
+
+When I do this, I do not see jopt-simple and can only select cruise.umple.nebula. I am not sure if this is a problem.
+
+When finishing step 4, I still receive 859 errors and 1098 warnings in my cruise.umple project.
+
 ## September 16 2015
 
 I managed to fix the issue I've been having by updating JDK. However, after running the first build on the command line I receive these errors:
