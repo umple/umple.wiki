@@ -32,6 +32,7 @@ PREREQUISITE: Eclipse Kepler version with Modeling tools running, as described a
   * Download the latest cruise.umple.eclipse\_X.X.X.jar release, See [the Umple Downloads Page](http://dl.umple.org) for download locations.
 
   * Place the jar you just downloaded into your Eclipse Plug-in Folder. This is a subdirectory of your Eclipse directory.
+    * **Note**: In Eclipse Mars, this folder is `dropins/` not `plugins/` 
 
   * Start Eclipse again.
 
