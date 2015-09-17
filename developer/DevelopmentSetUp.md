@@ -91,11 +91,15 @@ Next, you need to add other subdirectories of the umple trunk as projects. You c
 
 ![http://umple.googlecode.com/svn/wiki/images/libraries_eclipse.png](http://umple.googlecode.com/svn/wiki/images/libraries_eclipse.png)
 
-  * Go to the "Projects" Tab and add the project (1) cruise.umple.nebula and  (2) jopt-simple.
+  * Go to the "Projects" Tab and add the project cruise.umple.nebula, at the least
 
 ![http://umple.googlecode.com/svn/wiki/images/projects_eclipse.png](http://umple.googlecode.com/svn/wiki/images/projects_eclipse.png)
 
-  * Go to the "Source" Tab and make sure that ONLY the following source folders are listed: (1) cruise.umple/src-gen-jet, (2) cruise.umple/src-gen-umple and (3) cruise.umple/test. Remove the other folders by selecting the undesired folder and then clicking on the "Remove" button. Note that this will not physically delete the folders or their content, we are just marking those folders as normal folders instead of source folders.
+  * Go to the "Source" Tab and make sure that ONLY the following source folders are listed: 
+    1. cruise.umple/src-gen-jet
+    2. cruise.umple/src-gen-umple 
+    3. cruise.umple/test
+    Remove the other folders by selecting the undesired folder and then clicking on the "Remove" button. Note that this will not physically delete the folders or their content, we are just marking those folders as normal folders instead of source folders.
 
   * Remain in the same "Source" Tab, select the first folder "cruise.umple/src-gen-jet", expand it and verify that there are no excluded folders. Do the same but this time for the "cruise.umple/src-gen-umple" folder. Finally, ensure that the source folder "cruise.umple/test" has ONLY the folder "data/AfghanRainDesign" as excluded folder, remove the other entries.
 
