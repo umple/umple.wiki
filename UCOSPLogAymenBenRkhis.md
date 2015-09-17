@@ -6,22 +6,11 @@ Please record entries in reverse chronological order
 
 ## September 16 2015
 - Worked on finalizing the full Development Set Up from https://github.com/umple/umple/wiki/DevelopmentSetUp. 
-- Resolved all the issues with ant build by figuring out how to set the java and ant home environment. All what needs to be done on the terminal for UNIX:   
-       . cd ~/Downloads # Let's get into your downloads folder.
-       . tar -xvzf apache-ant-1.9.6-bin.tar.gz # Extract the folder
-       . sudo mkdir -p /usr/local # Ensure that /usr/local exists
-       . sudo cp -rf apache-ant-1.9.6-bin /usr/local/apache-ant # Copy it into /usr/local
-       . # Add the new version of Ant to current terminal session
-       . export PATH=/usr/local/apache-ant/bin:"$PATH"
-       . # Add the new version of Ant to future terminal sessions
-       . echo 'export PATH=/usr/local/apache-ant/bin:"$PATH"' >> ~/.profile
-       . # Verify new version of ant
-       . ant -version
-More information about that available at http://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x
+- Resolved all the issues with ant build by figuring out how to set the java and ant home environment. All what needs to be done on the terminal for UNIX can be found at http://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x
 - Umple is now building successfully on the command-line. Changing current directory to the umple/build is important.
 - Installed Ivy on Eclipse and Created and checked out the projects cruise.umple and cruise.umple.nebula.
 - Installed JET and Builded the project Successfully. 
--  Run all the tests of the projects, but had some errors. Running a full build from the command line and refreshing the projects made the tests pass. However, I'm receiving warning saying that " ".
+-  Run all the tests of the projects, but had some errors. Running a full build from the command line and refreshing the projects made the tests pass. However, I'm receiving warning saying that "Ant failed to run successfully", which is located at BuilderTest.executeSimpleAntScripts.
 
 ## September 13 2015
 - Read the first 2 tutorials to learn more about umple language at https://github.com/umple/umple/wiki/Tutorials. Tutorial 1 about Basic attributes and associations is very simple and straightforward and explains the concept clearly. Tutorial 2 requires is also easy to understand; however, it requires some knowledge about state machines. Thus, Reading a little about that would be very helpful.
