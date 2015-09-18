@@ -4,6 +4,20 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## September 18 2015
+
+I attempted to setup UmpleOnline locally using the instructions found on [this link](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServer). I was receiving an error on line 73 of compiler.php, stating that $_REQUEST["languageStyle"] was undefined. This didn't help much so Timothy instructed me to check the model.ump.erroroutput file for the temporary model I was trying to compile. I received the error:
+
+`Error: Unable to access jarfile umplesync.jar`
+
+After running the following command in my build directory:
+
+`ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline`
+
+My UmpleOnline was up and running after that. Which was great since I could begin working on the issue I just picked out (#411).
+
+Implementing the feature listed in Issue #411 will allow the user to choose between glomming all files from the generated code together as one, or displaying them in separate tabs. I'll need to create a radio button to give the user the option, and if the "Tabs" option is selected, I will need to parse the output and tokenize it into separate files. I have a good idea of how this will be done since I am familiar with both Java and php.
+
 ## September 16 2015
 
 Timothy explained that the error I received below is indicative of running an older version of java with the newer version of ant. Sure enough, I checked my Java version and it was still Java 7. When I compiled in Java 8, the build ran successfully. I did receive an error about rake not being found, but after I installed rake it went away, so that was a minor setback. I will attempt to build with eclipse later tonight and report the results.
@@ -20,9 +34,9 @@ When finishing step 4, I still receive 859 errors and 1098 warnings in my cruise
 
 I managed to fix the issue I've been having by updating JDK. However, after running the first build on the command line I receive these errors:
 
-BUILD FAILED
+`BUILD FAILED
 /home/adam/Documents/umple/umple/build/build.umple.xml:486: The following error occurred while executing this line:
-/home/adam/Documents/umple/umple/build/build.deps.xml:107: java.lang.UnsupportedClassVersionError: cruise/umple/util/UmplecAntTask : Unsupported major.minor version 52.0
+/home/adam/Documents/umple/umple/build/build.deps.xml:107: java.lang.UnsupportedClassVersionError: cruise/umple/util/UmplecAntTask : Unsupported major.minor version 52.0`
 
 I pulled the latest repository files and tried the bootstrap command again. Still, when running the first build command I receive the same errors.
 
@@ -31,9 +45,9 @@ I pulled the latest repository files and tried the bootstrap command again. Stil
 I read through the suggested wiki pages and made some examples using UmpleOnline. I then begun working on the [development setup](https://github.com/umple/umple/wiki/DevelopmentSetUp). I first had to install VirtualBox to run Ubuntu since I have Windows 7 on my laptop. The virtual machine runs quite slow on my laptop, so I might need to look into an alternative solution.
 
 I ran into problems on Step 2b. of the Development Setup. I received the error:
-Unable to locate tools.jar. Expected to find it in /usr/lib/jvm/java-7-openjdk-amd64/lib/tools.jar
+`Unable to locate tools.jar. Expected to find it in /usr/lib/jvm/java-7-openjdk-amd64/lib/tools.jar
 Buildfile: build.xml does not exist!
-Build failed
+Build failed`
 
 However, the build continued after this. I think my Apache Ant isn't setup correctly but I'm not sure how to fix it.
 
