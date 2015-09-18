@@ -7,7 +7,7 @@ The best place to find details is the user manual page:
 http://cruise.site.uottawa.ca/umple/UsingUmpleOnline.html
 
 ## Local setup
-To set up UmpleOnline in your own environment, look at the following page: [SettingUpLocalUmpleOnlineWebServer](SettingUpLocalUmpleOnlineWebServer.md)
+To set up UmpleOnline in your own environment, look at the following page: [SettingUpLocalUmpleOnlineWebServer](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServer)
 
 ## Source
 
