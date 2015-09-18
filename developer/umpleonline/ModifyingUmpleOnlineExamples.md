@@ -14,7 +14,7 @@ Please note: Consult Tim Lethbridge before adding examples, since he wants to ve
 
   * If creating or renaming: Modify the menu code in umpleonline/umple.php so the example appears in the menu. Look for option name = "XX" value="XX.ump Note that there are separate lists of examples for state machines (which open automatically using graphviz state machine drawing, class diagrams and composite structure diagrams.
 
-  * Create a svg image of the example and add it to the ump/imagecache and imagecachsm, and imagecachestructure directories (which are seen by web crawlers that access umpleonline without javascript
+  * Create a svg image of the example and add it to the ump/imagecache and imagecachsm, and imagecachestructure directories (which are seen by web crawlers that access umpleonline without javascript)
 
   * Commit the changes and make sure that on the test server http://try.umple.org/test the examples are properly present. Then log onto the server (or have an admin do this) and run promoteuol real go
 
