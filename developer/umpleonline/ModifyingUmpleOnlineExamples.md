@@ -10,7 +10,7 @@ Please note: Consult Tim Lethbridge before adding examples, since he wants to ve
 
 ## To modify or create an example
 
-  * Modify/create the .ump file in the ump/umpleonline directory and add to subversion
+  * Modify/create the .ump file in the ump/umpleonline directory and add to git
 
   * If creating or renaming: Modify the menu code in umpleonline/umple.php so the example appears in the menu. Look for option name = "XX" value="XX.ump Note that there are separate lists of examples for state machines (which open automatically using graphviz state machine drawing, class diagrams and composite structure diagrams.
 
