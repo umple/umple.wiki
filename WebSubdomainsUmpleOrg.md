@@ -39,7 +39,7 @@ Key pages at the Github hosting site
 
 Quick links to pages in the issues subsystem
 
-  * http://bugs.umple.org Github issue tracking for Umple (bugs, issues, requirements)
+  * http://bugs.umple.org Github issue tracking for Umple (synonym issues, also includes requirements)
   * http://projects.umple.org Subset of issues, suitable for student projects
   * http://research.umple.org Subset of issues, suitable for research
   * http://changed.umple.org Recent changes. Issues closed in the last 180 days.
