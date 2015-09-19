@@ -7,6 +7,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 ### This Semester's group: Sep-Dec 2015 (Code Sprint in Vancouver)
 
   * [UCOSPLogCurtisMeerkerk](UCOSPLogCurtisMeerkerk) Curtis Meerkerk, Simon Fraser University
+    + issue 508
   * [UCOSPLogAdamKereliuk](UCOSPLogAdamKereliuk) Adam Kereliuk, University of Windsor
   * [UCOSPLogMatthewFritze](UCOSPLogMatthewFritze) Matthew Fritze, University of Alberta
   * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
