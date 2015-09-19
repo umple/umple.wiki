@@ -1,5 +1,8 @@
 Good pages to start seeking information
 
+  * http://www.umple.org Main Umple page
+  * http://dl.umple.org  Download instructions to obtain official releases or continuous integration releases
+
   * http://manual.umple.org User manual introductory page
   * http://classes.umple.org User manual page on class definition in Umple
   * http://attributes.umple.org User manual page on attributes
@@ -21,7 +24,7 @@ Umple Online, a tool to edit code or diagrams, and generate code from UML
 
 Quick links in the wiki
 
-  * http://wiki.umple.org Google Code Wiki page for Umple.
+  * http://wiki.umple.org Github Wiki page for Umple.
   * http://examples.umple.org Wiki page containing examples.
   * http://philosophy.umple.org Philosophy of Umple
   * http://install.umple.org Installing Eclipse so you can get going developing using Umple
@@ -30,15 +33,13 @@ Quick links in the wiki
   * http://deploy.umple.org For contributors, deploying Umple
   * http://cheatsheet.umple.org For contributors, cheat sheet of useful commands and paths
 
-Key pages at the Google Code hosting site
+Key pages at the Github hosting site
 
-  * http://code.umple.org Google Code main page for Umple
-  * http://dl.umple.org Google code download page to obtain Umple
-  * http://trunk.umple.org Direct access to browse the code directories
+  * http://code.umple.org Github main page for Umple (trunk is a synonym)
 
 Quick links to pages in the issues subsystem
 
-  * http://bugs.umple.org Google Code issue tracking for Umple (bugs, issues, requirements)
+  * http://bugs.umple.org Github issue tracking for Umple (bugs, issues, requirements)
   * http://projects.umple.org Subset of issues, suitable for student projects
   * http://research.umple.org Subset of issues, suitable for research
   * http://changed.umple.org Recent changes. Issues closed in the last 180 days.
