@@ -21,7 +21,7 @@ The following links will help you get started.
 
   * View the Umple [home page](http://cruise.site.uottawa.ca/umple/)
 
-  * To get started developing a significant project: [Install the Eclipse plugin](tutorials/Install_Eclipse_Plugin)
+  * To get started developing a significant project: [Install the Eclipse plugin](tutorials/InstallEclipsePlugin)
 
   * Read our [tutorials](tutorials/Tutorials)
 
