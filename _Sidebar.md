@@ -7,7 +7,7 @@
 * [PhilosophyAndVision](PhilosophyAndVision)
 * [Best practices for using Umple](BestUmpleUsePractices)
 * [Publications and presentations](Publications)
-* [Installing Eclipse plugin](Install_Eclipse_Plugin)
+* [Installing Eclipse plugin](InstallEclipsePlugin)
 
 ## Developers
 
