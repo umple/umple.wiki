@@ -16,6 +16,8 @@ When you look into it, it prints this:
 
 Removing the print statements fixed the issue initially. But after making some changes it came back. 
 
+Never mind, silly mistake. The java file hadn't been recompiled before trying.
+
 ## September 16 2015
 Unsure of how serious my issue with the multiple Ant paths are, so I have temporarily stopped working on it. I have been trying to expand my Student UML class diagram example using Umple Online to add to [Issue #97](https://github.com/umple/umple/issues/97).
 
