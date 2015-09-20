@@ -3,6 +3,19 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## September 20 2015
+I've been having issues with my local Umple Online. If I try to print something to Standard Out from a Java class, which causes issues with the json, and breaks the java script. When I load the page, I get a perpetual loading wheel in the diagram div, with the following error:
+
+    Uncaught SyntaxError: Unexpected identifier
+
+When you look into it, it prints this:
+
+    var data = Umple file: -generate
+    Cmd File: Json
+    {"umpleClasses":[], "umpleAssociations":[] };
+
+Removing the print statements fixed the issue initially. But after making some changes it came back. 
+
 ## September 16 2015
 Unsure of how serious my issue with the multiple Ant paths are, so I have temporarily stopped working on it. I have been trying to expand my Student UML class diagram example using Umple Online to add to [Issue #97](https://github.com/umple/umple/issues/97).
 
