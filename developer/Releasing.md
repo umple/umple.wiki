@@ -2,7 +2,7 @@
 
 Umple is continually built, meaning that people can get the latest [cutting-edge version of the umple.jar](http://try.umple.org/scripts/umple.jar) after every commit. This is also the version used by UmpleOnline/
 
-The fourth component of the version number is updated after every subversion commit, identifying each such cutting-edge release.
+The fourth component of the version number is updated after every commit, identifying each such cutting-edge release.
 
 However, periodically, want to update the third, second or even first component of the version number and make available a version of Umple that will remain stable. More importantly, we want to ensure that the the build server, and those who download the official compiler or Eclipse plugin are not left with an older release, so we declare that at a snapshot in time the official downloadable version of the compiler, the plugin and other tools is to be the current cutting-edge version. This is called 'doing a release'
 
@@ -17,7 +17,7 @@ doing it when we move to be an Eclipse project.
 
   * The third digit is updated when there are bug fixes that invalidate a recent release, but we are not ready to make a change to the second digit. Between major releases we may do this 0-3 times.
 
-  * The fourth digit is the svn commit number of the compiler included in the distribution. Note that this can remain static for periods while the second and third digit change. So, for example, if we release a new version of the Eclipse plugin, but don't release changes to the compiler, then leave the fourth digit untouched. This helps distinguish compatible generated code.
+  * The fourth digit is the commit number of the compiler included in the distribution. Note that this can remain static for periods while the second and third digit change. So, for example, if we release a new version of the Eclipse plugin, but don't release changes to the compiler, then leave the fourth digit untouched. This helps distinguish compatible generated code.
 
 
 # Steps in doing a release
@@ -38,7 +38,7 @@ doing it when we move to be an Eclipse project.
 
 ## 4. Update the version number and rebuild with the new version number
 
-  * update and commit the file umpleversion.txt in the build directory. This contains the root of the planned release number (not including the 4th component - the svn number - which we don't know yet).
+  * update, commit and push the file umpleversion.txt in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
 
   * do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built.
 
@@ -74,9 +74,9 @@ doing it when we move to be an Eclipse project.
 
   * copy the just-built umple.jar to the lib directory
 
-  * do svn add for new new files
+  * do git add for new new files
 
-  * from the trunk, commit all changed files (there will be many since generated code will have the new release number)
+  * commit and push all changed files
 
   * the core of the release is now done.
 
