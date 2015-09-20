@@ -10,5 +10,5 @@ Please record entries in reverse chronological order
 Updated Ubuntu java version to Java 8 (Instructions [here](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/)), PHP 5 and Ruby. [Development Setup](https://github.com/umple/Umple/wiki/DevelopmentSetUp)
 
 ### Sept. 10, 2015
-Setup Eclipse and commandline version of Umple in Ubuntu 14.04  LTS as per the instructions on the [Install Eclipse Plugin](https://github.com/umple/Umple/wiki/Install_Eclipse_Plugin) and pages. 
+Setup Eclipse and commandline version of Umple in Ubuntu 14.04  LTS as per the instructions on the [Install Eclipse Plugin](https://github.com/umple/Umple/wiki/InstallEclipsePlugin) and pages. 
 

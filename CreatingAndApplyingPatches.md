@@ -1,5 +1,6 @@
 # DO NOT FOLLOW THIS
 This page exists only temporarily until we can fix all dead links.
+It needs to be changed to talk about working with pull requests.
 
 **FIXME**
 
