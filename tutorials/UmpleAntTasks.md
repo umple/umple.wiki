@@ -53,3 +53,5 @@ This lets you use the `<umplec>` task as defined below.
 ```
 <umplec src="myumple.ump" generate="Cpp" override="on"/>
 ```
+
+Source code for the ant task is in cruise.umple/src/util/Ant.ump
