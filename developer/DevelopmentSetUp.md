@@ -89,7 +89,7 @@ Next, you need to add other subdirectories of the umple trunk as projects. You c
 
   * Right click the cruise.umple project and choose 
 
-![http://umple.googlecode.com/svn/wiki/images/libraries_eclipse.png](http://umple.googlecode.com/svn/wiki/images/libraries_eclipse.png)
+![https://raw.githubusercontent.com/wiki/umple/Umple/examples/libraries_eclipse.png](https://raw.githubusercontent.com/wiki/umple/Umple/examples/libraries_eclipse.png)
 
   * Go to the "Projects" Tab and add the project cruise.umple.nebula, at the least
 
