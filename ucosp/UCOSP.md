@@ -15,8 +15,19 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
     + [issue 449 inherited attributes in keys](https://github.com/umple/umple/issues/449)
 
-Upcoming issues
-    + To be determined
+UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
+
+    + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604)
+    + [issue 603 Ruby appears twice in Umple command line compiler options list](https://github.com/umple/umple/issues/693)
+    + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
+    + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594)
+    + [issue 562 Unused interfaces do not appear on graphviz UI](https://github.com/umple/umple/issues/562)
+    + [issue 561 Tooltip for interfaces is not useful in Graphviz](https://github.com/umple/umple/issues/561)
+    + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
+    + [issue 608 Generating methods for abstract classes wrong](https://github.com/umple/umple/issues/608)
+    + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
+    + [issue 598 PhP method declaration issue](https://github.com/umple/umple/issues/598)
+    + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
 
 ### Resources for UCOSP Students
 
