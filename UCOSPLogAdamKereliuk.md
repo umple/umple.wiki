@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## September 25 2015
+
+I've been working on Issue #411. What I've done so far is separate the files in which the generated code is outputted. Each file is separated with a %% symbol followed by a message "filename BEGIN". I have also added the "Show Files in Separate Tabs" checkbox just below the "Generate Code" button.
+
+I had to essentially relearn how vanilla Javascript works since I'm so used to JQuery and frameworks. But I've got a good grasp of how the JS on the UmpleOnline app works now. I've added an event such that when the "Show Files in Separate Tabs" checkbox is checked, tabs will appear above the code output window. The functionality to break the glommed code into these tabs is still yet to be included, though I am working on it currently.
+
 ## September 18 2015
 
 I attempted to setup UmpleOnline locally using the instructions found on [this link](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServer). I was receiving an error on line 73 of compiler.php, stating that $_REQUEST["languageStyle"] was undefined. This didn't help much so Timothy instructed me to check the model.ump.erroroutput file for the temporary model I was trying to compile. I received the error:
