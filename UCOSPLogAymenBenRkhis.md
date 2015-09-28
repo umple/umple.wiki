@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## September 18 2015
+- Development Set Up is now completely finalized, and all tests are passing in Eclipse except the "executeSimpleAntScript".
+- Started looking at [issue #449] (https://github.com/umple/umple/issues/449) where a warning is being issued on Umple online when inherited attributes are used as keys. After analyzing the UmpleParser classes, I have localized the place in the code where the warning is being issued. It is located in the UmpleInternalarser_CodeClass class in [line #2704](https://github.com/umple/umple/blob/master/cruise.umple/src/UmpleInternalParser_CodeClass.ump), and the parser is basically considering the inherited attributes as not declared in the subclass which results in issuing a warning (W27) [http://cruise.eecs.uottawa.ca/umple/W027KeyIdentifierIncorrect.html].  
+
 ## September 16 2015
 - Worked on finalizing the full Development Set Up from https://github.com/umple/umple/wiki/DevelopmentSetUp. 
 - Resolved all the issues with ant build by figuring out how to set the java and ant home environment. All what needs to be done on the terminal for UNIX can be found at http://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x
