@@ -198,7 +198,7 @@ When you modify UmpleOnline or the compiler, you will need to ensure that Jars a
 
 ## Step 8 (optional): Enable UIGU code generation for umpleonline
 
-UIGU is a part of Umple that generates Java Server Faces (JSF) code for an umple model. Without this optional step, you can obtain the generated Web Archive (war) file to deploy on your own Tomcat. But if you're interested in seeing the generated user interface on your umpleonline follow the instructions to integrate [integrate Tomcat and Apache](Tomcat_Apache_UIGU.md) for this purpose. Note that using UIGU in umple online has [some limitations](UIGI_Limitations.md).
+UIGU is a part of Umple that generates Java Server Faces (JSF) code for an umple model. Without this optional step, you can obtain the generated Web Archive (war) file to deploy on your own Tomcat. But if you're interested in seeing the generated user interface on your umpleonline follow the instructions to integrate [integrate Tomcat and Apache](https://github.com/umple/umple/wiki/Tomcat_Apache_UIGU) for this purpose. Note that using UIGU in umple online has [some limitations](https://github.com/umple/umple/wiki/UigiLimitations).
 
 ## Troubleshooting
 
