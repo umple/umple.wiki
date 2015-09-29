@@ -26,7 +26,7 @@ Only PHP versions 5.4 and up come with a built-in web server. If your PHP versio
 
 # Using Apache Web Server
 
-The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](SettingUpLocalUmpleOnlineWebServerWindows.md).
+The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
 
 ## Step 0: Ensuring permissions are set
 
