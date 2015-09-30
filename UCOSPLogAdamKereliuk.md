@@ -4,6 +4,16 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## September 29 2015 ##
+
+I made more progress on Issue #411. Now that I separated each files with // %% NEW FILE in the output string, I established that there are two ways to split up the files into separated tabs:
+
+1) Use AJAX to recall umplesync.jar with an argument that will output the sourcecode as a bunch of files in the form of an array. Then just output each element of the array in a new tab. Every time the "Show Tabs" checkbox is checked off, this AJAX will be recalled.
+
+2) Use Javascript/JQuery to split up the code that's already outputted on the page. This requires a bit of work, but makes the most sense since the code was already generated once and there is no need to regenerate it each time the "Show Tabs" checkbox is checked off.
+
+So I went with route 2. I coded the Javascript necessary to split the main code block up into separate files and it seems to be correct when I dump the output to the console. When I get more time I will replicate the css/html format of the code blocks in the Javascript function so I can output the results to the page.
+
 ## September 25 2015
 
 I've been working on Issue #411. What I've done so far is separate the files in which the generated code is outputted. Each file is separated with a %% symbol followed by a message "filename BEGIN". I have also added the "Show Files in Separate Tabs" checkbox just below the "Generate Code" button.
