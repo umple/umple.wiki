@@ -3,6 +3,31 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+
+## September 30 2015
+I found where the abstract detail is being used, and changed the Generator_CodeJson.ump to reflect that. For whatever reason, I'm no longer able to compile. When I run qfbumble, I get the following error:
+
+    [ivy:retrieve] 	conflict on /Users/matthewfritze/umple/dist/libs/core/asm.jar in [core]: 5.0.1 won
+         [java] java.lang.VerifyError: Bad return type
+         [java] Exception Details:
+         [java]   Location:
+         [java]     cruise/umple/UmpleConsoleConfig.lambda$0(Ljava/lang/Object;)Ljava/lang/String; @1: areturn
+         [java]   Reason:
+         [java]     Type 'java/lang/Object' (current frame, stack[0]) is not assignable to 'java/lang/String' (from method signature)
+         [java]   Current Frame:
+         [java]     bci: @1
+         [java]     flags: { }
+         [java]     locals: { 'java/lang/Object' }
+         [java]     stack: { 'java/lang/Object' }
+         [java]   Bytecode:
+         [java]     0x0000000: 2ab0
+         [java]
+         [java] 	at cruise.umple.UmpleConsoleMain.<init>(UmpleConsoleMain.java:73)
+         [java] 	at cruise.umple.UmpleConsoleMain.main(Main_Code.ump:210)
+
+    BUILD FAILED
+
+
 ## September 20 2015
 I've been having issues with my local Umple Online. If I try to print something to Standard Out from a Java class, which causes issues with the json, and breaks the java script. When I load the page, I get a perpetual loading wheel in the diagram div, with the following error:
 
