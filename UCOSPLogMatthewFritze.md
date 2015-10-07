@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## Octobre 6 2015
+I was not able to get my old repository to compile, even when I checked out to a clean repository. Therefore, to not waste any more time on this, I am abandoning Eclipse, and starting from a fresh copy of the code. On my new pull, I was no longer getting the ant error and failure, so I will continue to use the command line. Further, my tests were working before on the command line, so I will confirm that that is still the case.
+
 ## September 30 2015
 I found where the abstract detail is being used, and changed the Generator_CodeJson.ump to reflect that. For whatever reason, I'm no longer able to compile. When I run qfbumble, I get the following error:
 
