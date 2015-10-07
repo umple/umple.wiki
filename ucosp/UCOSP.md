@@ -15,12 +15,12 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + Working on a School example for UmpleOnline
   * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
     + [issue 449 inherited attributes in keys](https://github.com/umple/umple/issues/449)
-    + [issue 603 Ruby appears twice in Umple command line compiler options list](https://github.com/umple/umple/issues/603)
+    + [issue 603 Ruby appears twice in Umple command line compiler options list]
+(https://github.com/umple/umple/issues/603)
+    + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604)
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
-  * Very easy
-    + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604)
   * Easy
     + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
     + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594)
