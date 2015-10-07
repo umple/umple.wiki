@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 6 2015 ##
+
+I've been busy with school since I had 2 midterms between the last log update and now, and another one this Thursday. However I have had some time to look at Issue #411 again. Previously, the buttons only displayed "File 1", "File 2", and so on so fourth, but I did a regex to find the filename within the generated code and use that for the button text, so it's a little more helpful for anyone using the feature.
+
 ## September 29 2015 ##
 
 I made more progress on Issue #411. Now that I separated each files with // %% NEW FILE in the output string, I established that there are two ways to split up the files into separated tabs:
