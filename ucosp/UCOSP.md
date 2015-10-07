@@ -20,7 +20,7 @@ UCOSP students can work this semester on any issue approved by the team, however
 
   * Very easy
     + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604)
-    + [issue 603 Ruby appears twice in Umple command line compiler options list](https://github.com/umple/umple/issues/693)
+    + [issue 603 Ruby appears twice in Umple command line compiler options list](https://github.com/umple/umple/issues/603)
   * Easy
     + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
     + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594)
