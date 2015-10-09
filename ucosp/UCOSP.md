@@ -19,6 +19,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 (https://github.com/umple/umple/issues/603)
     + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604)
     + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594)
+
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
   * Easy
