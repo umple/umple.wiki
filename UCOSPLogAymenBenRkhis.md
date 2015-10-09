@@ -4,9 +4,18 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 9 2015
+- The "push" problem was fixed, and it turned out that I did not accept the invitation to the repository. I have now accepted it and made a pull request to merge the issues [#603] (https://github.com/umple/umple/issues/603) and [#604] (https://github.com/umple/umple/issues/604) fixes. This [link] (https://help.github.com/articles/using-pull-requests/) was also very helpful to get a deeper understanding of pull requests and how they work for people who are not familiar with it.
+- Self assigned issue [#594] (https://github.com/umple/umple/issues/594), and started looking at and analyzing it. This does not mean I gave up on issue [issue #449] (https://github.com/umple/umple/issues/449), but it is just to make sure that I keep making progress as I dig deeper into it.
+
 ## October 6 2015
-- Fixed issues #603 and #604, but I need help making a pull request and committing the changes.
-- Issue #449 is still on stnadby waiting for more information about the code structure and how the umple code gets parsed.
+- Fixed issues #603 and #604, but I need help making a pull request and committing the changes. In fact, I am having permission problems with Github when I try to push my changes. The error message I am getting is:
+remote: Permission to umple/umple.git denied to toulayha.
+fatal: unable to access 'https://github.com/umple/umple.git/': The requested URL returned error: 403
+- [issue #449] (https://github.com/umple/umple/issues/449)  is still pending waiting for more information about the code structure and how the Umple code gets parsed.
+
+## October 3 2015
+- Started looking at simpler issues; namely [#603] (https://github.com/umple/umple/issues/603)  and [#604] (https://github.com/umple/umple/issues/604), in order to be able to make a pull request by October 7th as Tim asked.
 
 ## September 20 2015
 - Discussed some options about how to fix the issue with Tim who suggested to encapsulate the code block that is responsible of parsing the attributes of an umple class  in a function, and use that function use it to recurse on the parent class in order to ensure efficiency. 
