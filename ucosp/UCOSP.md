@@ -18,12 +18,11 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 603 Ruby appears twice in Umple command line compiler options list]
 (https://github.com/umple/umple/issues/603)
     + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604)
-
+    + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594)
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
   * Easy
     + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
-    + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594)
     + [issue 562 Unused interfaces do not appear on graphviz UI](https://github.com/umple/umple/issues/562)
     + [issue 561 Tooltip for interfaces is not useful in Graphviz](https://github.com/umple/umple/issues/561)
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
