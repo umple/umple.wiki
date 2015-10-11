@@ -16,8 +16,8 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
     + [issue 449 inherited attributes in keys](https://github.com/umple/umple/issues/449)
     + [issue 603 Ruby appears twice in Umple command line compiler options list]
-(https://github.com/umple/umple/issues/603)
-    + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604)
+(https://github.com/umple/umple/issues/603) (closed)
+    + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604) (closed)
     + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594)
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
