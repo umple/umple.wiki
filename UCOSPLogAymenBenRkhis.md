@@ -4,6 +4,11 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 10 2015
+- Issue [#603] (https://github.com/umple/umple/issues/603) is now closed and another pull request was made to merge 
+[#604] (https://github.com/umple/umple/issues/604). 
+- Kevin helped a lot in understanding how the process of pushing and making a pull request works. Directions on how to do that can be found in this [discussion] (https://github.com/umple/umple/issues/604)
+
 ## October 9 2015
 - The "push" problem was fixed, and it turned out that I did not accept the invitation to the repository. I have now accepted it and made a pull request to merge the issues [#603] (https://github.com/umple/umple/issues/603) and [#604] (https://github.com/umple/umple/issues/604) fixes. This [link] (https://help.github.com/articles/using-pull-requests/) was also very helpful to get a deeper understanding of pull requests and how they work for people who are not familiar with it.
 - Self assigned issue [#594] (https://github.com/umple/umple/issues/594), and started looking at and analyzing it. This does not mean I gave up on issue [issue #449] (https://github.com/umple/umple/issues/449), but it is just to make sure that I keep making progress as I dig deeper into it.
