@@ -8,7 +8,7 @@ Please record entries in reverse chronological order
 
 Read through Aymen and Kevin's [conversation about Pull Requests](https://github.com/umple/umple/issues/604) in preparation for making my Pull Request today or tomorrow for Issue #411. Looking into css changes I mentioned last update.
 
-EDIT: Noticed a bug. At the end of each file's code block, the very last line, there's a bit of garbage html being outputted. For example, at the end of SpecificFlight.java in the Airline example you see "</employeerole></employeerole></booking></booking>...". I am looking into why this is showing up.
+EDIT: Noticed a bug. At the end of each file's code block, the very last line, there's a bit of garbage html being outputted. For example, at the end of SpecificFlight.java in the Airline example you see </employeerole></employeerole></booking></booking>. I am looking into why this is showing up.
 
 ## October 10 2015 ##
 
