@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## October 12 ##
+## October 12 2015 ##
 
 Read through Aymen and Kevin's [conversation about Pull Requests](https://github.com/umple/umple/issues/604) in preparation for making my Pull Request today or tomorrow for Issue #411. Looking into css changes I mentioned last update.
 
