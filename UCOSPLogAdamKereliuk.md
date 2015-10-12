@@ -14,9 +14,9 @@ EDIT: Noticed a bug. At the end of each file's code block, the very last line, t
 
 Continuing work on Issue #411. I modified the page such that the "Show Tabs" checkbox is not always checked on on page load.
 
-I moved the output being displayed in alerts to code blocks that can be shown/hidden by pressing the button with the appropriate FileName above. This was a lot more difficult than I anticipated. Formatting the code block is done through [syntaxhighlighter](https://code.google.com/p/syntaxhighlighter/) so I had to read up on how that works. I had to also modify the existing javascript function "showGeneratedCode" in umple_page.js to take in another argument if we're formatting the tabs or just the general code block. This function could probably be refactored such that it takes in the code and language and simply outputs the code formatted as a return value, rather than explicitly appending code to the html div on the page. It was designed such that there'd only be one codeblock, but now that there's multiple blocks it's kind of clunky with more if statements.
+I moved the output being displayed in alerts to code blocks that can be shown/hidden by pressing the button with the appropriate FileName above. This was a lot more difficult than I anticipated. Formatting the code block is done through [syntaxhighlighter](https://code.google.com/p/syntaxhighlighter/) so I had to read up on how that works. I had to also modify the existing javascript function "showGeneratedCode" in umple_page.js to take in another argument if we're formatting a specific tab with one file's code or just the general code block with all files.
 
-The css could possibly use some improvement, maybe a header above each code block to be explicit about which file is being shown, or the button being coloured differently.
+The css could possibly use some improvement, maybe a header above each code block to be explicit about which file is being shown, or the button being coloured differently. Also I'm using buttons when they should really be "tabs" so I want to change the css to represent that fact.
 
 Additionally, when the checkbox is checked off, the buttons with each filename become hidden, and are regenerated through javascript each time the checkbox is re-checked.
 
