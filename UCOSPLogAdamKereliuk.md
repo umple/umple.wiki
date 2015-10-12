@@ -4,6 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 12 ##
+
+Read through Aymen and Kevin's [conversation about Pull Requests](https://github.com/umple/umple/issues/604) in preparation for making my Pull Request today or tomorrow for Issue #411. Looking into css changes I mentioned last update.
+
+## October 10 2015 ##
+
+Continuing work on Issue #411. I modified the page such that the "Show Tabs" checkbox is not always checked on on page load. I moved the output being displayed in alerts to code blocks that can be shown/hidden by pressing the button with the appropriate FileName above. The css could possibly use some improvement, maybe a header above each code block to be explicit about which file is being shown, or the button being coloured differently. Additionally, when the checkbox is checked off, the buttons with each filename become hidden, and are regenerated through javascript each time the checkbox is re-checked.
+
 ## October 6 2015 ##
 
 I've been busy with school since I had 2 midterms between the last log update and now, and another one this Thursday. However I have had some time to look at Issue #411 again. Previously, the buttons only displayed "File 1", "File 2", and so on so fourth, but I did a regex to find the filename within the generated code and use that for the button text, so it's a little more helpful for anyone using the feature.
