@@ -5,11 +5,14 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Oct. 14, 2015
+JET does not work at all in Eclipse Mars uncertain as to why but after several attempts to get it to work I downloaded Eclipse Luna the previous version of Eclipse and found JET worked. Now with functional JET plug-in I am working to verify my bugfix and build. Used following tutorials to verify working JET: [tutorial_1](https://eclipse.org/articles/Article-JET/jet_tutorial1.html) and [tutorial_2](https://eclipse.org/articles/Article-JET2/jet_tutorial2.html)
+
 ### Oct. 13, 2015
-Built and tested JET project also working to use independent JET project to isolate conditions that are needed for abstract class. Goal is to complete issue by Friday; plan to complete is to finish the JET issues tomorrow, Oct 14, update unit tests on Thursday for change in generated code and then final testing and Pull request on Friday.
+Built and tested JET project (which failed) also working to use independent JET project to isolate conditions that are needed for abstract class. Goal is to complete issue by Friday; plan to complete is to finish the JET issues tomorrow, Oct 14, update unit tests on Thursday for change in generated code and then final testing and Pull request on Friday.
 
 ### Oct. 10, 2015
-Started fixing errors found when attempting to build with eclipse. Tested command line build and realized that JET changes don't seem to be generating different code. Next step is checking if the JET plugin was setup correctly to generate the needed code plan is to test using a sample project.
+Started fixing errors found when attempting to build with eclipse. Tested command line build and realized that JET changes don't seem to be generating different code. Next step is checking if the JET plug-in was setup correctly to generate the needed code plan is to test using a sample project.
 
 ### Oct. 3, 2015
 Moved Jet code from hash() function to the constructor verified that the bug was fixed in test cases by doing this. Found JET code that follows the same pattern as the Java code and moved the existing code. Attempted to build but ran into several errors.
