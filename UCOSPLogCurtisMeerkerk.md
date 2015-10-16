@@ -5,6 +5,9 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Oct. 15, 2015
+Took some time to setup Umple in eclipse Luna ran into the 1000+ build errors upon importing the required projects and am working on making sure all the dependencies are properly included down to 5 errors. Went a little astray following the wiki [tutorial](https://github.com/umple/Umple/wiki/Tutorials#Help_for_those_developing_and_improving_Umple) though as it seems the dependancy management has changed so I went back to using the [Development Setup](https://github.com/umple/Umple/wiki/DevelopmentSetUp) doc.
+
 ### Oct. 14, 2015
 JET does not work at all in Eclipse Mars uncertain as to why but after several attempts to get it to work I downloaded Eclipse Luna the previous version of Eclipse and found JET worked. Now with functional JET plug-in I am working to verify my bugfix and build. Used following tutorials to verify working JET: [tutorial_1](https://eclipse.org/articles/Article-JET/jet_tutorial1.html) and [tutorial_2](https://eclipse.org/articles/Article-JET2/jet_tutorial2.html)
 
