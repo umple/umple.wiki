@@ -5,6 +5,10 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Oct. 17, 2015
+Haven't been able to get rid of the dependency issues in eclipse using IvyDE but the errors persist. Need some help at this point so I can finish issue 508.
+![Dependancy issues](file:///home/curtis/Pictures/Screenshot%20from%202015-10-17%2023:38:25.png)
+
 ### Oct. 15, 2015
 Took some time to setup Umple in eclipse Luna ran into the 1000+ build errors upon importing the required projects and am working on making sure all the dependencies are properly included down to 5 errors. Went a little astray following the wiki [tutorial](https://github.com/umple/Umple/wiki/Tutorials#Help_for_those_developing_and_improving_Umple) though as it seems the dependancy management has changed so I went back to using the [Development Setup](https://github.com/umple/Umple/wiki/DevelopmentSetUp) doc.
 
