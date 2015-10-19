@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ## October 17 2015 ##
 
-Fixed Point 1 and 2 in failed [Pull Request for Issue 411](https://github.com/umple/umple/pull/636).
+Fixed Point 1 and 2 in failed [Pull Request for Issue 411](https://github.com/umple/umple/pull/636). Looking into the bug mentioned in Point 3.
 
 ## October 15 2015 ##
 
