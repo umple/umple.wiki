@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 17 2015 ##
+
+Fixed Point 1 and 2 in failed [Pull Request for Issue 411](https://github.com/umple/umple/pull/636).
+
 ## October 15 2015 ##
 
 I created a pull request for issue #411. I ran into problems since the repository I was working with had been cloned from umple/umple.git and not a forked repository. So I forked it to my GitHub account then attempted to clone that repository. But my Virtual Machine ran out of disk space. So I spent some time figuring out how to increase the disk space. Eventually I got it working. I made a branch of my forked repository, committed and pushed my changes to the branch, then made the pull request.
