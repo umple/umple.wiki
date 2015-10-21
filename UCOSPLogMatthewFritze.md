@@ -4,7 +4,15 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## Octobre 6 2015
+## October 18 2015
+Updated all of the Json tests to include the new isAbstract class field, and added a new test which uses abstract classes and methods, confirming matching Json.
+
+Submitted pull request for issue #529. 
+
+## October 14th 2015
+I have updated the Umple file that generates the JSON to include a field for isAbstract class, as well as for each method within the class. Then, I updated the JavaScript to take into account both abstract methods and classes, adding either italics or guillemets in UmpleOnline. 
+
+## October 6 2015
 I was not able to get my old repository to compile, even when I checked out to a clean repository. Therefore, to not waste any more time on this, I am abandoning Eclipse, and starting from a fresh copy of the code. On my new pull, I was no longer getting the ant error and failure, so I will continue to use the command line. Further, my tests were working before on the command line, so I will confirm that that is still the case.
 
 ## September 30 2015
