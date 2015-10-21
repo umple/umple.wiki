@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## October 21 2015 ##
+## October 20 2015 ##
 
 Fixed Point 5 in failed [Pull Request for Issue 411](https://github.com/umple/umple/pull/636). Still looking at 3 and 4. Realizing I will need to generate the tabs contents when the "Generate Code" button is pressed, not when the "Show Tabs" checkbox is checked to get rid of these issues. Haven't had time recently since I was studying for a midterm but hopefully I can get this fixed for tomorrow and remake the pull request.
 
