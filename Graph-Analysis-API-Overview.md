@@ -50,8 +50,12 @@ Returns an array list the unreachable nodes of g. If all elements are reachable,
 
 Returns the cyclomatic complexity of the graph g, denoted v(G)
     
-    G=(E,V), |E| = e, |V| = n, No. of Components = p
-    v(G) = e - n + p
+    v(G) = e - n + p    
+    G=(E,V):
+        e = |E|
+        n = |V|
+        p = No. of Components
+    
 
 ----NEED CONFIRMATION OF FORMULA----
 
