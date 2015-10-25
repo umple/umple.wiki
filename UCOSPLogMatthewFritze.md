@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 24 2015
+Added this [wiki page](https://github.com/umple/umple/wiki/Graph-Analysis-API-Overview) to discuss possible implementations of the API. Note: Until I look more into the code, I have left the classes as Graph, Node and Component, which can be updated later to reflect the actual class names in umple.
+
 ## October 18 2015
 Updated all of the Json tests to include the new isAbstract class field, and added a new test which uses abstract classes and methods, confirming matching Json.
 
