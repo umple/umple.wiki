@@ -9,6 +9,9 @@ Under the recommendations of Professor Lethbridge, I am formalizing my notion of
 
 I have also be updated some of the existing API details, such as the link to a reference API, the details of the different kinds of graphs, and the BFS/DFS details.
 
+***
+
+Though I started defining the diagram, I have realized that I should probably follow best practices and write up use cases first, and follow up with the modelling after. 
 ## October 24 2015
 Added this [wiki page](https://github.com/umple/umple/wiki/Graph-Analysis-API-Overview) to discuss possible implementations of the API. Note: Until I look more into the code, I have left the classes as Graph, Node and Component, which can be updated later to reflect the actual class names in umple.
 
