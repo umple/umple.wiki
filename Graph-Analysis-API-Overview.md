@@ -25,7 +25,7 @@ NEEDS CLARIFICATION
 ## Public Variables and Functions
 
 ### Walk
-> public void walk( Graph g, Node source)
+> public void walk( Graph g, Node source) <br />
 > public void walk( Graph g, Node source, Enum comparison)
 
 A walk through the graph g, starting from source node. For now, it will be assumed to use dfs. Either with method overloading, lambda expressions, or perhaps wrapping with an interface, the user will be able to define how the walk behaves.
