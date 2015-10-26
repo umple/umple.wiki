@@ -3,21 +3,22 @@ A page to discuss implementation choices for a graph walking and analysis api, a
 
 ## Use Cases
 
+### Walk through the graph
 
 ## Graph Models
 
-**State Machines** <br />
-Nodes: States <br />
+**State Machines**   
+Nodes: States    
 Edges: Transitions 
 
 Functionality for how to walk through levels, or a flattened version of the state machine will be defined.
 
-**Graphs by Associations** <br />
-Nodes: Classes, interfaces <br />
+**Graphs by Associations**   
+Nodes: Classes, interfaces  
 Edges: Associations, Generalizations
 
-**Constraint Expressions (Trees)** <br />
-Nodes: Variables <br />
+**Constraint Expressions (Trees)**  
+Nodes: Variables   
 Edges: Operations
 
 NEEDS CLARIFICATION
