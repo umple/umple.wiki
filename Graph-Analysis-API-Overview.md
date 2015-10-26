@@ -1,33 +1,36 @@
 ## Introduction
 A page to discuss implementation choices for a graph walking and analysis api, as described here in [issue #395](https://github.com/umple/umple/issues/395).
 
+## Use Cases
+
+
 ## Graph Models
 
 **State Machines** <br />
 Nodes: States <br />
-Edges: Transitions (accounting for nesting)
+Edges: Transitions 
+
+Functionality for how to walk through levels, or a flattened version of the state machine will be defined.
 
 **Graphs by Associations** <br />
 Nodes: Classes, interfaces <br />
-Edges: Associations
+Edges: Associations, Generalizations
 
 **Constraint Expressions (Trees)** <br />
 Nodes: Variables <br />
 Edges: Operations
 
+NEEDS CLARIFICATION
+
 ## Public Variables and Functions
 
-### Depth First Search
-> public void depthFirstSearch( Graph g, Node source ) 
+### Walk
+> public void walk( Graph g, Node source)
+> public void walk( Graph g, Node source, Enum comparison)
 
-Sets the pre and post order indexes of the graph g, after applying depth first search starting from source .
+A walk through the graph g, starting from source node. For now, it will be assumed to use dfs. Either with method overloading, lambda expressions, or perhaps wrapping with an interface, the user will be able to define how the walk behaves.
 
-***
-
-### Breadth First Search
-> public void breadthFirstSearch( Graph g, Node source ) 
-
-Sets the distances in graph g, from node source to all connected nodes, in number of edges, through breadth first search.
+It is also possible that the walk will depend on the type of graph it is called from -- i.e. a state machine may default to walking on a flattened interpretation, and have a separate call for walking inside of a given level.
 
 ***
 
@@ -76,4 +79,4 @@ Returns, as an ArrayList of components, the strongly connected components of g.
 ***
 
 ## Reference APIs
-https://clojure.github.io/clojure-contrib/graph-api.html
+http://clojure.github.io/algo.graph/
