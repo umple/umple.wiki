@@ -4,6 +4,11 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 25 2015
+Under the recommendations of Professor Lethbridge, I am formalizing my notion of what a graph and node such that I can properly define the API for the graph analysis. I'm starting with a [UML diagram](http://cruise.site.uottawa.ca/umpleonline/umple.php?model=150907681559) to get an idea of the hierarchy, and I will formally define the API for the graphs, nodes, and edges once it is finished.
+
+I have also be updated some of the existing API details, such as the link to a reference API, the details of the different kinds of graphs, and the BFS/DFS details.
+
 ## October 24 2015
 Added this [wiki page](https://github.com/umple/umple/wiki/Graph-Analysis-API-Overview) to discuss possible implementations of the API. Note: Until I look more into the code, I have left the classes as Graph, Node and Component, which can be updated later to reflect the actual class names in umple.
 
