@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 23-25 2015 ##
+
+Generated tabs when the "Generate Code" button is pressed rather than when the "Show Tabs" checkbox is checked off which fixed issue 3 and made issue 4 and 5 easy to include.
+
+Received clarification from Timothy on Points 0 and Point 2 and have adjusted the PlayGroundMainTest appropriately. I had another question about this and am awaiting a reply from Timothy before I proceed with the pull request.
+
 ## October 20 2015 ##
 
 Fixed Point 5 in failed [Pull Request for Issue 411](https://github.com/umple/umple/pull/636). Still looking at 3 and 4. Realizing I will need to generate the tabs contents when the "Generate Code" button is pressed, not when the "Show Tabs" checkbox is checked to get rid of these issues. Haven't had time recently since I was studying for a midterm but hopefully I can get this fixed for tomorrow/Thursday and remake the pull request.
