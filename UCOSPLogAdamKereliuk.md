@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 28 2015 ##
+
+Finished workaround for TextUml language option. Submitted new changes to pull request for review.
+
 ## October 27 2015 ##
 
 The "Show Tabs" checkbox should not appear for languages that aren't Java/Php/Ruby/C++, so I've done that. However TextUml will still show the "Show Tabs" checkbox because in the dropdown it's value is listed as Java:TextUml, so it is treated as Java language. I am currently working on a workaround for this.
