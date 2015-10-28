@@ -5,9 +5,17 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Oct. 24, 2015
+Added test.ump for my issue to test solution against. Read through JET code trying to understand changes needing to be made.
+
+### Oct. 20, 2015
+Found issue was that the src-gen-umple source in cruise.umple was not added correctly. All errors are gone after rebuilding umple and adding src-gen-umple to the source section of the java build path.
+
+### Oct. 18, 2015
+Tried several suggested methods changing dependencies to no avail.
+
 ### Oct. 17, 2015
 Haven't been able to get rid of the dependency issues in eclipse using IvyDE but the errors persist. Need some help at this point so I can finish issue 508.
-![Dependency issues](file:///home/curtis/Pictures/Screenshot%20from%202015-10-17%2023:38:25.png)
 
 ### Oct. 15, 2015
 Took some time to setup Umple in eclipse Luna ran into the 1000+ build errors upon importing the required projects and am working on making sure all the dependencies are properly included down to 5 errors. Went a little astray following the wiki [tutorial](https://github.com/umple/Umple/wiki/Tutorials#Help_for_those_developing_and_improving_Umple) though as it seems the dependancy management has changed so I went back to using the [Development Setup](https://github.com/umple/Umple/wiki/DevelopmentSetUp) doc.
@@ -35,4 +43,3 @@ Updated Ubuntu java version to Java 8 (Instructions [here](http://tecadmin.net/i
 
 ### Sept. 10, 2015
 Setup Eclipse and commandline version of Umple in Ubuntu 14.04  LTS as per the instructions on the [Install Eclipse Plugin](https://github.com/umple/Umple/wiki/InstallEclipsePlugin) page. 
-
