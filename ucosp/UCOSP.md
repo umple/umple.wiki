@@ -10,7 +10,8 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 508 association class semantics](https://github.com/umple/umple/issues/508)
   * [UCOSPLogAdamKereliuk](UCOSPLogAdamKereliuk) Adam Kereliuk, University of Windsor
     + [issue 411 tabs for generated code in umpleonline](https://github.com/umple/umple/issues/411) (Pull request being tested)
-    + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
+    + [issue 221 CodeMirror improvements for UmpleOnline - Highlighting](https://github.com/umple/umple/issues/221)
+    + [issue 222 CodeMirror improvements for UmpleOnline: Syntax assist.autocomplete](https://github.com/umple/umple/issues/222)
   * [UCOSPLogMatthewFritze](UCOSPLogMatthewFritze) Matthew Fritze, University of Alberta
     + [issue 395 implement a suite of graph walking and analysis algorithms] (https://github.com/umple/umple/issues/395)
     + [issue 529 italics for abstract in diagrams](https://github.com/umple/umple/issues/529) (Closed)
@@ -28,6 +29,7 @@ UCOSP students can work this semester on any issue approved by the team, however
     + [issue 562 Unused interfaces do not appear on graphviz UI](https://github.com/umple/umple/issues/562)
     + [issue 561 Tooltip for interfaces is not useful in Graphviz](https://github.com/umple/umple/issues/561)
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
+    + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
   * Medium difficulty
     + [issue 608 Generating methods for abstract classes wrong](https://github.com/umple/umple/issues/608)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
