@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Nov. 2, 2015
+Still having issues with compiling changes to JET and not having build fail.
+
+### Oct. 30-31, 2015
+Made minor changes to JET file then tried to compile which seems to fail every time I try it. One change did not correct itself after reverting so I had to re-clone the repository and rebuild the project after which changes again affected the generated code.
+
 ### Oct. 24, 2015
 Added test.ump for my issue to test solution against. Read through JET code trying to understand changes needing to be made.
 
