@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## November 3 2015 ##
+
+Fixed issues with 411 brought up by Timothy in latest commit. Reading documentation for CodeMirror.
+
 ## October 28 2015 ##
 
 Finished workaround for TextUml language option. Submitted new changes to pull request for review.
