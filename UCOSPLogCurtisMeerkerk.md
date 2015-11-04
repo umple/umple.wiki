@@ -5,6 +5,30 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Nov. 4, 2015
+Due to the amount of time it was taking to build and test bug 508 I have moved on to fixing *PHP generated from state machines with parameterized events #601*. I have tracked down the section of code needing to be changed and have the bugfix nearly implemented just having issues with syntax and the full build increases testing time
+
+#601
+state_machine_Event.jet
+Replace: <%= (e.getArgs()==null?"":e.getArgs())%> 
+with <%= (e.getArgs()==null?"":(e.getArgs().substring(0,3)=="int":e.getArgs().replace("int","$")?e.getArgs()))%>
+
+Other potential solutions would be to dump the variable type from the argument parsing and replace it there with a "$"
+
+### Nov. 3, 2015
+Continued testing to test and isolate Association Class instance found that changes do not occur when I try to do a quick build:
+ant -Dmyenv=local -f build.umple.xml template.test
+Which means I have to run the full build to test any changes made and let it fail in the tests then verify that a change was made in building my test umple file.
+
+
+This is strange eclipse error however it is not affecting the bug I'm working on...
+Errors occurred during the build.
+Errors running builder 'JET Builder' on project 'UmpleToTemplate'.
+The file 'association_GetOne.jet' cannot be read in 'association_Get_All.jet' at line 38 column 9
+The file 'association_GetOne.jet' cannot be read in 'association_Get_All.jet' at line 38 column 9
+The file 'association_GetOne.jet' cannot be read in 'association_Get_All.jet' at line 38 column 9
+The file 'association_GetOne.jet' cannot be read in 'association_Get_All.jet' at line 38 column 9
+
 ### Nov. 2, 2015
 Still having issues with compiling changes to JET and not having build fail.
 
