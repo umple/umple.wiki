@@ -8,6 +8,10 @@ Please record entries in reverse chronological order
 
 Fixed issues with 411 brought up by Timothy in latest commit. Reading documentation for CodeMirror.
 
+Edit: Here is a more in depth explanation of how I fixed the issue with the zip file link being broken. The zip should contain the original code and should just appear with every tab as it would when the "Show Tabs" checkbox isn't selected -- this is what Timothy instructed. So I wanted to keep the zip link the same across all tabs, but I found that whenever a new tab was being clicked, it would erase the contents of the div element "MessageArea" which contained the zip link. I hard-coded the zip link with a fixed filename and wanted to make it dynamic, but never got around to doing this which was why the link was broken. This was a temporary solution to the bigger problem.
+
+The main cause of the problem was that there was pre-existing code in the "ShowGeneratedCode" javascript function which completely overwrote the "MessageArea" div's html each time this function was called with an error message, but if there wasn't an error message, it would overwrite the div with blank html. Though this took me a while to pinpoint the issue, a simple if statement to check if there was actually an error and only THEN overwrite the "MessageArea" div was what fixed the issue. This allowed the zip file link to stay constant and not be cleared out each time a tab is clicked.
+
 ## October 28 2015 ##
 
 Finished workaround for TextUml language option. Submitted new changes to pull request for review.
