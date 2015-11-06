@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## October 13 2015
+
+
 ## October 10 2015
 - Issue [#603] (https://github.com/umple/umple/issues/603) is now closed and another pull request was made to merge 
 [#604] (https://github.com/umple/umple/issues/604). 
