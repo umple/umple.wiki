@@ -5,6 +5,11 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Nov. 6, 2015
+Found that php gen object is created in phpClassGenerator.jumpjet finding a way to change the translation to use '$' instead of 'int', 'String' etc. will likely need to be done prior to this as the object seems to be directly populated from the umple code input into the compiler. I am looking at cruise.umple.compiler.php to see if I can trace the path further back as so far I have it going from PhpClassGenerator.jumpjet to state_machine_Events_All.jet to state_machine_Event.jet. I am unsure if it is necessary to trace it back as I don't know the ramifications of removing the type at a higher level though it is rather clunky to add a function that substitutes the variable type strings for '$' some input on this would help.
+
+**Todo**: find point to add php translation function removing type for variable calls.
+
 ### Nov. 4, 2015
 Due to the amount of time it was taking to build and test bug 508 I have moved on to fixing *PHP generated from state machines with parameterized events #601*. I have tracked down the section of code needing to be changed and have the bugfix nearly implemented just having issues with syntax and the full build increases testing time
 
