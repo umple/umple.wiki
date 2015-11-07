@@ -4,8 +4,19 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## October 13 2015
+## November 4 2015
 
+## October 31 2015
+
+## October 22 2015
+
+## October 19 2015
+
+## October 16 2015
+
+
+## October 13 2015
+- Changed the approach taken to solve [issue #449] (https://github.com/umple/umple/issues/449) after receiving some directions from Tim. The warning is currently being issued when not all the attributes have been found; i.e. only the ones of the child class are and the parent's are not. Thus, I'm going to look at the second pass code, where  are analyses that can only be done after the model is properly built, according to Tim.
 
 ## October 10 2015
 - Issue [#603] (https://github.com/umple/umple/issues/603) is now closed and another pull request was made to merge 
