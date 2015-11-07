@@ -5,15 +5,18 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## November 4 2015
-
+- Pull Request
 ## October 31 2015
+- Testing issue
 
 ## October 22 2015
+-  
 
 ## October 19 2015
+- 
 
 ## October 16 2015
-
+- Made some progress in [#594] (https://github.com/umple/umple/issues/594), as I localized where the hashCode() Java code is being generated. In fact, after starting looking at the JavaGenrator java class under the compiler package of the src-gen-umple folder, I noticed that the the class was using all the methods encapsulated in the [java compiler classes] (https://github.com/umple/umple/tree/master/cruise.umple/src-gen-jet/cruise/umple/compiler/java) under src-gen-jet. Now, I am working on understanding the logic of the string buffer that would contain the java class code.  
 
 ## October 13 2015
 - Changed the approach taken to solve [issue #449] (https://github.com/umple/umple/issues/449) after receiving some directions from Tim. The warning is currently being issued when not all the attributes have been found; i.e. only the ones of the child class are and the parent's are not. Thus, I'm going to look at the second pass code, where  are analyses that can only be done after the model is properly built, according to Tim.
