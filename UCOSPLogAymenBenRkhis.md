@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## November 8 2015
+- The problem of the pull request I made turned out to be because the changes were made to the java, a completely wrong practice in umple as java files are generated when umple is built. Instead, Tim indicated to consider looking at the corresponding jet which generate the actual java code. After doing that, I was able fix the issue by updating the equals.jet file which passed the test example (after performing a full build). Re-reading the [Architecture] (https://github.com/umple/umple/wiki/Architecture#umpleto-code-for-generating-code-in-the-various-languages) and [Cheat Sheet] (https://github.com/umple/umple/wiki/CheatSheet) of umple made much more sense now and explained a lot. I strongly recommend having a look at them and [Best Practices] (https://github.com/umple/umple/wiki/BestUmpleUsePractices) every once in a while to make the contribution is done in the right way.
+
 ## November 7 2015
 - Tim mentioned that the pull request I made does not contain no changes, which is weird as I actually made changes to the JavaClassGenerator.java file. After double checking the changes on my branch, the modification I made is still there and the manual test I tried is passing. However, after doing a full build (without skipping tests) using "ant -Dmyenv=local", I noticed that the changes are being "undone". I have emailed Tim about it and am currently waiting for his response to clarify that.    
 
