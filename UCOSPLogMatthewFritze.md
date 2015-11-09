@@ -4,6 +4,11 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## November 8 2015
+Created a new model for the graph theory api, defined here: [Umple Online](http://cruise.eecs.uottawa.ca/umpleonline/umple.php?model=151109169991)  
+It has a graph as a trait, which StateMachines and UmpleClass' would inherit from.  
+Nodes would be an interface for States and Classes, and Edges would be a class of its own.  
+
 ## October 25 2015
 Under the recommendations of Professor Lethbridge, I am formalizing my notion of what a graph and node such that I can properly define the API for the graph analysis. I'm starting with a [UML diagram](http://cruise.site.uottawa.ca/umpleonline/umple.php?model=150907681559) to get an idea of the hierarchy, and I will formally define the API for the graphs, nodes, and edges once it is finished.
 
