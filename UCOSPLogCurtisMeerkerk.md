@@ -8,7 +8,6 @@ Please record entries in reverse chronological order
 ### Nov. 16, 2015
 Finished and tested bugfix for issue 601. Started to complete pull request but now building is giving me a strange error I wasn't having before:
 
-`
     umpleSandbox:  
      [java] Processing -> sandbox/src/sandbox.ump  
      [java] java.lang.Error: Unresolved compilation problems:   
@@ -27,7 +26,7 @@ Finished and tested bugfix for issue 601. Started to complete pull request but n
      [java] 	at cruise.umple.compiler.UmpleModel.run(UmpleModel.java:1171)  
      [java] 	at cruise.umple.UmpleConsoleMain.runConsole(UmpleConsoleMain.java:109)  
      [java] 	at cruise.umple.UmpleConsoleMain.main(UmpleConsoleMain.java:151)  
-     [echo] Last Version: 1.22.0.5146`  6
+     [echo] Last Version: 1.22.0.5146  
 
 I also have a test case which I am adding before submitting the final pull request and updating the php tests which may now fail due to the bugfix
 
