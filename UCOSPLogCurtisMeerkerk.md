@@ -5,6 +5,37 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Nov. 16, 2015
+Finished and tested bugfix for issue 601. Started to complete pull request but now building is giving me a strange error I wasn't having before:
+
+> umpleSandbox:
+>     [java] Processing -> sandbox/src/sandbox.ump
+>     [java] java.lang.Error: Unresolved compilation problems: 
+>     [java] 	TriState cannot be resolved to a type
+>     [java] 	TriState cannot be resolved to a type
+>     [java] 	TriState cannot be resolved to a type
+>     [java] 	TriState cannot be resolved to a type
+>     [java] 
+>     [java] 	at cruise.umple.compiler.UmpleClass.getApplicableCodeInjections(UmpleClass.java:2612)
+>     [java] 	at cruise.umple.compiler.java.JavaClassGenerator.getConstructorCode(JavaClassGenerator.java:3226)
+>     [java] 	at cruise.umple.compiler.java.JavaClassGenerator.getCode(JavaClassGenerator.java:2667)
+>     [java] 	at cruise.umple.compiler.JavaGenerator.writeFile(JavaGenerator.java:2407)
+>     [java] 	at cruise.umple.compiler.JavaGenerator.generate(JavaGenerator.java:118)
+>     [java] 	at cruise.umple.compiler.UmpleModel.generate(UmpleModel.java:1227)
+>     [java] 	at cruise.umple.compiler.UmpleInternalParser.analyze(UmpleInternalParser.java:1040)
+>     [java] 	at cruise.umple.compiler.UmpleModel.run(UmpleModel.java:1171)
+>     [java] 	at cruise.umple.UmpleConsoleMain.runConsole(UmpleConsoleMain.java:109)
+>     [java] 	at cruise.umple.UmpleConsoleMain.main(UmpleConsoleMain.java:151)
+>     [echo] Last Version: 1.22.0.5146
+
+I also have a test case which I am adding before submitting the final pull request and updating the php tests which may now fail due to the bugfix
+
+### Nov. 11, 2015
+Ran a bunch of tests for all the different properties of event object 'e' to see if there was an existing variable that could be called to get the event variable name without the type as is needed to solve the bug. gen.translate("ParameterOne", e) gives $aE1 which would be a possible solution though I think it is not the ideal as it does not maintain the variable name as supplied by the user in their umple file. Decided to complete the bugfix using string comprehension to grab variable name from e.getArgs() string: "varType varName" => "${0}" (varName)
+
+### Nov. 9, 2015
+Found php translation function in compiler files specifically Generator_CodePhp.ump. Read through the relevant code and also read related jet files code
+
 ### Nov. 6, 2015
 Found that php gen object is created in phpClassGenerator.jumpjet finding a way to change the translation to use '$' instead of 'int', 'String' etc. will likely need to be done prior to this as the object seems to be directly populated from the umple code input into the compiler. I am looking at cruise.umple.compiler.php to see if I can trace the path further back as so far I have it going from PhpClassGenerator.jumpjet to state_machine_Events_All.jet to state_machine_Event.jet. I am unsure if it is necessary to trace it back as I don't know the ramifications of removing the type at a higher level though it is rather clunky to add a function that substitutes the variable type strings for '$' some input on this would help.
 
