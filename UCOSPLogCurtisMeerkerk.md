@@ -9,25 +9,25 @@ Please record entries in reverse chronological order
 Finished and tested bugfix for issue 601. Started to complete pull request but now building is giving me a strange error I wasn't having before:
 
 `
-    umpleSandbox:
-     [java] Processing -> sandbox/src/sandbox.ump
-     [java] java.lang.Error: Unresolved compilation problems: 
-     [java] 	TriState cannot be resolved to a type
-     [java] 	TriState cannot be resolved to a type
-     [java] 	TriState cannot be resolved to a type
-     [java] 	TriState cannot be resolved to a type
-     [java] 
-     [java] 	at cruise.umple.compiler.UmpleClass.getApplicableCodeInjections(UmpleClass.java:2612)
-     [java] 	at cruise.umple.compiler.java.JavaClassGenerator.getConstructorCode(JavaClassGenerator.java:3226)
-     [java] 	at cruise.umple.compiler.java.JavaClassGenerator.getCode(JavaClassGenerator.java:2667)
-     [java] 	at cruise.umple.compiler.JavaGenerator.writeFile(JavaGenerator.java:2407)
-     [java] 	at cruise.umple.compiler.JavaGenerator.generate(JavaGenerator.java:118)
-     [java] 	at cruise.umple.compiler.UmpleModel.generate(UmpleModel.java:1227)
-     [java] 	at cruise.umple.compiler.UmpleInternalParser.analyze(UmpleInternalParser.java:1040)
-     [java] 	at cruise.umple.compiler.UmpleModel.run(UmpleModel.java:1171)
-     [java] 	at cruise.umple.UmpleConsoleMain.runConsole(UmpleConsoleMain.java:109)
-     [java] 	at cruise.umple.UmpleConsoleMain.main(UmpleConsoleMain.java:151)
-     [echo] Last Version: 1.22.0.5146`
+    umpleSandbox:  
+     [java] Processing -> sandbox/src/sandbox.ump  
+     [java] java.lang.Error: Unresolved compilation problems:   
+     [java] 	TriState cannot be resolved to a type  
+     [java] 	TriState cannot be resolved to a type  
+     [java] 	TriState cannot be resolved to a type  
+     [java] 	TriState cannot be resolved to a type  
+     [java]   
+     [java] 	at cruise.umple.compiler.UmpleClass.getApplicableCodeInjections(UmpleClass.java:2612)  
+     [java] 	at cruise.umple.compiler.java.JavaClassGenerator.getConstructorCode(JavaClassGenerator.java:3226)  
+     [java] 	at cruise.umple.compiler.java.JavaClassGenerator.getCode(JavaClassGenerator.java:2667)  
+     [java] 	at cruise.umple.compiler.JavaGenerator.writeFile(JavaGenerator.java:2407)  
+     [java] 	at cruise.umple.compiler.JavaGenerator.generate(JavaGenerator.java:118)  
+     [java] 	at cruise.umple.compiler.UmpleModel.generate(UmpleModel.java:1227)  
+     [java] 	at cruise.umple.compiler.UmpleInternalParser.analyze(UmpleInternalParser.java:1040)  
+     [java] 	at cruise.umple.compiler.UmpleModel.run(UmpleModel.java:1171)  
+     [java] 	at cruise.umple.UmpleConsoleMain.runConsole(UmpleConsoleMain.java:109)  
+     [java] 	at cruise.umple.UmpleConsoleMain.main(UmpleConsoleMain.java:151)  
+     [echo] Last Version: 1.22.0.5146`  6
 
 I also have a test case which I am adding before submitting the final pull request and updating the php tests which may now fail due to the bugfix
 
