@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## November 17 2015
+With the update on the model, I moved it here: [Umple Online](http://cruise.eecs.uottawa.ca/umpleonline/umple.php?model=151117476348)  
+Seeing it this way definitely clears up why what I was doing before was wrong. Potential problems here how we will represent 'visiting' a node. One choice could be a list of visited nodes (HashMap?) in the graph, which would remove the need to change the existing Meta Model classes already in place (State, UmpleClass, etc). An alternative would be to add a boolean in each of the classes - but I don't like this solution as much. The mix of the two seems to be to make the Node class a trait, which would inject the boolean field as well as the visit method. 
+
 ## November 8 2015
 Created a new model for the graph theory api, defined here: [Umple Online](http://cruise.eecs.uottawa.ca/umpleonline/umple.php?model=151109169991)  
 It has a graph as a trait, which StateMachines and UmpleClass' would inherit from.  
