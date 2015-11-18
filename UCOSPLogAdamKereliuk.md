@@ -4,6 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## November 17 2015 ##
+
+Issue 221. Working on Point 4 - all class references should be highlighted light green. To do this I have an idea that a list of all classes when first defined should be stored (as an extension of what I worked on on the 14th), then something can be used to recurse through and highlight each of these classes light green when found in the document. I'm looking at [Match Highlighting](https://codemirror.net/demo/matchhighlighter.html) right now but unsure if this is the right tool for the task.
+
+## November 14 2015 ##
+
+Looking at [Issue 221](https://github.com/umple/umple/issues/221). I am working on Point 4. Using the [Mode Keyword](http://marijnhaverbeke.nl/blog/codemirror-mode-system.html) I created a Mode for Class definitions and made it highlight each class definition green with css. This is only one part of Point 4. Will work on highlighting classname references light green.
+
 ## November 3 2015 ##
 
 Fixed issues with 411 brought up by Timothy in latest commit. Reading documentation for CodeMirror.
