@@ -5,6 +5,52 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Nov. 17, 2015
+Did some troubleshooting but cant get past build errors and therefore can't progress sent out an email yesterday but have not received a reply. I can get two different errors but I don't know what to do about them.
+
+     first-build:
+          [echo] Checking for Internet connectivity...
+          [echo] Set property -Donline=false if connectivity is known to be unavailable.
+          [exec] Result: 1  
+          [echo] Internet connectivity available: false  
+          [echo] Last Version: 1.22.0.5146  
+     
+     deps-resolve-all:  
+          [echo] Internet connectivity available: false  
+     
+     BUILD FAILED  
+     /home/curtis/test/luna/umple-master/build/build.umple.xml:484: The following error occurred while      executing this line:  
+     /home/curtis/test/luna/umple-master/build/build.deps.xml:103: Can not resolve dependencies without Internet connection.  
+
+AND umpleSandbox which now has a slightly different error...
+
+     umpleSandbox:
+          [java] Error: Unable to access jarfile /home/curtis/test/luna/umple-master/dist/umple-1.22.0.5146.jar
+          [echo] Last Version: 1.22.0.5146
+
+     qaLandingPage:
+          [echo] Creating a QA Landing Page
+          [copy] Copying 1 file to /home/curtis/test/luna/umple-master/dist/qa
+
+     BUILD FAILED
+     /home/curtis/test/luna/umple-master/build/build.xml:7: /home/curtis/test/luna/umple-master/build/build.xml:12: The following error occurred while executing this line:
+     /home/curtis/test/luna/umple-master/build/build.sandbox.xml:59: The following error occurred while executing this line:
+     /home/curtis/test/luna/umple-master/build/build.sandbox.xml:24: Java returned: 1
+
+####Bug 601 Solution
+state_machine_Events.jet : line 91 
+  <%= scope %> function <%=gen.translate("eventMethod",e)%>(<%= (e.getArgs()==null?"":e.getArgs())%>)
++   <%= scope %> function <%=gen.translate("eventMethod",e)%>(<%= (e.getArgs()==null?"":
+StringFormatter.format("${0}",e.getArgs().substr(e.getArgs().indexOf(" ") + 1)))%>)
+
+StringFormatter.format("${0}",e.getArgs().substr(e.getArgs().indexOf(" ") + 1))
+
+Alt.
+state_machine_Events.jet : line 91 
+  <%= scope %> function <%=gen.translate("eventMethod",e)%>(<%= (e.getArgs()==null?"":e.getArgs())%>)
++   <%= scope %> function <%=gen.translate("eventMethod",e)%>($<%= (e.getArgs()==null?"":e.getName())
+
+
 ### Nov. 16, 2015
 Finished and tested bugfix for issue 601. Started to complete pull request but now building is giving me a strange error I wasn't having before:
 
@@ -44,10 +90,10 @@ Found that php gen object is created in phpClassGenerator.jumpjet finding a way 
 ### Nov. 4, 2015
 Due to the amount of time it was taking to build and test bug 508 I have moved on to fixing *PHP generated from state machines with parameterized events #601*. I have tracked down the section of code needing to be changed and have the bugfix nearly implemented just having issues with syntax and the full build increases testing time
 
-#601
-state_machine_Event.jet
-Replace: <%= (e.getArgs()==null?"":e.getArgs())%> 
-with <%= (e.getArgs()==null?"":(e.getArgs().substring(0,3)=="int":e.getArgs().replace("int","$")?e.getArgs()))%>
+####601
+state_machine_Event.jet  
+Replace: <%= (e.getArgs()==null?"":e.getArgs())%>   
+with <%= (e.getArgs()==null?"":  (e.getArgs().substring(0,3)=="int":e.getArgs().replace("int","$")?e.getArgs()))%>  
 
 Other potential solutions would be to dump the variable type from the argument parsing and replace it there with a "$"
 
