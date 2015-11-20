@@ -3,6 +3,8 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## November 19 2015
+Slightly blocked on the broken build (No internet connection...), but writing tests for the Graph class, just doing so outside of the repo.
 
 ## November 18 2015
 Another question that I need to address is where the history of the BFS/DFS will be stored. Obviously we want the code to be light. If we want memory-light code, there could be a strict ordering of visitation which would mean that we would not store any node, and calling next() would simply find the next unvisited node in the ordering. Alternatively, we would store the nodes to be visited (i.e. those on the stack in DFS or Queue in BFS) which seems to make much more sense. 
