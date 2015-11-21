@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## November 20 2015
+Fixed the build (by re-cloning) and adding the -Donline=true.
+Getting a better sense of how this API is going to fit together and where. Going to try to add my models into code, and see what breaks.
+
+Got some code added, including the models. The code compiles, with the exception of the trait, Node. I'll play around with interfaces and such to get the functionality. The main thing is injecting the boolean isVisited variable - which I could implement as a HashMap in the graph class instead. I'll think on this.
+
 ## November 19 2015
 Slightly blocked on the broken build (No internet connection...), but writing tests for the Graph class, just doing so outside of the repo.
 
