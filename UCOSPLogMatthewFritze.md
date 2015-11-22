@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## November 22 2015
+Started testing Graph, StateMachineLevelGraph. 
+
+## November 21 2015
+Code compiles without errors, but with what I think is a bug. StateMachineLevelGraph becomes abstract when I include the abstract method next() in the parent class, Graph. So for now, I have removed next() from Graph, and just have it in the concrete child class. In doing so, the generated code looks good, and can be instantiated in tests.
+
 ## November 20 2015
 Fixed the build (by re-cloning) and adding the -Donline=true.
 Getting a better sense of how this API is going to fit together and where. Going to try to add my models into code, and see what breaks.
