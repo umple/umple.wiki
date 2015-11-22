@@ -5,10 +5,10 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## November 18 2015
-
+- I have received help from Kevin to fix the internet connectivity problem and the problem turned out to be that 
 
 ## November 17 2015
-
+- In order to double check that the pull request is actually working and tests are passing, I have reset all the changes in my repository and pull all the changes I made to make my branch match origin. However, some tests are crashing when I perform a full build under template.test. I have tried to do a first build in order to reinitialize everything, but it is failing due to internet connectivity. I have tried in two different places (My house and University) and the problem is still there. I have emailed umple-dev about the issue to get help about that.
 
 ## November 16 2015
 - Tim said that the pull request I made for the change I did to the jet file is not functioning which is strange as it is working fine on my machine (even after performing a full) and the corresponding test is passing. However, I believe I know what is going wrong since Tim mentioned that the change I did is getting overwritten by the [cruise.umple/compiler/.../JavaClassGenerator.java] (https://github.com/umple/umple/blob/master/cruise.umple/src-gen-jet/cruise/umple/compiler/java/JavaClassGenerator.java). I believe the file being overwritten Tim is referring to is the [UmpleToJava/compiler/.../JavaClassGenerator.java] (https://github.com/umple/umple/blob/master/UmpleToJava/src/cruise/umple/compiler/java/JavaClassGenerator.java), which is not the main change I did. The actual change I made the pull request for is the [UmpleToJava/templates/equals.jet] (https://github.com/umple/umple/blob/master/UmpleToJava/templates/equals.jet) file which generates the java code for those java files. This happens after building with code generation using ant -Dmyenv=local -f build.codegen.xml. 
