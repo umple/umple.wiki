@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## November 18 2015
-- I have received help from Kevin to fix the internet connectivity problem and the problem turned out to be that 
+- I have received help from Kevin to fix the internet connectivity problem and the problem turned out to be on Tim's server where probably ping (which is used for the request) is disabled. I was able to do a first build by adding the flag -Donline=true and Kevin assigned me an existing [issue] (https://github.com/umple/umple/issues/643) that consists of this problem. Now, I basically have to replace the ping command in the [_template.xml]  (https://github.com/umple/umple/blob/master/build/_template.xml) with a <get> task. This should be doable even though I haven't developed in XML before, as I debugged the issue with Kevin and can get around it.
 
 ## November 17 2015
 - In order to double check that the pull request is actually working and tests are passing, I have reset all the changes in my repository and pull all the changes I made to make my branch match origin. However, some tests are crashing when I perform a full build under template.test. I have tried to do a first build in order to reinitialize everything, but it is failing due to internet connectivity. I have tried in two different places (My house and University) and the problem is still there. I have emailed umple-dev about the issue to get help about that.
