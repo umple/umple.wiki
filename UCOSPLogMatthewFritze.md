@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## November 23 2015
+I found my issue from yesterday, which was that I was using state machines in UmpleParserTest.java, and not UmpleParserStateMachineTest.java, which handles the state machine tests. 
+
+Finding this error, once again made me feel "dumb" for not seeing it right away. But on the other hand, I think that it's an important lesson for working with a repository that you're unfamiliar with - in that it's very important you read what you're calling, instead of copying code from within the file and assuming it will do exactly what you want. 
+
 ## November 22 2015
 Started testing Graph, StateMachineLevelGraph. 
 I'm having some trouble getting the umple model to be created from a .ump file, from a distinction between assertParse and assertSimpleParse. It seems that when I use assertSimpleParse, that no model is generated - specifically the list of state machines is empty, though the .ump file only contains a single state machine. I won't be able to spend all day on it, but I would like to have at least the base case tests passing.
