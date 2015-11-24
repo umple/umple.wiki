@@ -4,6 +4,24 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+BUILD FAILED
+/home/curtis/test/luna/umple-master/build/build.xml:7: /home/curtis/test/luna/umple-master/build/build.xml:27: The following error occurred while executing this line:
+/home/curtis/test/luna/umple-master/build/build.testbed.xml:252: The following error occurred while executing this line:
+/home/curtis/test/luna/umple-master/build/build.testbed.xml:145: The following error occurred while executing this line:
+/home/curtis/test/luna/umple-master/build/build.testbed.xml:190: PHP tests failed ('Fail' found)\n<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"><html>
+<head>
+<title>All Tests</title>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<style type="text/css">
+.fail { background-color: inherit; color: red; }.pass { background-color: inherit; color: green; } pre { background-color: lightgray; color: inherit; }
+</style>
+</head>
+<body>
+<h1>All Tests</h1>
+PHP Warning:  opendir(tracer): failed to open dir: No such file or directory in /home/curtis/test/luna/umple-master/testbed_php/test/AllTestHelper.php on line 19
+PHP Parse error:  syntax error, unexpected '$wasEventProcessed' (T_VARIABLE), expecting ';' or '{' in /home/curtis/test/luna/umple-master/testbed_php/src-gen-umple/CourseQ.php on line 44
+
+
 ## Date
 ### Nov. 17, 2015
 Did some troubleshooting but cant get past build errors and therefore can't progress sent out an email yesterday but have not received a reply. I can get two different errors but I don't know what to do about them.
