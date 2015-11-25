@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## November 24 2015 ##
+
+I ran into a setback this week. That coupled with an exam + speech I had to present last week meant I couldn't progress. The setback is that I made an entirely new mode to accommodate highlighting class definitions green, but did not realize there was already a mode for umple found in the clike.js file. However it was wrapped in a DefineMIME function rather than DefineMode which is something I've never seen before with CodeMirror. I scoured the documentation and could not find what the difference was between these two functions since they took the same arguments and there was no explanation for DefineMIME, only for DefineMode. So I scoured the internet for examples of this function in use.
+
+I came across [A CodeMirror Mode for mIRC language](http://hawkee.com/snippet/9862/) that helped me out. I believe I can actually use DefineMIME and pass in a function as the mode definition argument and it would work the same way as DefineMode, it just skips a step in declaring the MIME type. I'm now looking at how I can edit the existing umple node to accommodate my new functionality, using the mIRC example as a base. A more simple example of a mode I've used is found [here at StackOverflow](http://stackoverflow.com/questions/29734791/codemirror-custom-mode-how-to-apply-styles-on-keywords).
+
 ## November 17 2015 ##
 
 Issue 221. Working on Point 4 - all class references should be highlighted light green. To do this I have an idea that a list of all classes when first defined should be stored (as an extension of what I worked on on the 14th), then something can be used to recurse through and highlight each of these classes light green when found in the document. I'm looking at [Match Highlighting](https://codemirror.net/demo/matchhighlighter.html) right now but unsure if this is the right tool for the task.
