@@ -4,25 +4,43 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-BUILD FAILED
-/home/curtis/test/luna/umple-master/build/build.xml:7: /home/curtis/test/luna/umple-master/build/build.xml:27: The following error occurred while executing this line:
-/home/curtis/test/luna/umple-master/build/build.testbed.xml:252: The following error occurred while executing this line:
-/home/curtis/test/luna/umple-master/build/build.testbed.xml:145: The following error occurred while executing this line:
-/home/curtis/test/luna/umple-master/build/build.testbed.xml:190: PHP tests failed ('Fail' found)\n<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"><html>
-<head>
-<title>All Tests</title>
-<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
-<style type="text/css">
-.fail { background-color: inherit; color: red; }.pass { background-color: inherit; color: green; } pre { background-color: lightgray; color: inherit; }
-</style>
-</head>
-<body>
-<h1>All Tests</h1>
-PHP Warning:  opendir(tracer): failed to open dir: No such file or directory in /home/curtis/test/luna/umple-master/testbed_php/test/AllTestHelper.php on line 19
-PHP Parse error:  syntax error, unexpected '$wasEventProcessed' (T_VARIABLE), expecting ';' or '{' in /home/curtis/test/luna/umple-master/testbed_php/src-gen-umple/CourseQ.php on line 44
-
-
 ## Date
+### Nov. 24, 2015
+Working on adding my test to the php tests
+
+### Nov. 23, 2015
+Checked out master and added changes compiled and tested which worked. (Issue before with the php tests was due to an error in a function call that was returning a string with '[]' in it. Got code building re-tested bugfix. 
+
+I'm not sure if there needs to be the ability to have multiple arguments for an event. In the umple file cruise.umple.compiler Class Event where the getArgs() function is defined it uses an array of the arguments.
+
+
+### Nov. 20, 2015
+Received an email from Dr. Timothy Lethbridge with the file and lines to comment out and found that script would compile to the tests but then have the build fail due to a php test which I think is a bug in my changes.
+
+    BUILD FAILED
+    /home/curtis/test/luna/umple-master/build/build.xml:7: /home/curtis/test/luna/umple-master/build/build.xml:27: The following error occurred while executing this line:
+    /home/curtis/test/luna/umple-master/build/build.testbed.xml:252: The following error occurred while executing this line:
+    /home/curtis/test/luna/umple-master/build/build.testbed.xml:145: The following error occurred while executing this line:
+    /home/curtis/test/luna/umple-master/build/build.testbed.xml:190: PHP tests failed ('Fail' found)\n<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+    <html>
+    <head>
+    <title>All Tests</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <style type="text/css">
+    .fail { background-color: inherit; color: red; }.pass { background-color: inherit; color: green; } pre { background-color: lightgray; color: inherit; }
+    </style>
+    </head>
+    <body>
+    <h1>All Tests</h1>
+    PHP Warning:  opendir(tracer): failed to open dir: No such file or directory in /home/curtis/test/luna/umple-master/testbed_php/test/AllTestHelper.php on line 19
+    PHP Parse error:  syntax error, unexpected '$wasEventProcessed' (T_VARIABLE), expecting ';' or '{' in     /home/curtis/test/luna/umple-master/testbed_php/src-gen-umple/CourseQ.php on line 44z
+
+### Nov. 19, 2015
+Tried building with a couple other past versions of master which also didn't work. Copied files from a duplicate repository (I copied my working version with bugfix before checking out latest version to start the making the pull request one. This failed due to the wrong version number so reverted back to the . Cleared eclipse workspace 
+
+### Nov. 18, 2015
+Re-checked out master git repository from my fork and checkout branch for making changes for issue 601 again still did not get past the internet check also tried to add the -Donline=false -> -Donline=true and build still failed. Started trying to test building against HEAD^1 which also didn't work.
+
 ### Nov. 17, 2015
 Did some troubleshooting but cant get past build errors and therefore can't progress sent out an email yesterday but have not received a reply. I can get two different errors but I don't know what to do about them.
 
