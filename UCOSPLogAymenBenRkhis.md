@@ -4,6 +4,15 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## November 24 2015
+- Finished working on [Issue #594] (https://github.com/umple/umple/issues/594) and I made a pull request to close it including all the files affected by the change as Tim said. I have also checked carefully the build this time and all the tests are passing. Summary of the changes I did can be found in the [pull request] (https://github.com/umple/umple/pull/655).
+
+## November 23 2015
+- Tim suggested that I make a new pull request for [Issue #594] (https://github.com/umple/umple/issues/594) as it is not working according to what he said. I decided to checkout a complete new copy from the repository and start the working on [Issue #594] (https://github.com/umple/umple/issues/594) from scratch. 
+
+## November 22 2015
+-I am currently working on the issues I have with building on command line and the tests that are crashing. I have also gave up on using eclipse as it is resulting in a lot of problems.
+
 ## November 18 2015
 - I have received help from Kevin to fix the internet connectivity problem and the problem turned out to be on Tim's server where probably ping (which is used for the request) is disabled. I was able to do a first build by adding the flag -Donline=true and Kevin assigned me an existing [issue] (https://github.com/umple/umple/issues/643) that consists of this problem. Now, I basically have to replace the ping command in the [_template.xml]  (https://github.com/umple/umple/blob/master/build/_template.xml) with a <get> task. This should be doable even though I haven't developed in XML before, as I debugged the issue with Kevin and can get around it.
 
