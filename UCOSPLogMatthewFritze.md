@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## November 25 2015
+Still writing tests for StateMachineLevelGraph.class, which is up to about 15 tests. Added tests for standard graph types, including cycle graphs and complete graphs.
+
+Thankfully, a lot of these tests can be extended for other types of graphs, such as flattened StateMachines or Class Inheritance. These should cover most of the general cases and since I have already implemented one instance of the graphs, it should be significantly quicker to get the subsequent ones as well.
+
 ## November 23 2015
 I found my issue from yesterday, which was that I was using state machines in UmpleParserTest.java, and not UmpleParserStateMachineTest.java, which handles the state machine tests. 
 
