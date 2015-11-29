@@ -10,6 +10,7 @@ Working on Issue 508 again.
 
 ### Nov. 28, 2015
 The bug is fixed but I cannot seem to get rid of this elusive failure in the build and would like to do so if possible before creating another pull req. See 601_corrected branch for latest changes.
+
     template.test:
     [junit] WARNING: multiple versions of ant detected in path for junit 
     [junit]          jar:file:/usr/local/ant/lib/ant.jar!/org/apache/tools/ant/Project.class
