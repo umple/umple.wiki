@@ -5,8 +5,34 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Nov. 29, 2015
+Working on Issue 508 again.
+
+### Nov. 28, 2015
+The bug is fixed but I cannot seem to get rid of this elusive failure in the build and would like to do so if possible before creating another pull req. See 601_corrected branch for latest changes.
+    template.test:
+    [junit] WARNING: multiple versions of ant detected in path for junit 
+    [junit]          jar:file:/usr/local/ant/lib/ant.jar!/org/apache/tools/ant/Project.class
+    [junit]      and jar:file:/home/curtis/test/luna/umple-master/dist/libs/core/ant.jar!/org/apache/tools/ant/Project.class
+    [junit] TEST cruise.umple.implementation.php.PhpCodeInjectionTest FAILED
+    [junit] TEST cruise.umple.statemachine.implementation.php.PhpStateMachineTemplateTest FAILED
+    [junit] Tests FAILED
+[junitreport] Processing /home/curtis/test/luna/umple-master/dist/qa/cruise.umple/TESTS-TestSuites.xml to /tmp/null1485399053
+[junitreport] Loading stylesheet jar:file:/usr/local/ant/lib/ant-junit.jar!/org/apache/tools/ant/taskdefs/optional/junit/xsl/junit-frames.xsl
+[junitreport] Transform time: 1598ms
+[junitreport] Deleting: /tmp/null1485399053
+     [echo] Last Version: 1.22.0.5146
+
+I cannot justify spending more time on this as I don't have an issue in any of my tests which leads me to believe that there may be another test with incorrect results ie. expecting Integer varname instead of the corrected $varname. Though I would expect this to show up in testPhp and not template.test.
+
+### Nov. 26, 2015
+Pull request had an issue after merging and was then reverted. I made the changes but ran into conflict issues on git and spent many hours trying to get it to commit and build without issues. Will revisit this later.
+
+### Nov. 25, 2015
+During meeting got some advice where to look and later I found the related tests for issue 601 and made changes as well as submitting pull request after a "git reset --hard master" to remove some unnecessary changes and pasted raw changes back into the files. 
+
 ### Nov. 24, 2015
-Working on adding my test to the php tests
+Working on adding my test to the php tests found a possible folder but expect that there are existing tests that should have uncovered this bug in the first place.
 
 ### Nov. 23, 2015
 Checked out master and added changes compiled and tested which worked. (Issue before with the php tests was due to an error in a function call that was returning a string with '[]' in it. Got code building re-tested bugfix. 
