@@ -1,33 +1,39 @@
 ## Introduction
 A page to discuss implementation choices for a graph walking and analysis api, as described here in [issue #395](https://github.com/umple/umple/issues/395).
 
-## Use Cases
-
-### Walk through the graph
-
-## Graph Models
-
-**State Machines**   
-Nodes: States    
-Edges: Transitions 
-
-Functionality for how to walk through levels, or a flattened version of the state machine will be defined.
-
-**Graphs by Associations**   
-Nodes: Classes, interfaces  
-Edges: Associations, Generalizations
-
-**Constraint Expressions (Trees)**  
-Nodes: Variables   
-Edges: Operations
-
-NEEDS CLARIFICATION
+# Graph
 
 ## Public Variables and Functions
 
-### Walk
-> public void walk( Graph g, Node source) <br />
-> public void walk( Graph g, Node source, Enum comparison)
+### hasNext
+> public boolean hasNext()  
+
+Returns true when their are reachable nodes that have not been visited and false otherwise.
+
+### isDepthFirst
+> public boolean isDepthFirst()
+
+Returns true when the graph walks using depth first search.
+
+# StateMachineGraph
+Functionality to walk through a given StateMachine through an UmpleModel. We walk the states through the transitions, which are already stored in the States, which behave as nodes. Each state inherits from Node giving it the visit method and has the isVisited field.
+
+## Public Variables and Functions
+
+### StateMachineGraph
+> public StateMachineGraph(Node startNode, String stateMachineName, boolean isDepthFirst)
+
+
+* MAYBE CHANGE THIS TO BOOLEAN IS NESTED, WHERE YOU ONLY STAY INSIDE THE START NODE'S NAME *
+Creates a new Graph to represent a nested state machine.
+*startNode* is the state from which the method from which the walking begins. 
+*stateMachineName* the name of the nested state machine that will be walked
+*isDepthFirst* true when depth first search is used to walk, false for breadth first search.
+
+> public StateMachineLevelGraph(Node startNode, String stateMachineName, boolean isDepthFirst)
+
+### nextNode()
+> public Node walk( Graph g, Node source) <br />
 
 A walk through the graph g, starting from source node. For now, it will be assumed to use dfs. Either with method overloading, lambda expressions, or perhaps wrapping with an interface, the user will be able to define how the walk behaves.
 
@@ -36,47 +42,24 @@ It is also possible that the walk will depend on the type of graph it is called 
 ***
 
 ### Path Existence
-> public ArrayList<Node> getPathToNode( Node source, Node target )
-
-Returns the shortest path from source node to target node, using breadth first search. If no path exists, return an empty list.
-
+TODO  
 ***
 
 ### Unreachable elements
-> public ArrayList<nodes> getUnreachableElements( Graph g )
-
-Returns an array list the unreachable nodes of g. If all elements are reachable, the list will be empty.
-
+TODO  
 ***
 
 ### Cyclomatic Complexity
-> public int getCyclomaticComplexity( Graph g )
+TODO  
+***  
 
-Returns the cyclomatic complexity of the graph g, denoted v(G)
-    
-    v(G) = e - n + p    
-    G=(E,V):
-        e = |E|
-        n = |V|
-        p = No. of Components
-    
-
-----NEED CONFIRMATION OF FORMULA----
-
-***
-
-### Get Neighbours
-> public ArrayList<Node> getNeighbours( Node source) 
-
-Returns an ArrayList of the nodes adjacent to the source node.
+### Get Neighbours  
+TODO  
 ***
 
 
 ### Strongly Connected Components
-> public ArrayList<Graph> stronglyConnectedComponents( Graph g )
-
-Returns, as an ArrayList of components, the strongly connected components of g.
-
+TODO  
 ***
 
 ## Reference APIs
