@@ -35,6 +35,17 @@ Return the cyclomatic complexity of the graph.
 
 ***
 
+# interface Node
+
+*TODO potentially a trait in the future to inject the boolean isVisited field*
+
+### visit()
+> public boolean visit()
+
+Use to mark a node as visited.
+
+***
+
 # class StateMachineGraph
 Functionality to walk through a given StateMachine through an UmpleModel. We walk the states through the transitions, which are already stored in the States, which behave as nodes. Each state inherits from Node giving it the visit method and has the isVisited field.
 
