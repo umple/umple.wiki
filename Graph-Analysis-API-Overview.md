@@ -1,9 +1,9 @@
 ## Introduction
 A page to discuss implementation choices for a graph walking and analysis api, as described here in [issue #395](https://github.com/umple/umple/issues/395).
 
-# Graph
+***
 
-## Public Variables and Functions
+# abstract class Graph
 
 ### hasNext
 > public boolean hasNext()  
@@ -15,52 +15,63 @@ Returns true when their are reachable nodes that have not been visited and false
 
 Returns true when the graph walks using depth first search.
 
-# StateMachineGraph
+### nextNode
+> public abstract Node nextNode()
+
+*TODO* The code is currently not abstract, but empty. This is a bug from issue $  
+This should return the next node in the walk according to the implementation.
+
+### clearNodes
+
+*TODO*
+
+Clear all visited nodes reachable from the start node.
+
+### getCyclomaticComplexity
+
+*TODO*
+
+Return the cyclomatic complexity of the graph.
+
+***
+
+# class StateMachineGraph
 Functionality to walk through a given StateMachine through an UmpleModel. We walk the states through the transitions, which are already stored in the States, which behave as nodes. Each state inherits from Node giving it the visit method and has the isVisited field.
 
-## Public Variables and Functions
-
 ### StateMachineGraph
-> public StateMachineGraph(Node startNode, String stateMachineName, boolean isDepthFirst)
+> public StateMachineGraph(Node startNode, boolean isDepthFirst)  
 
+*startNode* is the state from which the walking begins  
+*isDepthFirst* true when depth first search is used to walk, false for breadth first search.  
 
-* MAYBE CHANGE THIS TO BOOLEAN IS NESTED, WHERE YOU ONLY STAY INSIDE THE START NODE'S NAME *
-Creates a new Graph to represent a nested state machine.
-*startNode* is the state from which the method from which the walking begins. 
-*stateMachineName* the name of the nested state machine that will be walked
-*isDepthFirst* true when depth first search is used to walk, false for breadth first search.
+> public StateMachineGraph(Node startNode, String stateMachineName, boolean isDepthFirst)  
 
-> public StateMachineLevelGraph(Node startNode, String stateMachineName, boolean isDepthFirst)
+Used to walk a nested state machine, where your transitions can move to other-named machines.  
+*startNode* is the state from which the walking begins.  
+*stateMachineName* the name of the nested state machine that will be walked  
+*isDepthFirst* true when depth first search is used to walk, false for breadth first search.  
 
 ### nextNode()
-> public Node walk( Graph g, Node source) <br />
+> public Node nextNode()
 
-A walk through the graph g, starting from source node. For now, it will be assumed to use dfs. Either with method overloading, lambda expressions, or perhaps wrapping with an interface, the user will be able to define how the walk behaves.
+Returns the next state in the walk. It will walk along the pattern according to Graph.isDepthFirst().  
+Safe to use while Graph.hasNext() returns true.  
+The visiting order is done by the order in which transitions are declared in the .ump file. For example, if you had this case with `Pause` as the start state, `push` would be the first edge used.
 
-It is also possible that the walk will depend on the type of graph it is called from -- i.e. a state machine may default to walking on a flattened interpretation, and have a separate call for walking inside of a given level.
+    On
+    {
+      turnOff -> Off;
+      Play 
+      { 
+        push -> Pause;
+      }
+      Pause
+      {
+        push -> Play;      
+        standby -> Sleep;
+      }      
+      
+    }
 
 ***
 
-### Path Existence
-TODO  
-***
-
-### Unreachable elements
-TODO  
-***
-
-### Cyclomatic Complexity
-TODO  
-***  
-
-### Get Neighbours  
-TODO  
-***
-
-
-### Strongly Connected Components
-TODO  
-***
-
-## Reference APIs
-http://clojure.github.io/algo.graph/
