@@ -5,9 +5,11 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## November 28 & 29 2015
-Finished or close to finished (on feedback) writing tests for the State Machine graphs, including those when you have a flat graph and when you have a nested level. Next up is either adding a function to output the unreachable states and perhaps cyclomatic complexity. 
+Finished or close to finished (on feedback) writing tests for the State Machine graphs, including those when you have a flat graph and when you have a nested level. Going to add a function to clear all reachable nodes from a start node, such that you can 'unvisit' nodes if you'd like to do more analysis on the same graph.
 
-The other possibility is adding the concrete graph for the inheritance hierarchy.
+Next up is either adding a function to output the unreachable states, cyclomatic complexity. The other possibility is adding the concrete graph for the inheritance hierarchy.
+
+I have also completely redone the Wiki page reflecting what is currently implemented.
 
 ## November 25 2015
 Still writing tests for StateMachineLevelGraph.class, which is up to about 15 tests. Added tests for standard graph types, including cycle graphs and complete graphs.
