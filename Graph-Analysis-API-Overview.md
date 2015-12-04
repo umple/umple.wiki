@@ -22,10 +22,9 @@ Returns true when the graph walks using depth first search.
 This should return the next node in the walk according to the implementation.
 
 ### clearNodes
+> public void clearNodes()
 
-*TODO*
-
-Clear all visited nodes reachable from the start node.
+Reset the Nodes in the graph to unvisited, and the structures that manage the walking. After calling clearNodes(), you should be able to walk the graph as if it were new.
 
 ### getCyclomaticComplexity
 
@@ -40,10 +39,13 @@ Return the cyclomatic complexity of the graph.
 *TODO potentially a trait in the future to inject the boolean isVisited field*
 
 ### visit()
-> public boolean visit()
+> public void visit()
 
-Use to mark a node as visited.
+Mark a node as visited.
 
+### clear()
+> public void clear()
+Mark a node as unvisited.
 ***
 
 # class StateMachineGraph
@@ -84,5 +86,11 @@ The visiting order is done by the order in which transitions are declared in the
       
     }
 
+### clearNodes()
+> public void clearNodes()
+
+Clear all visited nodes reachable from the start node. The start node is automatically visited when the graph is created and will not be cleared by this function - this is because we do not track open and closed, or pre and post order visiting, and because a graph is defined by its starting node.
+
+clearNodes will also reset the stack or queue for walking, with only the start node, depending on if it is depth first or breadth first search.
 ***
 
