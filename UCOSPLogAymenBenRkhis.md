@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## December 23 2015
+- Started working on [issue #643] (https://github.com/umple/umple/issues/643) by learning more about the [get task] (https://ant.apache.org/manual/Tasks/get.html). My plan is to keep the same structure of the code, and change only the ping command to a get task in the unreachable macro being defined in the [_template.xml]  (https://github.com/umple/umple/blob/master/build/_template.xml) file. 
+ 
 ## November 24 2015
 - Finished working on [Issue #594] (https://github.com/umple/umple/issues/594) and I made a pull request to close it including all the files affected by the change as Tim said. I have also checked carefully the build this time and all the tests are passing. Summary of the changes I did can be found in the [pull request] (https://github.com/umple/umple/pull/655).
 
