@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## December 3-5 2015
+Finished up testing for nested state machines.
+
+Added code for the clearNodes function, which essentially resets the StateMachineGraph class, by un-visiting all nodes reseting the stack/queue for walking.
+
+Submitted the first pull request. Subject to comments and recommended changes, it will likely be the last contribution for UCOSP. That being said, I am interested in working on the project past the deadline to solidify the graph walking API, as it would be much easier for me to implement subsequent graph types.
 
 ## November 28 & 29 2015
 Finished or close to finished (on feedback) writing tests for the State Machine graphs, including those when you have a flat graph and when you have a nested level. Going to add a function to clear all reachable nodes from a start node, such that you can 'unvisit' nodes if you'd like to do more analysis on the same graph.
