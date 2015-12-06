@@ -4,7 +4,13 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## December 23 2015
+## December 3 2015
+- [Issue #643] (https://github.com/umple/umple/issues/643) was closed by Kevin despite it being assigned to me. That was because it inherently blocked this [other issue] (https://github.com/umple/umple/pull/665) he was working on according to what he said. From what I noticed, the fix he did was what I was trying to avoid; i.e. storing the result of the request in a temporary file and then check if the file was created to determine if the request was successful. Thus, my plan now to resume working on my original [issue #449] (https://github.com/umple/umple/issues/449), and look for some other easy issue to ensure progress meanwhile.
+
+## December 2 2015
+- I was able to implement the [get task] (https://ant.apache.org/manual/Tasks/get.html), which redirects the contents of the web page being requested to the file specified in the "dest" argument. In case of failure, no file would be created and the get request crashes. One way to solve this, as I discussed with Kevin, would be to check if a file was created after the request, and that's what would would be used to determine if there is internet connectivity. However, I am trying to find another way and avoid creating temporary files by accessing checking if there was an error with the request. So far I have found much about the <get> parameters that tells about errors, but I am going to look more into that.   
+  
+## December 1 2015
 - Started working on [issue #643] (https://github.com/umple/umple/issues/643) by learning more about the [get task] (https://ant.apache.org/manual/Tasks/get.html). My plan is to keep the same structure of the code, and change only the ping command to a get task in the unreachable macro being defined in the [_template.xml]  (https://github.com/umple/umple/blob/master/build/_template.xml) file. 
  
 ## November 24 2015
