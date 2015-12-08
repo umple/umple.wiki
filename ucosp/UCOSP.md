@@ -22,7 +22,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 603 Ruby appears twice in Umple command line compiler options list]
 (https://github.com/umple/umple/issues/603) (closed)
     + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604) (closed)
-    + [issue 594 Immutable key generates invalid Java code](https://github.com/umple/umple/issues/594) (closed)
+    + [issue 655 Using Immutable key generates invalid Java code](https://github.com/umple/umple/pull/655) (closed)
     + [~~issue 643 first build failing~~] (https://github.com/umple/umple/issues/643) (Closed by Kevin)
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
