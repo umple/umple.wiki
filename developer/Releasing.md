@@ -40,21 +40,19 @@ doing it when we move to be an Eclipse project.
 
   * update, commit and push the file umpleversion.txt in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
 
-  * do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built.
+  * Do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built.
 
   * Note for the above step if on windows, temporarily change the rake command in the to rake.bat (as in wlocal)
 
   * Test the release by compiling something and looking at the compiled code to see that it has the new release number. Also run the command-line compiler with --version.
 
-  * You may need to manually fix the version in UmpleVersion.ump
+  * Problems can occur at this stage if people have not been careful about committing code. The most common errors relate to code that should say @UMPLE\_VERSION@ instead being committed with an actual version number. When the release number changes this can trigger test case failures that will need to be resolved. See http://code.google.com/p/umple/wiki/DealingWithUMPLE_VERSION for how to deal with any issues. You may need to manually fix the version in UmpleVersion.ump
 
-  * Problems can occur at this stage if people have not been careful about committing code. The most common errors relate to code that should say @UMPLE\_VERSION@ instead being committed with an actual version number. When the release number changes this can trigger test case failures that will need to be resolved. See http://code.google.com/p/umple/wiki/DealingWithUMPLE_VERSION for how to deal with any issues.
-
-  * when satisfied with the release, update the version number in umpleversion.last.txt
+  * When satisfied with the release, update the version number in umpleversion.last.txt
 
   * Run one more time the command ant -Dmyenv=release At this point the release is done; most generated code will still not have the release number on its second line
 
-  * Run a regular full build. This will regenerate the release number onto the generated code.
+  * Run a regular full build. This will regenerate the release number into the generated code.
 
   * Run a build of the Eclipse plugin. ant -f build.eclipseplugin.xml
 
@@ -68,45 +66,41 @@ doing it when we move to be an Eclipse project.
 
   * Promote the main jars to the UmpleOnline directory ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
 
-## 5. Ensure that release jars are in the 'releases' folder
+  * Examine changed files to make sure everything is fine
 
-  * copy the just-built files (umple.jar, umplevalidator.jar, umplificator.har and Eclipse plugin jars) to the releases directory with the new release number in their filenames.
+  * do git commit and git push to finalize.
 
-  * copy the just-built umple.jar to the lib directory
+  * Wait for builds to work to make sure all is OK, and test built version.
 
-  * do git add for new new files
-
-  * commit and push all changed files
-
-  * the core of the release is now done.
-
-  * At this stage, announce the release to umple-dev, since everybody should update their environment and load the new Eclipse plugin
-
-## 6. Mark the GitHub repository as having a new release, and do the same with sourceForge
+## 5. Upload the newly built files to Github for the release
 
   * Write some release notes for the Github release
 
-  * Add a release on the github mirror (which is automatically mirrored a few minutes after the Build machine finishes building). Tag the release with v.x.x.x.x
+  * In github create a new release with the tag v.x.x.x.x based on the actual release number
 
-  * Specify the Umple command line compiler and the Eclipse plugin as binary downloads
+  * copy the just-built files umple.jar, and Eclipse plugin jars to Githubwith the new release number in their filenames. Consider doing this for the validator and umplificator.
+
+  * At this stage, announce the release to umple-dev, since everybody should update their environment and load the new Eclipse plugin
+
+## 6. Update other mirrors such as sourceForge and black duck
 
   * Load the new jars in SourceForge too
 
 ## 7. Build the Eclipse Update site
 
-  * details to come. See the end of [DeployingNewVersionOfUmpleOnline](DeployingNewVersionOfUmpleOnline.md)
+  * Details to come. See the end of [DeployingNewVersionOfUmpleOnline](DeployingNewVersionOfUmpleOnline)
 
 ## 8. Deploy any changes to the UmpleOnline UI code if not done prior to the release
 
-  * The UmpleOnline UI can be deployed at any time: [Instructions are here](DeployingNewVersionOfUmpleOnline.md). But make sure recent changes have been deployed when a release occurs. Note that this is done using the promoteuol script in the bin directory on ralph
+  * The UmpleOnline UI can be deployed at any time: [Instructions are here](DeployingNewVersionOfUmpleOnline). But make sure recent changes have been deployed when a release occurs. Note that this is done using the promoteuol script in the bin directory on ralph
 
 ## 9. Announce the release
 
 At the following: (follow the links from http://code.umple.org
 
+  * Facebook main Umple page (Tim Lethbridge has access to the page, and can grant others access)
   * Black duck OpenHub - formerly Ohloh
   * The Umple Google Plus page
-  * Facebook (Tim Lethbridge has access to the page, and can grant others access)
   * Freecode
   * The Umple mailing list (umple and umple-dev on Google groups
   * The Free Software Foundation.
