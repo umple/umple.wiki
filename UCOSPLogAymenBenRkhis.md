@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## December 17-18 2015
-- [issue #449] (https://github.com/umple/umple/issues/449) is now fixed and a [pull request](https://github.com/umple/umple/pull/671) was made waiting for approval.
+- [issue #449] (https://github.com/umple/umple/issues/449) is now fixed and the [pull request](https://github.com/umple/umple/pull/671) was merged.
 - Summary of issue fix:
   - Changed to analyzeKey() method in UmpleInternalParser_CodeClass to check if the current class key token(s) is/are among the list of the parent’s attributes. This is done by iterating over all the parents until the matching attribute is found or until there is no more parent. When the attribute is found, the tokenMatch variable is set to true which would prevent issuing the warning.
   - Concerning the test, I just had to uncomment a //TODO labeled test which was already existing in the UmpleParserTest file.
