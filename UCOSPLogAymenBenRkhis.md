@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## December 17-18 2015
+- [issue #449] (https://github.com/umple/umple/issues/449) is now fixed and a [pull request](https://github.com/umple/umple/pull/671) was made waiting for approval.
+- Summary of issue fix:
+  - Changed to analyzeKey() method in UmpleInternalParser_CodeClass to check if the current class key token(s) is/are among the list of the parent’s attributes. This is done by iterating over all the parents until the matching attribute is found or until there is no more parent. When the attribute is found, the tokenMatch variable is set to true which would prevent issuing the warning.
+  - Concerning the test, I just had to uncomment a //TODO labeled test which was already existing in the UmpleParserTest file.
+
 ## December 10-14 2015
 - After spending a lot of time working on [issue #449] (https://github.com/umple/umple/issues/449), I started to make some actual progress by actually changing code. So, the warning is being issued when analyzing key tokens in the [Code_Class file] (https://github.com/umple/umple/blob/master/cruise.umple/src/UmpleInternalParser_CodeClass.ump#L2630). At that point of the code, the extends property was not already set. Thus, it is not possible to determine if the attribute does not exist yet. After looking more into the Parser_Code, I found the a method called [checkExtendsClass] (https://github.com/umple/umple/blob/master/cruise.umple/src/UmpleInternalParser_CodeClass.ump#L683) and it was used to fix another issue with inheritance. What I did was removing the check for absent attributes in the analyzeKey() method, and delay that check until extends properties are added in the checkExtendsClass(). However, this solves the warning issue but results in a lot more others (namely an NullPointerException when the subclass has no attributes). I have discussed this with Tim and he suggested moving all the analyzeKey() code to the second pass when the extends property is being added. Since I have a final tomorrow, I am going to stop to work on this and get back to it on Wednesday and hopefully get it done by the end of the day.
 
