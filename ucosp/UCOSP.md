@@ -18,7 +18,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 529 italics for abstract in diagrams](https://github.com/umple/umple/issues/529) (Closed)
     + Working on a School example for UmpleOnline
   * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
-    + [issue 449 inherited attributes in keys](https://github.com/umple/umple/issues/449)
+    + [issue 449 inherited attributes in keys](https://github.com/umple/umple/issues/449) (closed)
     + [issue 603 Ruby appears twice in Umple command line compiler options list]
 (https://github.com/umple/umple/issues/603) (closed)
     + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604) (closed)
