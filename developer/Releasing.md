@@ -38,7 +38,7 @@ doing it when we move to be an Eclipse project.
 
 ## 4. Update the version number and rebuild with the new version number
 
-  * update, commit and push the file umpleversion.txt in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
+  * update and state for commit the file umpleversion.txt in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
 
   * Do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built.
 
