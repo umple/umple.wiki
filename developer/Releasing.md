@@ -38,7 +38,7 @@ doing it when we move to be an Eclipse project.
 
 ## 4. Update the version number and rebuild with the new version number
 
-  * update and state for commit the file umpleversion.txt in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
+  * Update and stage for commit the file umpleversion.txt in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
 
   * Do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built.
 
@@ -48,11 +48,13 @@ doing it when we move to be an Eclipse project.
 
   * Problems can occur at this stage if people have not been careful about committing code. The most common errors relate to code that should say @UMPLE\_VERSION@ instead being committed with an actual version number. When the release number changes this can trigger test case failures that will need to be resolved. See http://code.google.com/p/umple/wiki/DealingWithUMPLE_VERSION for how to deal with any issues. You may need to manually fix the version in UmpleVersion.ump
 
-  * When satisfied with the release, update the version number in umpleversion.last.txt
+  * When satisfied with the release, update the version number in umpleversion.last.txt and stage for commit
+
+  * In the dist directory, do 'cp umple-REKEASE.jar libs' this is needed so the next build will work 
 
   * Run one more time the command ant -Dmyenv=release At this point the release is done; most generated code will still not have the release number on its second line
 
-  * Run a regular full build. This will regenerate the release number into the generated code.
+  * Run a regular full build. 
 
   * Run a build of the Eclipse plugin. ant -f build.eclipseplugin.xml
 
@@ -68,7 +70,7 @@ doing it when we move to be an Eclipse project.
 
   * Examine changed files to make sure everything is fine
 
-  * do git commit and git push to finalize.
+  * do git push to finalize.
 
   * Wait for builds to work to make sure all is OK, and test built version.
 
