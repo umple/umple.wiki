@@ -4,26 +4,11 @@ This page is for various notes regarding UCOSP or Facebook Open Academy students
 
 UCOSP students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### This Semester's group: Sep-Dec 2015 (Code Sprint in Vancouver)
+### This Semester's group: Jan-Apr 2016 (Code Sprint in Toronto)
 
-  * [UCOSPLogCurtisMeerkerk](UCOSPLogCurtisMeerkerk) Curtis Meerkerk, Simon Fraser University
-    + [issue 508 association class semantics](https://github.com/umple/umple/issues/508)
-    + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
-  * [UCOSPLogAdamKereliuk](UCOSPLogAdamKereliuk) Adam Kereliuk, University of Windsor
-    + [issue 411 tabs for generated code in umpleonline](https://github.com/umple/umple/issues/411) (Pull request being tested)
-    + [issue 221 CodeMirror improvements for UmpleOnline - Highlighting](https://github.com/umple/umple/issues/221)
-    + [issue 222 CodeMirror improvements for UmpleOnline: Syntax assist.autocomplete](https://github.com/umple/umple/issues/222)
-  * [UCOSPLogMatthewFritze](UCOSPLogMatthewFritze) Matthew Fritze, University of Alberta
-    + [issue 395 implement a suite of graph walking and analysis algorithms] (https://github.com/umple/umple/issues/395)
-    + [issue 529 italics for abstract in diagrams](https://github.com/umple/umple/issues/529) (Closed)
-    + Working on a School example for UmpleOnline
-  * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
-    + [issue 449 inherited attributes in keys](https://github.com/umple/umple/issues/449) (closed)
-    + [issue 603 Ruby appears twice in Umple command line compiler options list]
-(https://github.com/umple/umple/issues/603) (closed)
-    + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604) (closed)
-    + [issue 655 Using Immutable key generates invalid Java code](https://github.com/umple/umple/pull/655) (closed)
-    + [~~issue 643 first build failing~~] (https://github.com/umple/umple/issues/643) (Closed by Kevin)
+  * [UCOSPLogVictoriaLacroix](UCOSPLogVictoriaLacroix) Victoria Lacroix, Laurentian University
+
+
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
@@ -55,6 +40,27 @@ The page [UCOSPIssues](UCOSPIssues) expands on the above.
 The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give further guidance as to starting points
 
 ## Logs from former groups of students
+
+### Sep-Dec 2015 (Code Sprint in Vancouver)
+
+  * [UCOSPLogCurtisMeerkerk](UCOSPLogCurtisMeerkerk) Curtis Meerkerk, Simon Fraser University
+    + [issue 508 association class semantics](https://github.com/umple/umple/issues/508)
+    + [issue 601 Php generates wrong code for events](https://github.com/umple/umple/issues/601)
+  * [UCOSPLogAdamKereliuk](UCOSPLogAdamKereliuk) Adam Kereliuk, University of Windsor
+    + [issue 411 tabs for generated code in umpleonline](https://github.com/umple/umple/issues/411) (Pull request being tested)
+    + [issue 221 CodeMirror improvements for UmpleOnline - Highlighting](https://github.com/umple/umple/issues/221)
+    + [issue 222 CodeMirror improvements for UmpleOnline: Syntax assist.autocomplete](https://github.com/umple/umple/issues/222)
+  * [UCOSPLogMatthewFritze](UCOSPLogMatthewFritze) Matthew Fritze, University of Alberta
+    + [issue 395 implement a suite of graph walking and analysis algorithms] (https://github.com/umple/umple/issues/395)
+    + [issue 529 italics for abstract in diagrams](https://github.com/umple/umple/issues/529) (Closed)
+    + Working on a School example for UmpleOnline
+  * [UCOSPLogAymenBenRkhis](UCOSPLogAymenBenRkhis) Aymen Ben Rkhis, Dalhousie University
+    + [issue 449 inherited attributes in keys](https://github.com/umple/umple/issues/449) (closed)
+    + [issue 603 Ruby appears twice in Umple command line compiler options list]
+(https://github.com/umple/umple/issues/603) (closed)
+    + [issue 604 Fix user manual pages that refer to Google Documents](https://github.com/umple/umple/issues/604) (closed)
+    + [issue 655 Using Immutable key generates invalid Java code](https://github.com/umple/umple/pull/655) (closed)
+    + [~~issue 643 first build failing~~] (https://github.com/umple/umple/issues/643) (Closed by Kevin)
 
 ### Jan-Apr 2015 (Code Sprint in Vancouver)
 
