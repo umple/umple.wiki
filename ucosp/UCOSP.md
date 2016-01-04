@@ -7,12 +7,21 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 ### This Semester's group: Jan-Apr 2016 (Code Sprint in Toronto)
 
   * [UCOSPLogVictoriaLacroix](UCOSPLogVictoriaLacroix) Victoria Lacroix, Laurentian University
-
-
+  * [UCOSPLogMorganRedshaw](UCOSPLogMorganRedshaw) Morgan Redshaw, University of Alberta
+  * [UCOSPLogMichaelKmicik](UCOSPLogMichaelKmicik) Michael Kmicik, University of Alberta
+  * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
+  * [UCOSPLogShikibMerhi](UCOSPLogShikibMerhi) Shikib Merhi, UBC
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
-  * Easy
+  * Suggested initial ones
+    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
+    + [issue 650 Separate tabs do not appear for auxiliary files](https://github.com/umple/umple/issues/650)
+    + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602)
+    + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548)
+    + [issue 410 Generate warning when a before or after statement doesn't match any methods](https://github.com/umple/umple/issues/410)
+ 
+  * Others (we will edit this list shortly)
     + [issue 562 Unused interfaces do not appear on graphviz UI](https://github.com/umple/umple/issues/562)
     + [issue 561 Tooltip for interfaces is not useful in Graphviz](https://github.com/umple/umple/issues/561)
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
