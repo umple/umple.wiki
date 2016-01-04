@@ -10,7 +10,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogMorganRedshaw](UCOSPLogMorganRedshaw) Morgan Redshaw, University of Alberta
   * [UCOSPLogMichaelKmicik](UCOSPLogMichaelKmicik) Michael Kmicik, University of Alberta
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
-  * [UCOSPLogShikibMerhi](UCOSPLogShikibMerhi) Shikib Merhi, UBC
+  * [UCOSPLogShikibMehri](UCOSPLogShikibMerhi) Shikib Merhi, UBC
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
