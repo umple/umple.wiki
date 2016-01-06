@@ -9,7 +9,7 @@ The following is a discussion of the technical setup. You will also need to [und
 
 ## Step 1: Set up Eclipse and install pre-requisites
 
-Follow the instructions on the page [Install Eclipse Plugin](Install_Eclipse_Plugin)
+Follow the instructions on the page [Install Eclipse Plugin](InstallEclipsePlugin)
 
   * Install Java 8 or greater
 
