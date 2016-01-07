@@ -5,4 +5,16 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
-### Jan 4, 2016
+### Jan 6, 2016
+- Read over a few Umple tutorials
+- Played around with Umple online for a bit to get a better feel for the language
+- Cloned Umple using git on my Windows computer. 
+  - Will attempt to do a build tomorrow
+  - Ideally I would like to work on this on my Linux server, but I am waiting for a part before I ordered before I can use it.
+- Read up on (and played around with) Travis CI. I've never personally used any Continuous Integration software, as I haven't had much need for it -- but it's something I have been meaning to learn.
+  - Might consider adopting this for some of my larger personal projects given that it is free to integrate and supports compiling with multiple c++ compilers (g++ and clang).
+- Contacted UCOSP mentors about rationale behind some C++ code generation tactics
+  - Learned that Umple generates a macro constant labeled `_{namespace(s)}_BEGIN` and `_{namespace(s)}_END` for scoping namespaces. On a single-deep namespace, this is senseless, but on multi-layers it expands to multiple namespaces (which ultimately saves on code bloat while still remaining readable)
+  - I brought up possible symbol-collisions from the macro constants since it conflicts with C++ standard (symbols beginning with an underscore followed by a capital letter are reserved for use by the compiler). This suggestion will apparently be resolved in the next delivery
+
+Overall, I'm quite excited to work on this project. 
