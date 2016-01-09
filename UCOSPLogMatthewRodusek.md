@@ -5,6 +5,13 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Jan 8, 2016
+- Successfully compiled Umple from command line in Windows without any hassle. Used a MSYS2 console to compile, which may have simplified the process since it includes gnu utilities.
+- Successfully tested the compiler from command-line with example Umple programs. Commands seem pretty basic and simple to use.
+- Ran into an issue running the umpleonline server, but not sure why. The command `php -S localhost:8001` runs a server successfully, but accessing the page just throws an error. I think it isn't able to find an index.php file and as a result isn't running properly. Need to look into this further.
+- Read through some of the UCOSP logs for insight/pitfalls to learn from. 
+  - Took a suggestion from previous UCOSP participant [Tyler McConnel](https://github.com/umple/umple/wiki/UCOSPLogTylerMcConnell) and began reading _Test-Driven Development: By Example_ by Kent Beck. Still not sure how helpful it will be, but it can't hurt to read.
+
 ### Jan 6, 2016
 - Read over a few Umple tutorials
 - Played around with Umple online for a bit to get a better feel for the language
