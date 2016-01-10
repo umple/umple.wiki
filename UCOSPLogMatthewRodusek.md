@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
-## Jan 10, 2016
+### Jan 10, 2016
 I have been struggling since late January 8th to properly get Umple compiling on my Linux server running OpenSuse 13.2. Every time I would try, I would encounter one problem after another. Initially it was ant configuration issues, such as improperly set `JAVA_HOME`, `ANT_HOME`, and even `ANT_OPTS` variables (the latter of which resulted in various out-of-memory exceptions from Java since I was only allocating 256M). At one point, I needed to created a symbolic link pointing from `/etc/lib/java-1.8.0` to `/etc/lib/java` (since the original `/etc/lib/java-1.8.0` was, strangely, created as an empty directory). 
 Some of the required libraries weren't brought in with Ant as dependencies, which required me to either find a working update site for `zypper`, or find a working rpm.
 
