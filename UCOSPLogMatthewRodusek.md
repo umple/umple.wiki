@@ -17,7 +17,7 @@ Please record entries in reverse chronological order
 - Played around with Umple online for a bit to get a better feel for the language
 - Cloned Umple using git on my Windows computer. 
   - Will attempt to do a build tomorrow
-  - Ideally I would like to work on this on my Linux server, but I am waiting for a part before I ordered before I can use it.
+  - Ideally I would like to work on this on my Linux server, but I am waiting for a part I ordered before I can use it.
 - Read up on (and played around with) Travis CI. I've never personally used any Continuous Integration software, as I haven't had much need for it -- but it's something I have been meaning to learn.
   - Might consider adopting this for some of my larger personal projects given that it is free to integrate and supports compiling with multiple c++ compilers (g++ and clang).
 - Contacted UCOSP mentors about rationale behind some C++ code generation tactics
