@@ -9,7 +9,7 @@ Please record entries in reverse chronological order
 ## Date
 ### Jan 10, 2016
 
-Over the past few days, I've been working on setting up Umple on my personal computer. I'm running Ubuntu 14.04 which probably made the process significantly smoother than it might be on Windows. I cloned the Umple repository and followed the [development setup guide](github.com/umple/umple/wiki/DevelopmentSetUp).
+Over the past few days, I've been working on setting up Umple on my personal computer. I'm running Ubuntu 14.04 which probably made the process significantly smoother than it might be on Windows. I cloned the Umple repository and followed the [development setup guide](https://github.com/umple/umple/wiki/DevelopmentSetUp).
 
 Although I do the majority of my development from the command line with vim, I set up the project in Eclipse anyway as I figured it might come in handy if I run into issues building/running tests from the command line. I ran all of the JUnit tests in cruise.umple and everything passed successfully. 
 
