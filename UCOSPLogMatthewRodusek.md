@@ -5,6 +5,18 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+## Jan 10, 2016
+I have been struggling since late January 8th to properly get Umple compiling on my Linux server running OpenSuse 13.2. Every time I would try, I would encounter one problem after another. Initially it was ant configuration issues, such as improperly set `JAVA_HOME`, `ANT_HOME`, and even `ANT_OPTS` variables (the latter of which resulted in various out-of-memory exceptions from Java since I was only allocating 256M). At one point, I needed to created a symbolic link pointing from `/etc/lib/java-1.8.0` to `/etc/lib/java` (since the original `/etc/lib/java-1.8.0` was, strangely, created as an empty directory). 
+Some of the required libraries weren't brought in with Ant as dependencies, which required me to either find a working update site for `zypper`, or find a working rpm.
+
+After various package installations, updates, and configuration I finally got compilation working... almost. For some reason, Umple would compile properly (and even be runnable, generating correct code), yet somehow it would always fail all junit tests immediately. Strangely, Umple worked better on my Windows computer than on OpenSuse. Searching online yielded various known complications with some versions of Java and xerces-j2 which result in warnings and exceptions being thrown in junit tests, which ultimately result in all tests failing. The primary fixes were to reconfigure the project itself, which I am not (yet) equipped to do, or to remove xerces from the classpath, which I couldn't do without generating other errors.
+
+For this reason, I decided to follow advice from previous UCOSP participants and migrate everything to Ubuntu. I'm not particularly partial on Ubuntu given the way they manage files (which differs from more-common Unix directory structures), but I figured having a better-maintained distro with a larger support community would be beneficial in the long-run.
+
+It took a little getting used to, especially following symbol-link chains that Ubuntu loves to do (for example, `/usr/bin/java -> /etc/alternatives/java -> /usr/lib/jvm/java-8-oracle/jre/bin/java` instead of simply `/usr/lib/java -> /usr/bin/java-1.8` like other distros), but I quickly managed to set it up. 
+
+Running the ant build commands resulted in a quick and easy build without any errors or failures, so that's already a major step ahead from using OpenSuse. It's a shame the fix was installing a whole different OS, but I figured it was about time I upgraded anyway.
+ 
 ### Jan 8, 2016
 - Successfully compiled Umple from command line in Windows without any hassle. Used a MSYS2 console to compile, which may have simplified the process since it includes gnu utilities.
 - Successfully tested the compiler from command-line with example Umple programs. Commands seem pretty basic and simple to use.
