@@ -19,7 +19,7 @@ UCOSP students can work this semester on any issue approved by the team, however
     + [issue 650 Separate tabs do not appear for auxiliary files](https://github.com/umple/umple/issues/650)
     + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602)
     + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548)
-    + [issue 410 Generate warning when a before or after statement doesn't match any methods](https://github.com/umple/umple/issues/410)
+    + [issue 410 Generate warning when a before or after statement doesn't match any methods (assigned to Shikib)](https://github.com/umple/umple/issues/410)
  
 * Medium difficulty
     + [issue 608 Generating methods for abstract classes wrong](https://github.com/umple/umple/issues/608)
