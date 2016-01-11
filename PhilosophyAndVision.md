@@ -68,5 +68,5 @@ diagram to text makes it difficult to understand an entire program when using tr
 
 # Other relevant documents
 
-  * [Best Practices for those using Umple to Model and Program](BestUmpleUsePractices.md)
-  * [Software Engineering Process to be used by Contributors to Umple](ContributionProcessToUmple.md)
+  * [Best Practices for those using Umple to Model and Program](BestUmpleUsePractices)
+  * [Software Engineering Process to be used by Contributors to Umple](ContributionProcessToUmple)
