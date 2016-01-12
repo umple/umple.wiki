@@ -11,7 +11,7 @@ Have been working on getting Umple compiled and working in my Ubuntu VM and Wind
 
 I was able to get the ant build script to successfully run on both of them the first time, which was very impressive. Haven't yet tried to install the Eclipse plugin yet, but hoping that goes just as well.
 
-However, when I tried to run UmpleOnline, the page would load fine but there would be the error "Couldn't read results from the Umple compiler!". Since this happens on both Windows and Ubuntu, I would assume that I did something wrong with setting it up, and will retry it this coming week, probably after testing the compiler from the command-line and getting the Eclipse plugin working.
+However, when I tried to run UmpleOnline, the page would load fine but there would be the error "Couldn't read results from the Umple compiler!". Since this happens on both Windows and Ubuntu, I would assume that I did something wrong with setting it up, and will retry it this coming week, probably after testing the compiler from the command-line and getting the Eclipse plugin working. **Update:** turns out my Windows build fails some test-cases, and after running another full build (and then `ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline`) UmpleOnline worked for my Linux machine.
 
 One difficulty I had was how some of the wiki links are out of date, presumably due to the switch from Google Code. For example, in the [next steps](DevelopmentSetUp#next-steps) part of development setup, many of the links are invalid and I was not able to find any equivalent pages for the Build Issues link on the wiki.
 
