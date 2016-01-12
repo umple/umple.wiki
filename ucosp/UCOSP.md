@@ -17,7 +17,7 @@ UCOSP students can work this semester on any issue approved by the team, however
   * Suggested initial ones
     + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
     + [issue 650 Separate tabs do not appear for auxiliary files (assigned to Victoria)](https://github.com/umple/umple/issues/650)
-    + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602)
+    + [issue 602 Umple command line compiler requires the generator language specified with exact case (assigned to Matthew)](https://github.com/umple/umple/issues/602)
     + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548)
     + [issue 410 Generate warning when a before or after statement doesn't match any methods (assigned to Shikib)](https://github.com/umple/umple/issues/410)
  
