@@ -5,6 +5,16 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Jan 12, 2016
+I spent a couple hours searching through the Umple source code to get a feel for it, and to understand how compiler parameters are parsed from command line. I did quite a lot of `grep`ing through the different files to follow the flow of execution relating to parameter handling and code generation, which I need for [Issue #602](https://github.com/umple/umple/issues/602). 
+
+I discovered that all (command line) compiler parameters use an `Optional` object from a library that simulates POSIX's getopts() functionality in an object-oriented fashion. I also found that parameters to the argument `-g` or `--generate` all are sent to an object, [`GenerateTarget`](https://github.com/umple/umple/blob/master/cruise.umple/src/Umple.ump#999), that is used as a means to hold the target language. This object is used in the method `newGenerator(...)` by providing the language string to it, which it then uses to to construct the appropriate compiler at runtime using the fully-qualified path.
+This appears to be why all the parameters to the generate argument require a specific case, because otherwise it will not refer to the appropriate object due to case-sensitivity.  
+
+Since `GenerateTarget` seems to be a common denominator for selecting the language, I have suggested the possibility of making the modification in this class instead of in the main. This could (if I understand it properly) correct the case-problem in a generic manner that will support any manner of entry point, not just the console compiler (since UmplePlayground also makes a call to GenerateTarget). Given my still limited knowledge of Umple's code-base, this could easily not be the case and so I am waiting for a response back before pursuing it officially.
+
+A small modification made to `Umple.ump` adding `before constructor` to `GenerateTarget` did appear to solve the error in testing, however it caused an unspecified failure in a JUnit test (Something I need to look into). 
+
 ### Jan 10, 2016
 I have been struggling since late January 8th to properly get Umple compiling on my Linux server running OpenSuse 13.2. Every time I would try, I would encounter one problem after another. Initially it was ant configuration issues, such as improperly set `JAVA_HOME`, `ANT_HOME`, and even `ANT_OPTS` variables (the latter of which resulted in various out-of-memory exceptions from Java since I was only allocating 256M). At one point, I needed to created a symbolic link pointing from `/etc/lib/java-1.8.0` to `/etc/lib/java` (since the original `/etc/lib/java-1.8.0` was, strangely, created as an empty directory). 
 Some of the required libraries weren't brought in with Ant as dependencies, which required me to either find a working update site for `zypper`, or find a working rpm.
