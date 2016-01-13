@@ -5,4 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
-### Jan 4, 2016
+### Jan 11, 2016
+
+### Jan 10, 2016
+I began by experimenting with the Umple web app in order to get familiarized with the application. I played around with several of the supplied examples and created some of my own. I used the UML modeller interface as well as wrote Umple code in the textual input window. Next, I read the repository Wiki page and read through the Umple user manual. 
