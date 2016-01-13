@@ -9,9 +9,10 @@ Please record entries in reverse chronological order
 ### Jan 11, 2016
 I managed to fix the issue regarding the Umple online development environment outlined in my Jan. 11 post, which failed to generate Umple code successfully. I noticed that Shikib ran into the same issue and followed his same steps:
 "Running ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline, which gives UmpleOnline access to the Umple jar files, fixed this issue and I'm able to use my locally hosted UmpleOnline with all of its features." Big ups to Shikib for noting this fix in his log.
-I also confirmed that I am able to use the command line tools to generate native code and 
+I also confirmed that I am able to use the command line tools to generate native Java code from Umple code. Using an example supplied on the web application, I was able to generate the expected .java files without error. Except for the outstanding issue with the Eclipse environment, this concludes the setup of my development environment.
+Next, I intend to find an outstanding issue with which to begin working on before the upcoming code sprint on January 15. 
 
-### Jan 11, 2016
+### Jan 10, 2016
 I made a fork of the master repository and began to set up my development environment on my machine. I'm running Mac OS, which likely made the setup easier than expected. I was able to get the code to build successfully, and pass all test cases. The only major hiccups that I ran into was when trying to the Eclipse environment setup. For unknown reasons, I was unable to remove all of the errors from all projects, which in turn did not allow me to compile the code. Due to time constraints, I was not able to narrow down the problem just yet, I will revisit this in the future if needed. I wasn't planning on using Eclipse anyways, so this may be unnecessary anyways. I also tested and ran a local version of the web app on my browser, which appeared to function as expected. All of the UI tools function as expected, however there appears to be a problem with the code generation, which I am currently working to fix. In the meantime, I intend to familiarize myself with the code base in depth, as well as begin on an outstanding issue after I fix the aforementioned issues.
 
 ### Jan 10, 2016
