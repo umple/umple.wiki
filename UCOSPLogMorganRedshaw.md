@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
-### Jan 9, 2016
+### Jan 7-9, 2016
 
 Have been working on getting Umple compiled and working in my Ubuntu VM and Windows machine over the last few days. Switched to working in windows because of how slow the VM can be, although am getting a SSD drive installed, so will probably just use Ubuntu. (Didn't do an update until now since would only have a few minutes at a time).
 
