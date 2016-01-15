@@ -5,6 +5,18 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Jan 14, 2016
+I checked in at the Chelsea Hotel around 11pm in preparation for the Code Sprint this weekend (sadly I couldn't make the Meet & Greet at U of T).
+
+While waiting around in my hotel room, I decided to quickly look into the JUnit issues that are happening with Umple when compiling on Windows (as discussed with Vahdat during our last video conference). 
+The issue of `cruise.umple.UmpleConsoleMainTest` failing was simple, a few JUnit test cases relied on the Unix-style line endings `\n` instead of the system-specific `System.getProperty("line.separator")`. Changing that solved the issue quickly.
+
+The second issue of `cruise.umple.compiler.UmpleImportTest` seems a little more complicated, as the data is being read from two different files. Glancing over the test files doesn't show any glaring issues, and so I will need to look more in-depth into this in the future.
+
+**Side note:** Compiling Umple on Windows is killer. It takes around 12 minutes, as opposed to ~3 minutes on Linux.
+
+On the topic of [Issue #602](https://github.com/umple/umple/issues/602): I need to look further into Umple to provide a decent fix for the issue. It's simple in nature, and has many naive solutions, but I want to provide one that is generic and scalable if ever future languages are added. My current attention is on the languages supplied in `umple_core.grammar`, which is made accessible by iterating through `model.getGenerates()` -- only `model` doesn't seem to be initialized until a while after main.
+
 ### Jan 12, 2016
 I spent a couple hours searching through the Umple source code to get a feel for it, and to understand how compiler parameters are parsed from command line. I did quite a lot of `grep`ing through the different files to follow the flow of execution relating to parameter handling and code generation, which I need for [Issue #602](https://github.com/umple/umple/issues/602). 
 
