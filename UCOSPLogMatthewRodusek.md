@@ -5,6 +5,23 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Jan 15, 2016: Code Sprint Day 1
+Today I spent hours working on solving [Issue #602](https://github.com/umple/umple/issues/602). The solution would have been a lot simpler had I started looking in a better area first.
+
+The majority of the time was spent attempting to extract tokens from the `RuleBasedParser`. I first began by trying to grab the parser and read a list of generates that were read from `umple_core.grammar`; however this proved to not be useful, as the parser is constructed after the generator is selected with `newGenerator()`. 
+
+I then attempted to construct a second parser that was used strictly to acquire the appropriate generation languages, and this led to other problems. It appears as though Umple can only have one `RuleBasedParser` at a time, otherwise it will cause other build steps to fail.
+
+As a result of this, I had to look into other approaches. I spoke to Vahdat for help regarding this, and he suggested 2 possibilities: build a custom parser to read the `.grammar` file, or attempt to read all `.class` files and compare against that. Given the way `newGenerator()` works by substituting the language string into `{0}.Generator.class`, I found that to be the most effective way of solving the problem.
+
+A little while later I had a working solution, which walked the files existing in the `.jar` file, extracting only ones that were in `cruise/umple/compiler/` and ending in `Generator.class`. Finally, a solution that works. Mostly.
+
+Somewhere down the line, this change caused a few JUnit tests to crash (not just fail). This problem took a lot of searching to discover where it was coming from. It turns out, if you use `System.exit()` early on a JUnit test expecting a result, it treats it as an unhandled crash.
+
+Last on the list is writing a few test cases to ensure that this is working properly. I intend to have this done tomorrow morning, and from there I can issue my first pull request.
+
+Ultimately, this problem took a lot longer than I was originally anticipating. I spent far too long looking in the wrong direction for a solution, and I am thankful for Vahdat's suggestion.
+
 ### Jan 14, 2016
 I checked in at the Chelsea Hotel around 11pm in preparation for the Code Sprint this weekend (sadly I couldn't make the Meet & Greet at U of T).
 
