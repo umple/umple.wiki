@@ -87,15 +87,9 @@ Next, you need to add other subdirectories of the umple trunk as projects. You c
 
   * De-select projects that you have no involvement with.  The most important ones you will need are cruise.umple.nebula. Ensure any other projects in which your are planning to work remain selected. Press Finish.
 
-  * Right click the cruise.umple project and choose 
+  * Right click the cruise.umple project and choose 'Build Path -> Configure Build Path'
 
-![Image from Eclipse](https://raw.githubusercontent.com/wiki/umple/Umple/examples/libraries_eclipse.png)
-
-![https://raw.githubusercontent.com/wiki/umple/Umple/examples/libraries_eclipse.png](https://raw.githubusercontent.com/wiki/umple/Umple/examples/libraries_eclipse.png)
-
-  * Go to the "Projects" Tab and add the project cruise.umple.nebula, at the least
-
-![http://umple.googlecode.com/svn/wiki/images/projects_eclipse.png](http://umple.googlecode.com/svn/wiki/images/projects_eclipse.png)
+  * Go to the "Projects" Tab and add the project cruise.umple.nebula, as well as any other cruise.umple* project.
 
   * Go to the "Source" Tab and make sure that ONLY the following source folders are listed: 
     1. cruise.umple/src-gen-jet
@@ -103,7 +97,7 @@ Next, you need to add other subdirectories of the umple trunk as projects. You c
     3. cruise.umple/test
     Remove the other folders by selecting the undesired folder and then clicking on the "Remove" button. Note that this will not physically delete the folders or their content, we are just marking those folders as normal folders instead of source folders.
 
-  * Remain in the same "Source" Tab, select the first folder "cruise.umple/src-gen-jet", expand it and verify that there are no excluded folders. Do the same but this time for the "cruise.umple/src-gen-umple" folder. Finally, ensure that the source folder "cruise.umple/test" has ONLY the folder "data/AfghanRainDesign" as excluded folder, remove the other entries.
+  * Remain in the same "Source" Tab, select the first folder "cruise.umple/src-gen-jet", expand it and verify that there are no excluded folders. Do the same but this time for the "cruise.umple/src-gen-umple" folder.
 
 ![http://umple.googlecode.com/svn/wiki/images/source_eclipse.png](http://umple.googlecode.com/svn/wiki/images/source_eclipse.png)
 
@@ -285,7 +279,7 @@ After a quick build that is successful, then you can run the tests
 ant -Dmyenv=local -f build.umple.xml template.test
 ```
 
-Search for the word 'fail' Don't rely on the phrase 'BUILD SUCCESFUL'.
+Search for the word 'fail' Don't rely on the phrase 'BUILD SUCCESSFUL'.
 
 If you get test errors, you will find an analysis of test results in
 
