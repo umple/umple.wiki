@@ -6,6 +6,76 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 15-16, 2016
+
+#### Issue summary
+
+Issue #608 is that Umple doesn't quite properly handle abstract classes.
+
+If an abstract class implements an interface, then Umple will incorrectly create
+a default implementation of methods from the interface, even though it should
+only do so for non-abstract child classes.
+
+#### Example Code
+
+    interface I {
+        Integer I1();
+    }
+
+    class A {
+        isA I;
+    }
+
+    class B {
+        abstract;
+        isA I;
+    }
+
+    class C {
+        isA B;
+    }
+
+Even though B is abstract, Umple will still create a default method for I1() in
+B. This should be fixed so that Umple only implements default methods for
+non-abstract, non-interface classes.
+
+#### Observations
+
+Points of interest are:
+
+- /cruise.umple/src/UmpleInternalParser\_CodeClass.ump:1321
+- /cruise.umple/src/Umple\_Code.ump:1286
+
+Adding an abstract check to the third one prevented the method from being
+default implemented, but it does not properly implement in the C class.
+Progress!
+
+After a night of rest, I've reexamined the code and realized that when
+generating methods for Interfaces, Umple does not recursively check the
+interfaces of the parent (extends) class. This is fine when you have no abstract
+class, but because we have classes explicitly not implementing methods from
+parent interfaces, a class needs to check for unimplemented methods from every
+interface in it's lineage. All one needs is a method to check all
+the parent class' interfaces.
+
+Another problem that came up with this approach however was that Complex
+Inheritance and Cyclical Inheritance would completely fail, as the original
+method would not track how far down in a chain it was. All that's needed is to
+have a list of already traversed classes 
+
+#### Work Summary
+
+This issue had problems in two places:
+    
+- Methods from an interface would always implement into a class, even if was
+  abstract. Now if a class is abstract, methods will not automatically
+  implement.
+- Due to the previous assumption, classes would only auto-generate interface
+  methods from direct parent interfaces, under the assumting that interfaces in
+  parent classes always received their own default implementation. Now,
+  interfaces are checked through the whole lineage, and end up only being
+  implemented in the first non-abstract classes.
+
 ### Jan 4, 2016
 
 Day 1 of the UCOSP term. I've read up some of the Metamodel for the Umple project. Unsurprisingly, it is *very* extensive. I'll definitely continue reading it into the week.
