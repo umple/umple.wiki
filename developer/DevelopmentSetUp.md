@@ -125,6 +125,8 @@ Note: You require this if you are planning to work on the JET templates used for
   1. Follow the wizard instructions to complete the installation, and accept the "alternate solution" that gets suggested.
 
 
+If the installation fails because of a dependency on UML2, follow the instructions from http://stackoverflow.com/a/14815258, restart your Eclipse, and try again.
+
 ## Step 6: Building and testing
 
   * Clean and build your project (Project menu / Clean)
