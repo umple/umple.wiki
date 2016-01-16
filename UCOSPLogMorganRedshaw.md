@@ -5,6 +5,21 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+
+### Jan 15, 2016: Code Sprint Day 1
+
+I primarily worked on [Issue #548](https://github.com/umple/umple/issues/548), which was based around difficulties with shortcuts in UmpleOnline. While I had searched for 30 minutes earlier this week without any success for where the shortcuts were created, I somehow found the code for this in the first file I looked at today (the files are umple_page.js and umple_action.js in the scripts folder).
+
+It turns out that `ctrl-t` and `ctrl-n` are reserved in Google Chrome. While adding shortcuts was very easy, there were some difficulties in deciding on good shortcuts to use, with some alternatives working Windows but failing in Ubuntu. Of course, it took quite some testing to determine the actual issue and come up with good shortcuts.
+
+I also added documentation about the shortcuts to the user manual for UmpleOnline, and made sure that the tool-tips were up to date.
+
+The second issue I moved on to is [Issue #599](https://github.com/umple/umple/issues/599), which is about how php will generate invalid code for some associative relationships. Luckily, Java produces correct code, so I know what the expected output is. Vahdat pointed me towards the JET templates in the repository, which I believe will at least partially solve the issue.
+
+Unfortunately, I was looking at the attribute_set based templates, while the generation was using an associative template, so I did waste some time today. Will hopefully make progress tomorrow, and will ask questions
+
+
+
 ### Jan 7-9, 2016
 
 Have been working on getting Umple compiled and working in my Ubuntu VM and Windows machine over the last few days. Switched to working in windows because of how slow the VM can be, although am getting a SSD drive installed, so will probably just use Ubuntu. (Didn't do an update until now since would only have a few minutes at a time).
