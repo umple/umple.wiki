@@ -5,6 +5,19 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Jan 16, 2016: Code Sprint Day 2
+JUnit tests continued to fail using the method I wrote yesterday, in which I traverse Umple.jar's structure, searching for all class files. 
+As a result I explored a different approach and wrote a small resource parser in 10 minutes that was capable of extracting the `generate` token. This was capable of satisfying [Issue #602](https://github.com/umple/umple/issues/602) in the JUnit tests, and so I made a pull request before noon.
+
+I later assigned myself [Issue #592](https://github.com/umple/umple/issues/592), and began working on a solution. The fix is simple enough; change the comments from `=begin` `=end` block-style syntax to `#` inline (common ruby) syntax. I constructed a small StringBuilder in `Umple_Code.ump` and append `#` at the start of every new line (indented for the internal comments). 
+
+A small annoyance kept occurring where the comment text was 2 characters after the comment symbol, which took a little while to trace. I had to find the Generator code, which I then followed to Jet to try to change before realizing that the code made a call to `Comment.format(...)` in `UmpleCode` which forced a 2 space delimiter.
+
+All there is to work on is the test cases, which immediately failed since they test against the previous commenting-format.
+One thing I noticed is the previous author of the code forced test-cases that could not compile correctly if ran. All test cases compared against the `=begin` and `=end` delimiters as indented by 2 spaces, which cannot be run by ruby (it must be at the start of the line for block-syntax to work).
+
+I have a lot of test-cases to correct with the new comments, and then I should be good to issue a pull request. My target is to have the pull-request issued by tonight.
+
 ### Jan 15, 2016: Code Sprint Day 1
 Today I spent hours working on solving [Issue #602](https://github.com/umple/umple/issues/602). The solution would have been a lot simpler had I started looking in a better area first.
 
