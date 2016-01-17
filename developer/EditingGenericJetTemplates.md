@@ -17,7 +17,7 @@ Any file that resembles the following is earmarked as a generic JET Template
 
 You should edit the UmpleToTemplate project as required.
 
-Once ready, you can then promote that file to all projects using the Ant build script.  Please note that 'andrewMac2.xml' should be replaced with your specific environment variables.
+Once ready, you can then promote that file to all projects using the Ant build script.
 
 ```
   cd /project/home
