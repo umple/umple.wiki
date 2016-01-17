@@ -6,6 +6,10 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 15, 2016
+#Code Spring Day 1
+
+
 ### Jan 11, 2016
 I managed to fix the issue regarding the Umple online development environment outlined in my Jan. 11 post, which failed to generate Umple code successfully. I noticed that Shikib ran into the same issue and followed his same steps:
 "Running ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline, which gives UmpleOnline access to the Umple jar files, fixed this issue and I'm able to use my locally hosted UmpleOnline with all of its features." Big ups to Shikib for noting this fix in his log.
