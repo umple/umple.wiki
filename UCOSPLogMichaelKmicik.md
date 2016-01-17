@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 17, 2016
+####Code Spring Day 1
+
+
+### Jan 16, 2016
+####Code Spring Day 1
+
+
 ### Jan 15, 2016
 ####Code Spring Day 1
 
