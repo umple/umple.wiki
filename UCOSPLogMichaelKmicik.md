@@ -7,16 +7,18 @@ Please record entries in reverse chronological order
 ## Date
 
 ### Jan 17, 2016
-####Code Spring Day 1
+####Code Spring Day 3
 
 
 ### Jan 16, 2016
-####Code Spring Day 1
+####Code Spring Day 2
 
 
 ### Jan 15, 2016
 ####Code Spring Day 1
-
+Today, myself and the rest of the team consulted with Vahdat and had a general discussion concerning the Umple project.
+I assigned issue #516 to myself and began work on it this morning. It took me a little while to track down where exactly the issue was being generated and a little while to figure out a stable fix. Vahdat provided assistance by providing a high-level overview of the functionality of the cruise.umple project. The fix itself was quite trivial, the majority of the time spent on the issue was tracking down the location and ensuring that the patch did not interfere with other functionality. This patch was checked in early the next morning as I wasn't quite done writing test cases for the patch. At first, I was naively trying to test the private method that I had altered and I got hung up trying to use Java reflection as a means to do this. Eventually, I realized that it would be more useful to test the entire patch as a whole by writing same Umple files and ensure that the parser behaved as expected.
+The day was extremely useful in general as I feel like I have a much better understanding of the cruise.umple project and how it functions. This is going to make it far easier and more efficient to commit patches and bug fixes to non-trivial issues in the future.
 
 ### Jan 11, 2016
 I managed to fix the issue regarding the Umple online development environment outlined in my Jan. 11 post, which failed to generate Umple code successfully. I noticed that Shikib ran into the same issue and followed his same steps:
