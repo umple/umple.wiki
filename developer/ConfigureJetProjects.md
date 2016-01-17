@@ -6,7 +6,7 @@ When configuring a JET project, the naming convention is UmpleToX where X is the
   UmpleToPhp
 ```
 
-There is also a generic [UmpleToTemplate](EditingGenericJetTemplates.md) project for managing code generation templates that are the same across all languages.
+There is also a generic [UmpleToTemplate](EditingGenericJetTemplates) project for managing code generation templates that are the same across all languages.
 
 Please note that camel case, do not use upper case like UmpleToHTML.
 
