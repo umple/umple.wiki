@@ -19,6 +19,7 @@ One thing I noticed is the previous author of the code forced test-cases that co
 I have a lot of test-cases to correct with the new comments, and then I should be good to issue a pull request. My target is to have the pull-request issued by tonight.
 
 **Update** Issued a pull request after a successful build. It took a little while to properly correct the test-cases to get the formatting accurate.
+Once this pull request is accepted, I'd like to make a small change to the main `-h`/`--help` instruction and auto-generate languages based on my revision to [Issue #602](https://github.com/umple/umple/issues/602).
 
 ### Jan 15, 2016: Code Sprint Day 1
 Today I spent hours working on solving [Issue #602](https://github.com/umple/umple/issues/602). The solution would have been a lot simpler had I started looking in a better area first.
