@@ -15,6 +15,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
     + [issue 697 Error due to UmpleToJava JET template changes] (https://github.com/umple/umple/issues/697)
   * [UCOSPLogMichaelKmicik](UCOSPLogMichaelKmicik) Michael Kmicik, University of Alberta
+    + [issue 516 Not telling developers about having extra code] (https://github.com/umple/umple/issues/516) (Closed)
     + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
     + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602) (Closed)
