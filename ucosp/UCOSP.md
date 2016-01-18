@@ -15,15 +15,14 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
     + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602) (Closed)
   * [UCOSPLogShikibMehri](UCOSPLogShikibMehri) Shikib Mehri, UBC
-
+    + [issue 410 Generate warning when a before or after statement doesn't match any methods*](https://github.com/umple/umple/issues/410) (partially fixed)
+    + [issue 689 Arrays marked const lose their array qualifier in translation](https://github.com/umple/umple/issues/689)
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
   * Suggested initial ones
-    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)    
-    + [issue 410 Generate warning when a before or after statement doesn't match any methods (assigned to Shikib)](https://github.com/umple/umple/issues/410)
+    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)     
  
 * Medium difficulty
-    
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
     + [issue 598 PhP method declaration issue](https://github.com/umple/umple/issues/598)
