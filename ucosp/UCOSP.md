@@ -8,6 +8,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
   * [UCOSPLogVictoriaLacroix](UCOSPLogVictoriaLacroix) Victoria Lacroix, Laurentian University
     + [issue 650 Separate tabs do not appear for auxiliary files](https://github.com/umple/umple/issues/650)
+    + [issue 608 Generating methods for abstract classes wrong*](https://github.com/umple/umple/issues/608)
   * [UCOSPLogMorganRedshaw](UCOSPLogMorganRedshaw) Morgan Redshaw, University of Alberta
     + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548)
   * [UCOSPLogMichaelKmicik](UCOSPLogMichaelKmicik) Michael Kmicik, University of Alberta
@@ -18,14 +19,11 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
   * Suggested initial ones
-    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
-    
-    
-    
+    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)    
     + [issue 410 Generate warning when a before or after statement doesn't match any methods (assigned to Shikib)](https://github.com/umple/umple/issues/410)
  
 * Medium difficulty
-    + [issue 608 Generating methods for abstract classes wrong](https://github.com/umple/umple/issues/608)
+    
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
     + [issue 598 PhP method declaration issue](https://github.com/umple/umple/issues/598)
