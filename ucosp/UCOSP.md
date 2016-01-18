@@ -19,6 +19,8 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
     + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602) (Closed)
+    + [issue 592 Multi-line comments cause unrunnable ruby code to be generated] (https://github.com/umple/umple/issues/592) (Closed)
+    + [issue 295 Delete method does not work properly if "one-one" and "one-fixed" associations existed together] (https://github.com/umple/umple/issues/295)
   * [UCOSPLogShikibMehri](UCOSPLogShikibMehri) Shikib Mehri, UBC
     + [issue 410 Generate warning when a before or after statement doesn't match any methods*](https://github.com/umple/umple/issues/410) (partially fixed)
     + [issue 689 Arrays marked const lose their array qualifier in translation](https://github.com/umple/umple/issues/689)
