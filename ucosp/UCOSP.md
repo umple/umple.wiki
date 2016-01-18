@@ -17,6 +17,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogShikibMehri](UCOSPLogShikibMehri) Shikib Mehri, UBC
     + [issue 410 Generate warning when a before or after statement doesn't match any methods*](https://github.com/umple/umple/issues/410) (partially fixed)
     + [issue 689 Arrays marked const lose their array qualifier in translation](https://github.com/umple/umple/issues/689)
+
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
   * Suggested initial ones
