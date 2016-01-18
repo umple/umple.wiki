@@ -11,6 +11,9 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 608 Generating methods for abstract classes wrong*](https://github.com/umple/umple/issues/608) (Closed)
   * [UCOSPLogMorganRedshaw](UCOSPLogMorganRedshaw) Morgan Redshaw, University of Alberta
     + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548) (Closed)
+    + [issue 599 Associations between a class and a class heirarchy causes association variable duplication in PHP](https://github.com/umple/umple/issues/599)
+    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
+    + [issue 697 Error due to UmpleToJava JET template changes] (https://github.com/umple/umple/issues/697)
   * [UCOSPLogMichaelKmicik](UCOSPLogMichaelKmicik) Michael Kmicik, University of Alberta
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
     + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602) (Closed)
