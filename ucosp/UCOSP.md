@@ -37,6 +37,7 @@ UCOSP students can work this semester on any issue approved by the team, however
   
 * Term project-sized
     + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
+    + [issue 379 Allow some form of specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
 
 ### Resources for UCOSP Students
 
