@@ -7,13 +7,13 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 ### This Semester's group: Jan-Apr 2016 (Code Sprint in Toronto)
 
   * [UCOSPLogVictoriaLacroix](UCOSPLogVictoriaLacroix) Victoria Lacroix, Laurentian University
-    + [issue 650 Separate tabs do not appear for auxiliary files](https://github.com/umple/umple/issues/650)
-    + [issue 608 Generating methods for abstract classes wrong*](https://github.com/umple/umple/issues/608)
+    + [issue 650 Separate tabs do not appear for auxiliary files](https://github.com/umple/umple/issues/650) (Closed)
+    + [issue 608 Generating methods for abstract classes wrong*](https://github.com/umple/umple/issues/608) (Closed)
   * [UCOSPLogMorganRedshaw](UCOSPLogMorganRedshaw) Morgan Redshaw, University of Alberta
-    + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548)
+    + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548) (Closed)
   * [UCOSPLogMichaelKmicik](UCOSPLogMichaelKmicik) Michael Kmicik, University of Alberta
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
-    + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602)
+    + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602) (Closed)
   * [UCOSPLogShikibMehri](UCOSPLogShikibMehri) Shikib Mehri, UBC
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
