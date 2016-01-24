@@ -8,7 +8,7 @@ Please record entries in reverse chronological order
 
 ### Jan 17, 2016
 ####Code Spring Day 3
-
+The last day of the code sprint was spent trying to wrap things up and close the final issue I was working on. I was able to make progress on issue #650, however after consulting with Vahdat, it was discovered that there were extra cases that were not originally accounted for. In particular, although the original warning message has been suppressed, it the compiler still will not generate the desired Umple code. This will take some more digging to track down why this is not happening. As it was a short day, I did not have time to close this issue, and will likely be addresses later this week.
 
 ### Jan 16, 2016
 ####Code Spring Day 2
