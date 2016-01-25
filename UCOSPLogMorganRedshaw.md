@@ -14,9 +14,9 @@ I believe to have synced the JET templates with the generated code, although I h
 
 The good news is that the fixes were very easy, and apart from the [commit](https://github.com/umple/umple/commit/328c2664d9a158092772422597a53cff5d24be98) that I had outlined, involved just a few lines of code, mainly related to some of the changes in [a commit in March?](https://github.com/umple/umple/commit/49593be5503275a00f6e259307545684a982bb70?), although there were some other error causing changes as well (not checking if a variable was null before using it).
 
-Also, I found the [commit](https://github.com/umple/umple/commit/0cd6edc9742c8973706b1d2a7b4e4a0cb7908d52) that I believe I will be essentially duplicating for PHP, Ruby, and C++ to allow them to handle association properly. This should help with syncing for UmpleToTemplate.
+Also, I found the [commit](https://github.com/umple/umple/commit/0cd6edc9742c8973706b1d2a7b4e4a0cb7908d52) that I believe I will be essentially duplicating for PHP, Ruby, and C++ to allow them to handle association properly. This should help with syncing for UmpleToTemplate. Yes, this commit does look like it will, since the test [TestHarnessAssociationSpecializations.ump](https://github.com/umple/umple/blob/0cd6edc9742c8973706b1d2a7b4e4a0cb7908d52/testbed/src/TestHarnessAssociationSpecializations.ump) contains some of the associations that are in the issue.
 
-The bad news is that some of these changes occurred quite some time ago (although may have been overwritten by the changes I revered).
+The bad news is that some of these changes occurred quite some time ago, and were either not noticed or overwritten due to the commit that I revered.
 
 ### Jan 16-17, 2016: Code Sprint Day 2/3
 
