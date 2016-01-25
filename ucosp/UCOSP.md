@@ -31,7 +31,7 @@ UCOSP students can work this semester on any issue approved by the team, however
   * Suggested initial ones
     + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)     
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
-
+    + [issue 332 Add Warning if Abstract Method Not in Abstract Class](https://github.com/umple/umple/issues/332)
  
 * Medium difficulty
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
