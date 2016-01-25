@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ## Date
 
-### Jan 17, 2016
+### Jan 24, 2016
 This will be an admittedly uneventful log entry, as I was unable to accomplish as much as I would've hoped. After last weekend's code sprint, I spent much of the week recovering from the flu and playing catch up in my other classes. I was however able to spare a few hours during the week to try and close issue 656, however this has proven to be trickier than I expected. I have been encountering several roadblocks, most of which can be attributed to not having a thorough enough understanding of the cruise.umple project. In particular, the location where the warning is generated and where the additional method is being pruned from the token list are not in similar locations, and as such I am having trouble tracking down the location of the latter. I am confident however, that by consulting with Vahdat about my concerns in the next day or two, I can finally close this issue and move on to bigger fish. I will make a point of discussing this issue with Vahdat over Skype or email early this week.
 
 ### Jan 17, 2016
