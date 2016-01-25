@@ -32,7 +32,7 @@ UCOSP students can work this semester on any issue approved by the team, however
     + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)     
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
     + [issue 332 Add Warning if Abstract Method Not in Abstract Class](https://github.com/umple/umple/issues/332)
- 
+    + [issue 391 Incorrect warning 28 when a guard references a variable defined as an event argument](https://github.com/umple/umple/issues/391)
 * Medium difficulty
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
