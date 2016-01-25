@@ -39,7 +39,7 @@ UCOSP students can work this semester on any issue approved by the team, however
     + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
     + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
     + [issue 40 Add before/after filters for specific signatures to support polymorphism] (https://github.com/umple/umple/issues/40)
-    + [issue 428 Defining a derived attribute "name" and a method "setName" causes the containing class to become abstract when generating Java code](428 https://github.com/umple/umple/issues/428)
+    + [issue 428 Defining a derived attribute "name" and a method "setName" causes the containing class to become abstract when generating Java code](https://github.com/umple/umple/issues/428)
 
 * Term project-sized
     + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
