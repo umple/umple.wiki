@@ -30,12 +30,16 @@ UCOSP students can work this semester on any issue approved by the team, however
 
   * Suggested initial ones
     + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)     
+    + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
+
  
 * Medium difficulty
     + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
-    + [issue 598 PhP method declaration issue](https://github.com/umple/umple/issues/598)
-  
+    + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
+    + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
+    + [issue 40 Add before/after filters for specific signatures to support polymorphism] (https://github.com/umple/umple/issues/40)
+
 * Term project-sized
     + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
     + [issue 379 Allow some form of specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
