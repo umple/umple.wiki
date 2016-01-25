@@ -6,6 +6,18 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 24, 2016
+
+After a busy week of catching up on my other classes, I was able to work a bit more on [syncing the UmpleToJava JET templates with generated code](https://github.com/umple/umple/issues/697).
+
+I believe to have synced the JET templates with the generated code, although I haven't yet synced the UmpleToTemplate with UmpleToJava.
+
+The good news is that the fixes were very easy, and apart from the [commit](https://github.com/umple/umple/commit/328c2664d9a158092772422597a53cff5d24be98) that I had outlined, involved just a few lines of code, mainly related to some of the changes in [a commit in March?](https://github.com/umple/umple/commit/49593be5503275a00f6e259307545684a982bb70?), although there were some other error causing changes as well (not checking if a variable was null before using it).
+
+Also, I found the [commit](https://github.com/umple/umple/commit/0cd6edc9742c8973706b1d2a7b4e4a0cb7908d52) that I believe I will be essentially duplicating for PHP, Ruby, and C++ to allow them to handle association properly. This should help with syncing for UmpleToTemplate.
+
+The bad news is that some of these changes occurred quite some time ago (although may have been overwritten by the changes I revered).
+
 ### Jan 16-17, 2016: Code Sprint Day 2/3
 
 Was a very... interesting two day. Continued to work on the [PHP class hierarchy association issue](https://github.com/umple/umple/issues/599), but found quite a few other issues as well. Since php is a dynamically typed language, I first figured I would look at the code generated for Ruby to see if it had any good approaches for it. However, [Ruby also suffered](https://github.com/umple/umple/issues/693) from the same issue that PHP did, [as does C++](https://github.com/umple/umple/issues/692).
