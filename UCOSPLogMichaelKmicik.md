@@ -7,8 +7,11 @@ Please record entries in reverse chronological order
 ## Date
 
 ### Jan 17, 2016
+This will be an admittedly uneventful log entry, as I was unable to accomplish as much as I would've hoped. After last weekend's code sprint, I spent much of the week recovering from the flu and playing catch up in my other classes. I was however able to spare a few hours during the week to try and close issue 656, however this has proven to be trickier than I expected. I have been encountering several roadblocks, most of which can be attributed to not having a thorough enough understanding of the cruise.umple project. In particular, the location where the warning is generated and where the additional method is being pruned from the token list are not in similar locations, and as such I am having trouble tracking down the location of the latter. I am confident however, that by consulting with Vahdat about my concerns in the next day or two, I can finally close this issue and move on to bigger fish. I will make a point of discussing this issue with Vahdat over Skype or email early this week.
+
+### Jan 17, 2016
 ####Code Spring Day 3
-The last day of the code sprint was spent trying to wrap things up and close the final issue I was working on. I was able to make progress on issue #650, however after consulting with Vahdat, it was discovered that there were extra cases that were not originally accounted for. In particular, although the original warning message has been suppressed, it the compiler still will not generate the desired Umple code. This will take some more digging to track down why this is not happening. As it was a short day, I did not have time to close this issue, and will likely be addresses later this week.
+The last day of the code sprint was spent trying to wrap things up and close the final issue I was working on. I was able to make progress on issue #656, however after consulting with Vahdat, it was discovered that there were extra cases that were not originally accounted for. In particular, although the original warning message has been suppressed, it the compiler still will not generate the desired Umple code. This will take some more digging to track down why this is not happening. As it was a short day, I did not have time to close this issue, and will likely be addresses later this week.
 
 ### Jan 16, 2016
 ####Code Spring Day 2
