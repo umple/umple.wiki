@@ -9,6 +9,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogVictoriaLacroix](UCOSPLogVictoriaLacroix) Victoria Lacroix, Laurentian University
     + [issue 650 Separate tabs do not appear for auxiliary files](https://github.com/umple/umple/issues/650) (Closed)
     + [issue 608 Generating methods for abstract classes wrong*](https://github.com/umple/umple/issues/608) (Closed)
+    + [issue 680 after/before for several operations at the same definition doesn't work](https://github.com/umple/umple/issues/680)
   * [UCOSPLogMorganRedshaw](UCOSPLogMorganRedshaw) Morgan Redshaw, University of Alberta
     + [issue 548 Trying to disable text editor with shortcut opens a new tab](https://github.com/umple/umple/issues/548) (Closed)
     + [issue 599 Associations between a class and a class heirarchy causes association variable duplication in PHP](https://github.com/umple/umple/issues/599)
