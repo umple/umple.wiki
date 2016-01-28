@@ -15,13 +15,16 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 599 Associations between a class and a class heirarchy causes association variable duplication in PHP](https://github.com/umple/umple/issues/599)
     + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
     + [issue 697 Error due to UmpleToJava JET template changes] (https://github.com/umple/umple/issues/697)
+    + Looking into converting from Jet to Umple's internal templates
   * [UCOSPLogMichaelKmicik](UCOSPLogMichaelKmicik) Michael Kmicik, University of Alberta
     + [issue 516 Not telling developers about having extra code] (https://github.com/umple/umple/issues/516) (Closed)
     + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
+    + [Issue 663 A state machine with an event already defined as a method](https://github.com/umple/umple/issues/663)
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
     + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602) (Closed)
     + [issue 592 Multi-line comments cause unrunnable ruby code to be generated] (https://github.com/umple/umple/issues/592) (Closed)
     + [issue 295 Delete method does not work properly if "one-one" and "one-fixed" associations existed together] (https://github.com/umple/umple/issues/295)
+    + Proof-of-concept plugin architecture. Issue to be set up for this.
   * [UCOSPLogShikibMehri](UCOSPLogShikibMehri) Shikib Mehri, UBC
     + [issue 410 Generate warning when a before or after statement doesn't match any methods*](https://github.com/umple/umple/issues/410) (partially fixed)
     + [issue 686 After/before incorrectly generates warnings when inserting into Umple generated methods for associations](https://github.com/umple/umple/issues/686)
@@ -29,13 +32,12 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
-  * Suggested initial ones
-    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)     
+* Suggested initial ones (move up to student when they are assigned)  
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
     + [issue 332 Add Warning if Abstract Method Not in Abstract Class](https://github.com/umple/umple/issues/332)
     + [issue 391 Incorrect warning 28 when a guard references a variable defined as an event argument](https://github.com/umple/umple/issues/391)
+
 * Medium difficulty
-    + [issue 607 Exclamation points in guards not correct](https://github.com/umple/umple/issues/607)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
     + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
     + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
