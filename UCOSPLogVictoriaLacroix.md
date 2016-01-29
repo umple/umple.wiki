@@ -6,6 +6,38 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 21-26, 2016
+
+Would've been done sooner, if it wasn't for a pesky hackathon.
+
+#### Issue 680
+
+#### Summary
+
+Injection of code before/after other methods in classes only injects into the first listed method.
+
+    class A
+    {
+      Integer x;
+      Integer y;
+      before setX,setY
+      {
+        //this an injected code; 
+      }
+      after setX,setY
+      {
+        //this another injected code; 
+      }
+    }
+
+Only setX() has code injected before or after it.
+
+#### Searching
+
+My first clue was UmpleInternalParser\_CodeClass.ump:2560. The method analyses injected code, but only injects the first method.
+
+This method uses a StringBuilder to build the proper token, never passes it into the CodeInjection constructor. Easy fix!
+
 ### Jan 15-16, 2016
 
 #### Issue summary
