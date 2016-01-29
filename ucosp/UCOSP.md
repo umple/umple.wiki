@@ -20,6 +20,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 516 Not telling developers about having extra code] (https://github.com/umple/umple/issues/516) (Closed)
     + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
     + [Issue 663 A state machine with an event already defined as a method](https://github.com/umple/umple/issues/663)
+    + [Issue 690 State machine code generation issuing incorrect warning for duplicate state transitions](https://github.com/umple/umple/issues/690)
   * [UCOSPLogMatthewRodusek](UCOSPLogMatthewRodusek) Matthew Rodusek, Wilfrid Laurier University
     + [issue 602 Umple command line compiler requires the generator language specified with exact case](https://github.com/umple/umple/issues/602) (Closed)
     + [issue 592 Multi-line comments cause unrunnable ruby code to be generated] (https://github.com/umple/umple/issues/592) (Closed)
