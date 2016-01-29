@@ -6,6 +6,44 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### Jan 29, 2016
+
+Over the past few days, I've been working on fixing the issue with after/before code injections on methods extended from a super class or inherited from an interface. I currently have an implementation that works on basic cases, such as:
+
+```
+class A {
+  k;
+}
+
+class B {
+  isA A;
+  after setK {
+    // put code here
+  }
+}
+```
+
+While this caused a warning before, this is no longer the case. I'm also using a BFS traversal type of strategy to ensure that I get all of the extended classes (ie. going back up the chain). This means that cases like this are also successful (in not printing a warning): 
+
+```
+class A {
+  k;
+}
+
+class B {
+  isA A;
+}
+
+class C {
+  isA B;
+  after setK {
+    // put code here
+  }
+}
+```
+
+I'm currently working on handling interfaces, which shouldn't be much work after having figured out how to deal with extended classes. Once I finish that (hopefully today) and write a few unit tests, I will make a pull request.
+
 ### Jan 24, 2016
 
 I haven't updated my log page in two weeks now, so this log will include what I did during the 3-day code sprint in Toronto as well as the week after it.
