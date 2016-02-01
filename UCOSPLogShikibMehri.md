@@ -5,6 +5,79 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Jan 31, 2016
+
+I put in a solid 6-7 hours of work into working on Umple today and got quite a bit done. I finished solving issue #646, which involved fixing the issues with false-positive warnings. I identified an issue with associations not being identified at the right point. I'm currently at a stage where I'm getting failures that I don't quite understand, and am planning on emailing the mentors about.
+
+To test to my implementation, I've been using the umple.jar on cruise.umple/src/Master.ump to ensure there are no false positives with my current implementation. At the moment, when I do this I don't see any 1012 errors, which is what I was seeing before.
+
+I finished dealing with interfaces today which was fairly trivial after figuring out how to deal with classes. I was still left with a few false-positive warnings though, and upon examination I discovered that the following case was not being handled properly:
+
+```
+class A {
+  1 -- * B;
+}
+
+class B {
+  after setA {
+    // TEST
+  }
+}
+```
+
+Of course, this took me a while to figure out, because it so happened that the false positives all dealt with abstract classes which made me think that those weren't being handled sufficiently. After a while, I realized that that was not the issue and all of the false positives were akin to the class B in the above example.
+
+After some more examination, I realized that the way that the inline association tokens were handled is as follows: (1) they were added as attributes to the class that they were written in, the opposite of the token (ie. the correct token for the other class) was added to a list of unlinked associations, (2) sometime later, the unlinked associations were taken out of the list and added to the appropriate class.
+
+HOWEVER, sometime between (1) and (2) is where the code injection tokens were being analysed. Which meant that my code had no access to the association when it needed them.
+
+I fixed this issue by ensuring that my associations check happened after all of the tokens were loaded and operated on the created code injections rather than the tokens.
+
+After doing a full build, my code stopped causing false errors on the build of the umple project. I merged the latest commits into my fork and added a few tests. However, when I did a full build (even after doing a first build again), I get failures that I can't figure out the root cause of.
+
+```
+template.test:
+    [junit] WARNING: multiple versions of ant detected in path for junit 
+    [junit]          jar:file:/usr/share/ant/lib/ant.jar!/org/apache/tools/ant/Project.class
+    [junit]      and jar:file:/home/shikib/projects/umple/dist/libs/core/ant.jar!/org/apache/tools/ant/Project.class
+    [junit] TEST cruise.umple.compiler.UmpleClassTest FAILED
+    [junit] TEST cruise.umple.compiler.UmpleParserTracerTest FAILED
+    [junit] TEST cruise.umple.tracer.implementation.java.JavaConsoleTracerTest FAILED
+    [junit] TEST cruise.umple.tracer.implementation.java.JavaFileTracerTest FAILED
+    [junit] TEST cruise.umple.tracer.implementation.java.JavaStringTracerTest FAILED
+    [junit] Tests FAILED
+```
+
+```
+compileJava:
+     [java] Processing -> testbed/src/TestHarness.ump
+     [java] Umple compiler error. Stack trace follows
+     [java] To locate the error in the original Umple source, set GeneratedSourcePath to where the generated Java is located:
+     [java] e.g. setenv GeneratedSourcePath ~/umple/cruise.umple/src-gen-umple
+     [java] Exception java.lang.RuntimeException in
+     [java] java.lang.RuntimeException: Unable to create ErrorMessage due to aPosition
+     [java]     at cruise.umple.compiler.ErrorMessage.<init>(ErrorMessage.java:42)
+     [java]     at cruise.umple.compiler.ErrorMessage.<init>(ErrorMessage.java:134)
+     [java]     at cruise.umple.compiler.UmpleInternalParser.checkCodeInjectionValidity(UmpleInternalParser.java:4228)
+     [java]     at cruise.umple.compiler.UmpleInternalParser.checkCodeInjections(UmpleInternalParser.java:1978)
+     [java]     at cruise.umple.compiler.UmpleInternalParser.postTokenClassAnalysis(UmpleInternalParser.java:1964)
+     [java]     at cruise.umple.compiler.UmpleInternalParser.postTokenAnalysis(UmpleInternalParser.java:1271)
+     [java]     at cruise.umple.compiler.UmpleInternalParser.analyze(UmpleInternalParser.java:1054)
+     [java]     at cruise.umple.compiler.UmpleModel.run(UmpleModel.java:1215)
+     [java]     at cruise.umple.UmpleConsoleMain.runConsole(UmpleConsoleMain.java:109)
+     [java]     at cruise.umple.UmpleConsoleMain.main(UmpleConsoleMain.java:151)
+     [echo] Last Version: 1.23.0-3bd2bc7
+```
+
+```
+BUILD FAILED
+/home/shikib/projects/umple/build/build.xml:9: /home/shikib/projects/umple/build/build.xml:29: The following error occurred while executing this line:
+/home/shikib/projects/umple/build/build.testbed.xml:251: The following error occurred while executing this line:
+/home/shikib/projects/umple/build/build.testbed.xml:68: The following error occurred while executing this line:
+/home/shikib/projects/umple/build/build.testbed.xml:77: Java returned: 255
+```
+
+I can't figure out why the tests are failing, and will contact Vahdat for assistance with this. My latest code is available at [my fork](http://github.com/shikib/umple).
 
 ### Jan 29, 2016
 
