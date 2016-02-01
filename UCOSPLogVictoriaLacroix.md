@@ -6,6 +6,23 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 1, 2016
+
+Not much progress done in terms of getting something concrete put out. I've been assigned the task of writing a plugin for Eclipse Orion with the goal of eventually replacing UmpleOnline. I'm going to use the tentative name of UmpleOrion for the plugin (because it sounds like UmpleOnline, which it will replace). The Orion approach gives quite a few benefits, including:
+
+- Existing support for many highlighters (Java, C++, etc...) which can be used for extra code in Umple
+- Git support
+- Runs projects as web applications
+- Simple plugin API in Javascript
+
+UmpleOrion would provide a full environment to develop software in Umple, supporting many languages. Ideally, (although this may not be possible on the Cruise server) UmpleOrion would also provide compilers for Java and C++ code, and interpreters for other code to allow the user to fully run their Umple code on the server directly. My goals for the term are:
+
+- Provide syntax highlight for textual Umple models and extra code of other languages.
+- Allow the user to compile Umple code to all the usual suspects (Java, etc)
+- Allow the user to generate a visual model from their Umple code (much like how Orion does by default with Markdown)
+
+Syntax highlight (for Umple at least) should be trivial as Orion uses TextMate syntax, which is very well-documented. Compilation would require a local instance of the compiler, which again is no problem. As a nice side effect, compilation would add the resulting files to the users' project directories, allowing them to see the results and not have them disappear. Visual models will be a little trickier but emulating UmpleOnline's behaviour should get that done.
+
 ### Jan 21-26, 2016
 
 Would've been done sooner, if it wasn't for a pesky hackathon.
