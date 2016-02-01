@@ -5,6 +5,67 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Jan 31, 2016
+I've had quite a few challenges posed this week. What started as a suggestion for a plugin system has resulted in a debate among previous contributors, with suggestions that lead in various directions. 
+
+I was originally expecting to be researching into topics brought up in [issue #706](https://github.com/umple/umple/issues/709) (originally discussed in email), but now have multiple different directions to look into. [Andrew recommends](https://github.com/umple/umple/issues/709#issuecomment-177069462) splitting code into different repos that then get pulled together at build time *instead* of a plugin architecture. [Tim suggests](https://github.com/umple/umple/issues/709#issuecomment-177169072) starting by working on refactoring the Analyzer into different classes and files in order to prepare for a shift to a plugin-environment. [Vahdat recommends](https://github.com/vahdat-ab) a similar action of refactoring the core component of Umple into different layers for better preparation, and to start with a system more feasibly ported to a plugin like the Analyzer (which is more consistent across versions). 
+
+All are great suggestions, but are somewhat deviating in different directions, which is a little overwhelming. 
+
+Before this conversation took place I was working on a Java project that simply implemented a plugin architecture and loaded them at runtime; just something I could use as a starting-guide for integrating into Umple (though this will have to be put on the side for now). 
+
+I didn't get it fully working, but it was in the form of:
+
+![Diagram](http://puu.sh/mRAgr/f5b2367e7e.png)
+
+#### Plugin
+Where `Plugin` is the interface that all Plugins would extend from. It gives the functions for loading/unloading plugins such as `onEnable()`, `onDisable()`, `onLoad()`, and `onUnload()`. It also requires that features for permissions, configuration, and description data be fulfilled in the form of `getPermissions()`, `getPluginConfig()`, and `getPluginDescription()`.
+
+#### Umple Plugin
+`UmplePlugin` is an abstract class that fulfills this interface by providing a concrete definition. The class is abstract so that it cannot be directly instantiated. Any plugin designed would extend from this plugin.
+
+#### Plugin Description
+`PluginDescription` is a small class used to contain descriptive information about a Plugin. It contains details like the name, version number, a list of dependencies, a list of requested permissions, and -- most importantly -- the plugin entry-point. The latter of which is necessary to actually instantiate the jar, because otherwise it would be impossible to know which class extends `UmplePlugin`.
+
+#### Plugin Configuration
+`PluginConfig` a generic method for handling configuration for a plugin. I haven't fully fleshed this out, but a standardized pattern for local configuration files would be helpful -- and this would be the main method for providing access to it.
+
+#### Plugin Permissions
+`PluginPermissions` is a small class that contains a collection of requested Java permissions that will be passed to the Umple core. These permissions are in the form of Java's security package, and may be modified from a generate configuration file.
+
+#### Plugin Loader
+`PluginLoader` is the generic interface that loads the plugin file itself. It requires that the following methods be defined:
+
+ - `Plugin loadPlugin( File file )`
+ - `void enablePlugin( Plugin p )`
+ - `void disablePlugin( Plugin p )`
+
+#### Umple Plugin Loader
+`UmplePluginLoader` extends the `PluginLoader`. The method `loadPlugin( File file )` will, given a `File`, open up the resource of the jar and look for a plugin manifest (perhaps something like `plugin.xml`). It will first load this file to produce a `PluginDescription`. If successful, it would use this description to instantiate an instance of `Plugin` from the jar. 
+
+#### Not seen in this example
+`UmplePlugin` would, when instantiated, somehow gain an instance of the current `UmpleModel`. How I can manage this without requiring it explicitly passed during its construction is making this hard though. I'm considering `UmplePlugin` to have a `setModel(...)` method that is called after successful instantiation of a plugin, which would also mean that `UmplePlugin` would contain an instance of `UmpleModel`. This would give any `UmplePlugin` support for retrieving the current model.
+
+Listeners could also solve the above issue of passing the model, as it would be possible for listeners that require the model to pass it as a parameter. For example, `onGenerate( UmpleModel model, ... )` would pass the instance of model to a method `onGenerate` that would be written by a `Listener` class. This would likely be the preferred method, and it also guarantees that the `UmpleModel` would be fully instantiated before being passed to the Plugin
+
+`Listener` would be a generic interface for listeners. The `UmpleModel` would contain a list of `Listeners` that it stores for various purposes. Listeners can be added through a method `registerListener( Listener )`, where the signature takes a Listener for a specific purpose.
+
+All descendants of the `Listener` will be either abstract or interface classes, as they will give a concrete requirement for implementation. This could be simple like a `CommandListener` which operates at runtime, requiring `onCommand( String command, ... )` to be satisfied -- and would register a new command-line option to the Umple Main.
+
+The `Listener` classes would be the primary hook, and could be added just about anywhere throughout Umple for future integration. 
+
+
+
+That's the main part of what I was working on this week. I've also looked into other things mentioned by Tim (outlined in the issues page), but I haven't found solutions to all problems. 
+
+- Dependency still stands as a pretty strong issue, of which my primary suggestion is to keep the majority of Umple within the core. Instead, hooks will be made available that *override* features with plugins -- instead of making the core component, itself, a plugin. This would also solve the distribution problem, allowing Umple to be distributed in a single jar
+- Plugin dependencies can be managed with Java using apache ivy. I wasn't aware that this existed until I was told by Kevin Brightwell (major thanks to him for that one)
+- If plugins are still made internal to the Umple core, testing wouldn't be changed.
+- I haven't been able to look too far into performance yet, since I still don't have a working test model
+- I've been thinking about what I want as a doable proof-of-concept implementing this framework. My current thought is to produce a simple logging system that is capable of logging detailed information at different steps of the compilation process, all done using Listener hooks. This could be configured with a configuration file for the plugin, allowing different levels of print verbosity. This would be a good way of demonstrating the capabilities of the Plugin framework, and is reasonable enough to produce a working prototype within the given time constraints. My only concern is the concept sounds almost underwhelming.
+
+All that said: I'm not 100% sure where to go from here. I've received a few different views that could have me starting in completely different directions, making it hard to know where to begin.
+
 ### Jan 24, 2016
 Not a huge update this week. After the code sprint I have had to focus on a couple school assignments, a job-fair, and preparing for an upcoming interview. Overall, this has been a hectic-week as a result.
 
