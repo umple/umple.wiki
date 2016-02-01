@@ -6,6 +6,12 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 27, 2016
+
+Since I just fixed the Java JET template being unsynced with the generated code, was able to fix a minor issue where one of the JET templates would [create code that was missing a ()](https://github.com/umple/umple/issues/696). It was pretty simple to determine which template was causing the issue (just added a comment to the start of each), and took a little more work to determine what the fix. In the end, the fix was just to add an else statement, since there was one case that wasn't covered by the line that caused [the issue](https://github.com/umple/umple/commit/c2050a5d26014ccd5a487b8a1182c3a1b91d51fe).
+
+Also added a simple test-case, that fails when the change is not implemented due to the code not being runnable.
+
 ### Jan 24, 2016
 
 After a busy week of catching up on my other classes, I was able to work a bit more on [syncing the UmpleToJava JET templates with generated code](https://github.com/umple/umple/issues/697).
