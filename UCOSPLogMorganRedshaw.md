@@ -6,6 +6,16 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 31, 2016
+
+Started working on moving from [JET to Umple's code generator mechanism](https://github.com/umple/umple/issues/708). Most of the mentioned files, if not all, can be found in cruise.umple/src. Started by looking at the conversions done by the Documenter when generating the HTML documentation.
+
+However, it appears to be fairly limited and not quite what we want. Managed to find the state tables that Tim mentioned, and the code in Generator_CodeStateTables.ump, line 468 seem to be exactly what I will need to generate. As well, just found some [documentation on Umple templates](http://cruise.eecs.uottawa.ca/umple/BasicTemplates.html) which help describe what I will need to know. Also looked at https://eclipse.org/articles/Article-JET/jet_tutorial1.html for a basic tutorial for JET, so I can understand how its syntax works better.
+
+After getting a better understanding of JET and Umple's code generation, I definitely feel it is possible to semi-automate, and possibly fully automate, the translation from JET to Umple. Will try to get a feeling for how to do so by first creating a translated version from a JET template by hand, to get a feel for what exactly will need to be done. This should be done on Tuesday.
+
+Then, will start to look at planning how I can write the parser to allow the code to be translated.
+
 ### Jan 27, 2016
 
 Since I just fixed the Java JET template being unsynced with the generated code, was able to fix a minor issue where one of the JET templates would [create code that was missing a ()](https://github.com/umple/umple/issues/696). It was pretty simple to determine which template was causing the issue (just added a comment to the start of each), and took a little more work to determine what the fix. In the end, the fix was just to add an else statement, since there was one case that wasn't covered by the line that caused [the issue](https://github.com/umple/umple/commit/c2050a5d26014ccd5a487b8a1182c3a1b91d51fe).
