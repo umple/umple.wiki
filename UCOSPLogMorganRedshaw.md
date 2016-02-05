@@ -14,6 +14,10 @@ However, I am (albiet biased), against referencing other templates, due to the i
 
 To proceed, I will look through the Umplificator for code that would simplify the parsing of the limited Java in each template. As well, will also keep my ears open for other, or specific, suggestions for where to look for code to let me parse, from Java, what variable names are used in each template.
 
+As well, I will also begin to write a very simple parser in Java, to allow changing all of the other JET syntax, mainly `<%` and such, to the syntax that Umple's templates use.
+
+Once I get the template conversion working, I will try to hook in some converted templates as a sanity check. Would only convert one or two, and get the existing JET to call them.
+
 
 ### Jan 31, 2016
 
