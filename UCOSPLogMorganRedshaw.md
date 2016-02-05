@@ -6,6 +6,15 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 1-5, 2016
+
+Worked quite a bit on the [conversion to Umple templates from JET](https://github.com/umple/umple/issues/708). Found that, by implementing one additional feature in the templates (referencing other templates inside, without using a function call), this conversion would be trivial.
+
+However, I am (albiet biased), against referencing other templates, due to the issues that [ahmedvc mentioned](https://github.com/umple/umple/issues/708#issuecomment-179495217), including allowing worse code style/practices, and additional complexity. As well, that would trivialize what was supposed to be the term project, and I think that trying to automate the conversion would be an interesting project to work on. 
+
+To proceed, I will look through the Umplificator for code that would simplify the parsing of the limited Java in each template. As well, will also keep my ears open for other, or specific, suggestions for where to look for code to let me parse, from Java, what variable names are used in each template.
+
+
 ### Jan 31, 2016
 
 Started working on moving from [JET to Umple's code generator mechanism](https://github.com/umple/umple/issues/708). Most of the mentioned files, if not all, can be found in cruise.umple/src. Started by looking at the conversions done by the Documenter when generating the HTML documentation.
