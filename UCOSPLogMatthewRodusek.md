@@ -5,6 +5,16 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Feb 7, 2016
+I've been looking into the `RuleBasedParser` for a little bit now to try to understand how it works so that I can easily extract it later on, and I've noticed a few other things that also need to be done.
+
+- `UmpleFile` is often passed to `RuleBasedParser` or related classes. This class seems to be an adapter around what a java `File` already does, with the one exceptional case that it contains a list of strings that amount to a bunch of Umple's `use <file>.ump` statements. This can probably be refactored out entirely, or alternatively be made to extend Java's `File` class so that it can be interoperable with regular files. If it extends `File`, then most areas that use `UmpleFile` in the parser can be changed to just `File` to reduce the coupling. It would also be a good transition to completely removing it from the system
+- The `RuleBasedParser` doesn't just return a parse tree, it performs a grammar analysis in the same stage. I'm not sure if I'm confusing this with the same analyzer that I will be working with after this project or not, but if it is the same one then that will complicate extracting the parser. This Analyzer also hard-codes a few of the grammar files in Umple, which I need to change to use injected strings so that it can be more generic.
+- [this line](https://github.com/umple/umple/blob/master/cruise.umple/src/GrammarParsing_Code.ump#L269). Enough said.
+- A bunch of the parse-tree classes like `Position` often have calls to `UmpleClass` or `UmpleTrait`. This one may be tricky to get around. Some of these are utility methods like `getRelativePath` -- and so they can likely be extracted into a helper/utility class instead.
+
+The coupling with traits/classes shouldn't be too hard to fix from what I've encountered so far, I'm more concerned with the deep-tie between parser and `GrammarAnalyzer`. I am hoping this won't be in need of a complex refactoring, as I don't want to hurt any performance. 
+
 ### Feb 6, 2016
 I finally know what I'll be doing for the rest of the semester (or rather, I finalized it on Wednesday). To help prepare for the eventual shift to a plugin architecture, I will be doing generic refactoring around the Umple codebase to help clean up unnecessary coupling, among other things. 
 
