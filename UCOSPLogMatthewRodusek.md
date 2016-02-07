@@ -5,6 +5,20 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Feb 6, 2016
+I finally know what I'll be doing for the rest of the semester (or rather, I finalized it on Wednesday). To help prepare for the eventual shift to a plugin architecture, I will be doing generic refactoring around the Umple codebase to help clean up unnecessary coupling, among other things. 
+
+As part of this, I will be extracting the `RuleBasedParser`, and all the related files, into a self-contained module either in the root of the project or perhaps in a new Github project. In the case of the latter, it will require modifying the Ant build to bring in the source at build-time.
+
+I will also be working on extracting the Analyzer class into more self-contained classes -- a project that has already been started by another student in the past, though not completed. This may take a little time to try to find out what he was doing initially.
+
+For the time being I've been pouring over the codebase and looking for ways to reduce coupling for the `RuleBasedParser`. It's quite interesting since I have almost no idea why it is so tightly tied to the the `UmpleModel`. It looks like it accepts an `UmpleModel` strictly to used `model.setAnalyzer( getAnalyzer() )` later on -- which could be done outside the class entirely. Other than that, there are a few strange locations that pass on the `UmpleModel` to other classes in the parser, such as the `RuleBasedParserThread`, which only seems to use it to construct yet another class, etc, etc.
+
+As far as I can tell, the model serves next to no purpose. I hope to have this all removed by mid-week if possible.
+After that I will also need to look into extracting the error messaging system. All error messages are currently going through a central class in the core, and so I need to find a way to attempt to reduce this coupling as well. 
+
+I'm a little more concerned about the actual parse tree produced however. It looks like the tree contains a lot more than just tokens; but rather a lot of `Position` elements and `Comments`, which then reference a lot of classes like `UmpleClass`, `UmpleTrait`, etc. This is making me think this may be a larger undertaking than I initially suspected. 
+
 ### Jan 31, 2016
 I've had quite a few challenges posed this week. What started as a suggestion for a plugin system has resulted in a debate among previous contributors, with suggestions that lead in various directions. 
 
