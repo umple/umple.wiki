@@ -18,7 +18,8 @@ Preliminary implementations provide some roadblocks with this. For instance
 
 ```
 // start Java extra code
-Java {
+Java
+{
 ```
 
 ``` Java
