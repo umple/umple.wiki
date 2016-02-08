@@ -6,6 +6,40 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 7, 2016
+
+Not much done of relevance for future work - most of the week was spent trying to understand textmate syntax and correctly implement it into Eclipse Orion.
+
+While not strictly related to the Umple project itself, Orion's weirdness with loading plugins is just bad when you're developing said plugin. Essentially, any plugin needs to be hosted on an HTTP server to be loaded into Orion. It guarantees that plugins are loaded in a fashion where users can know where they come from, but really causes problems when it comes to developing in a low-power environment (i.e a laptop from 2011). Installing nginx and copying the plugin to the server's document root solved the issue, but developing the plugin on a laptop that gets stressed easily is not favorable - and this does not even factor the fact that Orion is also running it's own all-in-one server.
+
+Gripes aside, I've now got a basic highlighter going for UmpleOrion. Keywords, brace matching, comments, numbers and strings are all syntactically highlighted in Orion. The next step is recognizing and highlighting extra code for Java, C++ and PHP, which will require some more advanced usage of the Javascript regular expression recognition.
+
+Preliminary implementations provide some roadblocks with this. For instance
+
+```
+// start Java extra code
+Java {
+```
+
+``` Java
+    public void someMethod()
+    {
+
+        // some code
+
+    } // This brace registers as the closing brace for Java syntax, which means...
+```
+
+```
+    // This is only highlighted as umple code.
+    public int someInt;
+}
+```
+
+The above example is really problematic when it comes to an easy solution to highlighting extra code properly. There is an implementation (like UmpleOnline's) that simply import's Orion's existing grammars for Java and C++ but that is less that ideal. If I cannot find a solution, then I'll leave the current result as-is for the plugin's development this term.
+
+Next up though? Compiling and then eventually running Umple code in Orion.
+
 ### Feb 1, 2016
 
 Not much progress done in terms of getting something concrete put out. I've been assigned the task of writing a plugin for Eclipse Orion with the goal of eventually replacing UmpleOnline. I'm going to use the tentative name of UmpleOrion for the plugin (because it sounds like UmpleOnline, which it will replace). The Orion approach gives quite a few benefits, including:
