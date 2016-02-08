@@ -5,6 +5,20 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Feb 7, 2016
+
+I've gotten most of the tests to pass. I encountered a variety of issues while doing so. Firstly, my Eclipse set up started giving me issues, which required me to reclone my repo and go through the set up process again. Second, I got confused about where to look for information about which tests failed, when building through the command line.
+
+For future reference (both for me and if anyone ever reads this), test information is located at `dist/qa/cruise.umple/all-tests.html`.
+
+At the moment, I've fixed all of the failing tests. Some of the issues were from me not passing a valid position when instantiating an ErrorMessage. There were a number of issues with the tests themselves, including the fact that no UmpleClass was being assigned to AssociationVariables, but one was required to retrieve the singular name of a field. There were a number of issues with my Umple code in the tests, that I resolved.
+
+I contacted Vahdat about the remaining failing test, which is an issue in UmpleTraitTests. The test is failing because 0 code injections are identified in a piece of Umple code. When I stepped through the execution of the test, it seems like the code injections are being identified, but the count is still 0 in the end. I'm not sure where the passing on of injections happens between a trait and a class, which is why I asked for help.
+
+This week has been really busy for me -- with a ton of homework and multiple exams. In a week, I'll have no classes and no work for a week, meaning that I'll be able to contribute significantly to Umple during that time. Until then, I have to suffer through midterms and assignments, but I will find time to work on Umple on Wednesday and Friday of the upcoming week.
+
+My plan is to (after resolving the UmpleTraitsTest issue) work on the issue involving the value for lists not being generated properly and also look into adding injections to user defined methods.
+
 ### Jan 31, 2016
 
 I put in a solid 6-7 hours of work into working on Umple today and got quite a bit done. I finished solving issue #646, which involved fixing the issues with false-positive warnings. I identified an issue with associations not being identified at the right point. I'm currently at a stage where I'm getting failures that I don't quite understand, and am planning on emailing the mentors about.
