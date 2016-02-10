@@ -45,6 +45,8 @@ This will run through simple steps for installing the prerequisites for developm
 
 ### OSX
 
+You have several options to obtain Java, php, ant and Ruby. Homebrew below can install them all. Before following the instructions below, see what you already have installed. Java can be installed directly by downloading the latest jdk from Oracle. Php is already installed with the latest MacOS so you do not normally need to install it separately.
+
 1. Install [Homebrew](http://brew.sh/)
 2. Run: 
 
