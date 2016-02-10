@@ -23,8 +23,10 @@ Follow the instructions on the page [Install Eclipse Plugin](InstallEclipsePlugi
 
 This will run through simple steps for installing the prerequisites for development:
 
+1. Install Oracle JDK8 [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+  * 
 1. Install [Chocolatey](https://chocolatey.org/)
-2. Run the following scripts in an **Administrative** PowerShell (each should be run individually):
+1. Run the following scripts in an **Administrative** PowerShell (each should be run individually):
 
     ```powershell
     choco install ant git
@@ -33,10 +35,13 @@ This will run through simple steps for installing the prerequisites for developm
     ``` 
 
     You will be asked to "accept running of scripts," agree.
-3. Add the following to your `PATH` variable: 
-  * `C:\Ruby22\bin`
-  * `C:\tools\php`
-  * `C:\ProgramData\chocolatey\lib\ant`
+1. Adjust your environment variables:
+  1. Add the following to your `PATH` variable: 
+    * `C:\Ruby22\bin`
+    * `C:\tools\php`
+    * `C:\ProgramData\chocolatey\lib\ant`
+  2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\' (the `65` may be different)
+
 
 ### OSX
 
