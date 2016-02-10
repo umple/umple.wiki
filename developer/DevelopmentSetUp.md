@@ -81,9 +81,9 @@ Run the following in the 'build' directory in the trunk
 
   * Run: `ant -Dmyenv=local bootstrap`, this installs Ivy and Ant contrib. This is only required once ever (however, it is idempotent and causes no problems with more invocations)
 
-  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself. You only need to do this if you want to grab the latest release. Otherwise builds will be done from...
+  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself, which is obtained from the most recent successful push to git and built by http://cc.umple.org, and stored at http://dl.umple.org . You only need to do this the first time you compile, and then to grab the latest release.
 
-  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously compiled. From now on, you normally just do this
+  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this.
 
 On Windows replace 'local' above with 'wlocal', so
 
