@@ -19,6 +19,50 @@ Follow the instructions on the page [Install Eclipse Plugin](InstallEclipsePlugi
 
   * Install the latest PhP 5+  
 
+### Windows Installation:
+
+This will run through simple steps for installing the prerequisites for development:
+
+1. Install [Chocolatey](https://chocolatey.org/)
+2. Run the following scripts in an **Administrative** PowerShell (each should be run individually):
+
+    ```powershell
+    choco install ant 
+    choco install ruby --version=2.2.3
+    choco install php --version=5.6.17
+    ``` 
+
+    You will be asked to "accept running of scripts," agree.
+3. Add the following to your `PATH` variable: 
+  * `C:\Ruby22\bin`
+  * `C:\tools\php`
+  * `C:\ProgramData\chocolatey\lib\ant`
+
+### OSX
+
+1. Install [Homebrew](http://brew.sh/)
+2. Run: 
+
+    ```bash
+    brew tap caskroom/cask
+    brew update 
+    brew install php ant ruby
+    brew cask install java
+    ```  
+
+### Linux
+
+For Ubuntu-based distributions:
+
+1. Run: 
+    ```bash
+    sudo add-apt-repository ppa:webupd8team/java
+    sudo apt-get update
+    sudo apt-get install git php5-common php5-cli ruby-rvm oracle-java8-installer
+
+    rvm use 2.2
+    ``` 
+
 ## Step 2a: Set up your configuration management repository
 
   * Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository - https://github.com/umple/umple.git
