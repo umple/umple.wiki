@@ -27,7 +27,7 @@ This will run through simple steps for installing the prerequisites for developm
 2. Run the following scripts in an **Administrative** PowerShell (each should be run individually):
 
     ```powershell
-    choco install ant 
+    choco install ant git
     choco install ruby --version=2.2.3
     choco install php --version=5.6.17
     ``` 
