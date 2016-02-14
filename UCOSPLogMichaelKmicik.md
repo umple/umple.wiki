@@ -6,6 +6,15 @@ Please record entries in reverse chronological order
 
 ## Date
 
+###February 9, 2016
+Today, I had a very productive, albeit tedious, day debugging through the Umple code. Using the Eclipse environment, I was able to track the changes made to the Umple model in regards to issue 656. 
+
+###February 6, 2016
+Today I spent considerable time attempting to enable the Eclipse development environemnt, which was successful in the end. Initially, when I tried to follow the eclipse instructions on the wiki, the projects would never compile and I could never develop using Eclipse. After spending some more time working on this with no progress being made, I decided to restart the process from the beginning. I theorized that perhaps the version of Eclipse could be the issue, or a crucial step was missed the first time though. Using Eclipse Mars, and after some trial and error to get the build working and the tests passing, I finally was able to get the development environment set up and working using Eclipse. I am still facing some strange issues, such as the following:
+- making any minor small changes in an Umple file will cause completely incorrect Java comilings. In some cases, variable names are combined in seemingly random ways, and causes the build to fail. In order to work around this, I have to try a number of command line builds and Eclipse builds after any change. This is tedious but in the spirit of moving forward, it will do for now.
+- the test case 'executeSimpleAntScript' still fails however, this doesn't seem to be a major issue and I will look into fixing it later.
+Now that I have the Eclipse environment setup, I should be able to much more efficiently close issues.
+
 ### Jan 31, 2016
 After hours of debugging and some consultations with Vahdat, I have discovered that the issue lies not with the model generation layer, but with the code generation. I spent the last week going through the code line by line trying to figure out why methods with the same name but different parameters were not being generated. I modified much of the code comparing transitions to consider function parameters as well, however the correct code was STILL not being generated. After much debugging, I can conclude that the events (created from the transitions) are in fact not being pruned from the model, thus the issue must lie in the code generation. If the model contains the correct methods, but the code is not being generated nonetheless, then I will have to work with Jet and the code generation layer to figure out why. Before I start on this, I intend to get Eclipse working, as it is much too tedious to debug through the code without a proper debugger. Today, I plan to work through the issues I had with Eclipse not being able to compile the projects, and get it configured so that I can work through the code generator errors. I may consult with Morgan Redshaw, as he has some prior experience working with Jet already.
 
