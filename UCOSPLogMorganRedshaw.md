@@ -10,7 +10,7 @@ Please record entries in reverse chronological order
 
 Put a lot of time into the converter. Is able to convert most of the major elements of JET templates to their equivalent in Umple.
 
-After replacing one of the JET templates with a template that was generated from Umple after running the converter, I found that there are some differences after converting everything directly. Will not go into details here, since I plan on reporting on these changes in the [issue](https://github.com/umple/umple/issues/708) in the next few hours. The converter can handle this, but it would not be pretty.
+After replacing one of the JET templates with a template that was generated from Umple after running the converter, I found that there are some differences after converting everything directly. Will not go into details here, since I plan on reporting on these changes in the [issue](https://github.com/umple/umple/issues/708) tomorrow, since it is too late for me to ensure the post makes sense. The converter can handle this, but it would not be pretty.
 
 There is still quite a bit of functionality missing, especially not yet creating any emit statements, and among other things, does not parse the JET directive at the beginning of each template, which has some important information in it.
 
