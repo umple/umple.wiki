@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 18, 2016
+
+Working with large code bases is a very interesting process. More often than not, you'll have a solid core that is easy to understand (in this case - the Umple compiler), but a lot of the times there are minuscule pieces that need some dedicated understanding of their own. UmpleOnline, to me, represents that problem.
+
+When it comes to implementing a compilation process in Orion, I had several options available to me. The most appealing to me was to connect the Orion plugin directly to the compiler that's already a part of UmpleOnline using GET requests on `compiler.php`, which is a script in the aforementioned app. This provides the advantages of being ready-made (as it's already existing and working), and a nice central source for code compilation. Plus, Orion was made to work with AJAX-like techniques for getting data around. The problem with understanding this effectively came to breaking down how UmpleOnline compiles Umple models, recreating it minimally in Telnet, and then implementing that in the plugin proper. Telnet might seem like a strange choice but at least it guarantees a sort of minimalism with my implementation, and I do enjoy the tinkering process.
+
+While I'm still in the process of ironing out the kinks on the Orion side of things, I'm definitely well on the way to connecting the compiler to Orion. Soon, Orion will be a proper (if still very minimal) environment for developing Umple code.
+
 ### Feb 7, 2016
 
 Not much done of relevance for future work - most of the week was spent trying to understand textmate syntax and correctly implement it into Eclipse Orion.
