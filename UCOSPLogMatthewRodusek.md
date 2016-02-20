@@ -5,6 +5,39 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Feb 17, 2016
+I keep forgetting to update this the past couple of days. This week I have been trying to work on my refactoring project of Umple, however I am not getting very far. My initial pull request was rejected for using static methods, and after I made some modifications and inquired further about a proper change, I didn't hear back for 3 days due to the long weekend. 
+
+My task was simple: remove the tight coupling between the `Position` class and `UmpleClass`/`UmpleTrait`. The `getRelativePath` method in `Position` takes one of the latter two classes and returns a string representing the relative path between the position of the class/trait and the current position token. This is logically an easy fix, as a `Position` token really has no reason to have knowledge about an `UmpleClass` or `UmpleTrait`, and so the method shouldn't exist in that class. 
+
+My original suggestion was to extract that method into a `ParserUtil` class using static methods. This would change the call from `positon.getRelativePath( umpleclass, "Java")` to `ParserUtil.getRelativePath( umpleClass, position, "Java" );`. I chose this notation as it acts more similarly to a C# extension method, wherein a method can be defined from outside the class statically, but is treated as a method that is part of the class. This doesn't violate OO principles since encapsulation is still kept, and methods are still treated as existing as part of the class (and thus are not functionally free functions, even though they are under-the-hood). I guess this is not considered the case in Java.
+
+This was rejected due to it being a code-smell (use of public static functions), and also since I could modify the method to accept all descendents of `UmpleClassifier` instead of `UmpleClass`/`UmpleTrait`. I was also suggested to use a mixin class instead of using a static class.
+
+Since then I have fixed the former and have been aiming toward accomplishing the latter, but am now met with the problem that state machines will often produce null `UmpleClassifier`s. This, of course, leads to `<classifier>.getRelativePosition(...)` causing a NullPointerException anywhere that the state machine is tested, resulting in java tests failing, and the `compileJava` build step to fail as well.
+
+The original implementation of `getRelativePath(...)` was designed to accept null `UmpleClassifier` values, and in the case that it was null it would instead return the full path to the position token's file.
+As a result, it's not trivial to fix this issue in the state machines. It would result in a series of nested if statements that look something like the following:
+```
+String filename = p.getFilename();
+String path = null;
+if( sm.getUmpleClass() == null ){
+  if( filename == null ){
+    path = "";
+  }else{
+    path = Paths.get(filename).getFileName().toString();
+  }
+}else{
+  path = sm.getUmpleClass().getRelativePath( ... );
+}
+```
+
+This leaves an awful lot of work on the caller rather than the callee, and so it doesn't feel like a clean solution to me.
+
+One of my alternative suggestions was to wrap the dependencies in another class, say `UmplePath` that accepts as parameters the required arguments for the functions. This would result in an OO-proper calling notation like this `new UmplePath( uClass, position, "Java" ).getRelativePath();`. It would be easier to keep the null-checks in the method, and the class could even be used for alternative purposes, such as finding the relative difference between two `UmpleFile`s. This suggestion wasn't even acknowledged, so I'm not entirely sure where this stands.
+
+I regret that we can't come to a more agreed upon solution to the problem, as it's debilitating my progress and jeopardizing my ability to finish my project. I hope to see some resolution in the future, as I'd prefer a lot more progress to show for my efforts.
+
 ### Feb 7, 2016
 I've been looking into the `RuleBasedParser` for a little bit now to try to understand how it works so that I can easily extract it later on, and I've noticed a few other things that also need to be done.
 
