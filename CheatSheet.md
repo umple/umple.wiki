@@ -7,7 +7,7 @@ The purpose of this page is to list common commands that you may need to issue r
 For new projects, or if you want to rebuild your system based on the previously stable release, then run the "first-build" target.  Or, to clean up your umple generated code (i.e. something went horribly wrong)
 
 ```
-ant -Dmyenv=local -f build.umple.xml first-build
+ant -f build.umple.xml first-build
 ```
 
 ## Run Tests for a Particular class
@@ -15,7 +15,7 @@ ant -Dmyenv=local -f build.umple.xml first-build
 If you don't need to compile to `.ump` files, you can drop `resetUmpleSelf`.  If you want it generated off a locally built version (i.e. `./dist/umple.jar` and not the last stable release `./lib/umple.jar`) then change `resetUmpleSelf` to `umpleSelf` .
 
 ```
-ant -Dmyenv=local -DshowJunitOutput=true -Djunit=USEGeneratorTest -f build.umple.xml resetUmpleSelf compile template.test
+ant -DshowJunitOutput=true -Djunit=USEGeneratorTest -f build.umple.xml resetUmpleSelf compile template.test
 ```
 
 ## Managing changes to UmpleToTemplate
@@ -23,7 +23,7 @@ ant -Dmyenv=local -DshowJunitOutput=true -Djunit=USEGeneratorTest -f build.umple
 If you make changes to the template files located in UmpleToTemplate, and want those changes propagated to all `UmpleTo*` projects
 
 ```
-ant -Dmyenv=local -f build.codegen.xml
+ant -f build.codegen.xml
 ```
 
 ## Quick Compiles
@@ -31,31 +31,31 @@ ant -Dmyenv=local -f build.codegen.xml
 Doing a quick compile of your code without testing (never commit anything, however until a full build is done.
 
 ```
-ant -Dmyenv=local -f build.umple.xml umpleSelf compile packageMainJar
+ant -f build.umple.xml umpleSelf compile packageMainJar
 ```
 
 Doing a quick test (this is still not a full build)
 
 ```
-ant -Dmyenv=local -f build.umple.xml template.test
+ant -f build.umple.xml template.test
 ```
 
 Running a *full build.  See [DevelopmentSetUp](DevelopmentSetUp)
 
 ```
-ant -Dmyenv=local
+ant
 ```
 
 If you **change Jet templates**, you need to generate code for them using Jet in Eclipse, and then propagate them them into cruise.umple using:
 
 ```
-ant -f build.umple.xml -Dmyenv=local codegen
+ant -f build.umple.xml codegen
 ```
 
 If you made changes to `*.ump` and are working in the `cruise.umple/` project, then you need to regenerate the Java and compile it. You can now use the `umple.jar` in the `dist/` directory to manually test from the command line
 
 ```
-ant -f build.umple.xml -Dmyenv=local umpleSelf compile packageMainJar
+ant -f build.umple.xml umpleSelf compile packageMainJar
 ```
 
 Path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
@@ -66,13 +66,13 @@ Packaging the *User Manual* after making changes [Deploying](Deploying)
 
 ```
 cd build/
-ant -Dmyenv=local -f build.umple.xml packageDocs
+ant -f build.umple.xml packageDocs
 ```
 
 To update your local copy of umpleonline (do not commit the updated jars!), run
 
 ```
-ant -Dmyenv=local -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile packageMainJar packageUmpleonline
+ant -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile packageMainJar packageUmpleonline
 ```
 
 ## Submitting a Pull Request
@@ -86,7 +86,7 @@ Local **UmpleOnline web server** path (on Mac OS) [SettingUpLocalUmpleOnlineWebS
 Moving jars to local UmpleOnline after a build so you can manually test:
 
 ```
-ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
+ant -DshouldPackageUmpleOnline=true -f build.umple.xml packageUmpleonline
 ```
 
 Important: Don't commit these files, they should be ignored, but still, don't even try to do it. 
