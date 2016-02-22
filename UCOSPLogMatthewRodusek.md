@@ -20,13 +20,15 @@ At least, this is how it appears at a first glance. I'm hoping I'm right about t
 
 ####2. Documenting `umple_code.ump`
 
+(This one is less of a priority, and I primarily do it wherever I find the time.)
+
 There are a lot of functions in `umple_code.ump`, very few of which actually are documented. 
 
 In between my other work this week, primarily while waiting for responses on my Pull Request, I have been writing up javadoc information for each function in that file. It's not a particularly easy task, given that some of the method names don't describe exactly what they are doing -- for example, `getAllTranslators()` doesn't just simply do a get, it actually calls `newGenerator` for any presently unmapped language generators. Behavior that doesn't match the method name should be better documented to make it easier to understand for future maintainers.
 
 A lot of this work has been trying to figure out what the methods are actually doing vs what the name of the method is. Most of them are adequately named, but just have certain behavioral things that should be noted -- such as a method returning silently instead of throwing an exception.
 
-I will be issuing a pull request with all the documentation once I have documented all methods in the `umple_code.ump` file -- but this may take a while, since it's not my priority.
+I will be issuing a pull request with all the documentation once I have documented all methods in the `umple_code.ump` file -- but this may take a while, since it's not my top priority.
 
 ### Feb 17, 2016
 I keep forgetting to update this the past couple of days. This week I have been trying to work on my refactoring project of Umple, however I am not getting very far. My initial pull request was rejected for using static methods, and after I made some modifications and inquired further about a proper change, I didn't hear back for 3 days due to the long weekend. 
