@@ -6,6 +6,25 @@ Please record entries in reverse chronological order
 
 ## Date
 
+###February 15 - 21, 2016
+Worked on and off on issues 656, 690, and 663. I opened discussion about 663, and explored some possible solutions. Oh, and don't forget more debugging :)
+
+###February 18, 2016
+Discussed issue 656, 663 and 690 with Vahdat today. As previously stated, the solution regarding 663 is not readily apparent and will require some discussion. I began a discussion on the issue page to hopefully get some interesting feedback regarding some avenues that could be explored. I compiled my thoughts on the best way to tackle this issue, and am hoping to have some feedback before moving forward. The following is more or less paraphrased from the issue page itself, but it outlines my thought process for the best solution:
+
+So assuming that we do in fact want to combine the code (and probably issue a warning as well), we'll need to consider a few cases. As Vahdat said, the order of the combined code will matter. I think it makes the most sense to insert the Umple generated code after the user code, as inserting it at the beginning could cause unwanted modification of functionality to the user code. For example, if the user code depends on the state, we don't want the Umple state machine code to modify the state before executing user code.
+
+The simplest, but naive solution would be to simply insert the generated code at the end of the user defined function and before the return statement. Of course, this will require consideration of functions with multiple return statements. For example, if the function contains a conditional block with a return statement in each, should the state machine code be inserted before each return? While this is the only way to ensure that the correct transitions are triggered before returning from the function, it could possibly result in an abundance of duplicated code, which is a poor code smell. A possible solution to this case would be to pull the generated code into a separate function, and call this function before each return statement. This could result in cleaner code.
+
+Another case that we should take into account is what will happen if the user intends to handle the transition manually. If the user needs to do something fancy for a particular transition and doesn't want the Umple code to be generated, we may want to have some mechanism to signal this. In particular, perhaps the user creates a function with the same name on purpose with the intention of overriding the Umple generated code. In this case, we should not generate code for that transition at all. A mechanism for this could be investigated further if we want.
+
+These solutions still depend on the user knowing what they're doing, and cannot guarantee against unforeseen behaviour in the function. As such, I think a warning should still be issued when dealing with this case.
+
+Assuming that this solution will meet our requirements, it should involve no more than some modification of the model before code generation. It will also require checking for duplicate method/transition names during the parsing phase, which is similar to issue 656. As such, I am working on the two of them simultaneously.
+
+###February 13, 2016
+Today I got in touch with Aliaa in regards to the code generation errors. I sent her an email and a Git patch to reproduce where I am with my solution. As of this point, I am convinced that the code generation is the culprit, but the code is quite complex and I would value her help before moving forward.
+
 ###February 9, 2016
 Today, I had a very productive, albeit tedious, day debugging through the Umple code. Using the Eclipse environment, I was able to track the changes made to the Umple model in regards to issue 656. The issue remains that the correct methods are not being generated from the Umple model. After making some changes to the files UmpleInternalParser_CodeStateMachine and Umple_Code, I was able to ensure that for each state machine, the correct transitions were being stored in the model. Because of this fact, I am now convinced that the error may lie with the code generation. This led to some very long hours going through the Jet code trying to figure out why some transitions were being ignored. Unfortunately, the JET code is quite long and complicated, and little progress was made here. Vahdat was able to put me in touch with a colleague with knowledge of both the code generation aspects of Umple as well as the state machine implementations, who might be able to shed some light on why this is still a problem. Since the Umple model appears to be correct before entering the code generation steps, I can only conclude that it does not parse the model correctly. The only other alternative is that the model is not correct, and some crucial part was missed. In either case, I will work with Vahdat's colleague this week to try and get this sorted out. I also intent to contact Vahdat so that I can begin work on my term project. There are a few ways to approach this problem, and I would value his opinion on the best way to go about it.
 
