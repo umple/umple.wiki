@@ -5,6 +5,53 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Feb 21, 2016
+
+I haven't updated my log page in a while -- as over the past two weeks I've been in a perpetual cycle of almost finishing the feature that I was working on (meaning I've been wanting to delay my log update until that was done). Since my last log post, I submitted a pull request consisting of my finished implementation of warnings being thrown for attempted code injections into non-existent methods. The pull request was approved and the task was marked to be complete.
+
+Since then I've been working on implementing code-injections into user-defined methods. I initially thought this would be fairly straight-forward. For before injections, it is in fact straight forward, you simply inject the code at the start of the method. However, for after injections, there are a lot of edge cases that needed to be considered.
+
+The way I handled after injections was to place the code before every return. However, this led to problems in the situation where you have code like:
+
+```
+if(test)
+  return b;
+```
+
+Because the if-statement is written to only handle a single line in its body. This meant I had to write code to detect the existence of such a situation and deal with it appropriately. But ok, that should be easy enough to do... Or so I thought.
+
+It's a bit more difficult than simply checking one line up to see if it ends in a `)`, because comments are an issue:
+
+```
+if(test)
+  // test
+  return b;
+```
+
+The aforementioned strategy would fail on this. But I guess we could ignore all lines that begin with a comment token (`//` in Java). Nope:
+
+```
+if(test)
+  /*
+    test
+  */
+  return b;
+```
+
+This led to me finding some regex to remove all of the comments for me. From there, adding in braces where they needed to be placed was fairly simple.
+
+It was also a challenge to get indentation to work properly, especially for cases like:
+
+```
+if(test) return b;
+```
+
+So, I applied a pre-processing step where I fixed all returns that weren't on their own line. I wrote an Umple file that covered all of the cases I mentioned and generated the corresponding Java file. The generated file looked exactly as I expected it to.
+
+While I haven't updated my log over the past two weeks, I did participate in a lot of discussion on the issue assigned to me and my pull request. A lot of what I discussed in this log was also covered there: https://github.com/umple/umple/pull/731 and https://github.com/umple/umple/issues/710.
+
+I'm currently getting a build failure. I'm not sure how my code could have caused this though. The build is complaining about faulty Java code -- which seems to have been injected. However, I cannot find any corresponding before/after statement that matches this code, and I'm not sure where it comes from. It also doesn't have the typical comment above it indicating the source in Umple. I only experienced this failure after I merged the most recent Umple commits into my local repo.
+
 ### Feb 7, 2016
 
 I've gotten most of the tests to pass. I encountered a variety of issues while doing so. Firstly, my Eclipse set up started giving me issues, which required me to reclone my repo and go through the set up process again. Second, I got confused about where to look for information about which tests failed, when building through the command line.
