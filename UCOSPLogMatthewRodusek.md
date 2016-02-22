@@ -5,6 +5,29 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Feb 22, 2016
+Over the week I was reworking my previous pull-request to satisfy all participants in the discussion. It took a little work due to some `NullPointerException`s that occurred regarding state machines (mentioned on Feb 17), but that was able to be taken care of by a fix suggested by Vahdat in his fix_3 branch.
+
+After successfully changing the syntax from `<position>.getRelativePath( <class/trait>, lang )` to `<classifier>.getRelativePath( lang )`, I was ready for a pull request. Or more accurately, I would have been -- except I had to rebase onto the new master. This had strange consequences in that I began failing tests that my code never altered (part of the 'ECore' failing tests). Thankfully this was a known-issue, and when it was fixed the next day I was able to issue my pull request without any failing builds on Travis.
+
+Right now I am working on 2 things.
+
+####1. Remove `UmpleModel` from `RuleBasedParser`
+
+As far as I can tell, the `UmpleModel` is only used for a call in `getModel().setAnalyzer( getAnalyzer().getAnalyzerMap() )` -- which could be done from outside of the `RuleBasedParser`. Stranger yet, this model gets passed to multiple other classes seemingly only to be passed back to this. The `GrammarAnalyzer` requires the `UmpleModel` so it can pass it to an `RuleBasedParserThread` that uses the model to construct a `RuleBasedParser`. 
+
+At least, this is how it appears at a first glance. I'm hoping I'm right about this, since it would be as simple as removing references to the model and extracting the `getModel().setAnalyzer(..)` line to somewhere else.
+
+####2. Documenting `umple_code.ump`
+
+There are a lot of functions in `umple_code.ump`, very few of which actually are documented. 
+
+In between my other work this week, primarily while waiting for responses on my Pull Request, I have been writing up javadoc information for each function in that file. It's not a particularly easy task, given that some of the method names don't describe exactly what they are doing -- for example, `getAllTranslators()` doesn't just simply do a get, it actually calls `newGenerator` for any presently unmapped language generators. Behavior that doesn't match the method name should be better documented to make it easier to understand for future maintainers.
+
+A lot of this work has been trying to figure out what the methods are actually doing vs what the name of the method is. Most of them are adequately named, but just have certain behavioral things that should be noted -- such as a method returning silently instead of throwing an exception.
+
+I will be issuing a pull request with all the documentation once I have documented all methods in the `umple_code.ump` file -- but this may take a while, since it's not my priority.
+
 ### Feb 17, 2016
 I keep forgetting to update this the past couple of days. This week I have been trying to work on my refactoring project of Umple, however I am not getting very far. My initial pull request was rejected for using static methods, and after I made some modifications and inquired further about a proper change, I didn't hear back for 3 days due to the long weekend. 
 
