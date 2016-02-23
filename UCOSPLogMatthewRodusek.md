@@ -5,6 +5,58 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Feb 22, 2016 (Late addition)
+
+I managed to complete my first task a lot faster than anticipated by simply using linux commands. It was mostly a lot of changes in constructing a `GrammarAnalyzer`/`RuleBasedParser`/`RuleBasedParserThread` by changing it from taking an `UmpleModel` to not. This resulted in easy changes able to be done with `grep -rl '<thing to change>' ./ | xargs sed -i 's/<thing to change>/<what to change to>/g'`. I was able to change almost everything before the conference call was even over, so that's a plus.
+
+Everything compiled properly, passed Travis and appveyor, so I issued a pull request and it's since been merged.
+
+So after that I started looking into a mysterious hardcoded file of "`rules.grammar"` that's floating around in the `RuleBasedParser`. It's really strange, since as far as I can tell it's not even used -- and the only path of execution automatically deletes the file. Here's a small snippet, starting at [line 74 of `GrammarParsing_Code.ump`](https://github.com/umple/umple/blob/master/cruise.umple/src/GrammarParsing_Code.ump#L74).
+
+```
+    boolean mustParse = true; <-- This never changes
+    try {
+      File rulesfile = new File(new File("cruise.umple").getAbsolutePath()+File.separator+"bin"+File.separator+"rules.grammar");
+
+      if(rulesfile.exists()&&rulesfile.canRead())
+      {
+        reader = new BufferedReader(new FileReader(rulesfile));
+      }
+      else
+      {
+        resourceStream = getClass().getResourceAsStream(File.separator+"rules.grammar");
+        if(resourceStream == null)
+        {
+          mustParse = true; <-- This is always true
+          reader = null;
+        }
+        else
+        {
+          reader = new BufferedReader(new InputStreamReader(resourceStream));  
+        }          
+      }
+      if(mustParse || forceParse) <-- mustParse is always true, this is the only flow of execution
+      {
+        readGrammarFiles();
+        if(rulesfile.exists()&&rulesfile.canWrite()){
+          rulesfile.delete(); <-- Delete the file ?
+        }
+        // ...
+      }
+      else if(reader!=null) <-- Never reached
+      {
+        // ...
+      }
+```
+
+`mustParse` exists in only 3 places in this entire method. It exists in the declaration, beginning as `true`. It changes to `true` if the resource is not found, and then the if statement checks if it's true. 
+
+This means that the entire flow of execution will always hit that first if statement, and never reach anywhere else. Even more curiously, this file gets deleted in any instance that it exists, and everything continues on without ever making use of it. Why does it exist in the first place?
+
+I suspect this is relic from previous code. A `git blame` shows that these lines were written in late 2013, so it's possible that this entire execution series is entirely deprecated. Removing them entirely seems to cause no changes to any of the tests or functionality of Umple.
+
+Will have to look further into this, and possibly consult with someone to make sure that it's alright to be removed -- but so far as I can tell, this code has no use.
+
 ### Feb 22, 2016
 Over the week I was reworking my previous pull-request to satisfy all participants in the discussion. It took a little work due to some `NullPointerException`s that occurred regarding state machines (mentioned on Feb 17), but that was able to be taken care of by a fix suggested by Vahdat in his fix_3 branch.
 
@@ -28,7 +80,7 @@ In between my other work this week, primarily while waiting for responses on my 
 
 A lot of this work has been trying to figure out what the methods are actually doing vs what the name of the method is. Most of them are adequately named, but just have certain behavioral things that should be noted -- such as a method returning silently instead of throwing an exception.
 
-I will be issuing a pull request with all the documentation once I have documented all methods in the `umple_code.ump` file -- but this may take a while, since it's not my top priority.
+I will be issuing a pull request with all the documentation once I have documented all methods in the `umple_code.ump` file -- but this may take a while, since it's not my top priority. 
 
 ### Feb 17, 2016
 I keep forgetting to update this the past couple of days. This week I have been trying to work on my refactoring project of Umple, however I am not getting very far. My initial pull request was rejected for using static methods, and after I made some modifications and inquired further about a proper change, I didn't hear back for 3 days due to the long weekend. 
