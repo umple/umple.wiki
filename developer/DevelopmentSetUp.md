@@ -65,7 +65,7 @@ For Ubuntu-based distributions:
     ```bash
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
-    sudo apt-get install git php5-common php5-cli ruby-rvm oracle-java8-installer
+    sudo apt-get install ant git php5-common php5-cli ruby-rvm oracle-java8-installer
 
     rvm use 2.2
     ``` 
