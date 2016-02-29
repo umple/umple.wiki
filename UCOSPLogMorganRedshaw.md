@@ -11,13 +11,13 @@ Please record entries in reverse chronological order
 
 Have spent more time on the template converter, by trying to convert the php templates. I believe the translation will ultimately be semi-automatic, because of things like JET removing the newline for the first text printed, but most of the translation will be automatic, so should be easy to translate the other templates. Will spend up to one and a half more weeks on the converter, then will need to work on finalizing the translation for all of the Umple templates, adding extra documentation to the converter and improving the tests, and getting the converting into the repository.
 
-Since there had been an overwhelming number of differences, I have been working to get each of the templates that phpClassGenerator includes to work. Currently, I will fail 114 out of the 237 tests that php has, although a few minor changes (like not adding a newline to the first text) must be performed by hand to the template. Of course, many of these tests will fail due to similar issues, so there is not as much work required as they would suggest
+Since there had been an overwhelming number of differences, I have been working to get each of the templates that phpClassGenerator includes to work. Currently, it will fail 114 out of the 237 tests that php has, although a few minor changes (like not adding a newline to the first text) must be performed by hand to the template. Of course, many of these tests will fail due to similar issues, so there is not as much work required as they would suggest
 
 I can understand why JET has fallen out of favor, because there are quite a few special cases, especially focused around `}` and the end of code blocks.
 
 Due to all of these special cases, I have also create a small test suite for the converter. The main tests I have now are for certain special cases (like those around `}`) that the converter should handle. Since I may mistaken the special cases, I am also checking that none of the previously checked templates have changed when translated as well.
 
-I have run into an error for Umple around comments (`//` or `/*`) which I will try to post tonight, although I may need to post it tomorrow instead.
+I have run into an error for Umple around comments (issue #763), but there is an easy workaround and so it isn't a high priority right now.
 
 ### Feb 20, 2016
 
