@@ -5,6 +5,25 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### Feb 28, 2016
+
+After my last post on the 22nd, I was contacted by Tim both by email and through the issue relating to the refactoring. Apparently the code is there for a cache system to help speed up repeated compilations, but for unknown reasons was set to never happen a few years ago.
+
+At the request of Tim I ran some performance evaluations and found that, for some reason, the cache system actually performs approximately 3 to 4% slower than the non-cached version. Closer analysis suggests this may be due to the amount of string operations being done with the cached versions that is not done in the non-cached. There are a lot of split operations being done, which only get used once per function. This may be invoking the garbage collector due to the number of repeat calls, which would ultimately slow it down.
+
+I hope, at some point, to get the chance to enhance it. With proper work, this could likely be more performant (though i don't know how much more comparative to the non-cached one). If it made use of a binary file instead of a text file, sorted the lines such that they can enhance branch prediction, and cut down on string operations it could increase performance a large amount while decreasing the file size.
+
+Other than that, I've been looking into other parser coupling and came across something that I need to bring up. It appears that a lot of the classes used in the Parser belong to various different namespaces. For example, the `ParseResult` class belongs to `cruise.umple.compiler` and not `cruise.umple.parser`. A lot of these things wind up being used in both the parser and the compiler which makes the decision to migrate it from one namespace to the other a little more difficult.
+
+The other more difficult part of it is that many of the needed classes in `cruise.umple.compiler` are there for the `Parser` interface, of which the `RuleBasedParser` mysteriously is not one of.
+
+From this I can only think of two possible actions. 
+
+1. Move necessary classes from `cruise.umple.compiler` to `cruise.umple.parser`. This may bring some unnecessary classes that also depend on it though, which could bloat the project.
+2. Duplicate some important classes from `cruise.umple.compiler` to `cruise.umple.parser`. This is not ideal, but would serve the purpose
+
+Neither of these solutions seem all that great, and so I need to look into other, hopefully better alternatives. All I know for now is that separating the parser from the Umple project is looking to be more work than initially anticipated. 
+
 ### Feb 22, 2016 (Late addition)
 
 I managed to complete my first task a lot faster than anticipated by simply using linux commands. It was mostly a lot of changes in constructing a `GrammarAnalyzer`/`RuleBasedParser`/`RuleBasedParserThread` by changing it from taking an `UmpleModel` to not. This resulted in easy changes able to be done with `grep -rl '<thing to change>' ./ | xargs sed -i 's/<thing to change>/<what to change to>/g'`. I was able to change almost everything before the conference call was even over, so that's a plus.
