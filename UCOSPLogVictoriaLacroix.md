@@ -10,8 +10,6 @@ Please record entries in reverse chronological order
 
 It's been a frustrating few days for me. As I write this, Orionhub is currently down. Foolishly thinking that a web development service would stay up as long as I needed it to, I did not archive a copy of the `orion.js`, which all orion plugins use. I've unfortunately been set back a few days as just trying to find it has been a total headache. 
 
-I did get further though. I'm just a very few, small steps away from having a working compilation process.
-
 ### Feb 18, 2016
 
 Working with large code bases is a very interesting process. More often than not, you'll have a solid core that is easy to understand (in this case - the Umple compiler), but a lot of the times there are minuscule pieces that need some dedicated understanding of their own. UmpleOnline, to me, represents that problem.
