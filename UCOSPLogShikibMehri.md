@@ -5,6 +5,16 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Mar 3, 2016
+
+I'm still dealing with the build issue. I have zero clue where the incorrect (referencing variables that are not defined) Java code is coming from. I'm pushing a change that Tim proposed (replacing all "\n"s with System.lineSeparator()). It doesn't seem like this is the issue, because even after I fixed this, the build failure persisted.
+
+Vahdat offered to take a look at the failing build, so I will contact him and see if he can help me figure out what's going on here.
+
+I've also spent some time looking over the code and thinking about how to do the next part of my task -- which is specifying parameters in code injections (i.e., inject into method foo with parameters (int, string) but don't touch the method foo with parameters (int, int)). This seems fairly simple to do. I'll just need to change the parsing a bit to update what an injection token looks like, modify the method that matches a method name to methods to allow it to take in parameters and allow passing in of parameters from the code generator side (i.e., when the requests for the relevant code injections are made). 
+
+I will get straight to work on the next feature (and I think my last big one) as soon as I resolve the build issue that's occurring at the moment.
+
 ### Feb 21, 2016
 
 I haven't updated my log page in a while -- as over the past two weeks I've been in a perpetual cycle of almost finishing the feature that I was working on (meaning I've been wanting to delay my log update until that was done). Since my last log post, I submitted a pull request consisting of my finished implementation of warnings being thrown for attempted code injections into non-existent methods. The pull request was approved and the task was marked to be complete.
