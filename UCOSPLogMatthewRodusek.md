@@ -5,6 +5,15 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+
+### Mar 3, 2016
+
+I've had a fever since Feb 28 that was getting progressively worse until just yesterday. I went to the nearby clinic out of concern for my health, and was diagnosed with pneumonia and put on antibiotics. 
+
+Until today, I've barely left my room or even been on my computer due to lack-of-focus from my fever -- meaning I haven't had much time to put toward the Umple project this week (or any other project for that matter).
+
+I'm hoping to blitz some work in the following couple of days, but I'm not sure I will have a PR ready in time for the next conference call. 
+
 ### Feb 28, 2016
 
 After my last post on the 22nd, I was contacted by Tim both by email and through the issue relating to the refactoring. Apparently the code is there for a cache system to help speed up repeated compilations, but for unknown reasons was set to never happen a few years ago.
