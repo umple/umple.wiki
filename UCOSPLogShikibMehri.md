@@ -5,6 +5,19 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Mar 6, 2016
+
+Dealing with this bug has been difficult to say the least. I think there are some fatal flaws in my understanding of how Umple gets built. Unfortunately, I'm still not 100% sure of how it does get built, but I now know the reason my bug occurs.
+
+Vahdat helped me figure this out (although I didn't realize at the time that the bug he pointed out was almost identical to the one I was dealing with). The problem stems from the fact that Umple developers have used code injections with the assumption that no code would be injected into custom defined methods.
+
+However, with my changes this is no longer the case. Meaning that a lot of existing code is going to have issues. The solution, as explained to me by Vahdat, is to finish the parameter specification code for code injections before expecting my code to work. Thus, I will immediately start working on that.
+
+The reason that this bug was so difficult to figure out, was that the build would occasionally pass. My understanding of this is extremely weak, but it seems like you need to do two full builds consecutively to see this issue. 
+
+My plan for the upcoming week is to finish implementing the code injection with parameter specification. I've been thinking about this for the past week, so I have a reasonable understanding of how to do this. 
+
+
 ### Mar 3, 2016
 
 I'm still dealing with the build issue. I have zero clue where the incorrect (referencing variables that are not defined) Java code is coming from. I'm pushing a change that Tim proposed (replacing all "\n"s with System.lineSeparator()). It doesn't seem like this is the issue, because even after I fixed this, the build failure persisted.
