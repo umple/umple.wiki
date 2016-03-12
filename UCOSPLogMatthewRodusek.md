@@ -6,6 +6,16 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 12, 2016
+
+For this past week I have been working on navigating files from the `cruise.umple.compiler` namespace to the `cruise.umple.parser` namespace, since a good portion of those symbols are crucial to the parser more-so than the compiler. This has resulted in the unintended side-effect of a lot of compiler errors resulting from "Ambiguous" references to the different classes. Apparently during the compilation stage `javac` seems to think that certain classes exist in both namespaces simultaneously. 
+
+I originally thought that perhaps I missed a class that was defined in separate files (since Umple allows you to do that), and worried that it was defining the same symbol in 2 different namespaces -- however after a lot of `grep`ping through the source, I feel I can rule that one out. I'm not entirely sure what's up with that one, though I'm still looking into this further. I'm wondering if perhaps there is some cache of files not being cleared, which is why it thinks there are two of them -- or perhaps that Umple is having some difficulty compiling itself due to the change in namespace during the self build. There are a number of possibilities here, so I have to try to narrow them down.
+
+Aside from that, today my work was deviated for a small amount of time to fix [bug #768](https://github.com/umple/umple/issues/768). Apparently when I was moving `getRelativePath` over to the `UmpleClassifier` and changed the syntax of it, I forgot (in a couple places) to assign the sourceFilename to the classifier. This results in it coming up with the wrong line comments, pulling in the wrong filename. 
+
+Thankfully this doesn't seem to be too hard of a fix, as I've already narrowed down the issue (it seems to have come from a jet-file). That said, the fact that this slipped past tests worries me given that that means there aren't any tests that have verified that the `// line` comments are accurate at all. It's possible that fixing this isolated case won't fix all issues relating to it that could spring up in different instances. I certainly hope this isn't the case, and that this is the only issue. 
+
 ### Mar 3, 2016
 
 I've had a fever since Feb 28 that was getting progressively worse until just yesterday. I went to the nearby clinic out of concern for my health, and was diagnosed with pneumonia and put on antibiotics. 
