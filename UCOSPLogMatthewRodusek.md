@@ -36,6 +36,24 @@ Unlike other languages that stick to a "1-file-per-class" ideology, Umple allows
 
 As I've been changing the dependencies on the namespace, I'm also taking the liberty to decrease the scope of the dependency to just the required classes. Prior, most classes just had a generic `depend cruise.umple.compiler.*` bringing in the entire compiler namespace. Often I'm finding that most classes only had that as a crude way to import just `ParserResult`, `Token`, or `Position` -- and so I've narrowed the scope to just the requirements on most classes that I've had to refactor so far.
 
+**EDIT 2**
+
+I've been working at this for 5 hours straight, and have modified 41 files so far just changing the dependencies. So far  there is no end in sight to the compiler errors. They keep coming, and each time I fix them it delivers new waves of them to me. I wish that initially the imports were handled explicitly instead of importing the entire namespace. 
+
+If all dependencies were done as `depend cruise.umple.compiler.<specific class>` then this could have been sped along a lot faster by just doing a bulk rename from `cruise.umple.compiler.<specific class>` to `cruise.umple.parser.<specific class>`. Sadly this is not the case, and so I have to manually find each and every point of error, of which there are many.
+
+This work has actually been kind of fun, albeit painful, as it has led me to almost all corners of Umple -- exposing me to parts that I hadn't seen before. 
+
+While on this magical journey I have noticed a few things that I wish to/need to get to as well. 
+
+- `ErrorMessage` and `ErrorTypeSingleton` were originally part of `cruise.umple.compiler` and are now part of `cruise.umple.parser`. Neither location is particularly fitting, given that they are used in both namespaces. This probably belongs in a more utility-style namespace since it could be used just about anywhere. However, this change would require me duplicate the classes in `cruise.umple.parser` to avoid the parser having dependency back to Umple (which is the main thing I'm working on).
+- `UmpleFile` *really* doesn't seem to have much practical use, it's a small wrapper around simple path methods. The one main difference that an `UmpleFile` has that a Java File does not is the `getLinkedFiles()` which seems to only return a string of `use <umpfile>.ump; \n [ use <umpfile>.ump; ... ]`. This method only really gets used in one location so far as I can tell, short of the tests. Strangely, the method it is used in is titled `AddExtraFiles` in title-case notation. This is only ever called once to set up the main `*.ump` file to translate, and it gets called in `init`. 
+- Interfaces in the JavaDocs for Umple never generate `@umplesource` information. This doesn't seem to be related to my original refactoring work, as it never appeared for interfaces before I did that work. I think this may have something to do with the fact that `UmpleInterface`, prior to the refactor, never kept any information relating to its source package -- meaning a relative path could not be established. At any rate, given that I've had to make extensive use of the JavaDocs, I'd like to implement this to make it easier to navigate the sea of `*.ump` files. 
+- I need to remove any imports in the `cruise.umple.parser` package that reference other Umple packages if I wish to properly separate this project.
+- The `GrammarAnalyzer` uses elements from `cruise.umple.analysis`. I'm still trying to figure out whether or not these classes are part of the Analysis stage or whether it would better belong in `cruise.umple.parser.analysis`. There are quite a few poorly-chosen names that I've encountered that make deciphering the functionality to be quite difficult (for example, `UmpleInternalParser` isn't a parser.)
+
+There is so much work to be done here! When I started isolating the Parser project, I had no idea how much work it'd entail since my initial overview made it appear rather separated. It wasn't until I began looking into the functionality of objects, and the namespacing that this became more evident.
+
 **I'll update this article later with more details relating to my refactor work**
 
 ### Mar 12, 2016
