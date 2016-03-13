@@ -28,6 +28,13 @@ Eventually after all of the struggling, I went back into my network-mapped Eclip
 
 This task took a lot longer than expected all because JET wasn't behaving as intended -- and for that I am excited to be moving to the Umple Template system. 
 
+**EDIT 1**
+
+Man am I ever thankful for the javadocs, and the automatically generated `@umplesource` tags, because I'd be so lost on this refactor without it. I've already had to go through changing 14 different files to change references from `cruise.umple.compiler` to `cruise.umple.parser` namespaces. Each time I clear up all that `javac` compiler errors, it throws up 20+ new ones at me to fix -- and the javadocs have aided in locating each file. 
+
+Unlike other languages that stick to a "1-file-per-class" ideology, Umple allows multiple classes in multiple files -- which makes navigation and traversal quite difficult without auxiliary documentation. I understand the idea behind it, as it allows for a mixin-esque feature where a class is defined in more than one location -- but as far as maintainability goes, it's a feature I would rather not have. 
+
+As I've been changing the dependencies on the namespace, I'm also taking the liberty to decrease the scope of the dependency to just the required classes. Prior, most classes just had a generic `depend cruise.umple.compiler.*` bringing in the entire compiler namespace. Often I'm finding that most classes only had that as a crude way to import just `ParserResult`, `Token`, or `Position` -- and so I've narrowed the scope to just the requirements on most classes that I've had to refactor so far.
 
 **I'll update this article later with more details relating to my refactor work**
 
