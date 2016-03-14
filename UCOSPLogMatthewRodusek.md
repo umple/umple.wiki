@@ -54,7 +54,24 @@ While on this magical journey I have noticed a few things that I wish to/need to
 
 There is so much work to be done here! When I started isolating the Parser project, I had no idea how much work it'd entail since my initial overview made it appear rather separated. It wasn't until I began looking into the functionality of objects, and the namespacing that this became more evident.
 
-**I'll update this article later with more details relating to my refactor work**
+**EDIT 3**
+
+This will probably be my final edit of the day. I spent around 8 hours today working on the refactoring. I changed a total of 50 files (according to git), most of which were changing dependency statements. This task *should* have really been a lot faster, but took long for 3 reasons.
+
+1. Most `depend` statements tend to take in the entire namespace (e.g. `depend cruise.umple.compiler.*`) instead of only importing specifics (`cruise.umple.compiler.ParseResult`). If it were done via specifics, I could have had this done hours ago since I would have been able to run `sed` or some other replacement program through all the files that import them.
+2. When a java file fails to compile, it spits out the java file name that failed -- not the umple file. This means that every failure to compile gave me just the name of the class or interface that I had to find. This becomes complicated, since Umple can have multiple classes per file, or multiple files per class. This resulted in an awful-lot of me having to search for files individually -- using the JavaDocs `@umplesource` attribute to find where to begin looking. This issue became even more complicated due to my next point.
+3. When `javac` spat out errors to me, it didn't do it with any reasonable order. It would throw ~20 errors at a time, and often it would throw new errors from a class I already fixed a few iterations prior. I'm not sure why the errors occurred in this order, but it resulted in me often backtracking after I thought an issue was properly resolved. Given what I mentioned in point 2, it resulted in a lot of jumping around.
+
+I've updated my pull request that fixes the issue from yesterday. When I committed my changes yesterday it attempted to claim the entire JET-generated files were modified by me -- which isn't a good thing. 
+So today I found out what the issue was and pushed the changes back to origin to update my Pull Request. Turns out this issue is the result of my git server not properly stripping `CRLF` to `LF`. This was a frustrating endeavor that took a while to properly fix (resulting in a lot of soft-resets and re-commits). Now I'm just going to hope that it's accepted and I can continue on with other work.
+
+Today has been a long day as a result of this. I have a few test cases that I need to fix (currently failing), but Umple at least compiles successfully -- which is a step forward.
+
+My next few steps are to work on the following:
+- correcting the currently-failing tests
+- re-arranging some of the tests from `umple/compiler` to `umple/parser` (for tests strictly dealing with parser-related files). 
+- remove dependency to `UmpleFile` from the parser. Ideally `UmpleFile` should be removed in general, but this may be a huge change depending (lots of tests require this)
+- Figure out why `cruise.umple.analysis` is used in the `GrammarParser` and see if it can be refactored out or removed.
 
 ### Mar 12, 2016
 
