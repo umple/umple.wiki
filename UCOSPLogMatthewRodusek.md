@@ -12,7 +12,9 @@ Before I went to bed last night, I took one last stab at Umple and corrected mos
 
 All that's left now is some strange failing `MetricsCollector` test. I'm not sure what's causing this one, as I didn't edit anything relating to it (short of just source imports), and the tests that are failing are `fileNotFound` and `analyze_unknownFile` -- both of which are expecting a result of `false` from the method `collector.analyze(...)`. Somehow,  it's always returning true now even when the input is invalid -- so I need to find out why.
 
-After this, I'll issue a pull request and implement the next few necessary changes, which are removing `cruise.umple.compiler` from all parser-related files and moving them to a `/parser` director. After that I can figure out what the `cruise.umple.analysis` is for, and whether it's crucial to the parser. Hopefully this won't take as long though. I will update log later today with my results.
+After this, I'll issue a pull request and implement the next few necessary changes, which are removing `cruise.umple.compiler` from all parser-related files and moving them to a `/parser` director. After that I can figure out what the `cruise.umple.analysis` is for, and whether it's crucial to the parser. Hopefully this won't take as long though. 
+
+**I will update log later today with my results.**
 
 ### Mar 13, 2016
 
