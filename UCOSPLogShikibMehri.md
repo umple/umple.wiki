@@ -5,6 +5,36 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Mar 14, 2016
+
+This week, I've fixed the issue I've been dealing with for the past while. The way I did this is by calling a separate method to identify applicable code injections for custom methods. The applicable code injections were initially an empty list. After doing a first build (this is important to get rid of generated code) and then a full build, this fixed the issues I was having.
+
+Now what I've done is change the method so that it will only identify code injection as being applicable to custom defined methods if they have a tilde at the end of them. For example:
+
+```
+void setFoo() {
+  // test
+}
+
+after setFoo {
+  // test2
+}
+```
+
+will not inject anything. However the following will inject:
+
+```
+void setFoo() {
+  // test
+}
+
+after setFoo~ {
+  // test2
+}
+```
+
+This syntax won't reflect the final syntax, I'm just experimenting with how to do this. I will be discussing the syntax with Tim and Vahdat throughout this week.
+
 ### Mar 6, 2016
 
 Dealing with this bug has been difficult to say the least. I think there are some fatal flaws in my understanding of how Umple gets built. Unfortunately, I'm still not 100% sure of how it does get built, but I now know the reason my bug occurs.
