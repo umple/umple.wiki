@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 14, 2016
+
+Before I went to bed last night, I took one last stab at Umple and corrected most of my failing JUnit tests. It was actually a lot easier to fix than I had realized, as it turns out that the directory structure needed to match the package name. Some of the tests were renamed from `cruise.umple.compiler` to `cruise.umple.parser` accordingly, which meant the tests originally in `cruise/umple/compiler` needed to be moved to a different directory of `cruise/umple/parser`. I'm not sure why that made a difference, but it seemed to fix it.
+
+All that's left now is some strange failing `MetricsCollector` test. I'm not sure what's causing this one, as I didn't edit anything relating to it (short of just source imports), and the tests that are failing are `fileNotFound` and `analyze_unknownFile` -- both of which are expecting a result of `false` from the method `collector.analyze(...)`. Somehow,  it's always returning true now even when the input is invalid -- so I need to find out why.
+
+After this, I'll issue a pull request and implement the next few necessary changes, which are removing `cruise.umple.compiler` from all parser-related files and moving them to a `/parser` director. After that I can figure out what the `cruise.umple.analysis` is for, and whether it's crucial to the parser. Hopefully this won't take as long though. I will update log later today with my results.
+
 ### Mar 13, 2016
 
 Yesterday it took me under an hour to find the appropriate place to fix [issue #768](https://github.com/umple/umple/issues/768), and yet -- due to a reinstall -- it took me many hours to get it to generate code with JET.
