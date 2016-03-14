@@ -14,7 +14,23 @@ All that's left now is some strange failing `MetricsCollector` test. I'm not sur
 
 After this, I'll issue a pull request and implement the next few necessary changes, which are removing `cruise.umple.compiler` from all parser-related files and moving them to a `/parser` director. After that I can figure out what the `cruise.umple.analysis` is for, and whether it's crucial to the parser. Hopefully this won't take as long though. 
 
-**I will update log later today with my results.**
+**EDIT: 5:50PM**
+
+I can not for the life of me figure out this test failing issue. After moving some tests from `cruise/umple/compiler/` to `cruise/umple/parser` it causes the `MetricsCollector` test to fail. But if the tests were kept in the old location, the parser tests fail -- but `MetricsCollector` passes. I don't understand how the tests could be connected at all like this.
+
+The other curious thing is that once (and only once), the testJava `multipleDoActivitiesInNestedStateMachine` failed on me with the reason:
+
+```
+Index: 1, Size: 1
+
+java.lang.IndexOutOfBoundsException: Index: 1, Size: 1
+at java.util.ArrayList.rangeCheck(ArrayList.java:653)
+at java.util.ArrayList.get(ArrayList.java:429)
+at cruise.statemachine.test.CourseWMultiDo.getLog(CourseWMultiDo.java:59)
+at cruise.statemachine.test.DoActivityTest.multipleDoActivitiesInNestedStateMachine(DoActivityTest.java:128)
+```
+
+I've done multiple compiles and tests since, and this one hasn't reoccurred. It's just strange since I never touched this file directly, or any of the files relating to it.
 
 ### Mar 13, 2016
 
