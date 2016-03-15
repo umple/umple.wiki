@@ -33,6 +33,7 @@ at cruise.statemachine.test.DoActivityTest.multipleDoActivitiesInNestedStateMach
 I've done multiple compiles and tests since, and this one hasn't reoccurred. It's just strange since I never touched this file directly, or any of the files relating to it.
 
 **EDIT: 8:10PM**
+
 Tim emailed me a little while ago with information regarding the `multipleDoActivitiesInNestedStateMachine` failure. Apparently it's a problem that occurs due to timing about 1% of the time it is run. I'm glad I'm not responsible for it!
 
 I'm still trying to single out the problem regarding the other failing umple test.
