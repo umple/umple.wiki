@@ -32,6 +32,15 @@ at cruise.statemachine.test.DoActivityTest.multipleDoActivitiesInNestedStateMach
 
 I've done multiple compiles and tests since, and this one hasn't reoccurred. It's just strange since I never touched this file directly, or any of the files relating to it.
 
+**EDIT: 8:10PM**
+Tim emailed me a little while ago with information regarding the `multipleDoActivitiesInNestedStateMachine` failure. Apparently it's a problem that occurs due to timing about 1% of the time it is run. I'm glad I'm not responsible for it!
+
+I'm still trying to single out the problem regarding the other failing umple test.
+
+I decided to start from basics and run the tests without any of the parser tests present, and the `MetricsCollectionsTest` didn't fail. Then I tried running it with only the `CoupleTest`, and it also didn't fail. Then, running it with `CoupleTest` and `ParserTest` caused a failure. 
+
+It looks like one of the parser tests being present in the `parser/` directory is somehow causing the `MetricsCollectionsTest` to fail for some reason. I have no idea why, but I guess the next little bit will be singling out the problematic file (or files) and isolating it from the rest. I'm hoping this is due to a test itself, and not due to some obscure error like the number of tests (or combination of tests) that cause this failure. 
+
 ### Mar 13, 2016
 
 Yesterday it took me under an hour to find the appropriate place to fix [issue #768](https://github.com/umple/umple/issues/768), and yet -- due to a reinstall -- it took me many hours to get it to generate code with JET.
