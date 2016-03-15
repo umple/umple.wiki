@@ -42,11 +42,14 @@ I decided to start from basics and run the tests without any of the parser tests
 
 It looks like one of the parser tests being present in the `parser/` directory is somehow causing the `MetricsCollectionsTest` to fail for some reason. I have no idea why, but I guess the next little bit will be singling out the problematic file (or files) and isolating it from the rest. I'm hoping this is due to a test itself, and not due to some obscure error like the number of tests (or combination of tests) that cause this failure. 
 
-**EDIT 8:50PM**
+**EDIT: 8:50PM**
 
 I've isolated the test that seems to be sparking the `MetricsCollectionsTest` failure (although I still fail to understand why it's the problem). Any time `ParserTest` is present in `cruise/umple/parser` instead of `cruise/umple/compiler` it causes 2 of the 10 metrics tests to fail.
 
 I wonder if this has something to do with the order in which JUnit tests are executed?
+
+The really weird thing that I've just discovered is that the sheer existence of a test named `ParserTest` seems to cause it to fail, even if the entire file is commented out (except for the class declaration). This is insanely bizarre.
+
 
 ### Mar 13, 2016
 
