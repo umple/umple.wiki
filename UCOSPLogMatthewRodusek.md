@@ -6,6 +6,18 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 15, 2016
+**1:00AM**
+
+I finally found the problem with the tests! The `ErrorTypeSingleton` was causing problems between the two different test-cases. I'm not 100% sure on the specifics of how or why, but it appears that a call to `ErrorTypeSingleton.getInstance().reset()` solved this. I found this out by looking through other JUnit files that made use of the singleton, and noticed that this was often the first call prior to constructing an `UmpleModel`. I am guessing that, without resetting, it won't always properly throw exceptions.  
+
+The reason I think this is because the Collector's `analyze(..)` method makes use of a try-catch block, where it only returns `false` on a thrown exception (both failing tests were expecting `false` but receiving `true` instead). This was made harder to discover since it only catches a generic `Exception` instead of specifying which Exception to look out for. It's complicated even further by the fact that the throwing methods don't have `throws` declarations to easily find methods that throw Exceptions. Gah.
+
+I'm going to guess the tests were able to successfully pass in the past by luck due to the order in which tests were executed. By moving the tests to a new directory, it must have also changed the order the tests were executed which resulted in this issue.
+
+I'm just gonna tack this whole event on as another reason as to why I dislike Singletons. It took quite a few hours to find out, only to be fixed by a 1-liner.
+
+
 ### Mar 14, 2016
 
 Before I went to bed last night, I took one last stab at Umple and corrected most of my failing JUnit tests. It was actually a lot easier to fix than I had realized, as it turns out that the directory structure needed to match the package name. Some of the tests were renamed from `cruise.umple.compiler` to `cruise.umple.parser` accordingly, which meant the tests originally in `cruise/umple/compiler` needed to be moved to a different directory of `cruise/umple/parser`. I'm not sure why that made a difference, but it seemed to fix it.
