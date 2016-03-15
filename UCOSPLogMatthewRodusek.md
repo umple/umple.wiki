@@ -50,6 +50,11 @@ I wonder if this has something to do with the order in which JUnit tests are exe
 
 The really weird thing that I've just discovered is that the sheer existence of a test named `ParserTest` seems to cause it to fail, even if the entire file is commented out (except for the class declaration). This is insanely bizarre.
 
+**EDIT: 11:30PM**
+
+Apparently I was wrong about it failing as long as the class exists in the last edit. I wasn't aware that the `tumple` script doesn't actually *compile* the tests, it just runs them. After many. many. many... tests I have discovered that the issue is somehow related to the `ErrorTypeSingleton` tests in `ParserTest`. It looks like any of the tests that invoke the singleton somehow cause the `MetricsCollectorTest` to fail. Still no idea why it is, but at least I have a solid lead now.
+
+It's just strange that the failing tests are relating to files not existing, not from any directly visible reference to the `ErrorTypeSingleton`. I need to look into this even further. 
 
 ### Mar 13, 2016
 
