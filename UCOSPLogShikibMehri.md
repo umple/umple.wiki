@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 # Log Entries
 ### Mar 17, 2016
 
-I added the grammar code and parsing code to implement the ability to differentiate between code injections into custom/generated/all methods. 
+I added the grammar code and parsing code to implement the ability to differentiate between code injections into custom/generated/all methods. What I essentially had was a working implementation of code injections into custom/generated/all methods, that worked locally.
 
 Yesterday, I pushed my code to my repo, but noticed that it failed integration tests on my open pull request. Since then, I've been trying to figure out why the build is failing. 
 
