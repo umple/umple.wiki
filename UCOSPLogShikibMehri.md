@@ -5,6 +5,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Mar 17, 2016
+
+I added the grammar code and parsing code to implement the ability to differentiate between code injections into custom/generated/all methods. 
+
+Yesterday, I pushed my code to my repo, but noticed that it failed integration tests on my open pull request. Since then, I've been trying to figure out why the build is failing. 
+
+I've been trying to backtrack my code until I determine what exactly is making the build fail. It seems like it's most likely an issue with the changes to the grammar. The thing that is making it super difficult to debug is the fact that the `/umple/dist/qa/cruise.umple/all-tests.html` page isn't showing any failures -- even though the build says that the `cruise.patterns.test.CodeInjectionTest FAILED`.
+
 ### Mar 14, 2016
 
 This week, I've fixed the issue I've been dealing with for the past while. The way I did this is by calling a separate method to identify applicable code injections for custom methods. The applicable code injections were initially an empty list. After doing a first build (this is important to get rid of generated code) and then a full build, this fixed the issues I was having.
