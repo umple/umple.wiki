@@ -6,6 +6,16 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 18, 2016
+
+Today I've been working quite heavily on fixing a few line comments that have been broken since the previous refactor with `getRelativePath(...)`. The original refactor seems to have caused a lot more issues than intended, and this is in-part due to me attempting to achieve a syntax of `getRelativePath(<lang>)`, as I was informed to do. 
+
+Given the results of this, it appears that having the syntax that simple may not actually be feasible after all, since the relative path is calculated multiple times for various elements -- for example between method declarations, class declarations, etc. Thus the only way that I can think for that syntax to be feasible is to do an obfuscated form of parameter-passing with a method. I originally used this since it worked properly for evaluating the `@umplesource` tags, thus it didn't appear to be broken at all. However, in retrospect it caused many issues for individual line comments -- and not always in easy-to-find areas either.
+
+While I've been doing this I've also taken the time to implement `@umplesource` tags and line comments in the Java Interface generator. For some reason they were never implemented in interfaces before this. This may be due to the fact that `UmpleInterface` never contained any associations with `Comment`s, and because it was unable to acquire a relative path from a `Position`, back with the way it was written before. 
+
+That's what I'm working on so far. After this I am going to be back to removing all traces of the compiler from the parser, which includes `UmpleFile`. I think I'm finally getting close to completing this part of the project; it's required an awful lot more refactoring than I initially realized, and a lot of understanding of different components around the system.
+
 ### Mar 15, 2016
 **1:00AM**
 
