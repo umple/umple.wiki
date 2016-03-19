@@ -5,6 +5,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Mar 19, 2016
+
+Since my last post, I fixed the issue with the codeLang. I did this by explicitly saying in the grammar that the operationSource must be one of "custom"/"all"/"generated". This led to a successful test pass.
+
+I modified tests I had written earlier and added new ones. I've now updated the pull request with the new tests and all of the latest code. If it passes (I think it most likely will), it means the pull request is ready to go through as all of the changes are now working.
+
 ### Mar 18, 2016
 
 I've fixed the main issue that's been holding me back. When writing the code, I made the assumption that all code injections would go through the process of being parsed (at which point the injections with unspecified source would have their operationSource set to be "generated"), however this isn't the case and there are many CodeInjections created programatically. This was a simple fix and it led to the majority of the failing tests to pass.
