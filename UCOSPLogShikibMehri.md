@@ -5,6 +5,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Mar 18, 2016
+
+I've fixed the main issue that's been holding me back. When writing the code, I made the assumption that all code injections would go through the process of being parsed (at which point the injections with unspecified source would have their operationSource set to be "generated"), however this isn't the case and there are many CodeInjections created programatically. This was a simple fix and it led to the majority of the failing tests to pass.
+
+Right now, I'm dealing with one more issue. This is an issue that occurs when the codeLang is specified in the injection. I'm not 100% sure what is going on right now -- but my preliminary observations lead me to believe that the operationSource is being set to be the value of the operationName and the operationName is being set to be the codeLang.
+
+I will look more into this tonight, and ask Tim/Vahdat, if I'm unable to figure it out soon.
+
 ### Mar 17, 2016
 
 I added the grammar code and parsing code to implement the ability to differentiate between code injections into custom/generated/all methods. What I essentially had was a working implementation of code injections into custom/generated/all methods, that worked locally.
