@@ -6,6 +6,12 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 20, 2016
+
+Apparently I missed a few emails from the forums where it was discussed that the jet generation was to be shut-down for good. After the last conference call I was under the impression that some of the Jet-related code was going to remain open and available for work while others were shut-down, but I guess this is not the case. Not entirely sure what my next course of action is with regards to the one fix -- but it looks like it will have to wait. I guess it's my fault for not keeping up with the emails from the forums (Google auto-sorts them into a 'forums' section and doesn't give me notifications when they arrive, so I often miss them). I've reached out to Vahdat about this, but I suspect it will just have to wait 
+
+Otherwise I've returned to the parser work. I've finally narrowed down the coupling to `cruise.umple.compiler.UmpleFile`, which I'm working on removing, and `cruise.umple.compiler.exception.UmpleCompilerException` which is used in the `ErrorTypeSingleton`. Other than that I need to find a way to remove `cruise.umple.analysis` from the `RuleBasedParser` since it is **heavily** tied with it. Some things may be easy to extract, but others will likely be difficult. 
+
 ### Mar 18, 2016
 
 Today I've been working quite heavily on fixing a few line comments that have been broken since the previous refactor with `getRelativePath(...)`. The original refactor seems to have caused a lot more issues than intended, and this is in-part due to me attempting to achieve a syntax of `getRelativePath(<lang>)`, as I was informed to do. 
