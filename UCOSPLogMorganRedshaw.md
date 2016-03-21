@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### March 21, 2016
+
+In the last few days, I was able to add in the Umple templates for Ruby and Sql, as well as a few spaces changes for Ruby code that would allow the tests to work.
+
+However, converting the Java templates appears to be far more difficult. For some reason, I am getting an error where some of the code the JavaSpecGenerator creates is the line "You forgot to include specializationSkip.jet". This appears to be caused by mismatching brackets and if-else statements, since I haven't seen this error with the JET templates.
+
+I will hopefully figure this out today or tomorrow, so I can finish up the switch to templates by tomorrow.
+
 ### March 17, 2016
 
 I have been able to get the Umple build to use php Umple templates, rather than JET, and also rebuild them during the compilation process.
