@@ -6,6 +6,47 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 22, 2016: 3:30AM
+
+I've spent quite a few hours going over the `GrammarAnalyzer` code, and I think I *finally* understand what it's doing, and how to deal with it. 
+
+I've been concerned about the `Analyzer` classes being constructed using reflection in the `makeAnalyzer(...)` method, particularly because it tight quite tightly to `cruise.umple.analysis`. After going through what the actual `Analyzer` class is doing, however, it begins to make a bit more sense.
+
+`Analyzer` is just a superclass of all the different rules that need to be analyzed through specific means. Analyzers can implement up to two methods: `prepare(Token token)` and `analyze(Token token)`. `prepare(...)` is called before `analyze(...)`, acting almost like a constructor/initializer by giving time to initialize different data elements that will then be used in `analyze(...)`. Alternatively, this could be used to sanitize/strip token input for consumption after. `analyze(...)`, as the name suggests, is the actual analysis of the token. These analyzers are often called from outside for consumption, such as in the `UmpleInternalParser`.
+
+`Analyzer` is simply used to construct other analyzers that inherit from it, constructing the appropriate ones by the rule names so that the rules get analyzed correctly.
+
+So that's how the `Analyzer` class alone works; now how does this all tie into `GrammarAnalyzer`? Currently, the `GrammarAnalyzer` constructs all analyzers by using reflection, attempting to instantiate it given the fully qualified classpath and the string rule-name to use. If it succeeds, then it's added to a running list of analyzers. If it fails because it doesn't exist, then it quitely ignores it and continues. Basically, at the moment, it brute-forces instantiating every type of analyzer for all rules in the grammar, even though only a few actually will exist.
+
+Right now, this method is only working with `cruise.umple.analysis.<some analyzer>Analyzer` -- but I plan to change that shortly. For the time being I will make the classpath assignable (`setClasspath(String)` or something), but I would like to add to that in the future. I dislike using this reflection method because, though it's automated, it's also quite limited in that it requires the full path, and would need to be changed if ever the package name changes (instead of having a lot of it automated or successfully inferred). 
+
+It'd be much nicer if instead the user could manually assign which Analyzers exist for each string either individually, or in bulk. Still using java's reflection, this could be done with `Class` objects and string identifiers, or using generics in a function and string identifiers. Something to the effect of:
+
+```
+void makeAnalyzer<T extends Analyzer>(String identifier){
+  // do something with identifier and T.getClass()
+}
+```
+
+That's just my thoughts on the matter. Might be a little more cumbersome to write for many classes (such as Umple's ~64 analyzers), but even that could be automated through other means -- for example by loading the data from a file.
+
+Anyway, that was off-topic. Since this `Analyzer` class has no **real** ties with `cruise.umple.compiler`, I figured it was quite suiting to have it moved to `cruise.umple.parser.analysis` instead. Now, any and all Analyzers must extend `cruise.umple.parser.analysis.Analyzer` any time they wish to add new analyzers to their parser.
+
+
+The other thing I figured out while working was how I can get around the `use <umplefile>` statement. The `GrammarAnalyzer` actually came pre-designed with the idea of ActionTokens; tokens that, when parsed, execute useful actions (`ParserAction`). Currently, only one is being assigned in the constructor of `RuleBasedParser` that handles "useStatement"s by reading the source file and parsing/analyzing it as well. I plan to take this functionality and make it work by use of a simple function (addAction or something), and this will be done in the construction of the RuleBasedParser somewhere in the model or compiler instead. 
+
+After that, all that should be left is removing UmpleModel. And now that I understand how the parser is automatically-parsing new files, I think I can solve this issue; I just need to figure out how. Hopefully after this I will be all set to bring this to a separate repo to compile and run as an independent project.
+
+**In My Opinion**: Having had to pour through a lot of the `RuleBasedParser` code, I really do have to say it is a wreck and could use an overhaul. Right now it has many static variables that get initialized only once, but the class is never handled like a singleton (which would at least indicate that it's a single-instantiated class). Instead other classes construct a `RuleBasedParser` that refers to the same parser's grammar, but not to the same things like root tokens.  Not only does this kill readability, but it's also created it's own form of spaghetti code.
+
+`GrammarAnalyzer` and `RuleBasedParser` both pingpong off each other to produce results. `RuleBasedParser` constructs a `GrammarAnalyzer` which constructs a `RuleBasedParser` (this one has the same grammar as the first, but different tokens) and handles dispatch of some of the `RuleBasedParserThreads`. When a parser parses, it gets the parse result from the `GrammarAnalyzer` and assigns the root token to its parser's root-token.
+
+Most of the statics could have been eliminated by creating a copy constructor or reference-passing important variables like the grammer. Or, alternatively, the GrammarAnalyzer could have worked as an internal class that would have direct access to the important data that was required. Sadly, due to the current design and how often it's used, changing it would be a rather large feat.
+
+This has made it a nightmare for readability and even more-so for maintenance. It may work and/or be efficient, but it comes at a painful cost. Not to mention this could minimize usefulness of the parser, since it can only be useful for a single grammar.
+
+Moving forward I really strongly believe that this should, at some point, be overhauled in favor of a cleanly written one. 
+
 ### Mar 20, 2016
 
 Apparently I missed a few emails from the forums where it was discussed that the jet generation was to be shut-down for good. After the last conference call I was under the impression that some of the Jet-related code was going to remain open and available for work while others were shut-down, but I guess this is not the case. Not entirely sure what my next course of action is with regards to the one fix -- but it looks like it will have to wait. I guess it's my fault for not keeping up with the emails from the forums (Google auto-sorts them into a 'forums' section and doesn't give me notifications when they arrive, so I often miss them). I've reached out to Vahdat about this, but I suspect it will just have to wait 
