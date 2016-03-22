@@ -1,4 +1,6 @@
-When configuring a JET project, the naming convention is UmpleToX where X is the target language.  Currently we support:
+Update: This page now refers to UmpleTL. Jet is no longer used
+
+When configuring a UmpleTL projects, the naming convention is UmpleToX where X is the target language.  Currently we support:
 
 ```
   UmpleToJava
