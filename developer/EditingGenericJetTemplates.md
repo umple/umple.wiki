@@ -1,3 +1,5 @@
+THIS FILE IS OUT OF DATE
+
 Code generation is currently done using JET Templates.  Code generation can be seen as querying the meta model to determine the types of code to generate (generic to all languages), and then to actually output the generated code (specific to all languages).
 
 Any file that resembles the following is earmarked as a generic JET Template
