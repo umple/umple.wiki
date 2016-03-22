@@ -72,9 +72,9 @@ Key methods are:
 
 Similarly named files are used to generate other languages.
 
-Generated code for many languages is specified using jet files found in the UmpleToX directories, such as [UmpleToJava/templates](
-https://github.com/umple/umple/UmpleToJava/templates)
-These are compiled in Eclipse by Jet, generating Java source, which is then invoked by files such as [Generator_CodeJava.umpGenerator_CodeJava.ump](https://github.com/umple/umple/cruise.umple/src/Generator_CodeJava.ump), mentioned previously.
+Generated code for many languages is specified using UmpleTL files found in the UmpleToX directories, such as [UmpleToJava/UmpleTLTemplates](
+https://github.com/umple/umple/UmpleToJava/UmpleTLTemplates)
+These are compiled by the Umple compiler, generating Java source using the codegen ant target, which is then copied into cruise.umple/src-gen-UmpleTL and invoked by files such as [Generator_CodeJava.umpGenerator_CodeJava.ump](https://github.com/umple/umple/cruise.umple/src/Generator_CodeJava.ump), mentioned previously.
 
 Generation for 'specialty' outputs such as Ecore and YUML can be found in [cruise.umple/src/Generator_Code.ump](https://github.com/umple/umple/cruise.umple/src/Generator_Code.ump)
 
@@ -95,8 +95,8 @@ The packages in the trunk are described below. Note that within each package the
 
   * [src/](https://github.com/umple/umple/cruise.umple/src): Contains the umple files. Also contains Java files generated from these in its subdirectory 'cruise'. More details of the contents of src are below.
   * [src-gen/](https://github.com/umple/umple/cruise.umple/src-gen): files generated from XText, related to parsing. Should not be edited.
-  * [src-gen-jet/](https://github.com/umple/umple/cruise.umple/src-gen-jet): files generated from Jet, related to code generation. Should not be edited.
-  * [test/](https://github.com/umple/umple/cruise.umple/test): Testcases, under `cruise.umple/*` and `cruise/vml` and test data under `data/`. Note that the project uses test-first development, so tests should always be developed in advance of any work on `src/`
+  * [src-gen-UmpleTL/](https://github.com/umple/umple/cruise.umple/src-gen-UmpleTL): files generated from UmpleTL, related to code generation. Should not be edited (not version controlled).
+  * [test/](https://github.com/umple/umple/cruise.umple/test): Testcases, under `cruise.umple/*` and `cruise/vml` and test data under `data/`. Note that the project uses test-driven development, so tests should always be developed in advance of any work on `src/`
 
 #### Key contents of [src/](https://github.com/umple/umple/cruise.umple/src)
 
