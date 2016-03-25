@@ -6,6 +6,19 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 25: 2016, 2:20AM
+
+I've spent a lot of time today working on removing the `UmpleFile` dependency, and it has not been an easy task. 
+
+One change I am looking to make is to move the parser action for the `useStatement` to be done from outside the class, but the current design forces the use of the `UmpleFile` currently inside of it. I was hoping to use the `ParserDataPackage`s 'getFileName()` method, but even this isn't helpful due to the fact that the file name is just the name and not the path. I could change it to remove that, but apparently it's something that is hoped to be refactored out.
+
+I was also considering changing the data package to contain a `File` object instead of a string filename, but this hasn't been particularly useful as it has resulted in a lot of errors from across many sections of Umple.
+
+I'm also still working on getting the linked files into the `RuleBasedParser` by other means instead of having to use `getLinkedFiles` from `UmpleFile`. It looks like one of the main classes actually keeps a list of filenames to be parsed, and so this may prove to be useful. This will require modifying the Model though to change what can be passed to it. 
+
+Still not 100% sure what to do for the linkage after that though. The current method just appends a series of `use <filename>;` statements to the current file input, effectively shivving the recursive statements in. It's a hackish solution, but without better knowledge of the way in which the couples and everything are produced, I can't see how to change it from its current state. I might just make an overridable hook that will allow the user to specify how to add new files, but I'm not sure just yet.
+
+
 ### Mar 22, 2016: 3:30AM
 
 I've spent quite a few hours going over the `GrammarAnalyzer` code, and I think I *finally* understand what it's doing, and how to deal with it. 
