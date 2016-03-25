@@ -6,7 +6,18 @@ Please record entries in reverse chronological order
 
 ## Date
 
-### Mar 25: 2016, 2:20AM
+### Mar 25, 2016: 1:15PM
+
+Every time I compile I risk the possibility that something has broken but compiles correctly, resulting in the *next* compile breaking everything. This is getting absolutely tedious, as it has resulted in many first-builds having to be done since subsequent builds won't work. 
+
+Every time I think I've found a solution to this problem, it causes further problems instead. It will compile successfully, pass the tests, and then fail on the next compile because something must have changed just enough to not be caught by the tests, but to die a horrible death on the next build. This is entirely caused by trying to remove the heavy and unnecessary integration of `UmpleFile` all over the parser. 
+
+I was trying to make this class work without requiring any polymorphism, but the more i work with this the more I think about how much headache I could be saving if I did just decide to make `GrammarAnalyzer` into a superclass, and have an `UmpleGrammarAnalyzer` that implements it that will be used in Umple directly. My only dislike with this comes from the fact that it would require users of this library to now have to create their own analyzer class and have knowledge of how it works.
+
+I might just have to do this though, since it will simplify many of the problems due to Umple's heavy integration. Part of the issue with doing it using methods and hooks like I was trying to do, is that the `GrammarAnalyzer` currently needs to set up a `ParserAction` in the constructor. And due too the cyclic dependency and construction of the parser, having `RuleBasedParser` -> `GrammarAnalyzer` -> `RuleBasedParser`, it needs to have the `GrammarAnalyzer` have the same `ParserAction` constructed. This means it may not work nicely attempting to assign them with a method, since there could be various points where an assignment may be done.
+
+
+### Mar 25, 2016: 2:20AM
 
 I've spent a lot of time today working on removing the `UmpleFile` dependency, and it has not been an easy task. 
 
