@@ -6,6 +6,25 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Mar 27:
+
+I didn't do any work on Umple yesterday because it was my birthday and I had guests over, but I'm back to work today.
+I finally came up with a way to get around the `UmpleFile` and to pass and handle linked files. To do this, I created a new interface `LinkedFileHandler` that requires users to implement `String onFileLink( String input, File[] linkedFiles )`. This method takes in the input of the current file, along with the File objects for the linked files and then handles the linkage in this delegate handler. In Umple, this will be producing a bunch of `use <filename>.ump` strings and appending it to `input` before returning the value, but it can easily be changed for other people's uses. 
+
+I also managed to find a way to pass in the dependence on `GrammarAnalyzer` to the `ParserAction` by adding the analyzer to `ParserDataPackage`. This way the required information is still accessible.
+
+With all that done, I'm down to a few smaller, but manageable, problems:
+
+  1) I now need to find a way to pass in the linked files from the main. This requires me to pass the dependency all the way from `UmpleModel` -> `UmpleInternalParser` -> `RuleBasedParser`. I'm thinking that I might be able to hackishly fix this by just doing a split on the linked string by doing `getLinkedFiles().split("\nuse ")` or something to produce the string names from the UmpleFiles. At least for now. If I made changes to the constructor for `UmpleModel`, it would require a massive change overall since many tests require the current constructor. 
+
+  2) I need to make sure that all the pieces will work together at once. Currently, by design, it's been a pain to test things due to it building successfully but failing the next build (which Tim provided some helpful suggestions on going around). Still nonetheless, it has made testing to be quite difficult to ensure that it still provides the same output as the original work. 
+
+  3) I may have to modify almost every test that includes the `RuleBasedParser` due to the fact that I have removed the coupling from inside the class to be done externally through hooks now. This means after construction I have to do things like `addParserAction(...)` on the `RuleBasedParser`. 
+
+  4) My final issue is just getting this all into a separate project/repository (however this may be handled) and having it import in correctly. After thoroughly reviewing the code I am nearly positive that there exists no more coupling between other classes after I finish these fixes -- but some things have snuck up on me in the past, meaning I can't be sure.
+
+All of this is manageable. That said, I suspect I won't have this done by *Monday* necessarily, but shortly thereafter at least.
+
 ### Mar 25, 2016: 1:15PM
 
 Every time I compile I risk the possibility that something has broken but compiles correctly, resulting in the *next* compile breaking everything. This is getting absolutely tedious, as it has resulted in many first-builds having to be done since subsequent builds won't work. 
