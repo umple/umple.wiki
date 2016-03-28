@@ -8,6 +8,17 @@ Please record entries in reverse chronological order
 
 ### Mar 28, 2016:
 
+####Update 5:00PM
+
+I'm still working on the failing tests. For some reason, once I switched everything over from `UmpleFile` to `File`, every test began to fail for different reasons. Some were "NullPointer" exceptions, others were "Index out of bounds", or just simply "expected `<some random thing>`". I'm not sure what exactly is the problem here, but it's quite annoying that this is occurring. 
+
+I'm beginning to suspect this has something to do with the static variables in `RuleBasedParser`. The parser is created in many tests (and originally it had to be changed in tests in order to make it compile properly, since it originally expected an `UmpleFile` instead of a `File`), and it often is only constructed without ever reading the rules. My understanding is that it is doing this since the rules and everything are handled statically, meaning that by constructing a new one it still points to the one with generated rules from somewhere outside of the test-cases.
+I feel like this may be part of the problem though. Perhaps the tests aren't being run in the right order, or perhaps the construction isn't quite working right; I'm not sure exactly what the cause is, but it's the only reason that makes sense to me.
+
+Currently, Umple compiles anything properly -- including itself. It's strictly the test-cases that are dying a horrible, horrible death and making this even harder. I'm not sure why the original design was to create multiple RuleBasedParsers instead of just simply doing `model.getRuleBasedParser()` or something. Right now, the static variables appear to be the cause of virtually all the problems. I've reverted back to a previous building version that still contained `UmpleFile`s, and will work from here for now.
+
+####3:00AM
+
 I'm very close to releasing a pull request that should remove *all* ties of umple from the parser, but I encountered a very difficult issue that has held me up for almost an hour. 
 
 In attempting to update the parser to take `File` instead of `UmpleFile`, I had to modify many different tests in order to make it work. However, one of the tests constructed a large quantity of java/php/ruby files that then caused a series of huge compilation issues at command line! I'm not sure which file in particular is the cause of this, or why the files weren't deleted, but this caused even further problems. This issue couldn't be simply fixed by using a previous Umple jar or even doing a first-build. Because it failed midway through the tests, the java files were attempting to be compiled -- but failing -- even in the first build. I had to reset back to a previous revision and manually delete the generated files (wrote a script to do it quickly). That was a pain that took away a decent amount of work.
