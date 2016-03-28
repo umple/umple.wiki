@@ -6,7 +6,19 @@ Please record entries in reverse chronological order
 
 ## Date
 
-### Mar 27:
+### Mar 28, 2016:
+
+I'm very close to releasing a pull request that should remove *all* ties of umple from the parser, but I encountered a very difficult issue that has held me up for almost an hour. 
+
+In attempting to update the parser to take `File` instead of `UmpleFile`, I had to modify many different tests in order to make it work. However, one of the tests constructed a large quantity of java/php/ruby files that then caused a series of huge compilation issues at command line! I'm not sure which file in particular is the cause of this, or why the files weren't deleted, but this caused even further problems. This issue couldn't be simply fixed by using a previous Umple jar or even doing a first-build. Because it failed midway through the tests, the java files were attempting to be compiled -- but failing -- even in the first build. I had to reset back to a previous revision and manually delete the generated files (wrote a script to do it quickly). That was a pain that took away a decent amount of work.
+
+I'll be working more on this throughout the day to hopefully get the PR in. Then it will be just figuring out where the parser will be moved to, and how it will be imported into the project.
+
+I made sure to test that the changes so far work independently of Umple. I created a separate umple project that contains symlinks to all the umple files used in the Parser (e.g. RuleBasedParser.ump, etc), and a Master.ump file that brings them  all together. Then I wrote a small script that simple compiles it with Umple, followed by with java into a separate directory. 
+
+As long as I can get all the tests to pass successfully, then this work should be mostly done.
+
+### Mar 27, 2016:
 
 I didn't do any work on Umple yesterday because it was my birthday and I had guests over, but I'm back to work today.
 I finally came up with a way to get around the `UmpleFile` and to pass and handle linked files. To do this, I created a new interface `LinkedFileHandler` that requires users to implement `String onFileLink( String input, File[] linkedFiles )`. This method takes in the input of the current file, along with the File objects for the linked files and then handles the linkage in this delegate handler. In Umple, this will be producing a bunch of `use <filename>.ump` strings and appending it to `input` before returning the value, but it can easily be changed for other people's uses. 
