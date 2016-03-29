@@ -8,6 +8,16 @@ Please record entries in reverse chronological order
 
 ### Mar 28, 2016:
 
+###Update 11:50PM
+
+Good news, finally. After working through the test-cases one-by-one to find the source of the issue, it turns out that part of the issue was coming from the handlers being assigned as non-static. Given the way that the `RuleBasedParser` is constructed and contains static variables that are kept across instantiations, it is also important to keep the handlers static as well -- otherwise not assigning it somewhere may change the analyzer's data -- which is not good.
+
+Another source of the issue was the way that I was passing linked files. My method expected the source file, along with the files to be linked with the main file. Now, this shouldn't itself be a problem -- except for the fact that in `init(File file)` I call `init(file, null)` -- effectively passing an empty list of linked files. This was giving -- depending on the case -- nullpointer exceptions along with index-out-of-bounds errors. This, obviously, is not desireable -- and thus I have since fixed it.
+
+I need to clean up and squash some of my commits together to make them a little more coherent, but after that I will be pushing to `origin` and will wait for the travis build. If all is good, I should be issuing a PR soon and then all that's left is extracting it to a separate project/directory/repository (depending on how it's handled) and then adding it to the build step.
+
+It is such a relief that all is working well now. It was really intimidating to see a huge collection of errors like that.
+
 ####Update 5:00PM
 
 I'm still working on the failing tests. For some reason, once I switched everything over from `UmpleFile` to `File`, every test began to fail for different reasons. Some were "NullPointer" exceptions, others were "Index out of bounds", or just simply "expected `<some random thing>`". I'm not sure what exactly is the problem here, but it's quite annoying that this is occurring. 
