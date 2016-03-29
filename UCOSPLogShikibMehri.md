@@ -5,6 +5,76 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Mar 28, 2016
+
+I haven't posted a log entry for a while -- as this has been a busy week. I did work on Umple all day today and got quite a bit done. I have working functionality that allows me to target code injections at specific methods based on their parameters.
+
+I've copy pasted the examples from my pull request below:
+
+```
+class A {
+  void foo(String a) {
+    [...]
+  }
+
+  void foo(int a) {
+    [..]
+  }
+}
+```
+
+You can now specify the parameters in certain ways to target those methods specifically:
+
+If you want to inject into the first method and only the first method:
+
+```
+before custom foo(String) {
+  [...]
+}
+```
+
+Or if you want to inject only into the second method:
+
+```
+before custom foo(int) {
+  [...]
+}
+```
+
+Or if you want to inject into both:
+
+```
+before custom foo(...) {
+  [...]
+}
+```
+
+This also injects into both (if parameters unspecified -- it is presumed that you don't care about them):
+
+```
+before custom foo {
+  [...]
+}
+```
+
+You can also just use multiple code injections on the same line and specify parameters for all of them:
+
+```
+before custom foo(int),foo(String) {
+  [...]
+}
+```
+
+In terms of what I did with regards to testing (again copy pasted from PR):
+
+Cleaned up some of the tests that needed to be changed (for minor and justifiable reasons) due to my changes to the grammar. Added in new test files to test this functionality -- covering all of the examples that I mentioned above.
+
+At this point in time what I've finished is only targeted at custom code injections. This was mostly out of choice -- because we definitely want this functionality for custom code injections -- but I'm not sure how useful it would be for injections into generated methods. If, Tim/Vahdat think it is important to include for those two, I'll just have to hunt down every call to `getApplicableCodeInjections` and change the parameters to it and pass in the method parameters as well as the name.
+
+As long as the PR is accepted (waiting on the CI right now), all I need to do over the remaining two weeks is make my implementation work with other languages (cpp/ruby/php is all I need to do to the best of my knowledge). 
+
+I expect cpp to be straightforward given the code for Java. I don't think ruby will be a problem (I'm familiar with Python, and expect ruby to be mostly similar). I'm a bit worried about PHP as I've never used it and I'm not too familiar with the syntax -- but I should be able to figure it out over the course of two weeks.
+
 ### Mar 19, 2016
 
 Since my last post, I fixed the issue with the codeLang. I did this by explicitly saying in the grammar that the operationSource must be one of "custom"/"all"/"generated". This led to a successful test pass.
