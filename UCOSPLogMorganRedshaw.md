@@ -6,6 +6,16 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### March 24-26, 2016
+
+Spent quite a bit of time on the automatic converter, and it can now automatically translate everything that I intend on it handling. There are still some things that must be done by hand (like changing the template to not add a newline for the first line of the generated source code), but I don't anticipate them ever being handled.
+
+Once I create the pull request for this change, all I will be doing for the converter/Umple will be refactoring for the converter and documentation.
+
+### March 22-23, 2016
+
+Managed to finish up shifting from JET templates to Umple templates. Also, uploaded my converter to the Umple organization. It still has quite a bit of work left, but best to have it be stored on more than just my computer.
+
 ### March 21, 2016
 
 In the last few days, I was able to add in the Umple templates for Ruby and Sql, as well as a few spaces changes for Ruby code that would allow the tests to work.
