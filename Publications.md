@@ -11,11 +11,40 @@ See also the CiteULike page for Umple: http://www.citeulike.org/groupfunc/18117/
 
 See also the Mendeley page for Umple: http://www.mendeley.com/groups/3493941/umple/
 
+  * **J21  Abdelzad, V, and Lethbridge, T.C. (2015) “Promoting Traits into Model-Driven Development”, Software and Systems Modeling, Springer, DOI 10.1007/s10270-015-0505-x**
+
+> #### Abstract
+
+> Traits, as sets of behaviors, can provide a good mechanism for reusability. However, they are limited in important ways and are not present in widely used program- ming and modeling languages and hence are not readily available for use by mainstream developers. In this paper, we add UML associations and other modeling concepts to traits and apply them to Java and C++ through model-driven development. We also extend traits with required interfaces so dependencies at the semantics level become part of their usage, rather than simple syntactic capture. All this is accom- plished in Umple, a textual modeling language based upon UML that allows adding programming constructs to the model. We applied the work to two case studies. The results show that we can promote traits to the modeling level along with the improvement in flexibility and reusability.
+
+> http://dx.doi.org/10.1007/s10270-015-0505-x
+
+
+  * **C104. Husseini Orabi, M., Husseini Orabi,A., Lethbridge, T.C. (2016) “Umple as a component-based language for the development of real-time and embedded applications”, Modelsward 2016**
+
+> #### Abstract
+
+> Component-based development enforces separation of concern to improve reusability and maintainability. In this paper, we show how we extended Umple (http://try.umple.org) to support component-based development. The development of components, ports, and connectors is enabled using easy-to-comprehend keywords. Development is supported in both textual and visual representations. The design pattern followed in our implementation is the active object pattern. We show a comparison between Umple and other modelling tools. We show that Umple has a set of component features comparable to commercial modelling tools, but is the most complete, particularly with regard to code generation, among the open source tools.
+
+> https://www.researchgate.net/publication/299578861_Umple_as_a_component-based_language_for_the_development_of_real-time_and_embedded_applications
 
 
   * **C102. Aljamaan, H. Lethbridge T.C., Garzon, M. (2015) “UmpleRun: a Dynamic Analysis Tool for Textually Modeled State Machines using Umple”, EXE 2015, CEUR, to appear**
 
+> #### Abstract
+
+> In this paper, we present a tool named UmpleRun that allows modelers to run the textually specified state machines under analysis with an execution scenario to validate the model's dynamic behavior. In addition, trace specification will output execution traces that contain model construct links. This will permit analysis of behavior at the model level.
+
+> http://ceur-ws.org/Vol-1560/paper3.pdf
+
+
   * **C101. Aljamaan, H., Lethbridge T.C. (2015) “MOTL: a Textual Language for Trace Specification of State Machines and Associations”, Cascon 2015, ACM**
+
+> #### Abstract
+
+> In a  model-driven  development (MDD) environment  where  most or all of the source code is generated from models, there is a lack of tools  for model-level tracing,  in  whichgenerated  execution traces can  be linked to  model  level  constructs. This  lack  of  tools might  inhibit  the  use  of  MDD,  since  it  forces  modelers  to  do dynamic analysis at a lower level of abstraction. In this paper, we propose  a  solution  allowing  modelers  to  textually  specify  the tracingof modeling  constructs:  attributes,state  machines  and associations  using  Umple.  The  resulting  execution  traces  then contain   model   construct   links.   We   describe   the   syntax   and semantics  of  the  language,  as  well  as  the  generated  execution traces, and give an example. 
+
+> https://www.researchgate.net/publication/299578697_MOTL_a_Textual_Language_for_Trace_Specification_of_State_Machines_and_Associations
 
   * **C97, Garzon, M., Aljamaan, H., Lethbridge, T., (2015) “Umple: A Framework for Model Driven Development of Object-Oriented Systems”, 22nd IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER), pp494-498**
 
