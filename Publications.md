@@ -42,17 +42,44 @@ See also the Mendeley page for Umple: http://www.mendeley.com/groups/3493941/ump
 
 > #### Abstract
 
-> In a  model-driven  development (MDD) environment  where  most or all of the source code is generated from models, there is a lack of tools  for model-level tracing,  in  whichgenerated  execution traces can  be linked to  model  level  constructs. This  lack  of  tools might  inhibit  the  use  of  MDD,  since  it  forces  modelers  to  do dynamic analysis at a lower level of abstraction. In this paper, we propose  a  solution  allowing  modelers  to  textually  specify  the tracingof modeling  constructs:  attributes,state  machines  and associations  using  Umple.  The  resulting  execution  traces  then contain   model   construct   links.   We   describe   the   syntax   and semantics  of  the  language,  as  well  as  the  generated  execution traces, and give an example. 
+> In a  model-driven  development (MDD) environment  where  most or all of the source code is generated from models, there is a lack of tools  for model-level tracing,  in  whichgenerated  execution traces can  be linked to  model  level  constructs. This  lack  of  tools might  inhibit  the  use  of  MDD,  since  it  forces  modelers  to  do dynamic analysis at a lower level of abstraction. In this paper, we propose  a  solution  allowing  modelers  to  textually  specify  the tracingof modeling  constructs:  attributes, state  machines  and associations  using  Umple.  The  resulting  execution  traces  then contain   model   construct   links.   We   describe   the   syntax   and semantics  of  the  language,  as  well  as  the  generated  execution traces, and give an example. 
 
 > https://www.researchgate.net/publication/299578697_MOTL_a_Textual_Language_for_Trace_Specification_of_State_Machines_and_Associations
 
   * **C97, Garzon, M., Aljamaan, H., Lethbridge, T., (2015) “Umple: A Framework for Model Driven Development of Object-Oriented Systems”, 22nd IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER), pp494-498**
 
+> #### Abstract
+
+> Huge  benefits  are  gained  when  Model  Driven  En-gineering  are  adopted  to  develop  software  systems.  However, it  remains  a  challenge  for  software  modelers  to  embrace  the MDE  approach.  In  this  paper,  we  present  Umple,  a  framework for Model Driven Development in Object-Oriented Systems that can  be  used  to  generate  entire  software  systems  (Model  DrivenForward Engineering) or to recover the models from existing software systems (Model Driven Reverse Engineering). Umple models are  written  using  a  friendly  human-readable  modeling  notation seamlessly  integrated  with  algorithmic  code.  In  other  words,  wepresent a model-is-the-code approach, where developers are more likely  to  maintain  and  evolve  the  code  as  the  system  maturessimply  by  the  fact  that  both  model  and  code  are  integrated  asaspects  of  the  same  system.  Finally,  we  demonstrate  how  the framework  can  be  used  to  elaborate  on  solutions  supporting different scenarios such as software modernization and program comprehension.
+
+> https://www.researchgate.net/publication/275523088_Umple_A_Framework_for_Model_Driven_Development_of_Object-Oriented_Systems
+
+
   * **C96, Abdelzad, V., Aljamaan, H., Adesina, O., Garzon, M., Lethbridge, T., (2014) “A Model-Driven Solution for Financial Data Representation Expressed in FIXML”, Proc, Transformation Tool Contest 2014, York, UK, CEUR http://ceur-ws.org/Vol-1305/paper15.pdf**
 
-  * **C95. Lethbridge, T., (2014) “Umple: An Open-Source Tool for Easy-To-Use Modeling, Analysis, and Code Generation”, Models 2014, Valencia Spain, CEUR, http://ceur-ws.org/Vol-1255/paper6.pdf**
+> #### Abstract
+
+> In this paper, we propose a solution based upon Umple for data transformation of Financial Informa-tion eXchange protocol (FIXML). The proposed solution includes syntactic and semantic analysisand automatic code generation.  We discuss our solution based on development effort, modularity,complexity,  accuracy,  fault tolerance,  and execution time factors.  We have applied our technique to  a  set  of  FIXML  test  cases  and  evaluated  the  results  in  terms  of  error  detection  and  executiontime.  Results reveal that Umple is suitable for the transformation of FIXML data to object-oriented languages. 
+
+> https://www.researchgate.net/publication/269635268_A_Model-Driven_Solution_for_Financial_Data_Representation_Expressed_in_FIXML
+
+
+  * **C95. Lethbridge, T., (2014) “Umple: An Open-Source Tool for Easy-To-Use Modeling, Analysis, and Code Generation”, Models 2014 Demonstration Track, Valencia Spain, CEUR, **
+
+> #### Abstract
+
+> We demonstrate the Umple technology, which allows software de- velopers to blend abstract models, including class-, state- and composite struc- ture diagrams textually into their Java, C++ or PhP code. Umple is targeted at developers who prefer textual programming but also want additional abstractions in order to simplify their software and improve its quality. Umple devel- opment has involved over 60 people, mostly at Canadian and US universities, and is used to develop itself. Several systems have been umplified – converted into Umple – thus raising their abstraction and reducing code volume. The accompanying video can be found at http://youtu.be/xD-zTpB_zyQ
+
+> http://ceur-ws.org/Vol-1255/paper6.pdf
+
 
   * **C93. Garzon, M., Lethbridge, T.C., Aljamaan, H., and Badreddin, O. (2014) “Reverse Engineering of Object-Oriented Code into Umple using an Incremental and Rule-Based Approach”, Cascon 2014, ACM, 91-105**
+
+> #### Abstract
+
+>   this  paper  we present  a  novelapproach  to  re-verse engineering, in which modeling information such  as  UML  associations,  state  machinesand attributes  is  incrementally  added  tocode written in Java or C++, while maintaining the system in a textual  format.Umple  is  a  textual  representation that  blends  modeling  in  UML  with  programming language code.The approach, called umplification, produces a program with behavior identical tothe original  one,  but  written  in  Umpleand  enhanced with  model-level  abstractions.  As  the  resulting program  is  Umplecode,  our  approach  eliminates the  distinction  between  code  and  model. In  this paper  we  discuss  the  principles  of  Umple,  the umplification   approach   and a   rule-driven   tool called  the Umplificator,  which  implements  and validates the depictedapproach 
+
+> https://www.researchgate.net/publication/299560352_Reverse_Engineering_of_Object-oriented_Code_into_Umple_Using_an_Incremental_and_Rule-based_Approachx
 
   * **C91. Lethbridge, T.C. (2014), “Teaching Modeling Using Umple: Principles for the Development of an Effective Tool”, CSEET 2014, Klagenfurt Austria, IEEE Computer Society**
 
