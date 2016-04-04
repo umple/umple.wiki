@@ -6,6 +6,16 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### April 4, 2016:
+
+Note to self: Never run `grep` piped into `sed` in the root directory of a git project unless you use either the ``--exclude` flag to exclude specific files, or `--include` to restrict them. Last night I completely wiped my Umple repo by trying to do a bulk-replace for a job that could have been done in a matter of minutes. Not my finest decision. Spent a good while cloning everything and setting up the remotes, then redoing my work on the branch (since my work was nuked). Thankfully most of my work has already been pushed, so not much was lost.
+
+After working on extracting everything into a separate directory for parsing I came across a small problem (not necessarily an bug or issue). It seems extending from classes marked `external` don't generate automatic constructors or call the super constructor. It's possible this is intended behavior since `external` classes and interface are coming from Java, so they wouldn't have contextual information from Umple. It's also likely this is already thought-of and I just misunderstand how to handle externals. 
+
+At any rate, this lead me to re-evaluate where the `Parser` class, and a few related components were located. I originally moved them to be part of `cruise.umple.parser` namespace expecting they had a more important purpose to the overall `RuleBasedParser`, but it turns out that only the `Token`,` `Position`, and error handling classes were important. So I extracted those out, which not only helped my original problem, but also makes it more usable.
+
+After I managed to get it working I issued a pull request and had it accepted sometime this morning.
+
 ### Mar 28, 2016:
 
 ###Update 11:50PM
