@@ -5,6 +5,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Apr 3, 2016
+
+I finished dealing with issue #804. There are is now warning 1013 printed whenever parameters are specified for injections into generated methods.
+
+I'm currently waiting on Tim/Vahdat's comment on issue #803. I'm not sure if making code injections case sensitive is the best decision for Umple. I presented two options in the issue.
+
 ### Mar 28, 2016
 
 I haven't posted a log entry for a while -- as this has been a busy week. I did work on Umple all day today and got quite a bit done. I have working functionality that allows me to target code injections at specific methods based on their parameters.
