@@ -5,6 +5,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### Apr 10, 2016
+
+I finished dealing with issue #803. I managed to preserve the ability to specify Ruby code injections in the same format as before (as well as the typical Umple camel case format) while making code injections case sensitive.
+
+I also moved the functionality for custom code injections and injection with parameters to work for Ruby/Php as well.
+
+The only thing I have left to do now is to write a few examples for the Umple manual that demonstrate my changes. However if any issues arise with my pull requests, I'm available for the next week to fix them.
+
 ### Apr 3, 2016
 
 I finished dealing with issue #804. There are is now warning 1013 printed whenever parameters are specified for injections into generated methods.
