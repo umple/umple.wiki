@@ -1,1 +1,0 @@
-The BuilderTest.java has been deleted, so this wiki page is now obsolete.
