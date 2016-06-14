@@ -64,7 +64,7 @@ EDIT: Noticed a bug. At the end of each file's code block, the very last line, t
 
 Continuing work on Issue #411. I modified the page such that the "Show Tabs" checkbox is not always checked on on page load.
 
-I moved the output being displayed in alerts to code blocks that can be shown/hidden by pressing the button with the appropriate FileName above. This was a lot more difficult than I anticipated. Formatting the code block is done through [syntaxhighlighter](https://code.google.com/p/syntaxhighlighter/) so I had to read up on how that works. I had to also modify the existing javascript function "showGeneratedCode" in umple_page.js to take in another argument if we're formatting a specific tab with one file's code or just the general code block with all files.
+I moved the output being displayed in alerts to code blocks that can be shown/hidden by pressing the button with the appropriate FileName above. This was a lot more difficult than I anticipated. Formatting the code block is done through [syntaxhighlighter](https://github.com/syntaxhighlighter) so I had to read up on how that works. I had to also modify the existing javascript function "showGeneratedCode" in umple_page.js to take in another argument if we're formatting a specific tab with one file's code or just the general code block with all files.
 
 The css could possibly use some improvement, maybe a header above each code block to be explicit about which file is being shown, or the button being coloured differently. Also I'm using buttons when they should really be "tabs" so I want to change the css to represent that fact.
 

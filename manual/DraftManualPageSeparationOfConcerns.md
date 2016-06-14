@@ -191,8 +191,6 @@ class X {
 }
 ```
 
-In order to figure out how traits can solve some problems see http://code.google.com/p/umple/wiki/Tratis_Sample1
-
 
 # Aspects
 

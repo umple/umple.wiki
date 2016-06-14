@@ -46,7 +46,7 @@ doing it when we move to be an Eclipse project.
 
   * Test the release by compiling something and looking at the compiled code to see that it has the new release number. Also run the command-line compiler with --version.
 
-  * Problems can occur at this stage if people have not been careful about committing code. The most common errors relate to code that should say @UMPLE\_VERSION@ instead being committed with an actual version number. When the release number changes this can trigger test case failures that will need to be resolved. See http://code.google.com/p/umple/wiki/DealingWithUMPLE_VERSION for how to deal with any issues. You may need to manually fix the version in UmpleVersion.ump
+  * Problems can occur at this stage if people have not been careful about committing code. The most common errors relate to code that should say @UMPLE\_VERSION@ instead being committed with an actual version number. When the release number changes this can trigger test case failures that will need to be resolved. See [DealingWithUMPLE_VERSION](DealingWithUMPLE_VERSION) for how to deal with any issues. You may need to manually fix the version in UmpleVersion.ump
 
   * When satisfied with the release, update the version number in umpleversion.last.txt and stage for commit
 

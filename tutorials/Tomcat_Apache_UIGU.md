@@ -15,7 +15,7 @@ We need to tell Tomcat to expect an application running from the umpleonline/scr
 
 # Prerequisites
 
-It is assumed you have Apache installed as well as a checked-out version of Umple with the TempProj directory. It is also assumed that you have followed the directions for setting up a local UmpleOnline web site either [for Linux and Mac](http://code.google.com/p/umple/wiki/SettingUpLocalUmpleOnlineWebServer) or [for Windows](http://code.google.com/p/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
+It is assumed you have Apache installed as well as a checked-out version of Umple with the TempProj directory. It is also assumed that you have followed the directions for setting up a local UmpleOnline web site either [for Linux and Mac](SettingUpLocalUmpleOnlineWebServer) or [for Windows](SettingUpLocalUmpleOnlineWebServerWindows).
 
 # Step 1. Verifying UmpleOnline Setup
 

@@ -11,7 +11,7 @@ The example will demonstrate how to edit the live version, but it can be applied
 ![http://umple.googlecode.com/svn/wiki/images/elevatorphp/elevatorphp_screenshot.png](http://umple.googlecode.com/svn/wiki/images/elevatorphp/elevatorphp_screenshot.png)
 
 The example is located in our repository under
-> [/umple/trunk/examples/elevatorphp](https://code.google.com/p/umple/source/browse/#svn%2Ftrunk%2Fexamples%2Felevatorphp).
+> [/umple/trunk/examples/elevatorphp](https://github.com/umple/umple/tree/master/examples/elevatorphp).
 
 If you have made changes to the Umple language that you wish to reflect in this example, you must recompile the application against the updated umple.jar.  To deploy a new version of ElevatorPHP, run the following deployment script on the server.
 

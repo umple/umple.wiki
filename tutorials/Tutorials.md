@@ -28,7 +28,7 @@ This section helps show you to enhance, edit and fix Umple itself.  For example,
 
 We suggest that the first thing you do is to learn to use Umple, as described above. Then you can learn to improve it by becoming a contributor, as described below
 
-  * [Umple on Google Code - Go here to explore the code base and all the Wiki entries](https://code.google.com/p/umple/)
+  * [Umple on Google Code - Go here to explore the code base and all the Wiki entries](https://github.com/umple/umple)
 
   * UPDATED VIDEO 1: Setting up Eclipse so that you can become a developer of Umple (Indigo) - YouTube Video Below.  This is an updated video to the one below by Miguel showing how to install Umple within Eclipse's latest version Indigo.  Run time 2:27 minutes.
 
