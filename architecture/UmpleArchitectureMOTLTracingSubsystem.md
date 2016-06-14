@@ -8,7 +8,7 @@ Existing infrastructure regarding tracing can be found in the following user [ma
 
 
 Proposed extensions to the tracing infrastructure can be found here:
-http://code.google.com/p/umple/wiki/DraftManualPages
+[DraftManualPages](DraftManualPages)
 As a rule, when improving the syntax or semantics, please update the draft manual pages first, then update the tests, then implement the feature, and finally update the actual manual pages.
 
 ## Trace grammar
