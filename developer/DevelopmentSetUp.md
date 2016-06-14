@@ -143,34 +143,20 @@ Next, you need to add other subdirectories of the umple trunk as projects. You c
   * Go to the "Projects" Tab and add the project cruise.umple.nebula, as well as any other cruise.umple* project.
 
   * Go to the "Source" Tab and make sure that ONLY the following source folders are listed: 
-    1. cruise.umple/src-gen-jet
+    1. cruise.umple/src-gen-umpletl
     2. cruise.umple/src-gen-umple 
     3. cruise.umple/test
     Remove the other folders by selecting the undesired folder and then clicking on the "Remove" button. Note that this will not physically delete the folders or their content, we are just marking those folders as normal folders instead of source folders.
 
-  * Remain in the same "Source" Tab, select the first folder "cruise.umple/src-gen-jet", expand it and verify that there are no excluded folders. Do the same but this time for the "cruise.umple/src-gen-umple" folder.
-
-![http://umple.googlecode.com/svn/wiki/images/source_eclipse.png](http://umple.googlecode.com/svn/wiki/images/source_eclipse.png)
+  * Remain in the same "Source" Tab, select the first folder "cruise.umple/src-gen-umpletl", expand it and verify that there are no excluded folders. Do the same but this time for the "cruise.umple/src-gen-umple" folder.
 
   * Go to the "Order and Export" tab and move the "JRE System Library"  to the top of the list. Then press OK.
 
   * Click on the "OK" button to exit the properties page.
 
-  * If you imported a UmpleToXxxx project (a Jet project) then right click it -> Properties -> Jet Settings and ensure that the Template container is "templates" and the Source container is "src". Press OK.
-
   * At this point, your "cruise.umple" project should show no errors in eclipse.
 
-## Step 5: Install JET
-
-Note: You require this if you are planning to work on the JET templates used for code generation (files with .jet extension).
-  1. Go to the menu "Help" in your eclipse and choose "Install New Software".
-  1. Click on the "Add" button.
-  1. In the Location field, insert `http://download.eclipse.org/modeling/m2t/updates/releases/`
-  1. Select the latest M2T JET version (1.1.1 as of 09/09/2014), and click Next.
-  1. Follow the wizard instructions to complete the installation, and accept the "alternate solution" that gets suggested.
-
-
-If the installation fails because of a dependency on UML2, follow the instructions from http://stackoverflow.com/a/14815258, restart your Eclipse, and try again.
+## Step 5: (Obsolete as Jet no longer used)
 
 ## Step 6: Building and testing
 
@@ -220,13 +206,13 @@ This is the core Umple project.  This project includes all Umple core files, suc
 **UmpleOnline** Our PHP Web Application that brings you umple on the Web.
 
 
-**UmpleToJava** The JET template project for Java code generation.
+**UmpleToJava** The  template project for Java code generation.
 
 
-**UmpleToPhP** The JET template project for PHP code generation.
+**UmpleToPhP** The  template project for PHP code generation.
 
 
-**UmpleToRuby** The JET template project for Ruby code generation.
+**UmpleToRuby** The  template project for Ruby code generation.
 
 
 Note: Master.ump file is the root file that calls all files that is needed for Umple to build.
@@ -252,11 +238,8 @@ If you installed ant using Homebrew on Mac OSX, the default ant directory will b
 /usr/local/Cellar/ant
 ```
 
-In here you will want "ant-contrib-1.0b3.jar" which can be acquired here:
+In here you will want "ant-contrib-1.0b3.jar" which can be acquired by a quick web search from various places.:
 
-```
-http://umple.googlecode.com/files/ant-contrib-1.0b3-bin.tar.gz
-```
 
 Untar the file:
 
@@ -412,6 +395,6 @@ Here are some other technical topics that will help you as you work with the Ump
 
 Remember to read and understand the [process to follow to contribute to Umple](ContributionProcessToUmple)
 
-Once you have got your environment set up, you can create patches and send them in to help improve Umple, [Details of how to do that are here](CreatingAndApplyingPatches).
+Once you have got your environment set up, you can create create pull requests to change Umple..
 
 Many other important topics are discussed in various wiki page

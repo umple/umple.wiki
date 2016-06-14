@@ -20,8 +20,6 @@ Execute 'Step 7' below after every build in order to ensure that the latest jars
 
 You can now visit "http://localhost:8001/umple.php" to have full access to umpleonline.
 
-![http://umple.googlecode.com/svn/wiki/images/umpleonline_locally.png](http://umple.googlecode.com/svn/wiki/images/umpleonline_locally.png)
-
 Only PHP versions 5.4 and up come with a built-in web server. If your PHP version doesn't support -S, consider upgrading, or follow the instructions below.
 
 # Using Apache Web Server

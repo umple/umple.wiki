@@ -1,6 +1,6 @@
 # Constraints in Umple
 
-For issue 187 (on Google Code), constraints will be added into Umple. These will be generally based on OCL, where reasonable.
+Constraints have been added. This page is for the historical reference only..
 
 For the first phase, a small subset of OCL will be chosen.   We will also consider SQL constraints as we are doing this work.
 

@@ -1,7 +1,7 @@
 # Introduction
 
-This page is to present proposed syntax for the filter(diagram) to an Umple model
-(refer to ticket issue651 (on Google Code)).
+This page is to present proposed syntax for the filter(diagram) to an Umple model.
+A feature for this was implemented, so this page is for the historical reference and may be deleted.
 
 In addition, if any of these filters are applied, it restricts **any** generated code to just involve the classes considered.
 

@@ -1,5 +1,7 @@
 # Introduction
 
+This version of UIGU is likely to be deleted, so this page is nearly obsolete.
+
 (page under construction) This document explains the integration of Tomcat and Apache as required for running the JSF (Java Server Faces) version of UIGU (UI Generation from Umple) (JSF) in UmpleOnline. This document is for Umple developers who have set up a local version of UmpleOnline and want to take the extra step of setting up UIGU.
 
 
@@ -32,11 +34,11 @@ http://cruise.local/TempProj/
 
 If you see something like Figure 1, then your server is already capable of running web applications and you can jump to Step 6.
 
-![http://umple.googlecode.com/svn/wiki/images/uigu/figure1.png](http://umple.googlecode.com/svn/wiki/images/uigu/figure1.png)Figure 1
+Obsolete Figure
 
 Otherwise, you should see the listing of the contents of TempProj directory; even if you click on index.jsp something like Figure 2 will be displayed:
 
-![http://umple.googlecode.com/svn/wiki/images/uigu/figure2.png](http://umple.googlecode.com/svn/wiki/images/uigu/figure2.png)Figure 2
+Obsolete Figure
 
 # Step 2. Setting up Tomcat
 

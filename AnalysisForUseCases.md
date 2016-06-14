@@ -4,8 +4,7 @@
 
 This page is to present samples and analysis of the feature to add use cases to Umple. This is the first phase of implementing various different requirements capabilities.
 
-**FIXME**
-This page is to complement issue 481 (on Google Code).
+Search for relevant issues in the issues list, where this topic may be covered too.
 
 ## Phase 1: Samples of syntax that we intend to allow and metamodel elements
 

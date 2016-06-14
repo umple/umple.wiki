@@ -208,7 +208,7 @@ However, Umple does not allow an aspect to work across the boundaries of classes
   1. To what extent would it be useful to add more powerful aspect cability to Umple (are there any key cases for this, or showstopper problems that we haven't been able to accomplish with what we have now)?
   1. What would the syntax look like? Currently we define before and after statements in a class. To cross class boundaries we would have to define injections as first-class entities.
 
-In order to know about a new proposal for using aspect-orientation in Umple please see http://code.google.com/p/umple/wiki/Aspect_Orientation
+In order to know about a new proposal for using aspect-orientation in Umple please see [Aspect_Orientation](Aspect_Orientation)
 
 
 # Generic classes

@@ -10,21 +10,13 @@ or simply
 
 http://cc.umple.org
 
-Here is a screenshot of the dashboard look and feel
-
-![http://umple.googlecode.com/svn/wiki/images/umple_build_machine.png](http://umple.googlecode.com/svn/wiki/images/umple_build_machine.png)
-
-All build related files are found in /build directory, and in /src you will find the exact version (currently 1.8.2) of ant that we are using to build Umple with.
-
-![http://umple.googlecode.com/svn/wiki/images/build_related_files.png](http://umple.googlecode.com/svn/wiki/images/build_related_files.png)
+All build related files are found in /build directory, and in /src you will find the exact version of ant that we are using to build Umple with.
 
 Personally, I find documentation regarding [CruiseControl](http://cruisecontrol.sourceforge.net/) very difficult, because the product has been translated into so many languages (similar to xUnit framework, many languages have their own "version" of CruiseControl for continuous integration).
 
 There are three modes for running locally.
 
 Running within Eclipse (or any other IDE with Junit support).
-
-![http://umple.googlecode.com/svn/wiki/images/junit_eclipse.png](http://umple.googlecode.com/svn/wiki/images/junit_eclipse.png)
 
 You are more familiar with YOUR IDE than a wiki page, so no more help on running tests in Eclipse or Netbeans, or, ....
 

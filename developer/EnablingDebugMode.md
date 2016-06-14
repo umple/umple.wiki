@@ -1,5 +1,7 @@
 # Introduction
 
+This is out of date and FIXME needs review to make it work with UmpleTL
+
 The debug mode for Umple adds a comment featuring the name of each jet template alongside the code that template generated. This can be useful when you have no idea which Jet template created a given piece of the code.
 
 As it currently causes a number of tests to fail, the mode is not enabled by default.

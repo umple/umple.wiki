@@ -16,7 +16,7 @@ In essence, unzip the file, overwrite the config files based on umple\_configs a
 
 # The CC config.xml
 
-The first file of interest is the config.xml, which is stored in the umple\_configs under ./config/cc\_config.xml.  As of April 5, 2011, it contained the following
+The first file of interest is the config.xml, which is stored in the umple\_configs under ./config/cc\_config.xml.  As of April 5, 2011, it contained the following. Note this was later changed to use git.
 
 ```
 <cruisecontrol>

@@ -34,19 +34,14 @@ Note: The above won't add new directories, If the commit adds new directories yo
 
 The user manual is generated based on a set of simple text documents that allow you to provide a description of the language component, the basic syntax of the feature, and example umple code.  This is then passed through a generator (umpledocs.jar) to create our HTML user manual.
 
-![http://umple.googlecode.com/svn/wiki/images/user_manual/user_manual.png](http://umple.googlecode.com/svn/wiki/images/user_manual/user_manual.png)
 
 ### Editing the User Manual
 
-The user manual is located within [trunk/build/reference](https://github.com/umple/umple/build/reference)
+The user manual is located within [trunk/build/reference](https://github.com/umple/umple/blob/master/build/reference)
 
 Organize the left hand table of content by editing the order.group file
 
-![http://umple.googlecode.com/svn/wiki/images/user_manual/order_group.png](http://umple.googlecode.com/svn/wiki/images/user_manual/order_group.png)
-
 And edit the individual pages by editing the **.txt files**
-
-![http://umple.googlecode.com/svn/wiki/images/user_manual/umpledoc_page.png](http://umple.googlecode.com/svn/wiki/images/user_manual/umpledoc_page.png)
 
 Here is an example user manual page
 ```
@@ -77,12 +72,12 @@ class Student
 A page is comprised of the following
 
 + A title (in the example above, the title is isA
-+ A category (e.g. Classes)
++ A group (e.g. Classes)
 + A brief description of the page (defined after @@description and takes any arbitrary HTML)
 + The language syntax (defined after @@syntax)
 + An Umple example (fined within @@example and @@endexample)
 
-Only the title and category are mandatory, but you should also at least include a brief description.
+Only the title and group are mandatory, but you should also at least include a brief description.
 
 
 ### Compiling Locally to HTML
@@ -99,3 +94,7 @@ ant -Dmyenv=local -f build.umple.xml packageDocs
 ### Deploy to Server
 
 When you are satisfied with the look, commit your code. The server now deploys the user manual automatically
+
+The manual is found at [http://manual.umple.org](http://manual.umple.org)
+
+At the bottom left of each page is a link to the relevant source page in Github

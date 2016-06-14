@@ -51,7 +51,7 @@ UCOSP students can work this semester on any issue approved by the team, however
 
 ### Resources for UCOSP Students
 
-  * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](UmpleHome), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and [CreatingAndApplyingPatches](CreatingAndApplyingPatches). Follow links to see other pages.
+  * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](UmpleHome), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
 
   * Your development environment must have: Ant, PhP 5, Java 8, Ruby, Eclipse up to date version. Minimum OS configuration in general is Mac OS Mavericks, recent Linux or WIndows 8. Unix flavors are suggested over Windows.
 

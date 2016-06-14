@@ -28,7 +28,7 @@ This section helps show you to enhance, edit and fix Umple itself.  For example,
 
 We suggest that the first thing you do is to learn to use Umple, as described above. Then you can learn to improve it by becoming a contributor, as described below
 
-  * [Umple on Google Code - Go here to explore the code base and all the Wiki entries](https://github.com/umple/umple)
+  * [Umple on Github - Go here to explore the code base and all the Wiki entries](https://github.com/umple/umple)
 
   * UPDATED VIDEO 1: Setting up Eclipse so that you can become a developer of Umple (Indigo) - YouTube Video Below.  This is an updated video to the one below by Miguel showing how to install Umple within Eclipse's latest version Indigo.  Run time 2:27 minutes.
 
@@ -54,29 +54,30 @@ We suggest that the first thing you do is to learn to use Umple, as described ab
 
   * [How to run automatic test suites for Umple](HowToRunAutomateTestSuitesForUmple)
 
-  * [EditingGenericJetTemplates](EditingGenericJetTemplates)
+  * Editing Generic Templates [EditingGenericJetTemplates](EditingGenericJetTemplates)
 
-  * [Configuring Jet Projects](ConfigureJetProjects)
-
-## SVN Help
-
-SVN (Subversion) is the version control tool that we use with this Google Code website. The following are some advanced tips that have been found useful by developers of Umple.
-
-  * [IgnoreFilesWithSvn](IgnoreFilesWithSvn)
-
-  * [OnlyAddCurrentDirectoryAndNotRecursiveInSvn](OnlyAddCurrentDirectoryAndNotRecursiveInSvn)
-
-  * [MakeEclipseIgnoreSvnDirectories](MakeEclipseIgnoreSvnDirectories)
+  * Configuring UmpleTL Projects [Configuring Jet Projects](ConfigureJetProjects)
 
 ## Git Help
-
-Note that Git is used only for those maintaining our build server.
-
-  * SVN has up/commit, GIT has [Push/Pull](http://alblue.bandlem.com/2011/03/git-tip-of-week-pushing-and-pulling.html)
 
   * Creating shortcuts using [Aliases](http://alblue.bandlem.com/2011/04/git-tip-of-week-aliases.html)
 
   * Dealing with [Branches](http://alblue.bandlem.com/2011/04/git-tip-of-week-branches.html)
+  
+To create a branch with changes you have made (or will make) then push so a PR can be made on github
+
+```
+git add WHATEVER
+
+git status
+git checkout -b NEWBRANCH
+git commit -m 'DESCRIPTION'
+git push --set-upstream origin NEWBRANCH
+```
+
+Repeat git push if you make further changes
+
+Go on Github to make a pull request out of your changes.  
 
 <a href='Hidden comment: 
 Please add back once we have real examples.

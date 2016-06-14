@@ -116,7 +116,7 @@ Done.
 
 ## Run State Machine Example
 
-The state machine example has been uploaded to [./trunk/examples/smtrace](http://code.google.com/p/umple/source/browse/trunk/examples/smtrace)
+The state machine example has been uploaded to [https://github.com/umple/umple/tree/master/examples/smtrace](https://github.com/umple/umple/tree/master/examples/smtrace)
 
 To execute:
 

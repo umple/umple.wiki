@@ -1,4 +1,6 @@
-When changes are committed to this Google Code repository, a server running the Cruise Control software rebuilds Umple. This pages listed below describe things you will need to do in order to properly contribute to this project.
+When changes are committed to this repository, a server running the Cruise Control software rebuilds Umple. This pages listed below describe things you will need to do in order to properly contribute to this project.
+
+This is in addition to the TravisCI server.
 
 # See also the Partially Private Wiki
 
@@ -8,11 +10,11 @@ Note that there is a wiki for researchers at the University of Ottawa, where the
 
 The following things were done on our server which currently hosts [UmpleOnline](http://cruise.site.uottawa.ca/umpleonline) as well as our build machine.  These documents are for reference only.
 
-  * [InstallingGitOnServer](InstallingGitOnServer.md)
-  * [CreatingUmpleConfigsCentralGitRepository](CreatingUmpleConfigsCentralGitRepository.md)
-  * [DownloadingUmpleConfigs](DownloadingUmpleConfigs.md)
-  * [InstallingRVM](InstallingRVM.md)
-  * [InstallingRubyAndRake](InstallingRubyAndRake.md)
+  * [InstallingGitOnServer](InstallingGitOnServer)
+  * [CreatingUmpleConfigsCentralGitRepository](CreatingUmpleConfigsCentralGitRepository)
+  * [DownloadingUmpleConfigs](DownloadingUmpleConfigs)
+  * [InstallingRVM](InstallingRVM)
+  * [InstallingRubyAndRake](InstallingRubyAndRake)
 
 # Cruise Control
 
@@ -20,21 +22,15 @@ The following things were done on our server which currently hosts [UmpleOnline]
 
 Our continuous integration server is CruiseControl, below are notes about how we setup cruise control and how you can build your local project to emulate CC to avoid "breaking" the build
 
-  * [Starting the Cruise Control server if it is down](StartCruiseControlServer.md)
-  * [ConfigureCruiseControl](ConfigureCruiseControl.md)
-  * [BuildingYourProject](BuildingYourProject.md)
-  * [StartCruiseControlServer](StartCruiseControlServer.md)
+  * [Starting the Cruise Control server if it is down](StartCruiseControlServer)
+  * [ConfigureCruiseControl](ConfigureCruiseControl)
+  * [BuildingYourProject](BuildingYourProject)
+  * [StartCruiseControlServer](StartCruiseControlServer)
 
 # Misc Server Activities
 
-  * [DeployingNewVersionOfUmpleOnline](DeployingNewVersionOfUmpleOnline.md)
-  * [ConfigureNoPasswordLoginAsRalphUser](ConfigureNoPasswordLoginAsRalphUser.md)
-  * [CleaningUpRalphOnProductionServer](CleaningUpRalphOnProductionServer.md)
-  * [GoogleAnalytics](GoogleAnalytics.md)
-  * [UmpleDocs](Deploying.md)
+  * [DeployingNewVersionOfUmpleOnline](DeployingNewVersionOfUmpleOnline)
+  * [ConfigureNoPasswordLoginAsRalphUser](ConfigureNoPasswordLoginAsRalphUser)
+  * [CleaningUpRalphOnProductionServer](CleaningUpRalphOnProductionServer)
+  * [UmpleDocs](Deploying)
 
-# Wiki Help
-
-The following article is helps you to remember how to add images to your wiki documents, a crucial aspect of documenting what you are doing.
-
-  * [AddingImagesToWiki](AddingImagesToWiki.md)

@@ -6,7 +6,7 @@ This page is to record references to Umple externally. This can be on blogs, new
 
 If you are a user or project member, please visit these sites, and 'vote' for Umple. That will help Umple gain support. The more support, the more features and the better quality we can hope to achieve.
 
-Items below should be references that are **beyond** those central to the project (such as the [UOttawa Umple home page](http://www.umple.org), the [Umple Google Code site](http://code.umple.org), or [Tim Lethbridge's blog posts on Umple](http://blog.umple.org)).
+Items below should be references that are **beyond** those central to the project (such as the [UOttawa Umple home page](http://www.umple.org), the [Umple Github site](http://code.umple.org), or [Tim Lethbridge's blog posts on Umple](http://blog.umple.org)).
 
 
 ## Listings of available software

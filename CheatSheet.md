@@ -43,13 +43,7 @@ ant -f build.umple.xml template.test
 Running a *full build.  See [DevelopmentSetUp](DevelopmentSetUp)
 
 ```
-ant
-```
-
-If you **change Jet templates**, you need to generate code for them using Jet in Eclipse, and then propagate them them into cruise.umple using:
-
-```
-ant -f build.umple.xml codegen
+ant -Dmyenv=local
 ```
 
 If you made changes to `*.ump` and are working in the `cruise.umple/` project, then you need to regenerate the Java and compile it. You can now use the `umple.jar` in the `dist/` directory to manually test from the command line

@@ -1,4 +1,6 @@
-THIS FILE IS OUT OF DATE
+THIS FILE IS OUT OF DATE FIXME
+
+At one time when we used Jet, some of the Jet files were in common. Since we moved to UmpleTL none are. However, the common files were useful, so it might be good to move back in that direction.
 
 Code generation is currently done using JET Templates.  Code generation can be seen as querying the meta model to determine the types of code to generate (generic to all languages), and then to actually output the generated code (specific to all languages).
 
