@@ -94,8 +94,7 @@ The packages in the trunk are described below. Note that within each package the
 #### Key packages and files in cruise.umple
 
   * [src/](https://github.com/umple/umple/blob/master/cruise.umple/src): Contains the umple files. Also contains Java files generated from these in its subdirectory 'cruise'. More details of the contents of src are below.
-  * [src-gen/](https://github.com/umple/umple/blob/master/cruise.umple/src-gen): files generated from XText, related to parsing. Should not be edited.
-  * [src-gen-UmpleTL/](https://github.com/umple/umple/blob/master/cruise.umple/src-gen-UmpleTL): files generated from UmpleTL, related to code generation. Should not be edited (not version controlled).
+  * sr-gen-umple and src-gen-umpletl: files generated from Umple and UmpleTL, related to code generation. Should not be edited (not version controlled).
   * [test/](https://github.com/umple/umple/blob/master/cruise.umple/test): Testcases, under `cruise.umple/*` and `cruise/vml` and test data under `data/`. Note that the project uses test-driven development, so tests should always be developed in advance of any work on `src/`
 
 #### Key contents of [src/](https://github.com/umple/umple/blob/master/cruise.umple/src)
