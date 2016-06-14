@@ -21,13 +21,12 @@ This is the Umple file that describes the core data managed about tracing as a p
 This is the so-called 'glue code' that is used to take the results of the parser, and build an instance of the metamodel, before code generation can begin, [cruise.umple/src/UmpleInternalParser_CodeTrace.ump](https://github.com/umple/umple/blob/master/cruise.umple/src/UmpleInternalParser_CodeTrace.ump).
 
 ## Code generation for tracing
-Jet template that is compiled to produce code used when generating trace output in Java code, [UmpleToJava/templates/trace.jet](https://github.com/umple/umple/blob/master/UmpleToJava/templates/trace.jet).
+UmpleTL templates that are compiled to produce code used when generating trace output in Java code, [UmpleToJava/UmpleTLTemplates/](https://github.com/umple/umple/blob/master/UmpleToJava/UmpleTLTemplates/).
 
-The equivalent for php code (less complete) [UmpleToPhp/templates/trace.jet](https://github.com/umple/umple/blob/master/UmpleToPhp/templates/trace.jet)
+See the following for PhP [UmpleToPhp/UmpleTLTemplates/trace.ump](https://github.com/umple/umple/blob/master/UmpleToPhp/UmpleTLTemplates/trace.ump)
 
 ## Testing tracing
 
-**Tracer implementation tests [cruise.umple](https://github.com/umple/umple/blob/master/cruise.umple)/test/cruise/umple/tracer/**
+**Tracer implementation tests [cruise.umple/test/cruise/umple/tracer/implementation/](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/tracer/implementation/)**
 
 **Compiler trace tests [cruise.umple/test/cruise/umple/compiler/UmpleParserTracerTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/UmpleParserTracerTest.java)**
-
