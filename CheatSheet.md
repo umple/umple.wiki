@@ -2,28 +2,12 @@ The purpose of this page is to list common commands that you may need to issue r
 
 **ALL ANT TASKS SHOULD BE RUN FROM `build/`**
 
-## Re-generate `src-gen-umple/`
+## Re-generate files that are saved from build to build
 
-For new projects, or if you want to rebuild your system based on the previously stable release, then run the "first-build" target.  Or, to clean up your umple generated code (i.e. something went horribly wrong)
+Some files, such as the compiler itself and a few other dependencies are saved from one build to the next. For new projects, or if you want to rebuild your system based on a stable release, then run the "first-build" target.  Or, to clean up your umple generated code (i.e. something went horribly wrong, the build crashed in the middle and left things in an unstable setate)
 
 ```
 ant -f build.umple.xml first-build
-```
-
-## Run Tests for a Particular class
-
-If you don't need to compile to `.ump` files, you can drop `resetUmpleSelf`.  If you want it generated off a locally built version (i.e. `./dist/umple.jar` and not the last stable release `./lib/umple.jar`) then change `resetUmpleSelf` to `umpleSelf` .
-
-```
-ant -DshowJunitOutput=true -Djunit=USEGeneratorTest -f build.umple.xml resetUmpleSelf compile template.test
-```
-
-## Managing changes to UmpleToTemplate
-
-If you make changes to the template files located in UmpleToTemplate, and want those changes propagated to all `UmpleTo*` projects
-
-```
-ant -f build.codegen.xml
 ```
 
 ## Quick Compiles
@@ -31,10 +15,12 @@ ant -f build.codegen.xml
 Doing a quick compile of your code without testing (never commit anything, however until a full build is done.
 
 ```
-ant -f build.umple.xml umpleSelf compile packageMainJar
+ant -Dmyenv=local -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars
 ```
 
-Doing a quick test (this is still not a full build)
+You can use packageMainJar above if you only one the command line jar built
+
+Doing a quick run of tests (this is still not a full build)
 
 ```
 ant -f build.umple.xml template.test
@@ -44,12 +30,6 @@ Running a *full build.  See [DevelopmentSetUp](DevelopmentSetUp)
 
 ```
 ant -Dmyenv=local
-```
-
-If you made changes to `*.ump` and are working in the `cruise.umple/` project, then you need to regenerate the Java and compile it. You can now use the `umple.jar` in the `dist/` directory to manually test from the command line
-
-```
-ant -f build.umple.xml umpleSelf compile packageMainJar
 ```
 
 Path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
@@ -69,11 +49,37 @@ To update your local copy of umpleonline (do not commit the updated jars!), run
 ant -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile packageMainJar packageUmpleonline
 ```
 
+
+## Run Tests for a Particular class
+
+```
+ant -DshowJunitOutput=true -Djunit=USEGeneratorTest -Dmyenv=local -f build.umple.xml template.test
+```
+
+To compile the system and then run a single test
+
+```
+ant -Dmyenv=local -DshowJunitOutput=true -Djunit=USEGeneratorTest -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars template.test
+```
+
+Wherever in these tups it says umpleSelf it means use the version of Umple built locally in dist/umple.jar. If you instead use resetUmpleSelf it will use the last stable release `./lib/umple.jar` .
+
+
+
 ## Submitting a Pull Request
 
-**FIXME**
+```
+git add WHATEVER
 
-## Setting up a local UmpleOnline Web Server
+git status
+git checkout -b NEWBRANCH
+git commit -m 'DESCRIPTION'
+
+git push --set-upstream origin NEWBRANCH
+
+```
+
+## Working with your local UmpleOnline Web Server
 
 Local **UmpleOnline web server** path (on Mac OS) [SettingUpLocalUmpleOnlineWebServer](SettingUpLocalUmpleOnlineWebServer) `/etc/apache2`
 
