@@ -14,6 +14,6 @@ This is one of the pages describing Umple [Architecture](Architecture.md)
 
 ## Testing state machines
 
-**State machine implementation tests [cruise.umple](https://github.com/umple/umple/blob/master/cruise.umple /test/cruise/umple/statemachine/implementation)cruise.umple/test/cruise/umple/statemachine/implementation/**
+**State machine implementation tests [cruise.umple/test/cruise/umple/statemachine/implementation/](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/statemachine/implementation)**
 
-**Compiler state machine tests [cruise.umple](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/)cruise.umple/test/cruise/umple/compiler/**
+**Compiler state machine tests [cruise.umple/test/cruise/umple/compiler/](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/)**
