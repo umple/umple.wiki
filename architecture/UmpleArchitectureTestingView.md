@@ -33,12 +33,12 @@ After you have run Umple tests (including a full build), you will see an automat
 
 ## Key directories with tests
 
-* Main directory with tests of the compiler and various other components: [cruise.umple/test/cruise/umple/](https://github.com/umple/umple/cruise.umple/test/cruise/umple) Here you will find tests for the compiler (subdivided in to directories for the main parts of the compiler, state machines, tracing, utilities, etc.) You will also find tests for the builder and the user manual generator. Tests for the command line programs are directly in this directory.
-* [cruise.umple/test/cruise/umple/compiler/](https://github.com/umple/umple/cruise.umple/test/cruise/umple/compiler) contains many .ump files that are compiled, but thee key junit files used for testing have the .java suffix. The .ump files have a numerical prefix to help keep them in order.
-* Testbed Umple files that are compiled to each of the key generated languages: [testbed/src/](https://github.com/umple/umple/testbed/src) The next items are the actual tests.
-* Testbed tests used to run Umple-generated Java programs: [testbed/test/cruise/](https://github.com/umple/umple/testbed/test/cruise)
-* Testbed tests for [Ruby](https://github.com/umple/umple/testbed_ruby/test) and [Php](https://github.com/umple/umple/testbed_php/test)
-* Tests for the [Eclipse plugin](https://github.com/umple/umple/testbed/src)
+* Main directory with tests of the compiler and various other components: [cruise.umple/test/cruise/umple/](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple) Here you will find tests for the compiler (subdivided in to directories for the main parts of the compiler, state machines, tracing, utilities, etc.) You will also find tests for the builder and the user manual generator. Tests for the command line programs are directly in this directory.
+* [cruise.umple/test/cruise/umple/compiler/](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler) contains many .ump files that are compiled, but thee key junit files used for testing have the .java suffix. The .ump files have a numerical prefix to help keep them in order.
+* Testbed Umple files that are compiled to each of the key generated languages: [testbed/src/](https://github.com/umple/umple/blob/master/testbed/src) The next items are the actual tests.
+* Testbed tests used to run Umple-generated Java programs: [testbed/test/cruise/](https://github.com/umple/umple/blob/master/testbed/test/cruise)
+* Testbed tests for [Ruby](https://github.com/umple/umple/blob/master/testbed_ruby/test) and [Php](https://github.com/umple/umple/blob/master/testbed_php/test)
+* Tests for the [Eclipse plugin](https://github.com/umple/umple/blob/master/testbed/src)
 
 ## Types of compiler testing
 
@@ -48,17 +48,17 @@ There are several levels of testing in the Umple compiler. There is also testing
 
 These verify that a construct parses correctly. If you are changing the grammar you will need to add additional tests.  If one of these tests fail it indicates that the a construct is not parsing correctly. Since we want to maintain backward compatibility, it is important to think carefully before altering existing tests.
 
-Key file: [UmpleParserTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/compiler/UmpleParserTest.java)
+Key file: [UmpleParserTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/UmpleParserTest.java)
 
 ### 2. Metamodel Tests
 
 These check that the metamodel is being populated correctly by various Umple constructs. The tests call methods on the metamodel classes. Add or modify tests if you are modifying the metamodel.
 
 Example junit files (there are many others):
-+ [UmpleModelTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/compiler/UmpleModelTest.java)
-+ [UmpleClassTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/compiler/UmpleClassTest.java)
-+ [AttributeTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/compiler/AttributeTest.java)
-+ [AssociationTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/compiler/AssociationTest.java)
++ [UmpleModelTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/UmpleModelTest.java)
++ [UmpleClassTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/UmpleClassTest.java)
++ [AttributeTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/AttributeTest.java)
++ [AssociationTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/compiler/AssociationTest.java)
 
 
 ### 3. Template Tests
@@ -67,12 +67,12 @@ These verify that the generated output in languages like Java is as expected. Th
 
 Example files:
 
-* [CodeInjectionTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/implementation/CodeInjectionTest.java). Note that these have an associated .ump file that is compiled, and then associated .txt files in each language directory.
-* [JavaClassTemplateTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/implementation/java/JavaClassTemplateTest.java)
+* [CodeInjectionTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/implementation/CodeInjectionTest.java). Note that these have an associated .ump file that is compiled, and then associated .txt files in each language directory.
+* [JavaClassTemplateTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/implementation/java/JavaClassTemplateTest.java)
 
 Key file with assertions that are used:
 
-* [TemplateTest.java](https://github.com/umple/umple/cruise.umple/test/cruise/umple/implementation/TemplateTest.java)
+* [TemplateTest.java](https://github.com/umple/umple/blob/master/cruise.umple/test/cruise/umple/implementation/TemplateTest.java)
 
 To edit a template test you update the relevant .txt file so that it has the expected output (i.e. generated Java, PhP, Ruby, etc). A common way to do this is to simply compile the input file and then paste the content over the output file. However, **warning:** Sometimes you have to do this over an over again for dozens of files as you debug your contribution. If you are making a change that will require a large number of changes to template test files, then it is acceptable to temporarily deactivate certain template tests until you have your feature working correctly. But it is then critical to update and reactivate the tests before committing.
 
@@ -82,14 +82,14 @@ These verify that compiled code that generates languages such as Java, can then 
 
 Example files:
 
-* Sample Java testbed test: [ImmutableTest.java](https://github.com/umple/umple/testbed/test/cruise/attributes/test/ImmutableTest.java)
-* Sample PhP testbed test: [ManyToMNTest.php](https://github.com/umple/umple/testbed_php/test/associations/ManyToMNTest.php)
+* Sample Java testbed test: [ImmutableTest.java](https://github.com/umple/umple/blob/master/testbed/test/cruise/attributes/test/ImmutableTest.java)
+* Sample PhP testbed test: [ManyToMNTest.php](https://github.com/umple/umple/blob/master/testbed_php/test/associations/ManyToMNTest.php)
 
 ### 5. Tests in the User Manual
 
 The user manual has sample code between @@example and @@endexample tags. Each new feature should be documented here. Some examples have main programs. Currently these examples are not run automatically at each build, but it is intended that this will happen in the near future. See [Deploying](Deploying.md) for information on modifying the user manual files.
 
-The files used to create the user manual are in [build/reference](https://github.com/umple/umple/build/reference). The numbering scheme is used to sort the files in the same order they will appear in the user manual. the order.group file is used to arrange the manual into categories.
+The files used to create the user manual are in [build/reference](https://github.com/umple/umple/blob/master/build/reference). The numbering scheme is used to sort the files in the same order they will appear in the user manual. the order.group file is used to arrange the manual into categories.
 
 ### 6. Sample systems loaded into UmpleOnline
 
