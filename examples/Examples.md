@@ -66,6 +66,7 @@ Please http://try.umple.org.  Umple is available online (no installation require
 + [Digital Watch (flat)](http://try.umple.org/?example=DigitalWatchFlat&diagramtype=state)
 + [Elevator](http://try.umple.org/?example=Elevator_State_Machine&diagramtype=state)
 + [Garage Door](http://try.umple.org/?example=GarageDoor&diagramtype=state)
++ [Home Heating System](http://try.umple.org/?example=HomeHeater&diagramtype=state)
 + [Library Loan](http://try.umple.org/?example=LibraryLoanStateMachine&diagramtype=state)
 + [Lights (three alternatives)](http://try.umple.org/?example=Lights&diagramtype=state)
 + [Microwave Oven](http://try.umple.org/?example=MicrowaveOven2&diagramtype=state)
