@@ -6,7 +6,7 @@ changes to the Umple project. Many people work on Umple using Eclipse, others us
 This page discusses the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple)
 
 
-## Step 1: Set up and install pre-requisites
+## Step 1: Set up and install prerequisites needed for building Umple
 
 Before starting, you need to ensure that on your machine (Windows, Mac or Linux) you have Java 8, Apache Ant, Ruby and Php5 Installed. If you have a choice, we suggest using Mac or Linux as your platform as most developers find working with Umple using Unix commands easier than working with Windows. Optionally you might want to install Eclipse. 
 
