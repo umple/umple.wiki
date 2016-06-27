@@ -91,7 +91,13 @@ ant -DshouldPackageUmpleOnline=true -f build.umple.xml packageUmpleonline
 
 Important: Don't commit these files, they should be ignored, but still, don't even try to do it. 
 
-## Resert your working tree
+## Restoring files or a directory you have deleted. Make sure you really want to do this.
+
+```
+git checkout WHATEVER
+```
+
+## Reset your working tree
 
 This will reset your working environment back to the most recent version you pulled **destroying** any changes you have made: 
 
