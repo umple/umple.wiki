@@ -68,16 +68,65 @@ Wherever in these tups it says umpleSelf it means use the version of Umple built
 
 ## Submitting a Pull Request
 
-```
-git add WHATEVER
+#### Step 1: Make the necessary changes to the code to fix an issue.
 
+#### Step 2: Bring in any other changes that have been made to the code by others, so you are working with the latest code.
+
+```
+git pull
+```
+
+#### Step 3: Run a full build, as above.
+
+#### Step 4: Take a look at the files that Git says you have changed; and 'stage' them for commit
+
+```
 git status
-git checkout -b NEWBRANCH
-git commit -m 'DESCRIPTION'
+git add WHATEVER
+```
 
-git push --set-upstream origin NEWBRANCH
+You can repeatedly do the above as needed.
+
+#### Step 5. Switch to a newly created branch that is a camelCase word describing your change
 
 ```
+git checkout -b NEWBRANCH
+```
+
+#### Step 6. Commit your changes (locally) to this branch
+
+```
+git commit -m 'DESCRIPTION'
+```
+
+Where Description is very short (5-15 words us usually enough).
+
+You can repeatedly do steps 1-4 and step 6 as needed to create more commits for the same pull request.
+
+
+#### Step 7. When you are ready to make your changes available to others, push your branch to GitHub
+
+```
+git push --set-upstream origin NEWBRANCH
+```
+
+where NEWBRANCH is the branch name you created in step 5.
+
+#### Step 8. Create the pull request (PR)
+
+Now on GitHub you will see your branch appear; Github will ask you if you want to create a PR from the branch. You could wait for the continuous integration servers (Travis and Appveyor) to complete a 'branch build' or you could go straight to making a PR from the branch.
+
+If the CI builds fail, determine why. Occasionally it is a problem with the build servers. Sometimes it is your code. If it is your code, then do steps 1-4 and 6. For step 7, just do 'git push'. This will update the PR.
+
+#### Step 9. Shepherd your PR
+
+Watch the Continuous integration servers to make sure your PR builds. If not, fix it as described above.
+
+Ask others to review your code. Fix as recommended by them.
+
+Finally have someone merge your PR.
+
+When the PR is finally merged, it will build on Travis and AppVeyor, and additionally on cc.umple.org. The latter is important since it publishes the result on UmpleOnline and makes a new umple.jar available for future builds by everybody.
 
 ## Working with your local UmpleOnline Web Server
 
