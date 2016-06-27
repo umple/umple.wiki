@@ -65,12 +65,12 @@ For Ubuntu-based distributions:
 
 If you want to use Eclipse, follow the instructions on the page [Install Eclipse Plugin](InstallEclipsePlugin)
 
-## Step 2b: Set up your configuration management repository
+## Step 2b: Set up your Umple git repository
 
   * Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository - https://github.com/umple/umple.git
     * If you are not familiar with Git, the following links may be useful: [Atlassian Git](https://www.atlassian.com/git/tutorials/) or [Github Guides](https://guides.github.com/activities/hello-world/)
 
-## Step 2b. Do a command-line build.
+## Step 2c. Do a series of command-line builds as follows:
 
 Run the following in the 'build' directory in the trunk
 
@@ -78,7 +78,7 @@ Run the following in the 'build' directory in the trunk
 
   * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself, which is obtained from the most recent successful push to git and built by http://cc.umple.org, and stored at http://dl.umple.org . You only need to do this the first time you compile, and then to grab the latest release.
 
-  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this.
+  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 2 and 6 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet)
 
 On Windows replace 'local' above with 'wlocal', so
 
