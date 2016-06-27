@@ -66,8 +66,16 @@ For Ubuntu-based distributions:
 
 ## Step 2b: Set up your Umple git repository
 
-  * Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository - https://github.com/umple/umple.git
-    * If you are not familiar with Git, the following links may be useful: [Atlassian Git](https://www.atlassian.com/git/tutorials/) or [Github Guides](https://guides.github.com/activities/hello-world/)
+  Option 1: Command line download: Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository
+```
+git clone https://github.com/umple/umple.git
+```
+
+  Option 2: Github Desktop: Alternatively go to [https://github.com/umple/umple](https://github.com/umple/umple) and select the 'Open in Desktop' option. If you do this, you will be prompted to install Github Desktop if you do not yet have it installed. Then your repository will be downloaded into the location where Github Desktop installs its repositories.
+
+  Do not download a Zip file from Github; that would just get the code, not a full repository.
+
+   If you are not familiar with Git, the following links may be useful: [Atlassian Git](https://www.atlassian.com/git/tutorials/) or [Github Guides](https://guides.github.com/activities/hello-world/)
 
 ## Step 2c. Do a series of command-line builds as follows:
 
@@ -394,4 +402,3 @@ In the Command prompt type ant -version and enter
 **Problem**: when you run the command ant -version and you get the error "Unable to locate tools.jar..."
 
 **Solution**: Locate where you intially downloaded the JDK and JRE. Once you have located both of the folders go into the JDK folder and search for tools.jar (It will likely be in the lib folder) Once you have found the tools.jar file copy it and paste it in the lib folder for the JRE and rpeat the last step in Checking ANT
-
