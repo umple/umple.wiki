@@ -1,10 +1,9 @@
 # Introduction
 
 The instructions below describe how to set up your environment if you want to contribute
-changes to the Umple project using Eclipse. You can work with Umple using another IDE, but most
-people will use Eclipse or the command line.
+changes to the Umple project. Many people work on Umple using Eclipse, others use command line tools and plain text editors. You will need to use the command line for some steps.
 
-The following is a discussion of the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple)
+This page discusses the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple)
 
 
 ## Step 1: Set up and install pre-requisites
