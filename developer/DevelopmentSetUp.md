@@ -9,15 +9,7 @@ The following is a discussion of the technical setup. You will also need to [und
 
 ## Step 1: Set up and install pre-requisites
 
-Follow the instructions on the page [Install Eclipse Plugin](InstallEclipsePlugin)
-
-  * Install Java 8 or greater (if not already installed)
-
-  * Install Apache Ant if not installed already
-
-  * Install the latest Ruby
-
-  * Install the latest PhP 5+  
+Before starting, you need to ensure that on your machine (Windows, Mac or Linux) you have Java 8, Apache Ant, Ruby and Php5 Installed. Optionally you might want to install Eclipse. 
 
 ### Windows Installation:
 
@@ -70,7 +62,11 @@ For Ubuntu-based distributions:
     rvm use 2.2
     ``` 
 
-## Step 2a: Set up your configuration management repository
+## Step 2a: Optional
+
+If you want to use Eclipse, follow the instructions on the page [Install Eclipse Plugin](InstallEclipsePlugin)
+
+## Step 2b: Set up your configuration management repository
 
   * Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository - https://github.com/umple/umple.git
     * If you are not familiar with Git, the following links may be useful: [Atlassian Git](https://www.atlassian.com/git/tutorials/) or [Github Guides](https://guides.github.com/activities/hello-world/)
