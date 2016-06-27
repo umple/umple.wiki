@@ -9,7 +9,7 @@ The following is a discussion of the technical setup. You will also need to [und
 
 ## Step 1: Set up and install pre-requisites
 
-Before starting, you need to ensure that on your machine (Windows, Mac or Linux) you have Java 8, Apache Ant, Ruby and Php5 Installed. Optionally you might want to install Eclipse. 
+Before starting, you need to ensure that on your machine (Windows, Mac or Linux) you have Java 8, Apache Ant, Ruby and Php5 Installed. If you have a choice, we suggest using Mac or Linux as your platform as most developers find working with Umple using Unix commands easier than working with Windows. Optionally you might want to install Eclipse. 
 
 ### Windows Installation:
 
