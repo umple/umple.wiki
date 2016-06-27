@@ -21,10 +21,12 @@ This will run through simple steps for installing the prerequisites for developm
 
     ```powershell
     choco install ant git
-    choco install ruby --version=2.2.3
-    choco install php --version=5.6.17
+    choco install ruby 
+    choco install php 
     ``` 
 
+    Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby Umple is known to work on --version=2.0.0 and --version=2.2.3 For Php Umple is known to work on --version=5.5.26 and --version=5.5.34 --version=5.6.17
+ 
     You will be asked to "accept running of scripts," agree.
 1. Adjust your environment variables:
   1. Add the following to your `PATH` variable: 
@@ -87,7 +89,7 @@ On Windows replace 'local' above with 'wlocal', so
 
 You may want to [set up a local version of Umple Online](SettingUpLocalUmpleOnlineWebServer) so you can test your changes to UmpleOnline, and also test your compiler changes manually]
 
-## Step 2e: Getting going on development
+## Step 2e: Getting going with development
 
 Before digging into an issue, to would be best to at least skim the information about Umple [Architecture](Architecture) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView)
 
@@ -392,5 +394,4 @@ In the Command prompt type ant -version and enter
 **Problem**: when you run the command ant -version and you get the error "Unable to locate tools.jar..."
 
 **Solution**: Locate where you intially downloaded the JDK and JRE. Once you have located both of the folders go into the JDK folder and search for tools.jar (It will likely be in the lib folder) Once you have found the tools.jar file copy it and paste it in the lib folder for the JRE and rpeat the last step in Checking ANT
-
 
