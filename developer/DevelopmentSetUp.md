@@ -7,11 +7,11 @@ people will use Eclipse or the command line.
 The following is a discussion of the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple)
 
 
-## Step 1: Set up Eclipse and install pre-requisites
+## Step 1: Set up and install pre-requisites
 
 Follow the instructions on the page [Install Eclipse Plugin](InstallEclipsePlugin)
 
-  * Install Java 8 or greater
+  * Install Java 8 or greater (if not already installed)
 
   * Install Apache Ant if not installed already
 
