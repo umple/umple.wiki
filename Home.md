@@ -15,7 +15,7 @@ The following links will help you get started.
 
   * Browse the Umple [User manual](http://www.umple.org/GettingStarted.html)
 
-  * Look at a wide variety of Umple [Examples](examples/Examples)
+  * Look at a wide variety of Umple [Examples](Examples)
 
   * Understand the [best practices](BestUmpleUsePractices) for modeling or programming in Umple
 
@@ -23,7 +23,7 @@ The following links will help you get started.
 
   * To get started developing a significant project: [Install the Eclipse plugin](tutorials/InstallEclipsePlugin)
 
-  * Read our [tutorials](tutorials/Tutorials)
+  * Read our [tutorials](Tutorials)
 
 
 # For Educators and Researchers
