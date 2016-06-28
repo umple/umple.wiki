@@ -21,7 +21,11 @@ The following links will help you get started.
 
   * View the Umple [home page](http://cruise.site.uottawa.ca/umple/)
 
-  * To get started developing a significant project: [Install the Eclipse plugin](tutorials/InstallEclipsePlugin)
+  * To Download Umple: [visit the downloads page](http://dl.umple.org)
+
+  * Try writing and compiling some Umple code on the command line.
+
+  * To get started developing a significant project in Eclipse: [Install the Eclipse plugin](InstallEclipsePlugin)
 
   * Read our [tutorials](Tutorials)
 
