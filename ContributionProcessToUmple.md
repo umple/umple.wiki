@@ -20,7 +20,7 @@ You will want to read the [instructions for downloading the command line and Ecl
   * When fixing bugs, follow a similar path, but add a test to test for the absence of that bug.
   * Don't just do unit tests, contribute to our set of testbed systems and build other large systems using your Umple features so they can be system-tested and tried out in practice.
 
-**E3. Build and test the entire system locally before committing changes.** [Make sure you are compiling Umple with the latest version of itself.](CompilingUmpleAgainstCorrectUmple)
+**E3. Build and test the entire system locally before committing changes.** [Check the CheatSheet for hints.](CheatSheet)
 
 **E4. Use Umple in essentially all code you write, not Java.**
 
