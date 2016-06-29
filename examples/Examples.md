@@ -1,10 +1,10 @@
 #Examples
 
-Umple provided several different means of examples. 
+Umple examples can be found in various places. This page provides a selection. 
 
 ## Live Examples From Umple Online
 
-Please http://try.umple.org.  Umple is available online (no installation required), where you will be able to load several examples.  Simply click on "Load & Save" to view and play with the examples, including both UML class diagrams and Umple source code. You can edit the diagram and see the code change, or vice-versa. The following are direct links to examples in UmpleOnline:
+Many examples are available under the 'LOAD' menu in UmpleOnline, found at http://try.umple.org No installation required to explore these examples. You can edit the diagram and see the code change, or vice-versa. The following are direct links to the examples in UmpleOnline. More will be added over time.
 
 ### Class diagram examples
 
@@ -96,7 +96,7 @@ Please http://try.umple.org.  Umple is available online (no installation require
 + [Dr. Lethbridge's full set of Blog entries on Umple.](http://tims-ideas.blogspot.com/search/label/Umple)
 
 
-## Examples from our [JUnit Test Cases](UmpleArchitectureTestingView)
+## Examples from Umple's [JUnit Test Cases](UmpleArchitectureTestingView)
 
 If you are interested in seeing Umple used to its fullest extent, then take a look at its test cases:
 
@@ -110,6 +110,9 @@ If you are interested in seeing Umple used to its fullest extent, then take a lo
 
 See the [UmpleOnline source code](https://github.com/umple/umple/blob/master/umpleonline)
 
+## Umple itself
+
++ Umple is 100% written in itself, so click on 'Code' in the Github menu, and explore! Or start with [Umple's own architecture diagram generated from itself](http://metamodel.umple.org). You can click on any class to see generated documentation, and click on the Umple files listed in the documentation to see the source.
 
 ## More Examples
 + [ElevatorPhp](ElevatorPhp)
