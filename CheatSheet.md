@@ -1,6 +1,6 @@
-The purpose of this page is to list common commands that you may need to issue regularly, but forget. When adding to this page, also make a reference to a document where these may be discussed in more details. Unix scripts for some of these can be found in the dev-tools directory.
+The purpose of this page is to list common commands that you may need to issue regularly, but forget. When adding to this page, also make a reference to a document where these may be discussed in more details. *Linux/Mac scripts for some of these can be found in the dev-tools directory.* We suggest that Linux and Mac users create symbolic links to these to facilitate their work. These scripts will do extra checks, such as ensuring you notice any test failures.
 
-**ALL ANT TASKS SHOULD BE RUN FROM `build/`**
+**ALL ANT TASKS SHOULD BE RUN FROM `build/`the dev-tools scripts will do this for you**
 
 ## Re-generate files that are saved from build to build
 
@@ -12,25 +12,27 @@ ant -f build.umple.xml first-build
 
 ## Quick Compiles
 
-Doing a quick compile of your code without testing (never commit anything, however until a full build is done.
+Use the following to do a quick full compile of your code without testing (never commit anything, however, until a full build is done.). The following can be run using the dev-tools script [qfbumple](https://github.com/umple/umple/blob/master/dev-tools/qfbumple)
 
 ```
 ant -Dmyenv=local -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars
 ```
 
-You can use packageMainJar above if you only one the command line jar built
+You can use packageMainJar above (or [qbumple](https://github.com/umple/umple/blob/master/dev-tools/qbumple)) if you only want the command line jar built
 
-Doing a quick run of tests (this is still not a full build)
+Use the following to do a quick run of the unit tests (although not the testbed tests). This is dev-test script [tumple](https://github.com/umple/umple/blob/master/dev-tools/tumple)
 
 ```
 ant -f build.umple.xml template.test
 ```
 
-Running a *full build.  See [DevelopmentSetUp](DevelopmentSetUp)
+Use the following to run a *full build. This is dev-test script [bumple](https://github.com/umple/umple/blob/master/dev-tools/bumple)
 
 ```
 ant -Dmyenv=local
 ```
+
+See [DevelopmentSetUp](DevelopmentSetUp)
 
 Path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
 
