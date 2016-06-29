@@ -4,7 +4,51 @@ This page is for various notes regarding UCOSP or Facebook Open Academy students
 
 UCOSP students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### This Semester's group: Jan-Apr 2016 (Code Sprint in Toronto)
+### This Semester's group: Sep-Dec 2016 (Code Sprint in Toronto)
+
+  * Link and Name TBD, University TBD
+    + Issues TBD
+ 
+
+UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
+
+THIS LIST NEEDS TO BE CHECKED AND UPDATED
+
+* Suggested initial ones (move up to student when they are assigned)  
+    + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
+    + [issue 332 Add Warning if Abstract Method Not in Abstract Class](https://github.com/umple/umple/issues/332)
+    + [issue 391 Incorrect warning 28 when a guard references a variable defined as an event argument](https://github.com/umple/umple/issues/391)
+
+* Medium difficulty
+    + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
+    + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
+    + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
+    + [issue 40 Add before/after filters for specific signatures to support polymorphism] (https://github.com/umple/umple/issues/40)
+    + [issue 428 Defining a derived attribute "name" and a method "setName" causes the containing class to become abstract when generating Java code](https://github.com/umple/umple/issues/428)
+
+* Term project-sized
+    + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
+    + [issue 379 Allow specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
+
+### Resources for UCOSP Students
+
+  * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](Home), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
+
+  * Your development environment must have: Ant, PhP 5, Java 8, Ruby, Eclipse up to date version. Minimum OS configuration in general is Mac OS Mavericks, recent Linux or WIndows 8. Unix flavors are suggested over Windows.
+
+  * A page of sample Umple/UML modeling problems students can try to model in at [SampleModelingProblems](SampleModelingProblems). Actually doing some modelling is a great way to learn the strengths of Umple, and to find things that need improvement.
+
+  * The page of tasks suggested for Ucosp students this semester is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
+
+  * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
+
+The page [UCOSPIssues](UCOSPIssues) expands on the above.
+
+The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give further guidance as to starting points
+
+## Logs from former groups of students
+
+### Jan-Apr 2016 (Code Sprint in Toronto)
 
   * [UCOSPLogVictoriaLacroix](UCOSPLogVictoriaLacroix) Victoria Lacroix, Laurentian University
     + [issue 650 Separate tabs do not appear for auxiliary files](https://github.com/umple/umple/issues/650) (Closed)
@@ -30,42 +74,6 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 410 Generate warning when a before or after statement doesn't match any methods*](https://github.com/umple/umple/issues/410) (partially fixed)
     + [issue 686 After/before incorrectly generates warnings when inserting into Umple generated methods for associations](https://github.com/umple/umple/issues/686)
     + [issue 689 Arrays marked const lose their array qualifier in translation](https://github.com/umple/umple/issues/689)
-
-UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
-
-* Suggested initial ones (move up to student when they are assigned)  
-    + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
-    + [issue 332 Add Warning if Abstract Method Not in Abstract Class](https://github.com/umple/umple/issues/332)
-    + [issue 391 Incorrect warning 28 when a guard references a variable defined as an event argument](https://github.com/umple/umple/issues/391)
-
-* Medium difficulty
-    + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
-    + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
-    + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
-    + [issue 40 Add before/after filters for specific signatures to support polymorphism] (https://github.com/umple/umple/issues/40)
-    + [issue 428 Defining a derived attribute "name" and a method "setName" causes the containing class to become abstract when generating Java code](https://github.com/umple/umple/issues/428)
-
-* Term project-sized
-    + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
-    + [issue 379 Allow some form of specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
-
-### Resources for UCOSP Students
-
-  * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](UmpleHome), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
-
-  * Your development environment must have: Ant, PhP 5, Java 8, Ruby, Eclipse up to date version. Minimum OS configuration in general is Mac OS Mavericks, recent Linux or WIndows 8. Unix flavors are suggested over Windows.
-
-  * A page of sample Umple/UML modeling problems students can try to model in at [SampleModelingProblems](SampleModelingProblems). Actually doing some modelling is a great way to learn the strengths of Umple, and to find things that need improvement.
-
-  * The page of tasks suggested for Ucosp students this semester is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
-
-  * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
-
-The page [UCOSPIssues](UCOSPIssues) expands on the above.
-
-The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give further guidance as to starting points
-
-## Logs from former groups of students
 
 ### Sep-Dec 2015 (Code Sprint in Vancouver)
 
