@@ -1,4 +1,4 @@
-The purpose of this page is to list common commands that you may need to issue regularly, but forget. When adding to this page, also make a reference to a document where these may be discussed in more details. *Linux/Mac scripts for some of these can be found in the dev-tools directory.* We suggest that Linux and Mac users create symbolic links to these to facilitate their work. These scripts will do extra checks, such as ensuring you notice any test failures.
+The purpose of this page is to list common commands that you may need to issue regularly, but forget. When adding to this page, also make a reference to a document where these may be discussed in more details. **Linux/Mac scripts for some of these can be found in the dev-tools directory.** We suggest that Linux and Mac users create symbolic links to these to facilitate their work. These scripts will do extra checks, such as ensuring you notice any test failures.
 
 **ALL ANT TASKS SHOULD BE RUN FROM `build/`the dev-tools scripts will do this for you**
 
@@ -12,7 +12,7 @@ ant -f build.umple.xml first-build
 
 ## Quick Compiles
 
-Use the following to do a quick full compile of your code without testing (never commit anything, however, until a full build is done.). The following can be run using the dev-tools script [qfbumple](https://github.com/umple/umple/blob/master/dev-tools/qfbumple)
+Use the following to do a **quick full compile of your code without testing** (never commit anything, however, until a full build is done.). The following can be run using the dev-tools script [qfbumple](https://github.com/umple/umple/blob/master/dev-tools/qfbumple)
 
 ```
 ant -Dmyenv=local -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars
@@ -20,13 +20,13 @@ ant -Dmyenv=local -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile
 
 You can use packageMainJar above (or [qbumple](https://github.com/umple/umple/blob/master/dev-tools/qbumple)) if you only want the command line jar built
 
-Use the following to do a quick run of the unit tests (although not the testbed tests). This is dev-test script [tumple](https://github.com/umple/umple/blob/master/dev-tools/tumple)
+Use the following to do a **quick run of the unit tests** (although not the testbed tests). This is dev-test script [tumple](https://github.com/umple/umple/blob/master/dev-tools/tumple)
 
 ```
 ant -f build.umple.xml template.test
 ```
 
-Use the following to run a *full build. This is dev-test script [bumple](https://github.com/umple/umple/blob/master/dev-tools/bumple)
+Use the following to run a **full build**. This is dev-test script [bumple](https://github.com/umple/umple/blob/master/dev-tools/bumple)
 
 ```
 ant -Dmyenv=local
@@ -34,18 +34,18 @@ ant -Dmyenv=local
 
 See [DevelopmentSetUp](DevelopmentSetUp)
 
-Path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
+The following is the path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
 
-Test results on the server http://qa.umple.org
+Test results on the cc server after a PR merge are here: http://qa.umple.org
 
-Packaging the *User Manual* after making changes [Deploying](Deploying)
+Use the following to **package the User Manual** after making changes [See the wiki page on this](Deploying). This is dev-tools script [mumple](https://github.com/umple/umple/blob/master/dev-tools/mumple)
 
 ```
 cd build/
 ant -f build.umple.xml packageDocs
 ```
 
-To update your local copy of umpleonline (do not commit the updated jars!), run
+To update your local copy of umpleonline , run the following. This is dev-tools script [pumple](https://github.com/umple/umple/blob/master/dev-tools/pumple)
 
 ```
 ant -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile packageMainJar packageUmpleonline
