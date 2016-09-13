@@ -6,9 +6,14 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
 ### This Semester's group: Sep-Dec 2016 (Code Sprint in Toronto)
 
-  * Link and Name TBD, University TBD
+  * [UCOSPLogAlexHochheiden](UCOSPLogAlexHochheiden) Alex Hochheiden, University of Lethbridge
     + Issues TBD
- 
+  * [UCOSPLogEdmundLuong](UCOSPLogEdmundLuong) Edmund Luong, Western University
+    + Issues TBD 
+  * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
+    + Issues TBD
+  * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
+    + Issues TBD
 
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
