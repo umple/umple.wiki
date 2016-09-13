@@ -15,6 +15,24 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
     + Issues TBD
 
+
+
+### Resources for UCOSP Students
+
+  * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](Home), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
+
+  * Your development environment must have: Ant, PhP 5, Java 8, Ruby, Eclipse up to date version. Minimum OS configuration in general is Mac OS Mavericks, recent Linux or WIndows 8. Unix flavors are suggested over Windows.
+
+  * A page of sample Umple/UML modeling problems students can try to model in at [SampleModelingProblems](SampleModelingProblems). Actually doing some modelling is a great way to learn the strengths of Umple, and to find things that need improvement.
+
+  * The page of tasks suggested for Ucosp students this semester is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
+
+  * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
+
+The page [UCOSPIssues](UCOSPIssues) expands on the above.
+
+The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give further guidance as to starting points
+
 UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
 
 THIS LIST NEEDS TO BE CHECKED AND UPDATED
@@ -34,22 +52,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 * Term project-sized
     + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
     + [issue 379 Allow specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
-
-### Resources for UCOSP Students
-
-  * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](Home), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
-
-  * Your development environment must have: Ant, PhP 5, Java 8, Ruby, Eclipse up to date version. Minimum OS configuration in general is Mac OS Mavericks, recent Linux or WIndows 8. Unix flavors are suggested over Windows.
-
-  * A page of sample Umple/UML modeling problems students can try to model in at [SampleModelingProblems](SampleModelingProblems). Actually doing some modelling is a great way to learn the strengths of Umple, and to find things that need improvement.
-
-  * The page of tasks suggested for Ucosp students this semester is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
-
-  * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
-
-The page [UCOSPIssues](UCOSPIssues) expands on the above.
-
-The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give further guidance as to starting points
 
 ## Logs from former groups of students
 
