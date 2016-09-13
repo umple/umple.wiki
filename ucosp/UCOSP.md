@@ -39,8 +39,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 
 * Suggested initial ones (move up to student when they are assigned)  
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
-    + [issue 332 Add Warning if Abstract Method Not in Abstract Class](https://github.com/umple/umple/issues/332)
-    + [issue 391 Incorrect warning 28 when a guard references a variable defined as an event argument](https://github.com/umple/umple/issues/391)
 
 * Medium difficulty
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
