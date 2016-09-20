@@ -4,4 +4,6 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+- Started to set up dev environment. Ran into an external dependency issue when trying to run the first build. Issue fetching org.eclsipse.cdt.core_5.5.0.jar because mirrorservice.org is currently down.
+
 ## Date
