@@ -5,3 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+
+### September 20, 2016
+
+Working through establishing the development environment:
+* performed a full build on the command-line last week, but did not search through all of the messages to look for "failed" messages
+* today imported the project into Eclipse, encountered a hiccup with Eclipse selecting JRE 1.6 instead of 1.8, so that many errors were reported throughout the generated JAVA code
+* after fixing the JRE choice and performing a **Project->Clean**, all reported JAVA errors disappeared; then attempted to run the full suite of unit tests which resulted in approx. 4,000 errors
+* repeated the full build with `ant -Dmyenv=local -Donline=false`; no "failed" messages were apparent, through there were a few warnings generated from the code-base and from the existence of two instances of **ant** on my system path
+* restarted Eclipse, performed another **Project->Clean**; ran unit tests now, resulting in 0 errors and failures, with 154 tests skipped
