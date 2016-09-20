@@ -32,6 +32,14 @@ Use the following to run a **full build**. This is dev-test script [bumple](http
 ant -Dmyenv=local
 ```
 
+If you have poor Internet connection (or are offline, or find one of the dependencies is offline) you can build without attempting to connect by using:
+
+```
+ant -Donline=false
+```
+
+If you find that the build 'hangs' during template.test because it is trying to download a large dependency repeatedly, then try disconnecting your computer from the Internet to force it to stop trying to connect to the slow resource.
+
 See [DevelopmentSetUp](DevelopmentSetUp)
 
 The following is the path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
