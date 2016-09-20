@@ -39,8 +39,18 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 
 * Suggested initial ones (move up to student when they are assigned)  
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
+    + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862)
 
 * Medium difficulty
+
+    + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
+    + [issue 853 different behaviour for activities and actions](https://github.com/umple/umple/issues/853)
+    + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
+    + [issue 819 Umple doesn't react properly to definition of guards](https://github.com/umple/umple/issues/819)
+    + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796)
+    + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789)
+    + [issue 778 parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
+    + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
     + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
     + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
