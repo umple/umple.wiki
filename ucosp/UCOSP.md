@@ -40,9 +40,13 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 * Suggested initial ones (move up to student when they are assigned)  
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
     + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862)
+    + [issue 757 Clean up all tests marked @Ignore] (https://github.com/umple/umple/issues/757)
+    + [issue 756 Set up homebrew install of Umple command line] (https://github.com/umple/umple/issues/756)
+    + [issue 673 Make GraphViz the default for generated diagrams] (https://github.com/umple/umple/issues/673)
 
-* Medium difficulty
 
+* Medium difficulty - to do as your second or third task
+    + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)
     + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
     + [issue 853 different behaviour for activities and actions](https://github.com/umple/umple/issues/853)
     + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
@@ -51,6 +55,16 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789)
     + [issue 778 parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
+    + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766)
+    + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build](https://github.com/umple/umple/issues/758)
+    + [issue 734 Parser not parsing transitions with the following kinds of guard](https://github.com/umple/umple/issues/734)
+    + [issue 729 Internationalization of Umple](https://github.com/umple/umple/issues/729)
+    + [issue 698 Associations between a class and a class hierarchy can lead to Null Pointer Exception in Java with common usage](https://github.com/umple/umple/issues/698)
+    + [issue 689 Arrays marked const lose their array qualifier in translation](https://github.com/umple/umple/issues/689)
+    + [issue 687 defaulted array doesn't seem to have defaulted-specific methods created](https://github.com/umple/umple/issues/687)
+    + [issue 686 After/before incorrectly generates warnings when inserting into Umple generated methods for associations](https://github.com/umple/umple/issues/686)
+    + [issue 682 Comma separated values in after/before statements don't execute properly](https://github.com/umple/umple/issues/682)
+    + [issue 672 Having two arrows for initial states for concurrent states](https://github.com/umple/umple/issues/672)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
     + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
     + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
@@ -60,6 +74,7 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 * Term project-sized
     + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
     + [issue 379 Allow specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
+    + [issue 707 Browser-based editor for Umple based on Orion (redo)] (https://github.com/umple/umple/issues/707)
 
 ## Logs from former groups of students
 
