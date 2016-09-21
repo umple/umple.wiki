@@ -40,7 +40,9 @@ On Mac/Linux:
   cd /etc/apache2
 ```
 
-If you find https.conf here, then you will edit this file directly. If you instead find apache2.conf, then the edits below are to be put in new files you create in certain directories.
+If you find httpd.conf here, then you will edit this file directly. If you instead find apache2.conf, then the edits below are to be put in new files you create in certain directories.
+
+For Mac users, when you install a new version of the operating system (e.g. Sierra) the previous httpd.conf is put in http.conf~previous  If the edits you do below are clobbered, simply restore from this file and restart (step 6).
 
 
 ## Step 2a: Add a virtual host
@@ -162,7 +164,7 @@ The ump directory is where umpleonline stores files it is working on. You need t
 On MAC OS X:
 
 ```
-  sudo httpd -k restart  
+  sudo apachectl restart  
 ```
 
 
