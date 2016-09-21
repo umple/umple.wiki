@@ -4,4 +4,6 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+* 09/20 - Successfully was able to clone the git repository and execute a full build successfully (although with special flags to ignore a failing dependency). Ran into a roadblock concerning the Eclipse Umple plugin, will have to look further into it. All 4000 test cases are also failing in Eclipse for me.
+
 ## Date
