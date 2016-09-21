@@ -46,6 +46,7 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 
 
 * Medium difficulty - to do as your second or third task
+    + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883)
     + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)
     + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
     + [issue 853 different behaviour for activities and actions](https://github.com/umple/umple/issues/853)
