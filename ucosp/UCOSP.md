@@ -7,7 +7,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 ### This Semester's group: Sep-Dec 2016 (Code Sprint in Toronto)
 
   * [UCOSPLogAlexHochheiden](UCOSPLogAlexHochheiden) Alex Hochheiden, University of Lethbridge
-    + Issues TBD
+    + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862)
   * [UCOSPLogEdmundLuong](UCOSPLogEdmundLuong) Edmund Luong, Western University
     + Issues TBD 
   * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
@@ -39,7 +39,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 
 * Suggested initial ones (move up to student when they are assigned)  
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
-    + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862)
     + [issue 757 Clean up all tests marked @Ignore] (https://github.com/umple/umple/issues/757)
     + [issue 756 Set up homebrew install of Umple command line] (https://github.com/umple/umple/issues/756)
     + [issue 673 Make GraphViz the default for generated diagrams] (https://github.com/umple/umple/issues/673)
