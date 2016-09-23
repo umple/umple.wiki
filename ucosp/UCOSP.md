@@ -11,7 +11,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogEdmundLuong](UCOSPLogEdmundLuong) Edmund Luong, Western University
     + Issues TBD 
   * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
-    + Issues TBD
+    + [issue 853 different behaviour for activities and actions] (https://github.com/umple/umple/issues/853)
   * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
     + Issues TBD
 
