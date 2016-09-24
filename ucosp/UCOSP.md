@@ -7,7 +7,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 ### This Semester's group: Sep-Dec 2016 (Code Sprint in Toronto)
 
   * [UCOSPLogAlexHochheiden](UCOSPLogAlexHochheiden) Alex Hochheiden, University of Lethbridge
-    + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862)
+    + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862) (Closed)
     + [issue 877 adding automatic build for new Umple Eclipse plugin](https://github.com/umple/umple/issues/877)
   * [UCOSPLogEdmundLuong](UCOSPLogEdmundLuong) Edmund Luong, Western University
     + [issue 834 Duplicate methods generated when a class implements an interface and has association] (https://github.com/umple/umple/issues/834)
