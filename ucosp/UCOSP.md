@@ -13,6 +13,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 834 Duplicate methods generated when a class implements an interface and has association] (https://github.com/umple/umple/issues/834)
   * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
     + [issue 853 different behaviour for activities and actions] (https://github.com/umple/umple/issues/853)
+    + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819)
   * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses] (https://github.com/umple/umple/issues/767)
 
