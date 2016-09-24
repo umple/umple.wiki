@@ -6,6 +6,15 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### September 24, 2016
+
+Working through the resolution of issue #853:
+* completed tracing the code execution, and became more proficient with use of the Eclipse debugger and variable inspector; along the way, looked at a good number of generated code files especially focusing on UmpleInternalParser.java
+* began to grasp the relationship between umple code for the Umple application, and the generated (and auto-generated) code
+* discovered a few wrinkles in creating test cases and destroying the generated files
+* after completing the full build to confirm correct performance of the changes, started a local server for umpleonline to interactively check the fix with other cases
+* added an explanatory comment to the issue and wrote a pull request to pull in the branch with the code changes
+
 ### September 20, 2016
 
 Working through establishing the development environment:
