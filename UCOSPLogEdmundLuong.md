@@ -4,6 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+* 09/24 - Continuing work on Issue #834, in the process of implementing a solution
+
 * 09/23 - Picked up Issue #834 as first issue for the Umple project for UCOSP. Learning the architecture of Umple and how it generates code in order to debug and implement solution
 
 * 09/22 - Successfully did a full build with the internet option. Also figured out issue with Eclipse Umple plugin and have successfully installed it to Eclipse. 
