@@ -1,6 +1,6 @@
-# Umple Frequently asked questions list.
+# Umple Frequently asked questions list
 
-This page contains answers to questions that people have asked frequently. Most answers to this should point to other wiki pages.
+This page contains answers to questions that people have asked frequently. Many answers to this should point to other wiki pages.
 
 1. What is the simplest way to try out Umple?
  * _Go to http://try.umple.org to explore the examples, and generate code._
