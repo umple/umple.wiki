@@ -2,6 +2,7 @@
 ## General
 
 * [Wiki Home and News](Home)
+* [FAQ Frequently asked questions](FAQ) 
 * [Examples](Examples) 
 * [Tutorials](Tutorials)
 * [PhilosophyAndVision](PhilosophyAndVision)
