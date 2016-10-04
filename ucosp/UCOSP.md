@@ -50,7 +50,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883)
     + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)
     + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
-    + [issue 853 different behaviour for activities and actions](https://github.com/umple/umple/issues/853)
     + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
     + [issue 819 Umple doesn't react properly to definition of guards](https://github.com/umple/umple/issues/819)
     + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796)
