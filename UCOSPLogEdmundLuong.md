@@ -4,6 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+* 10/04 - Picked Issue #707 as term project for UCOSP.
+
 * 09/27 - Spent an hour trying to debug the compilation error in the pull request, have not found issue yet.
 
 * 09/25 - Implemented solution for #834, published pull request, build is failing however so those issues need to be resolved.
