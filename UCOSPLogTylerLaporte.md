@@ -6,4 +6,6 @@ Please record entries in reverse chronological order
 
 - Started to set up dev environment. Ran into an external dependency issue when trying to run the first build. Issue fetching org.eclsipse.cdt.core_5.5.0.jar because mirrorservice.org is currently down.
 
+10/4/2016 - Decided in group meeting to focus on several very high/high priority state machine issues throughout the term. 
+
 ## Date
