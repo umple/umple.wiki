@@ -79,7 +79,7 @@ This option to install Umple allows you to _automatically_ get Umple updates int
 
   * The dialog will prompt you to name the site; call it Umple
 
-  * Now that you have added the Umple update site, select the following features from the Umple update site: UmpleEditorAndCompiler
+  * Now that you have added the Umple update site, select the following features from the Umple update site: Umple Eclipse Plugins -> Umple plugin
 
   * Click Next.
 
