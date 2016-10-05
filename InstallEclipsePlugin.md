@@ -67,19 +67,15 @@ If you have problems, consult the [Umple user manual](http://manual.umple.org) a
 
 ## Umple Update Site
 
-The following should not be used currently, but the instructions are being maintained here so they are not forgotten.
-
 ### Step 2 (Alternative): Using the Umple Update Site to install Eclipse
 
-DO NOT FOLLOW THESE DIRECTIONS FOR NOW - the update site is not up to date
-
-PREREQUISITE: Eclipse Indigo Modeling tools running, as described above.
+PREREQUISITE: Eclipse Modeling tools running, as described above.
 
 This option to install Umple allows you to _automatically_ get Umple updates into your Eclipse installation.
 
   * Open the Install New Software dialog (Help -> Install New Software)
 
-  * Add the Umple update site: http://cruise.site.uottawa.ca/umpleonline/UmpleUpdateSite/
+  * Add the Umple update site: http://cruise.eecs.uottawa.ca/org.cruise.umple.eclipse.plugin.update.site 
 
   * The dialog will prompt you to name the site; call it Umple
 
