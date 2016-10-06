@@ -6,6 +6,16 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### October 6, 2016
+
+Now that I have assigned myself issue #600 as my term project, I need to come to understand it well.
+I have been doing the following:
+* spending a fair bit of time working with the umpleonline site and demos, inspecting the page html and elements
+* inspecting the site's scripts, both for server and client
+* reading Internet articles about JavaScript diagramming libraries and checking out their site pages and demos
+* discussing the project with Vahdat
+* added a comment to the issue page to document our thoughts about the project and ratings of the best available libraries
+
 ### September 24, 2016
 
 Working through the resolution of issue #853:
