@@ -4,7 +4,17 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-- Started to set up dev environment. Ran into an external dependency issue when trying to run the first build. Issue fetching org.eclsipse.cdt.core_5.5.0.jar because mirrorservice.org is currently down.
+- 9/20/2016 - Started to set up dev environment. Ran into an external dependency issue when trying to run the first build. Issue fetching org.eclsipse.cdt.core_5.5.0.jar because mirrorservice.org is currently down.
+
+- 9/20/2016 - Got full build working once mirroservice.org came back up
+
+- 9/22/2016 - Started to setup the project in Eclipse and get the plugin working. Was having weird issues with many classes not being recognized.
+
+- 9/23/2016 - Downloaded a different version of Eclipse and got it and the plugin working properly.
+
+- 9/23/2016 - Started work on my first ticket, issue 767. Looked through the code to try to understand what was going on. Learned how to run and debug Umple in eclipse.
+
+- 9/24/2016 - Continued working on issue 767. Found and fixed the issues in the Java generator and began to update unit tests. Made my own branch and started a pull request. There were some errors that I need to look into.
 
 - 10/4/2016 - Decided in group meeting to focus on several very high/high priority state machine issues throughout the term. 
 
