@@ -13,6 +13,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogEdmundLuong](UCOSPLogEdmundLuong) Edmund Luong, Western University
     + [issue 834 Duplicate methods generated when a class implements an interface and has association]  (https://github.com/umple/umple/issues/834) (In progress)
     + [issue 707 Browser-based editor for Umple based on Orion] (https://github.com/umple/umple/issues/707) (Term project)
+    + [umple.orion] (https://github.com/umple/umple.orion)
   * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
     + [issue 853 different behaviour for activities and actions] (https://github.com/umple/umple/issues/853)
     + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819)
