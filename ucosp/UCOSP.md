@@ -77,7 +77,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
 * Term project-sized
     + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
     + [issue 379 Allow specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
-    + [issue 707 Browser-based editor for Umple based on Orion (redo)] (https://github.com/umple/umple/issues/707)
 
 ## Logs from former groups of students
 
