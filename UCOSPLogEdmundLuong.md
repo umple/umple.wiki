@@ -4,6 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+* 10/10 - Worked on getting Eclipse Orion working locally for development, need to revisit the broken pull request very soon and get that resolved and merged in. Probably tomorrow. 
+
 * 10/07 - Had Skype call with Vahdat regarding Issue #707 and the Eclipse Orion project. Wrote down major requirements and took notes as a part of knowledge transfer. Reading through documentation for Eclipse Orion client side and server side.
 
 * 10/06 - Investigating pull request bug. Also researching Eclipse Orion for the term project.
