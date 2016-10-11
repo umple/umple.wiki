@@ -20,13 +20,13 @@ To set up Eclipse for Umple, download, install and run the latest  version of Ec
 
 You will need to obtain 64 bit Eclipse if you have 64 bit Java, or 32 bit Eclipse if you have 32 bit Java.
 
-The instructions below apply to the Kepler release of Eclipse (as of May 14th 2014), although they may still work in earlier Eclipse versions.
+The instructions below apply to the latest Eclipse as of October 2016, although they may still work in earlier Eclipse versions.
 
 When you initially run eclipse you will be prompted to choose a workspace. This is simply the location at which you would like to save all your projects now and in the future. (If you are planning to modify umple itself, then see [DevelopmentSetUp](DevelopmentSetUp) for suggestions regarding this)
 
 ## Step 2 Manually installing the needed components for Umple
 
-PREREQUISITE: Eclipse Kepler version with Modeling tools running, as described above.
+PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 
   * Download the latest cruise.umple.eclipse\_X.X.X.jar release, See [the Umple Downloads Page](http://dl.umple.org) for download locations.
 
