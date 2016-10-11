@@ -10,8 +10,7 @@ To compile code with Umple you need the Java Runtime Environment and Java Develo
 
 If you do not yet have Java installed You can download the JRE and JDK from: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-It is recommended that regardless of what version of Java you currently have, you update to the latest Java  SE 7. Simply download it and install. On a Mac, after installing, you will need to run the 'Java Preferences' app from your 'Applications/Utilities' folder, and drag 'Java SE 7' to the top of the list, to ensure that versin always runs.
-
+It is recommended that regardless of what version of Java you currently have, you update to the latest Java  SE 8. Simply download it and install.
 
 ## Step 1: Downloading and running correct version of Eclipse
 
