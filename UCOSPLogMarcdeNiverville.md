@@ -6,6 +6,10 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### October 10, 2016
+
+In preparation for tomorrow's conference call, and to support the quick selection of a 3rd party JavaScript library to use to draw diagrams on the umpleonline web site, I have been doing a lot of reviewing of the candidate libraries. Where possible, I visited the project repositories, to look for evidence of recent activity, to assess the helpfulness of the documentation, and to get a sense of the various APIs. For the review of the APIs, I was looking for the level of abstraction offered to manipulate the diagram or drawn elements, and to see what features of a user interface were implemented.
+
 ### October 6, 2016
 
 Now that I have assigned myself issue #600 as my term project, I need to come to understand it well.
