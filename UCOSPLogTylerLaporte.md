@@ -18,4 +18,6 @@ Please record entries in reverse chronological order
 
 - 10/4/2016 - Decided in group meeting to focus on several very high/high priority state machine issues throughout the term. 
 
+- 10/10/2016 - Looked through state machine bugs and came up with a short list of issues I might work on. 886, 819, 870, 883, 789, 766, 760, 796
+
 ## Date
