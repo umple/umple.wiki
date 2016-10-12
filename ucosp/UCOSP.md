@@ -77,7 +77,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     + [issue 428 Defining a derived attribute "name" and a method "setName" causes the containing class to become abstract when generating Java code](https://github.com/umple/umple/issues/428)
 
 * Term project-sized
-    + [issue 600 Generating diagrams from other 3rd party tools](https://github.com/umple/umple/issues/600)
     + [issue 379 Allow specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
 
 ## Logs from former groups of students
