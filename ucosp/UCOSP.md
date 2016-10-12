@@ -16,12 +16,17 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [umple.orion] (https://github.com/umple/umple.orion)
   * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
     + [issue 853 different behaviour for activities and actions] (https://github.com/umple/umple/issues/853) (Closed)
-    + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819)
     + [issue 600 Allow generation of diagrams using third-party diagramming tools] (https://github.com/umple/umple/issues/600)
   * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses] (https://github.com/umple/umple/issues/767)
-
-
+    + [issue 886 Composed states unrecognized] (https://github.com/umple/umple/issues/886)
+    + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819)
++ [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
+    + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883)
+    + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789)
+    + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766)
+    + [issue 760 Duplicate guarded transition allowed in Umple] (https://github.com/umple/umple/issues/760)
+    + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796)    
 
 ### Resources for UCOSP Students
 
@@ -48,19 +53,15 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     + [issue 757 Clean up all tests marked @Ignore] (https://github.com/umple/umple/issues/757)
     + [issue 756 Set up homebrew install of Umple command line] (https://github.com/umple/umple/issues/756)
     + [issue 673 Make GraphViz the default for generated diagrams] (https://github.com/umple/umple/issues/673)
-
-
+  
 * Medium difficulty - to do as your second or third task
-    + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883)
-    + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)
-    + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
+    
+    + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)   
     + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
     + [issue 819 Umple doesn't react properly to definition of guards](https://github.com/umple/umple/issues/819)
-    + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796)
-    + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789)
+        
     + [issue 778 parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
-    + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766)
     + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build](https://github.com/umple/umple/issues/758)
     + [issue 734 Parser not parsing transitions with the following kinds of guard](https://github.com/umple/umple/issues/734)
     + [issue 729 Internationalization of Umple](https://github.com/umple/umple/issues/729)
@@ -135,7 +136,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
   * [UCOSPLogWarrenMarivel](UCOSPLogWarrenMarivel) Warren Marivel, University of Toronto
   * [UCOSPLogXinxinKou](UCOSPLogXinxinKou) Vivian Xinxin Kou, Dalhousie University
   * [UCOSPLogJohnZwiep](UCOSPLogJohnZwiep) John Zwiep, Simon Fraser University
-
   * [UCOSPLogAshleyHerman](UCOSPLogAshleyHerman) Ashley Herman, University of Regina
 
 ### : Sept-Dec 2014 (Code Sprint in Toronto)
