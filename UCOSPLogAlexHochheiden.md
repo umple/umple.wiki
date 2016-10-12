@@ -6,6 +6,23 @@ Please record entries in reverse chronological order
 
 ## Date
 
+###October 11th
+Following the meeting with Vahdat I've just been thinking about the things I could/should do for the Gradle project. I think it would be useful to make a dependency graph, so we have a visual representation of all the various dependencies in our build. This would make it easier to see how everything ties together, and make not only creating, but maintaining the Gradle build scripts easier in the long run. For this I was considering [Graphviz](http://www.graphviz.org/), you follow the syntax and then just generate the graph. This would allow future developers to easily modify the dependency graph when necessary.
+
+Next would be just recreating all the build scripts in Gradle. I think the migration of every script would be a milestone. Making each individual script a milestone would be odd, since there are so many. I think once the first few are done, the rest shouldn't be too hard to implement.
+
+After that would be documentation, which is basically just making a separate wiki entry for the Gradle build, detailing everything.
+
+Once that's done, we'll need to add the Gradle build to our build server/CI.
+
+I can't think of anything else that would need to be done aside from those tasks. As such, there's 4 tasks.
+* Creating a dependency graph (small task)
+* Recreating every build script in Gradle from scratch (large task, with many small subtasks)
+* Creating a new wiki entry detailing the Gradle build process (medium task)
+* Integrating the Gradle build with the build server(s)/CI (small-medium task?)
+
+I have a meeting scheduled for Thursday with Kevan, and Vahdat, potentially Tim and Andrew as well. I think I'll have a better grasp of where this project is headed afterwards.
+
 ###October 6th
 I spent a lot of time reading through the Gradle documentation. I came across a section regarding Ant, and found out of Gradle's capability to import and existing Ant build. I decided this seemed like a good starting point for transitioning to Gradle, so I went ahead and tried it.
 
