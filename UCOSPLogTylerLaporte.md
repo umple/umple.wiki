@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-- 10/12/2016 - One of the builds failed when I pushed my changes for issue 767. Not clear on why, or what the difference between the builds are.
+- 10/12/2016 - One of the builds failed when I pushed my changes for issue 767. Not clear on why, or what the difference is between the 4 builds that get executed when making a pull request.
 
 - 10/12/2016 - Finished issue 767.
 
