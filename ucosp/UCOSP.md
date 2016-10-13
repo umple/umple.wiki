@@ -18,7 +18,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 853 different behaviour for activities and actions] (https://github.com/umple/umple/issues/853) (Closed)
     + [issue 600 Allow generation of diagrams using third-party diagramming tools] (https://github.com/umple/umple/issues/600)
   * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
-    + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses] (https://github.com/umple/umple/issues/767)
+    + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses] (https://github.com/umple/umple/issues/767) (Closed)
     + [issue 886 Composed states unrecognized] (https://github.com/umple/umple/issues/886)
     + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819)
 + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
