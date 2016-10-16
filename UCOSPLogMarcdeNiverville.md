@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### October 16, 2016
+
+Today's work accomplished the addition of a UI element for the user to select the JointJS library for displaying the class diagram. There is now a radio button along with the other radio buttons selecting diagram types. There is also a tool-tip that appears, just as the other radio button options have. I have also assigned the [ctrl+j] keyboard shortcut to select the JointJS option.
+
+My process was to duplicate the html pattern for the radio button, then methodically elaborate the scripts that use the new element id's, names, and values. This has provided a different, and helpful, perspective for tracing through the various affected JavaScript files (umple_action.js, umple_page.js, umple_restore.js).
+
+One piece of magic I haven't yet figured out is how a click on a radio button, with id such as `labelShowEditableClassDiagram` gets turned into an event with name `ShowEditableClassDiagram`.
+
 ### October 10, 2016
 
 In preparation for tomorrow's conference call, and to support the quick selection of a 3rd party JavaScript library to use to draw diagrams on the umpleonline web site, I have been doing a lot of reviewing of the candidate libraries. Where possible, I visited the project repositories, to look for evidence of recent activity, to assess the helpfulness of the documentation, and to get a sense of the various APIs. For the review of the APIs, I was looking for the level of abstraction offered to manipulate the diagram or drawn elements, and to see what features of a user interface were implemented.
