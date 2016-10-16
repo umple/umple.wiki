@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 
 ## Date
 
+###October 13th
+Had my meeting with Kevin and Vahdat. Kevin was extremely helpful and established a starting point for the migration. He suggested the first thing we do is make a Gradle plugin for Umple. This will be used by pretty much all of the build scripts, and it will also allow third parties to use Umple however they wish to generate source code.
+
+He created a list of small milestones for me in regards to creating this plugin and I will begin working towards them. Hopefully I will have good news by the next teleconference on Tuesday.
+
 ###October 11th
 Following the meeting with Vahdat I've just been thinking about the things I could/should do for the Gradle project. I think it would be useful to make a dependency graph, so we have a visual representation of all the various dependencies in our build. This would make it easier to see how everything ties together, and make not only creating, but maintaining the Gradle build scripts easier in the long run. For this I was considering [Graphviz](http://www.graphviz.org/), you follow the syntax and then just generate the graph. This would allow future developers to easily modify the dependency graph when necessary.
 
