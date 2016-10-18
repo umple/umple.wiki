@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### October 17, 2016
+
+After last week's call, I took a closer look at the AJAX requests and responses that were produced while editing the model in Editable Class mode. I found that the server response is a JSON object that represents the UML model.
+
+Building on yesterday's work, I have identified where the AJAX request is made (with `Action.updateUmpleDiagramForce()` method) and how the server response is handled (with `Action.updateUmpleDiagramCallback()`). Both methods have been modified to make and process the identical request, but while the JointJS class view is selected.
+
+There is now a code block established that will receive the the server's response, while the JointJS class view is selected, and in which I will add the method calls to instantiate the JointJS model and diagram. The next step is to learn the details of the JointJS API and how to use the UML plug-in.
+
 ### October 16, 2016
 
 Today's work accomplished the addition of a UI element for the user to select the JointJS library for displaying the class diagram. There is now a radio button along with the other radio buttons selecting diagram types. There is also a tool-tip that appears, just as the other radio button options have. I have also assigned the [ctrl+j] keyboard shortcut to select the JointJS option.
