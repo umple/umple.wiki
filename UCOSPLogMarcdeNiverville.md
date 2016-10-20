@@ -6,6 +6,10 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### October 20, 2016
+
+I spent some time today going through some of the relevant tutorial examples for JointJS, and experimented with instantiating some Umple objects with JointJS. Once I had formed the expectation that the JointJS classes were probably decent abstractions of what a UML class should be, I found that there is a correspondence between the `umpleClasses` (JSON) object properties and the properties of `joint.shapes.uml.Class`. However, the representation of methods is probably too simplified to be useful for anything other than display; the method modifier, name, and type, must all be represented as a single String. Once I get a better grip on how the diagram cells are created and maintained, I may attempt to sub-class the `joint.shapes.uml.Class` to add the ability to hold the original method objects in the method cell.
+
 ### October 17, 2016
 
 After last week's call, I took a closer look at the AJAX requests and responses that were produced while editing the model in Editable Class mode. I found that the server response is a JSON object that represents the UML model.
