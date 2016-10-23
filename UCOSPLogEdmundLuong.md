@@ -4,6 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+* 10/22 and 10/23 - continued work on Eclipse Orion
+
 * 10/17 - Working on closing pull request and further expanding work on Eclipse Orion and Umple integration
 
 * 10/14 - Dealt with issues with development environment, had to reinstall and setup the environment again to get working again
