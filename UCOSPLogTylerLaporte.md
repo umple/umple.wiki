@@ -4,6 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+- 10/24/2016 - Found the problem for 796 and implemented a fix. I now have a test failing. Figured out why it's failing and now I need to revise my fix.
+
 - 10/23/2016 - Started looking into issue 796. Replicated the issue locally and beginning to debug to find the cause.
 
 - 10/12/2016 - One of the builds failed when I pushed my changes for issue 767. Not clear on why, or what the difference is between the 4 builds that get executed when making a pull request.
