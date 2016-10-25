@@ -4,6 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+* 10/25 - Merged in pull request for Docker local development environment for Eclipse Orion to master branch. https://github.com/umple/umple.orion/pull/8
+
 * 10/24 - Gained access to the Umple.Orion repository (https://github.com/umple/umple.orion) and created a Docker image that installs a Eclipse Orion server locally using Docker. Spent three hours writing documentation on how to setup the development environement and testing that the Docker container functions as intended. Had to troubleshoot a few errors and read documentation on how to write a Dockerfile from scratch.
 
 * 10/22 and 10/23 - continued work on Eclipse Orion
