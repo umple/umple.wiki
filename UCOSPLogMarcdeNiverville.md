@@ -10,6 +10,8 @@ Please record entries in reverse chronological order
 
 The next increment of work performed today was to take what I had developed in my experimentation and link it to umpleonline. This consisted of adding a few lines of code to instantiate the joint object (from JointJS library) and to call the little parser/model instantiator that I had written. Now, any class model on the umpleonline site can be viewed with (very basic) JointJS formatting. Associations and generalizations are not yet being drawn, and most of the other UI elements have not been implemented.
 
+EDIT: the question of how to add the association links was nagging me... it turns out that it is very easy to add associations once the classes have been instantiated.
+
 ### October 20, 2016
 
 I spent some time today going through some of the relevant tutorial examples for JointJS, and experimented with instantiating some Umple objects with JointJS. Once I had formed the expectation that the JointJS classes were probably decent abstractions of what a UML class should be, I found that there is a correspondence between the `umpleClasses` (JSON) object properties and the properties of `joint.shapes.uml.Class`. However, the representation of attributes and methods are probably too simplified to be useful for anything other than display; the attribute or method modifier, name, and (return) type, must all be represented as a single String. Once I get a better grip on how the diagram cells are created and maintained, I may attempt to sub-class the `joint.shapes.uml.Class` to add the ability to hold the original attribute and method objects in their respective cells.
