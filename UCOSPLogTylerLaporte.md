@@ -4,6 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+- 10/25/2016 - Looked at it with fresh eyes this morning corrected the fix. Now all tests are passing. Just need to update unit tests now.
+
 - 10/24/2016 - Found the problem for 796 and implemented a fix. I now have a test failing. Figured out why it's failing and now I need to revise my fix.
 
 - 10/23/2016 - Started looking into issue 796. Replicated the issue locally and beginning to debug to find the cause.
