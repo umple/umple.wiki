@@ -26,7 +26,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789)
     + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766)
     + [issue 760 Duplicate guarded transition allowed in Umple] (https://github.com/umple/umple/issues/760)
-    + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796)    
+    + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796) (Closed)   
 
 ### Resources for UCOSP Students
 
