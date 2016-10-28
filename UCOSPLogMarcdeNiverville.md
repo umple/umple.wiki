@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### October 27, 2016
+
+Today's focus of work was in implementing a proper diagram zoom feature for the JointJS class diagram. There were two questions to resolve. The first was about which view element(s) should trigger the mouse wheel event. The JointJS `Paper` prototype provides a number of events already: `blank:mousewheel` is triggered when the mouse wheel is turned while the cursor is above a blank area in the canvas, while `cell:mousewheel` is triggered when the mouse wheel is turned while the cursor is above a call. So the pair cover the whole of the rendered area. Unfortunately, the data returned about mouse wheel action is very different. `blank:mousewheel` returns a mouse wheel `delta` of 1 or -1. However, `cell:mousewheel` returns a real-numbered mouse wheel `delta` in the positive range only, i.e. with the cursor hovering above a cell, there is no way to determine whether the user wants to zoom in or out. Eventually, I settled on setting the mouse wheel event handler on the `umpleCanvas` div.
+
+The second question was about how to create the zoom effect. The JointJS `Paper` does provide a `scale` method, so I first attempted to use that. Since the `Paper` has a set size, zooming in on a large model might put the model extents outside of the canvas boundaries. So the user would not be able to scroll to see the parts of the model outside the boundaries. There may yet be an algorithm to deal with this. However, the method that I have implemented is to change the size of the paper during the zoom, and to scale the contents to fit it. I am interested in getting feedback on the results, to better understand its shortcomings.
+
+There is now a pull request to pull the work so far into the master branch.
+
 ### October 24, 2016
 
 The next increment of work performed today was to take what I had developed in my experimentation and link it to umpleonline. This consisted of adding a few lines of code to instantiate the joint object (from JointJS library) and to call the little parser/model instantiator that I had written. Now, any class model on the umpleonline site can be viewed with (very basic) JointJS formatting. Associations and generalizations are not yet being drawn, and most of the other UI elements have not been implemented.
