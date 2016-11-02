@@ -6,6 +6,18 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### November 1, 2016
+
+The pull request was merged over the week-end, after I addressed a number of issues. This was my first exposure to block-by-block code review, with Github linking a code snippet with each of the reviewer's comments. I was then able to address each in turn and write back some response. It was immediately obvious that this is a much more effective way to conduct a discussion about code than anything I've been exposed to before.
+
+I received some helpful comments from Tim and Vahdat, and have been working to make a slew of enhancements to the rendering of the class diagram. As I get more familiar with the JointJS library, I am discovering the easy ways to get things done. For example, adding the role and multiplicity to associations was a simple task of adding labels with text, position, and other formatting parameters:
+```
+labels: [{ position: .5, attrs: { text: { text: assoc_name || '', 'font-size': '8pt'} } },
+{ position: .05, attrs: { text: { text: UMLassoc.multiplicityOne || '', 'font-size': '8pt' }, rect: { 'fill-opacity': '0.6'} } },
+{ position: .95, attrs: { text: { text: UMLassoc.multiplicityTwo || '', 'font-size': '8pt'}, rect: { 'fill-opacity': '0.6'} } }],
+```
+ In addition to the already established `label` attribute, the Link prototype on which Associations are based already has methods for changing or resetting the formatting.
+
 ### October 27, 2016
 
 Today's focus of work was in implementing a proper diagram zoom feature for the JointJS class diagram. There were two questions to resolve. The first was about which view element(s) should trigger the mouse wheel event. The JointJS `Paper` prototype provides a number of events already: `blank:mousewheel` is triggered when the mouse wheel is turned while the cursor is above a blank area in the canvas, while `cell:mousewheel` is triggered when the mouse wheel is turned while the cursor is above a call. So the pair cover the whole of the rendered area. Unfortunately, the data returned about mouse wheel action is very different. `blank:mousewheel` returns a mouse wheel `delta` of 1 or -1. However, `cell:mousewheel` returns a real-numbered mouse wheel `delta` in the positive range only, i.e. with the cursor hovering above a cell, there is no way to determine whether the user wants to zoom in or out. Eventually, I settled on setting the mouse wheel event handler on the `umpleCanvas` div.
