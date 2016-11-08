@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### November 7, 2016
+
+I have continued work on elaborating the links between classes. There are some link types that require more control over the path shape, such as associations that connect a class to itself, and generalizations which are shown as conforming to a rectilinear grid. In both cases, this has been accomplished by specifying the location for some vertices on the path depicting the link.  
+There is also the odd situation where there are multiple associations between the same two classes. The initial result is of overlapping associations, so that the bottom ones are being hidden. This remains to be corrected.
+
+The next increment of work is to make the JointJS diagram responsive to the user's selection of display choices, whether or not to display class attributes and methods. Implementing this will require creating methods to resize the cell that is the abstract view for each class, as well as the SVG rectangles that constitute the concrete view.  
+There is currently a bug that is apparent when a class's methods are displayed: the displayed class is not properly sized to hold all of the additional text, so it runs outside of the box. I am thinking now that the means to resize these entities will address the feature and the bug. So far, my investigation shows that the JointJS library does attempt to adjust the size of all of the constituent rectangles as part of the object instantiation process. It calculates a containing rectangle's height by counting the number of lines of text it must contain, and adds some padding. The resulting SVG rectangles all bear the correct dimensions from these calculations. However, it looks like the SVG group that contains the rectangles is scaled disproportionally in order to make the rectangles fit to the original inputted dimensions. The original dimensions received from the server do not appear to account for display of the methods; in fact, this would conform to the default display selection.
+
 ### November 1, 2016
 
 The pull request was merged over the week-end, after I addressed a number of issues. This was my first exposure to block-by-block code review, with Github linking a code snippet with each of the reviewer's comments. I was then able to address each in turn and write back some response. It was immediately obvious that this is a much more effective way to conduct a discussion about code than anything I've been exposed to before.
