@@ -12,6 +12,7 @@ For the last week and a half, I have been working on implementing the creation o
 - the Umple model for state machines
 - the UML standard for state machine diagrams
 - writing Umple code to parse the Umple model and generate JSON data
+
 In order to implement with JointJS, I will also need to get even more familiar with the library, as the JointJS template for state machines doesn't follow the UML standard and is too simplistic to illustrate all that we want to show.
 Given that Umple has no current structured JSON format for generating state machine data, and that there is no complete JointJS format for our diagramming requirements, there doesn't exist a specification for structured JSON data for the state machines.
 While my work has begun on the Umple side, creating a new generator to parse the combined class and state machine model, I have realized that I must be a little cautious and not get too far with parsing the Umple model without seeing how I can parse the JSON in the browser. My strategy is to develop the specification from both ends.
