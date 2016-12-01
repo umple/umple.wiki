@@ -2,6 +2,10 @@ This page tells you how to create a local UmpleOnline web server on a Windows ma
 
 The following instructions assume you are using Apache.
 
+## Prerequisite: Doing a full build of Umple on your machine
+
+The instructions on this page assume that you have cloned Umple from github and have done a full build. Follow the [development setup instructions first, before setting up a local UmpleOnline](DevelopmentSetUp).
+
 ## Step 1: Locate your Apache httpd.conf file
 
 On Windows 7:
