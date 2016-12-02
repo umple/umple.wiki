@@ -6,6 +6,18 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### December 1, 2016
+
+There is just one week left to go in the term! In some moments, the features that I have committed to implement seem larger than can be done in the time that is left. It is that the scope of the work touches on so many different aspects. However, today's progress gives me hope that I can get this done in time.
+
+The JsonMixedGenerator has been partially re-written to produce JSON data that is directly instantiable into a state machine diagram. At this point, it works with single-level state machines.
+
+I have begun the new plug-in for the JointJS library to display state machine diagrams that conform better to the UML specification. There is enough to instantiate all of the data produced by the JsonMixedGenerator: start pseudo-state, regular states, final state, transitions. The transition labels show the event name, guard, and action. The states show entry and exit actions, and internal transitions. (Yes, the Microwave Oven example has one.) The states are rounded rectangles with lines separating the different types of data. With this in place, only a small amount of glue code is required to feed the JSON to the new plug-in.
+
+The last challenge tackled today was to determine how to get the auto-layout working. Only one line of code is required to trigger an auto-layout operation; the difficulty I faced was figuring out how to load the two additional dependencies.
+Now the script will perform the auto-layout. The resulting diagram for the Booking example looks perfect. However, the results with the Microwave Oven are not so impressive, and this is due to the great number of transitions involved. There are overlapping transitions, and some transitions overlapping states. I have already found a way to sort out overlapping connections in the class diagram, so I should be able to correct them here too.
+
+
 ### November 28, 2016
 
 For the last week and a half, I have been working on implementing the creation of state machine diagrams with the JointJS library. This has required doing a deep dive into a number of topics that are unfamiliar to me:
