@@ -6,6 +6,20 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### December 6, 2016
+
+It has been a big push these last seven days to get a working and significant increment of new features that would constitute a final pull request. 
+Making the new code generator was easier than I thought it would be. I soon wrote a little shell script that strung together the commands to rebuild Umple, make a new umplesync.jar, and output the new JSON representation of some class + state machine model of interest.
+
+I made steady progress working through displaying simple, or single-level state machines. It was at this time that I did most of the work elaborating the new plug-in for JointJS, working out how to parse, instantiate, and display the diagram elements. The parsing code was also refactored to make more of a separation between the view management and the parsing, since it is now managing multiple types of diagrams and must be able to switch between those types without being triggered by the response from a new AJAX request.
+
+I added a button to the class diagram elements, to be revealed and be functional only for those classes that also have state machines. Initially, I tried to create the buttons as new diagram objects. JointJS offers an `embed()` function that establishes a parent-child relationship between nodes; this still allows a lot more freedom for the user to manipulate the child object, which is not appropriate behaviour for a fixed icon. The solution was to add an element to the SVG markup that defines the class diagram object. The state machine diagrams also needed a 'back' button, to allow the user to return to the class diagram. This was most easily implemented as a new diagram object, as it would be included in the auto-layout procedure and be placed close to the start pseudo-state node. To make the buttons work, I added an event handler to the overall diagram view, and a function that sorts out the event circumstances to determine which action to take.
+
+However, things got more interesting as I turned to extend the code to render nested state machines. Revising the generator was still fairly straightforward. Since the Umple meta-model has a regular and recursive structure for the nested state machines, my previous work was readily adaptable to getting called recursively. 
+The single biggest challenge was with the auto-layout mechanism in JointJS.
+
+The layout mechanism is designed to work with graphs: nodes and edges. Each state is a node, each transition is an edge, and each state machine a graph of states and transitions. The wrinkle is that with nested state machines, we want to encapsulate sub-machines within their parent states. Ideally, we would be able to auto-layout a forest of lowest-level nested state machines, encapsulate them within their parents, then perform another cycle of auto-layout on their parents, working our way up the hierarchy to complete the diagram. Until now, I have not found a way to accomplish this; the auto-layout process breaks down at the level of the first parents, separating them from their children.
+
 ### December 1, 2016
 
 There is just one week left to go in the term! In some moments, the features that I have committed to implement seem larger than can be done in the time that is left. It is that the scope of the work touches on so many different aspects. However, today's progress gives me hope that I can get this done in time.
