@@ -5,7 +5,7 @@ Below you will find detailed technical material about Umple.
 
 # Refereed Papers
 
-See also http://www.site.uottawa.ca/~tcl/publications/ for Dr. Lethbridge's publications. The following is a subset, with a few additional items. We have provided links to ACM, IEEE and other digital libraries. The most recent papers sometimes have several months delay before they appear in digital libries. For access to these, email Dr. Lethbridge tcl@eecs.uottawa.ca and he will send a pdf.
+See also https://uniweb.uottawa.ca/#!uottawa/themes/3626/publications for Dr. Lethbridge's publications about Umple. The following is a subset, with a few additional items. We have provided links to ACM, IEEE and other digital libraries. The most recent papers sometimes have several months delay before they appear in digital libries. For access to these, email Dr. Lethbridge tcl@eecs.uottawa.ca and he will send a pdf.
 
 See also the CiteULike page for Umple: http://www.citeulike.org/groupfunc/18117/home
 
