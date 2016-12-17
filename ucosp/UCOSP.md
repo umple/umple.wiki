@@ -24,8 +24,8 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819) (Closed)
 + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
     + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883) (Closed)
-    + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789)
-    + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766) (closed)
+    + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789) (Closed)
+    + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766) (Closed)
     + [issue 760 Duplicate guarded transition allowed in Umple] (https://github.com/umple/umple/issues/760)
     + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796) (Closed)
 
