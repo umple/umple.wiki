@@ -20,7 +20,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses] (https://github.com/umple/umple/issues/767) (Closed)
     + [issue 908 state machines' guard doesn't react properly when there are minus numbers] (https://github.com/umple/umple/issues/908)
-    + [issue 886 Composed states unrecognized] (https://github.com/umple/umple/issues/886)
+    + [issue 886 Composed states unrecognized] (https://github.com/umple/umple/issues/886) (Closed)
     + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819) (Closed)
 + [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
     + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883) (Closed)
