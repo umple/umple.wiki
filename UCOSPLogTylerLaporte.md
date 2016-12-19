@@ -12,7 +12,7 @@ Please record entries in reverse chronological order
 
  Then I just need to add a bit of logic to get it to work for stateMachineExpr's and associationExpr's. Then add some tests. 
 
-- 12/16/16 - Worked on issue 760. Made a recursive method that would check for equivalent expressions. I got it working for all the numerical expressions. Confirmed that all
+- 12/16/16 - Worked on issue 760. Made a recursive method that would check for equivalent expressions. I got it working for all the numerical expressions. Confirmed that all I didn't break any tests.
 
  Once my pull request for issue 766 was merged, created a pull request for the test updates mentioned below.
 
