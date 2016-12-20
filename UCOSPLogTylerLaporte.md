@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+- 12/19/16 - Ran into several issues as I continued to test my code for issue 760. Resolved them all and it's now functioning as I want.
+ 
+ Now there is logic to check if guards are equivalent or not. It will do most basic comparison between the guards. For example, two guards like [(x + y) < z] and [z >= (y+x)] would be confirmed as equivalent. However, some equivalent guards will not be deems equivalent. For example: [(2+5) > 5] and [7 > 5] would not be resolved. Also correctly applies negation and deals with parenthesis. For example, [ ((a > b) || (variable && (!(b >= a) && (c < b))))] and [ (((!(b >= c) && (b >= a)) && variable) || (a > b))] would be equivalent. For more examples, refer to the test equivalentGuards.ump (cruise.umple/test/cruise/umple/statemachine/implementation/equivalentGuards.ump)
+
+ Creating pull request now.
+
 - 12/19/16 - Finishing the work I did for issue 760. Trying to submit a pull request close to noon.
 
 - 12/18/16 - Had several Christmas familial obligations I had to do. 
