@@ -50,7 +50,7 @@ doing it when we move to be an Eclipse project.
 
   * When satisfied with the release, update the version number in umpleversion.last.txt and stage for commit (git add ...)
 
-  * In the dist directory, do 'cp umple-RELEASE.jar libs' (where RELEASE is the new name) this is needed so the next build will work 
+  * In the dist directory, do 'cp umple-RELEASE.jar libs' (where RELEASE is the new name) this is needed so the next build will work. This needs to be done on the releaser's local machine and also on the cruise.umple.uottawa.ca server.
 
   * Run one more time the command ant -Dmyenv=release At this point the release is done; most generated code will still not have the release number on its second line
 
