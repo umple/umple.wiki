@@ -100,10 +100,13 @@ doing it when we move to be an Eclipse project.
 
 At the following: (follow the links from http://code.umple.org
 
-  * Facebook main Umple page (Tim Lethbridge has access to the page, and can grant others access)
-  * Black duck OpenHub - formerly Ohloh
-  * The Umple Google Plus page
-  * Freecode
-  * The Umple mailing list (umple and umple-dev on Google groups
-  * The Free Software Foundation.
+  * The Umple mailing lists (umple and umple-dev on Google groups plus the cruise list)
   * Umple's wikipedia page (change the release number and link to the github release to point to the new release)
+  * Facebook main Umple page (Tim Lethbridge has access to the page, and can grant others access)
+  * Black duck OpenHub - formerly Ohloh https://www.openhub.net/p/Umple
+  * The Umple Google Plus page https://plus.google.com/+UmpleOrg
+  * The Free Software Foundation. https://directory.fsf.org/wiki/Umple#tab=Overview
+
+
+The following are no longer updated
+  * Freecode
