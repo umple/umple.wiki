@@ -4,30 +4,18 @@ This page is for various notes regarding UCOSP or Facebook Open Academy students
 
 UCOSP students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### This Semester's group: Sep-Dec 2016 (Code Sprint in Toronto)
+### This Semester's group: 
 
-  * [UCOSPLogAlexHochheiden](UCOSPLogAlexHochheiden) Alex Hochheiden, University of Lethbridge
-    + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862) (Closed)
-    + [issue 877 adding automatic build for new Umple Eclipse plugin](https://github.com/umple/umple/issues/877) (Closed)
-    + [issue 751 Replacing the current build system with Gradle](https://github.com/umple/umple/issues/751)
-  * [UCOSPLogEdmundLuong](UCOSPLogEdmundLuong) Edmund Luong, Western University
-    + [issue 834 Duplicate methods generated when a class implements an interface and has association]  (https://github.com/umple/umple/issues/834) (In progress)
-    + [issue 707 Browser-based editor for Umple based on Orion] (https://github.com/umple/umple/issues/707) (Term project)
-    + [umple.orion] (https://github.com/umple/umple.orion)
-  * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
-    + [issue 853 different behaviour for activities and actions] (https://github.com/umple/umple/issues/853) (Closed)
-    + [issue 600 Allow generation of diagrams using third-party diagramming tools] (https://github.com/umple/umple/issues/600)
-  * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
-    + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses] (https://github.com/umple/umple/issues/767) (Closed)
-    + [issue 908 state machines' guard doesn't react properly when there are minus numbers] (https://github.com/umple/umple/issues/908) (Closed)
-    + [issue 886 Composed states unrecognized] (https://github.com/umple/umple/issues/886) (Closed)
-    + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819) (Closed)
-+ [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
-    + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883) (Closed)
-    + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789) (Closed)
-    + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766) (Closed)
-    + [issue 760 Duplicate guarded transition allowed in Umple] (https://github.com/umple/umple/issues/760)
-    + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796) (Closed)
+  * [UCOSPLogChangDing](UCOSPLogChangDing) Chang Ding, Brock University
+
+  * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
+
+  * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
+
+  * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
+
+  * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
+
 
 ### Resources for UCOSP Students
 
@@ -82,6 +70,32 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     + [issue 379 Allow specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
 
 ## Logs from former groups of students
+
+
+### Sep-Dec 2016 (Code Sprint in Toronto)
+
+  * [UCOSPLogAlexHochheiden](UCOSPLogAlexHochheiden) Alex Hochheiden, University of Lethbridge
+    + [issue 862 Remove unneeded warnings in build] (https://github.com/umple/umple/issues/862) (Closed)
+    + [issue 877 adding automatic build for new Umple Eclipse plugin](https://github.com/umple/umple/issues/877) (Closed)
+    + [issue 751 Replacing the current build system with Gradle](https://github.com/umple/umple/issues/751)
+  * [UCOSPLogEdmundLuong](UCOSPLogEdmundLuong) Edmund Luong, Western University
+    + [issue 834 Duplicate methods generated when a class implements an interface and has association]  (https://github.com/umple/umple/issues/834) (In progress)
+    + [issue 707 Browser-based editor for Umple based on Orion] (https://github.com/umple/umple/issues/707) (Term project)
+    + [umple.orion] (https://github.com/umple/umple.orion)
+  * [UCOSPLogMarcdeNiverville](UCOSPLogMarcdeNiverville) Marc de Niverville, University of Toronto
+    + [issue 853 different behaviour for activities and actions] (https://github.com/umple/umple/issues/853) (Closed)
+    + [issue 600 Allow generation of diagrams using third-party diagramming tools] (https://github.com/umple/umple/issues/600)
+  * [UCOSPLogTylerLaporte](UCOSPLogTylerLaporte) TylerLaporte, Western University
+    + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses] (https://github.com/umple/umple/issues/767) (Closed)
+    + [issue 908 state machines' guard doesn't react properly when there are minus numbers] (https://github.com/umple/umple/issues/908) (Closed)
+    + [issue 886 Composed states unrecognized] (https://github.com/umple/umple/issues/886) (Closed)
+    + [issue 819 Umple doesn't react properly to definition of guards] (https://github.com/umple/umple/issues/819) (Closed)
++ [issue 870 wrong code generation for guards because of misinterpreting method calls](https://github.com/umple/umple/issues/870)
+    + [issue 883 HIGH PRIORITY. Multiple null generated in some state machines.] (https://github.com/umple/umple/issues/883) (Closed)
+    + [issue 789 Umple doesn't parse a guard with a string variable and equal operation](https://github.com/umple/umple/issues/789) (Closed)
+    + [issue 766 inconsistency of calling of exit and entry in state machine self transitions](https://github.com/umple/umple/issues/766) (Closed)
+    + [issue 760 Duplicate guarded transition allowed in Umple] (https://github.com/umple/umple/issues/760)
+    + [issue 796 wrong code geneartion for state machine guards](https://github.com/umple/umple/issues/796) (Closed)
 
 ### Jan-Apr 2016 (Code Sprint in Toronto)
 
