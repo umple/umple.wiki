@@ -4,7 +4,7 @@ This page is for various notes regarding UCOSP or Facebook Open Academy students
 
 UCOSP students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### This Semester's group: 
+### This Semester's group: Jan-April 2017
 
   * [UCOSPLogChangDing](UCOSPLogChangDing) Chang Ding, Brock University
 
