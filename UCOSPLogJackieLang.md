@@ -14,4 +14,4 @@ Progress on UCOSP resources:
     * visited the following Wikipedia pages to see what the "ant" and "ivy" build tools were:  
       https://en.wikipedia.org/wiki/Apache_Ivy  
       https://en.wikipedia.org/wiki/Apache_Ant  
-Overall, I feel like I have a pretty good initial overview of Umple. I am looking forward to going through the examples, and beginning to resolve issues because they will improve my understanding of the system. 
+Overall, I feel like I have a pretty good initial overview of Umple. I am looking forward to going through the examples, and resolving issues because I will improve my understanding of the system. 
