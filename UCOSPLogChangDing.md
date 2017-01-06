@@ -18,8 +18,8 @@ I was also able to get ownership of the umple gradle plugin on the gradle plugin
   - tried some of the examples in umpleOnline
 
 - Setup: https://github.com/umple/umple/wiki/DevelopmentSetUp
-  - Tried to follow instruction to set up the environment using Ubuntu 16.04.1 LTS, got many errors on Step 1 because of php, rvm.
-  - Downgrade the system to Ubuntu 12.04.5 LTS, Step 1 works fine except for this command: "rvm use 2.2" (unknown ruby interpreter version: 2.2)
+  - Tried to follow the instruction to set up the environment using Ubuntu 16.04.1 LTS, got many errors on Step 1 because of php, rvm.
+  - Downgrade the system to Ubuntu 12.04.5 LTS, Step 1 worked fine except for this command: "rvm use 2.2" (unknown ruby interpreter version: 2.2)
   - I ignored the previous error and keep working on step 2. The first two builds were successful, and the build failed when I run "ant -Dmyenv=local":  
 error: /home/chang/Documents/umple/build/build.testbed.xml:212: Execute failed: java.io.IOException: Cannot run                    program "rake" (in directory "/home/chang/Documents/umple/testbed_ruby"): error=2, No such file or directory
   - after searching on the web, I didn't find any useful solution, will update the solution after the teleconference
