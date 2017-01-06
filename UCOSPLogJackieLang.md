@@ -7,9 +7,9 @@ Please record entries in reverse chronological order
 ###January 5th
 
 Progress on UCOSP resources:  
-1 Umple User Manual - Finished reviewing all material except the "Examples" section, planning on finishing this section by the end of the weekend (January 7th)  
-2 Completed review of "Philosophy and Vision", "Best Umple Use Practices", "Contribution Process To Umple", and the pull request tutorial  
-3 Architecture - Finished reviewing all material except the "Umple Testing Architecture" section, planning on finishing this section by Monday (January 8th)  
-4 Development Setup - Successfully completed everything up to "Step 3: Setting Up Eclipse" for my MacBook Pro running "macOS Sierra Version 10.12.2 (16C67)"  
+1. Umple User Manual - Finished reviewing all material except the "Examples" section, planning on finishing this section by the end of the weekend (January 7th)  
+2. Completed review of "Philosophy and Vision", "Best Umple Use Practices", "Contribution Process To Umple", and the pull request tutorial  
+3. Architecture - Finished reviewing all material except the "Umple Testing Architecture" section, planning on finishing this section by Monday (January 8th)  
+4. Development Setup - Successfully completed everything up to "Step 3: Setting Up Eclipse" for my MacBook Pro running "macOS Sierra Version 10.12.2 (16C67)"  
 
 Overall, I feel like I have a pretty good initial overview of Umple. I am looking forward to going through the examples, and beginning to resolve issues because they will improve my understanding of the system. 
