@@ -6,6 +6,6 @@ Please record entries in reverse chronological order
 
 ## Date
 
-###Write date
+###Write date 
 
 write log here
