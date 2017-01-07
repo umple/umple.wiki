@@ -6,6 +6,8 @@ Please record entries in reverse chronological order
 
 ## Date
 
-###Write date 
+###January 7th
 
-write log here
+* Worked through the first third of the Umple manual and several preliminary examples on the Umple site. I understand the basics of what Umple does and how to use it.
+* Got Ubuntu setup on my machine, installed Eclipse Neon as well as the various Umple dependencies. I'll spend the weekend getting the development environment completely setup - first I'll get a full build running from the command line, then I'll work on getting things setup in Eclipse.
+* Started tracking typos I found in the documentation.
