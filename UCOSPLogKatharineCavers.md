@@ -10,6 +10,7 @@ Please record entries in reverse chronological order
 
 Followed the instructions at https://github.com/umple/umple/wiki/DevelopmentSetUp
 Completed all the steps, except for setting up a local version of UmpleOnline. I will set this up later this week. I was able to successfully build and then set up the projects and run tests in Eclipse. All the tests are passing, although 154 have been skipped - I am unsure of whether this is supposed to happen or not.
+Also to note, I am working on a Mac, running MacOS Sierra 10.12.2.
 
 ###Jan 3-6
 
