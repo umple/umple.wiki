@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 
 ## Date
 
-###Write date
+### Jan 8
 
-write log here
+Followed the instructions at https://github.com/umple/umple/wiki/DevelopmentSetUp
+Completed all the steps, except for setting up a local version of UmpleOnline. I will set this up later this week. I was able to successfully build and then set up the projects and run tests in Eclipse. All the tests are passing, although 154 have been skipped - I am unsure of whether this is supposed to happen or not.
+
+###Jan 3-6
+
+Reading through the Umple user manual, tested out UmpleOnline, and read through the wiki pages listed for UCOSP students at https://github.com/umple/umple/wiki/UCOSP
