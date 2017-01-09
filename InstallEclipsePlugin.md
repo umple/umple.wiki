@@ -81,9 +81,16 @@ PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 NOTE: We recommend installing the plugin through our update site. You will be able to get the latest version of the plugin automatically when it is available.
   * Download the latest compressed plugin [here](https://github.com/umple/umple/releases/download/v.1.25.0/umple-plugin-1.25.zip).
 
-  * Extract the file into your Eclipse Plug-in Folder. This is a subdirectory of your Eclipse directory. Or, follow the instructions [here](http://stackoverflow.com/questions/31553376/eclipse-how-to-install-a-plugin-manually) to add the jar using the Eclipse wizard.
-    * **Note**: In Eclipse Mars, this folder is `dropins/` not `plugins/` 
+  * Select Help -> Install New Software .. from your Eclipse IDE.
 
-  * Start Eclipse again.
+  * Click on the Add button and then write `Umple Plugin` for name and then select the file you download through the button Archive...
 
-  * You should be done. Verify that little red U icons appear at the top of the main panel. If they do not appear, then the plugin must be incompatible. Please contact us for help, giving details of the Eclipse version, the Java version, and the operating system version.
+  * Click OK and the check "Umple Eclipse Plugins" and "Umple Plugin".
+
+  * Click Next two times and then accept the license.
+
+  * Once you are done, restart the Eclipse and you should see the Umple menu in your Eclipse.
+
+  * Verify that little red U icons appear at the top of the main panel. If they do not appear, then the plugin must be incompatible. Please contact us for help, giving details of the Eclipse version, the Java version, and the operating system version.
+
+
