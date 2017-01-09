@@ -66,7 +66,7 @@ If you have problems, consult the [Umple user manual](http://manual.umple.org) a
 
 ## Umple Update Site
 
-### Step 2 (Alternative): Using the Umple Update Site to install Eclipse
+### Step 2 (Alternative): Using the Umple Update Site to install the Eclipse plugin automatically
 
 PREREQUISITE: Eclipse Modeling tools running, as described above.
 
