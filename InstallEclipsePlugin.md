@@ -30,7 +30,7 @@ PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 
   * Download the latest cruise.umple.eclipse\_X.X.X.jar release, See [the Umple Downloads Page](http://dl.umple.org) for download locations.
 
-  * Place the jar you just downloaded into your Eclipse Plug-in Folder. This is a subdirectory of your Eclipse directory.
+  * Place the jar you just downloaded into your Eclipse Plug-in Folder. This is a subdirectory of your Eclipse directory. Or, follow the instructions [here](http://stackoverflow.com/questions/31553376/eclipse-how-to-install-a-plugin-manually) to add the jar using the Eclipse wizard.
     * **Note**: In Eclipse Mars, this folder is `dropins/` not `plugins/` 
 
   * Start Eclipse again.
