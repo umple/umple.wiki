@@ -77,6 +77,7 @@ If you have problems, consult the [Umple user manual](http://manual.umple.org) a
 ##Manual Installation
 ### Step 2 (Alternative) Manually installing the needed components for Umple
 PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
+
 NOTE: We recommend installing the plugin through our update site. You will be able to get the latest version of the plugin automatically when it is available.
   * Download the latest compressed plugin, [here](https://www.dropbox.com/sh/a5oxo6x05dlhbwe/AAB2evx-G1rbQn3WUKoegcgua?dl=0).
 
