@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 
 ## Date
 
+###January 8th
+
+* Did a full build from the command-line, then got the plug-in working in Eclipse, and got the development environment set up. Currently 3071/4086 tests are failing.
+* Corrected typos and added a few additional details to some steps in the development environment and Eclipse plug-in setup pages.
+
 ###January 7th
 
 * Worked through the first third of the Umple manual and several preliminary examples on the Umple site. I understand the basics of what Umple does and how to use it.
