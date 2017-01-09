@@ -39,7 +39,7 @@ PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 
 ## To try out Umple, here are some steps (this is largely for those new to Eclipse)
 
-  * When you first start Eclipse, you will se Package Explorer on your left. Bring up the contextual menu in this, and select 'New / Project...'
+  * When you first start Eclipse, you will see Package Explorer on your left. Bring up the contextual menu in this, and select 'New / Project...'
 
   * Within the New Project dialog, select 'General', then under this 'Project', then 'Next>'
 
@@ -51,7 +51,7 @@ PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 
   * To edit Umple files, select a file and double-click, or choose Open With / Umple Editor. If you see a prompt 'Do you want to add the Xtext nature to the project' then indicate 'yes'.
 
-  * To compile Umple files, click on one of the .ump files, and select the red 'Compile Umple' icon (a little red 'U') in the toolbar. You will see java code created in your project. If you get an error, create an empty '.classpath' file in your umple directory if none exists.
+  * To compile Umple files, click on one of the .ump files, and select the red 'Compile Umple' icon (a little red 'U') in the toolbar. You will see Java code created in your project. If you get an error, create an empty '.classpath' file in your umple directory if none exists.
 
 **It should create a file called X.java**
 
