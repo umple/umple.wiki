@@ -119,8 +119,8 @@ If you want to use Eclipse, follow the instructions on the page [Install Eclipse
 ## Step 3b: Additional Eclipse Dependencies needed
 
 * As your workspace for Eclipse, choose the trunk of your checked-out working copy of Umple. Using the Working Copy directory as your Eclipse workspace is not mandatory, but will simplify some steps.  
-* Install [IvyDE](https://ant.apache.org/ivy/ivyde/download.html)
-  - Open the Eclipse preferences, select "Ivy -> Settings"
+* Install the [IvyDE](https://ant.apache.org/ivy/ivyde/download.html) plugin
+  - Open the Eclipse preferences, Window -> Preference, select "Ivy -> Settings"
   - For the "Ivy settings path," select `build/ivysettings.xml` via the "File System..." button
   - Close the dialogs
 
