@@ -130,7 +130,7 @@ _When you declare a directory to be your workspace, Eclipse places a hidden file
 
 **Eclipse instructions are out of date, please update as available**
 
-This will be the first of several project pointing to your checked-out code.
+This will be the first of several projects pointing to your checked-out code.
 
   * Select New / Java Project...
 
