@@ -79,7 +79,7 @@ If you have problems, consult the [Umple user manual](http://manual.umple.org) a
 PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 
 NOTE: We recommend installing the plugin through our update site. You will be able to get the latest version of the plugin automatically when it is available.
-  * Download the latest compressed plugin, [here](https://www.dropbox.com/sh/a5oxo6x05dlhbwe/AAB2evx-G1rbQn3WUKoegcgua?dl=0).
+  * Download the latest compressed plugin [here](https://www.dropbox.com/sh/a5oxo6x05dlhbwe/AAB2evx-G1rbQn3WUKoegcgua?dl=0).
 
   * Extract the file into your Eclipse Plug-in Folder. This is a subdirectory of your Eclipse directory. Or, follow the instructions [here](http://stackoverflow.com/questions/31553376/eclipse-how-to-install-a-plugin-manually) to add the jar using the Eclipse wizard.
     * **Note**: In Eclipse Mars, this folder is `dropins/` not `plugins/` 
