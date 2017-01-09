@@ -83,7 +83,7 @@ NOTE: We recommend installing the plugin through our update site. You will be ab
 
   * Select Help -> Install New Software .. from your Eclipse IDE.
 
-  * Click on the Add button and then write `Umple Plugin` for name and then select the file you download through the button Archive...
+  * Click on the Add button and then write `Umple Plugin` for the name and then select the file you jus downloaded through the button Archive...
 
   * Click OK and the check "Umple Eclipse Plugins" and "Umple Plugin".
 
