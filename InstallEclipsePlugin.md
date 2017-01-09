@@ -24,18 +24,28 @@ The instructions below apply to the latest Eclipse as of October 2016, although 
 
 When you initially run eclipse you will be prompted to choose a workspace. This is simply the location at which you would like to save all your projects now and in the future. (If you are planning to modify umple itself, then see [DevelopmentSetUp](DevelopmentSetUp) for suggestions regarding this)
 
-## Step 2 Manually installing the needed components for Umple
+## Step 2: Using the Umple Update Site to install the Eclipse plugin automatically
 
-PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
+PREREQUISITE: Eclipse Modeling tools running, as described above.
 
-  * Download the latest cruise.umple.eclipse\_X.X.X.jar release, See [the Umple Downloads Page](http://dl.umple.org) for download locations.
+This option to install Umple allows you to _automatically_ get Umple updates into your Eclipse installation.
 
-  * Place the jar you just downloaded into your Eclipse Plug-in Folder. This is a subdirectory of your Eclipse directory. Or, follow the instructions [here](http://stackoverflow.com/questions/31553376/eclipse-how-to-install-a-plugin-manually) to add the jar using the Eclipse wizard.
-    * **Note**: In Eclipse Mars, this folder is `dropins/` not `plugins/` 
+  * Open the Install New Software dialog (Help -> Install New Software)
 
-  * Start Eclipse again.
+  * Add the Umple update site: http://cruise.eecs.uottawa.ca/org.cruise.umple.eclipse.plugin.update.site 
 
-  * You should be done. Verify that little red U icons appear at the top of the main panel. If they do not appear, then the plugin must be incompatible. Please contact us for help, giving details of the Eclipse version, the Java version and the operating system version.
+  * The dialog will prompt you to name the site; call it Umple
+
+  * Now that you have added the Umple update site, select the following features from the Umple update site: Umple Eclipse Plugins -> Umple plugin
+
+  * Click Next.
+
+  * Review the items to be installed, accept any agreements,  and click Finish.
+
+  * Acknowledge that you trust the security certificate and Click OK.
+
+  * Accept to restart Eclipse to make the changes effective.
+
 
 ## To try out Umple, here are some steps (this is largely for those new to Eclipse)
 
@@ -64,26 +74,15 @@ If you want to contribute changes to Umple you would now want to look at page [D
 
 If you have problems, consult the [Umple user manual](http://manual.umple.org) and [other pages in this wiki](http://wiki.umple.org). You should also consult the [list of issues](http://bugs.umple.org) to see if you have encountered a known problem. If all else fails, send a message to the [Umple Help mailing list](http://groups.google.com/group/umple-help).
 
-## Umple Update Site
+##Manual Installation
+### Step 2 (Alternative) Manually installing the needed components for Umple
+PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
+NOTE: We recommend installing the plugin through our update site. You will be able to get the latest version of the plugin automatically when it is available.
+  * Download the latest compressed plugin, [here](https://www.dropbox.com/sh/a5oxo6x05dlhbwe/AAB2evx-G1rbQn3WUKoegcgua?dl=0).
 
-### Step 2 (Alternative): Using the Umple Update Site to install the Eclipse plugin automatically
+  * Extract the file into your Eclipse Plug-in Folder. This is a subdirectory of your Eclipse directory. Or, follow the instructions [here](http://stackoverflow.com/questions/31553376/eclipse-how-to-install-a-plugin-manually) to add the jar using the Eclipse wizard.
+    * **Note**: In Eclipse Mars, this folder is `dropins/` not `plugins/` 
 
-PREREQUISITE: Eclipse Modeling tools running, as described above.
+  * Start Eclipse again.
 
-This option to install Umple allows you to _automatically_ get Umple updates into your Eclipse installation.
-
-  * Open the Install New Software dialog (Help -> Install New Software)
-
-  * Add the Umple update site: http://cruise.eecs.uottawa.ca/org.cruise.umple.eclipse.plugin.update.site 
-
-  * The dialog will prompt you to name the site; call it Umple
-
-  * Now that you have added the Umple update site, select the following features from the Umple update site: Umple Eclipse Plugins -> Umple plugin
-
-  * Click Next.
-
-  * Review the items to be installed, accept any agreements,  and click Finish.
-
-  * Acknowledge that you trust the security certificate and Click OK.
-
-  * Accept to restart Eclipse to make the changes effective.
+  * You should be done. Verify that little red U icons appear at the top of the main panel. If they do not appear, then the plugin must be incompatible. Please contact us for help, giving details of the Eclipse version, the Java version, and the operating system version.
