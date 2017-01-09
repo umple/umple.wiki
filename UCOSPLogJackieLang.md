@@ -4,6 +4,16 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+###January 8th
+I completed setting up Eclipse with the "cruise.umple" and "cruise.umple.nebula" projects, and was able to successfully run a full JUnit test. Initially, the JUnit tests were failing. After doing a full re-build of Umple, all tests passed. I also added the most recent version of the Umple Eclipse plugin (cruise.umple.eclipse_1.22.0.5146.jar) from https://github.com/umple/umple/releases and placed it in Eclipse's "dropins" directory.  
+  
+I also experimented with the "ant" command line tool. One of the commands I played around with was "ant -Dmyenv=local build.testbed.xml testJava".  
+  
+I watched the following video to get oriented with Umple's examples: https://www.youtube.com/watch?v=HLWML9YSD_U
+I also went through the coop program class diagram example, and the garage door state machine example. I was able to use the command line compiler to compile both of these examples. This coming week, I will go through more examples, and implement my own.  
+  
+My next steps are to review the "Umple Testing Architecture", and to review the current issues to determine the areas of Umple I would like to work on.  
+#
 ###January 5th
 
 Progress on UCOSP resources:  
