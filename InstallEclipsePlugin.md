@@ -60,7 +60,7 @@ This option to install Umple allows you to _automatically_ get Umple updates int
 
   * Now, you should see Umple Menu
 
-![Umple Menu](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/7.png)
+![Umple Menu](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/8.png)
 
 ## To try out Umple, here are some steps (this is largely for those new to Eclipse)
 
@@ -94,13 +94,17 @@ If you have problems, consult the [Umple user manual](http://manual.umple.org) a
 PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 
 NOTE: We recommend installing the plugin through our update site. You will be able to get the latest version of the plugin automatically when it is available.
-  * Download the latest compressed plugin [here](https://github.com/umple/umple/releases/download/v.1.25.0/umple-plugin-1.25.zip).
+  * Download the latest archive plugin [here](https://github.com/umple/umple/releases/download/v.1.25.0/umple-plugin-1.25.zip).
 
   * Select Help -> Install New Software .. from your Eclipse IDE.
 
-  * Click on the Add button and then write `Umple Plugin` for the name and then select the file you jus downloaded through the button Archive...
+  * Click on the Add button and then write `Umple Plugin` for the name and then select the file you just downloaded through the button Archive...
+
+![Select the archive File](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/manual/3.png)
 
   * Click OK and the check "Umple Eclipse Plugins" and "Umple Plugin".
+
+![Select the archive File](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/manual/4.png)
 
   * Click Next two times and then accept the license.
 
