@@ -3,7 +3,13 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### January 9th
+Using "Eclipse Installer", I added the modelling tools package for Eclipse Neon.2 Release (4.6.2). With the new package, the newest version of the Umple plugin from the site now works on my machine. After updating Eclipse, I ran a full test and it completed successfully.  
 
+I reviewed the "Umple Testing Architecture" page, as well as, the "Umple Architecture" page. I also setup Eclipse to do a full build of Umple thanks to Adam's guide https://github.com/umple/umple/wiki/Performing-a-Full-Build-of-Umple-In-Eclipse-Using-Ant  
+
+Tomorrow, I am going to go through more Umple examples, and look at some of the current issues on GitHub.
+#
 ###January 8th
 I completed setting up Eclipse with the "cruise.umple" and "cruise.umple.nebula" projects, and was able to successfully run a full JUnit test. Initially, the JUnit tests were failing. After doing a full re-build of Umple, all tests passed. I also added the most recent version of the Umple Eclipse plugin (cruise.umple.eclipse_1.22.0.5146.jar) from https://github.com/umple/umple/releases and placed it in Eclipse's "dropins" directory.  
   
