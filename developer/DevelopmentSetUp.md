@@ -91,7 +91,7 @@ On Windows replace 'local' above with 'wlocal', so
 
   * `ant -Dmyenv=wlocal`
 
-  * See the instructions at the end entitled 'Command Line building of Umple using Ant' for more command line options, if you plan to regularly use the command line.
+  * See the instructions at the end entitled 'Command Line building of Umple using Ant' for more command line options, if you plan to regularly using the command line.
 
 ## Step 2d: Setting up local UmpleOnline (Optional)
 
