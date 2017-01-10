@@ -185,7 +185,7 @@ Next, you need to add other subdirectories of the umple trunk as projects. You c
 
   * Clean and build your project (Project menu / Clean)
 
-  * Use Umple to generate all .ump source files. You do this by compiling this file: cruise.umple/src/Master.ump
+  * Use the Umple plug-in to generate all .ump source files. You do this by compiling this file: cruise.umple/src/Master.ump. First, open the file in Eclipse (double-click it), then click the Umple icon in the toolbar at the top left corner of the main Eclipse view.
 
   * Since the above regenerates many files externally, refresh your projects. Select the projects and Press F5 or right click and select Refresh.
 
