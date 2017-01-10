@@ -18,7 +18,7 @@ See the screenshot below for an example of what the External Tool Configuration 
 
 ![](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-ant-setup/1.png)
 
-Now whenever you want to run a full build, simple navigate to Run -> External Tools -> <Full Build>, where <Full Build> is whatever you named the Ant build in step 1. The build output will be printed to the Eclipse console.
+Now whenever you want to run a full build, simple navigate to Run -> External Tools -> {Full Build}, where {Full Build} is whatever you named the Ant build in step 1. The build output will be printed to the Eclipse console.
 
 ## Troubleshooting
 
