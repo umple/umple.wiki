@@ -34,7 +34,7 @@ This option to install Umple allows you to _automatically_ get Umple updates int
 
 ![Select Install New Software](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/1.png)
 
-![Install Page](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/1.png)
+![Install Page](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/2.png)
 
   * Add the Umple update site: http://cruise.eecs.uottawa.ca/org.cruise.umple.eclipse.plugin.update.site 
 
