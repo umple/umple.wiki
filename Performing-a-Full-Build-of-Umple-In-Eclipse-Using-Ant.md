@@ -1,5 +1,3 @@
-# Performing a Full Build of Umple In Eclipse Using Ant
-
 Ant can be configured as an External Tool in Eclipse. Once properly setup, this allows an Umple developer to perform a full build of Umple (or any other kind of Umple build) from within Eclipse. To setup Ant to run inside Eclipse, follow these steps:
 
 1. In Eclipse, open Run -> External Tools -> External Tool Configurations...
