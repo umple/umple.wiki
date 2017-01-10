@@ -32,35 +32,35 @@ This option to install Umple allows you to _automatically_ get Umple updates int
 
   * Open the Install New Software dialog (Help -> Install New Software)
 
-![Select Install New Software](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/1.png)
+![Select Install New Software](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/update-site/1.png)
 
-![Install Page](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/2.png)
+![Install Page](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/update-site/2.png)
 
   * Add the Umple update site: http://cruise.eecs.uottawa.ca/org.cruise.umple.eclipse.plugin.update.site 
 
   * The dialog will prompt you to name the site; call it Umple Plugin
 
-![Add Repository](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/3.png)
+![Add Repository](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/update-site/3.png)
 
   * Now that you have added the Umple update site, select the following features from the Umple update site: Umple Eclipse Plugins -> Umple plugin
 
-![Select the feature](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/4.png)
+![Select the feature](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/update-site/4.png)
 
   * Click Next.
 
   * Review the items to be installed, accept any agreements,  and click Finish.
 
-![Install Details](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/5.png)
+![Install Details](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/update-site/5.png)
 
   * Acknowledge that you trust the security certificate and Click OK.
 
-![Security Warning](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/7.png)
+![Security Warning](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/update-site/7.png)
 
   * Accept to restart Eclipse to make the changes effective.
 
   * Now, you should see Umple Menu
 
-![Umple Menu](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/update-site/8.png)
+![Umple Menu](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/update-site/8.png)
 
 ## To try out Umple, here are some steps (this is largely for those new to Eclipse)
 
@@ -100,11 +100,11 @@ NOTE: We recommend installing the plugin through our update site. You will be ab
 
   * Click on the Add button and then write `Umple Plugin` for the name and then select the file you just downloaded through the button Archive...
 
-![Select the archive File](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/manual/3.png)
+![Select the archive File](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/manual/3.png)
 
   * Click OK and the check "Umple Eclipse Plugins" and "Umple Plugin".
 
-![Select the archive File](https://github.com/umple/umple/blob/master/wiki-resources/eclipse-plugin/manual/4.png)
+![Select the archive File](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-plugin/manual/4.png)
 
   * Click Next two times and then accept the license.
 
