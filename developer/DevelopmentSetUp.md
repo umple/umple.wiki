@@ -28,12 +28,12 @@ This will run through simple steps for installing the prerequisites for developm
     Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby Umple is known to work on --version=2.0.0 and --version=2.2.3 For Php Umple is known to work on --version=5.5.26 and --version=5.5.34 --version=5.6.17
  
     You will be asked to "accept running of scripts," agree.
-1. Adjust your environment variables:
+1. Adjust your environment variables (chocolatey may have done this for you already):
   1. Add the following to your `PATH` variable: 
-    * `C:\Ruby22\bin`
+    * `C:\Ruby22\bin` or `C:\tools\ruby\ruby23` if you're using Ruby 2.3
     * `C:\tools\php`
     * `C:\ProgramData\chocolatey\lib\ant`
-  2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\' (the `65` may be different)
+  2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\` (the `65` may be different)
 
 
 ### Mac OSX
