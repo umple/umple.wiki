@@ -8,7 +8,7 @@ Please record entries in reverse chronological order
 
 ###January 10-11th
 * Decided to switch development platform to Windows since I'm running Ubuntu off a USB and it's quite slow. I was able to get everything setup and all tests are passing.
-* I got Ant setup as an External Tool in Eclipse and contributed documentation [describing the process](https://github.com/umple/umple/wiki/Performing-a-Full-Build-of-Umple-In-Eclipse-Using-Ant). As part of writing the documentation I got to submit a pull request to master (all I added was a screenshot for the documentation), which was helpful to remind myself how Git works.
+* I got Ant setup as an External Tool in Eclipse and contributed documentation [describing the process](https://github.com/umple/umple/wiki/Performing-a-Full-Build-of-Umple-In-Eclipse-Using-Ant). As part of writing the documentation I got to submit a pull request to master (all I added was a screenshot for the documentation) -- this was helpful because it reminded me how Git works, and also what the process is for creating a pull request for Umple.
 
 ###January 8th
 
