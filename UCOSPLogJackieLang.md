@@ -3,6 +3,15 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### January 10th - 11th  
+Over the past couple of days, I have played around with a few more of the class diagram and state machine examples with Umple. I have also had the chance to look over the current issues, and a few that I would be interested in working on are:  
+https://github.com/umple/umple/issues/925  
+https://github.com/umple/umple/issues/923  
+https://github.com/umple/umple/issues/771  
+https://github.com/umple/umple/issues/593    
+  
+Later on, when I become more familiar with Umple, and after resolving some issues, I'd be interested in working on https://github.com/umple/umple/issues/713 . Over the next couple of days, I am going to continue exploring Umple's codebase, and its architecture.
+#
 ### January 9th
 Using "Eclipse Installer", I added the modelling tools package for Eclipse Neon.2 Release (4.6.2). With the new package, the newest version of the Umple plugin from the site now works on my machine. After updating Eclipse, I ran a full test and it completed successfully.  
 
