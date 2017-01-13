@@ -14,6 +14,7 @@ Please record entries in reverse chronological order
   - all build success after reinstall rvm
   - umpleOnline setup successful.
   - When I tried to it in Eclipse(Neon.2 Release(4.6.2)), one error showed in cruise.umple.nebula/src/cruise.umple.core/Generator.java: "The import cruise.umple.cpp.gen cannot be resolved"
+  - tried to run the tests in Eclipse, tests failed.
 
 
 ###January 6th
