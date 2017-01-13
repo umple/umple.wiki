@@ -10,8 +10,12 @@ Please record entries in reverse chronological order
 - Build
   - rvm package by ubuntu is broken, follow this link you will be able to re-install rvm: https://stackoverflow.com/a/9056395/497756
   - to use rvm 2.2, you need to install "rvm install ruby-2.2.6"
+  - however, I cannot build by using 2.2, instead, 2.3 works.
   - all build success after reinstall rvm
-  - did the same process on my Ubuntu virtualbox of windows 10 machine, built well. I used ubuntu-14.04.5-desktop-i386.iso this time, a newer version.
+  - umpleOnline setup successful.
+  - one error showed in cruise.umple.nebula/src/cruise.umple.core/Generator.java: "The import cruise.umple.cpp.gen cannot be resolved"
+  - did the same steps and was successful on my Ubuntu virtualbox of windows 10 machine(simply because my windows machine is better). I used ubuntu-14.04.5-desktop-amd64 this time, a newer version.
+
 
 ###January 6th
 
