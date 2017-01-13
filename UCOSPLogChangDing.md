@@ -9,6 +9,7 @@ Please record entries in reverse chronological order
 
 - Build
   - rvm package by ubuntu is broken, follow this link you will be able to re-install rvm: https://stackoverflow.com/a/9056395/497756
+  - to use rvm 2.2, you need to install "rvm install ruby-2.2.6"
   - all build success after reinstall rvm
   - did the same process on my Ubuntu virtualbox of windows 10 machine, built well. I used ubuntu-14.04.5-desktop-i386.iso this time, a newer version.
 
