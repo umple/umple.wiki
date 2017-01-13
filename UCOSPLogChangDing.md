@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+###January 11th
+
+- Build
+  - rvm package by ubuntu is broken, follow this link you will be able to re-install rvm: https://stackoverflow.com/a/9056395/497756
+  - all build success after reinstall rvm
+  - did the same process on my virtualbox of windows 10 machine, built well. I used ubuntu-14.04.5-desktop-i386.iso this time, a newer version.
 
 ###January 6th
 
