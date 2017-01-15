@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ### January 14th
-I am excited to begin working on my first Umple issue (https://github.com/umple/umple/issues/593). I confirmed with Vahdat that my development environment is ready to go, and I also received more information about the state machine and Gradle projects. I am going to start investigating issue 593 tomorrow, and I will do more research on Gradle over the next couple of days to see if I would like to pursue it as my project for the semester.
+I am excited to begin working on my first Umple issue (https://github.com/umple/umple/issues/593). I confirmed with Vahdat that my development environment is ready to go, and I also received more information about the state machine and Gradle projects. I am going to start investigating issue 593 tomorrow, and I will do more research on Gradle over the next couple of days to see if I would like to pursue it as my project for the semester. Over the past couple of days, I have been working on school assignments that are due shortly after the code sprint so that I don't have to worry about them.
 
 #
 ### January 10th - 11th  
