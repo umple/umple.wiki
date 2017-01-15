@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+###January 14th
+
+- Build&Test:tried the fix that Ahmed Mohamed gave us for the "cruise.umple.cpp.gen" issue. All tests passed except for those are skipped(Vahdat told us not to worry about them) 
+- My environment is all set, and I am ready to read some interesting issues and fix them, I will post some issues I interested in tomorrow.
+
+
 ###January 11th
 
 - Build: ubuntu-14.04.5-desktop-amd64, Oracle VM VirtualBox
