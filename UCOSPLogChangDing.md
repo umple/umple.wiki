@@ -10,8 +10,8 @@ Please record entries in reverse chronological order
 My environment is ready and I have picked two issues I am interested in, they are:  
 https://github.com/umple/umple/issues/673  
 https://github.com/umple/umple/issues/771  
-  
-#771 was assigned to me by Vahdat, I will start to investigate this issue. #673 might now be needed as we might switch soon to the JointJS.
+
+Issue #771 was assigned to me by Vahdat, I will start to investigate this issue. #673 might now be needed as we might switch soon to the JointJS.
 
 
 ###January 14th
