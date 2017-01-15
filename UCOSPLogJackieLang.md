@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### January 14th
+I am excited to begin working on my first Umple issue (https://github.com/umple/umple/issues/593). I confirmed with Vahdat that my development environment is ready to go, and I also received more information about the state machine and Gradle projects. I am going to start investigating issue 593 tomorrow, and I will do more research on Gradle over the next couple of days to see if I would like to pursue it as my project for the semester.
+
+#
 ### January 10th - 11th  
 Over the past couple of days, I have played around with a few more of the class diagram and state machine examples with Umple. I have also had the chance to look over the current issues, and a few that I would be interested in working on are:  
 https://github.com/umple/umple/issues/925  
