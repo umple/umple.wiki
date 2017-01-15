@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+
+###January 15th
+My environment is ready and I have picked two issues I am interested in, they are:
+https://github.com/umple/umple/issues/673
+https://github.com/umple/umple/issues/771
+
 ###January 14th
 
 - Build&Test: tried the fix that Ahmed Mohamed gave us for the "cruise.umple.cpp.gen" issue. All tests passed except for those are skipped(Vahdat told us not to worry about them) issue #948
