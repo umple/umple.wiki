@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ## Date
 ###January 14th
 
-- Build&Test:tried the fix that Ahmed Mohamed gave us for the "cruise.umple.cpp.gen" issue. All tests passed except for those are skipped(Vahdat told us not to worry about them) 
+- Build&Test: tried the fix that Ahmed Mohamed gave us for the "cruise.umple.cpp.gen" issue. All tests passed except for those are skipped(Vahdat told us not to worry about them) 
 - My environment is all set, and I am ready to read some interesting issues and fix them, I will post some issues I interested in tomorrow.
 
 
