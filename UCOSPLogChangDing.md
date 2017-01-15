@@ -7,8 +7,8 @@ Please record entries in reverse chronological order
 ## Date
 
 ###January 15th
-My environment is ready and I have picked two issues I am interested in, they are:
-https://github.com/umple/umple/issues/673
+My environment is ready and I have picked two issues I am interested in, they are:  
+https://github.com/umple/umple/issues/673  
 https://github.com/umple/umple/issues/771
 
 ###January 14th
