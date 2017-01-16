@@ -11,7 +11,11 @@ My environment is ready and I have picked two issues I am interested in, they ar
 https://github.com/umple/umple/issues/673  
 https://github.com/umple/umple/issues/771  
 
-Issue #771 was assigned to me by Vahdat, I will start to investigate this issue. #673 might now be needed as we might switch soon to the JointJS.
+Tim commented on the issue(#673) that we should focus on something else instead of issue #673. 
+
+Issue #771 was assigned to me by Vahdat, I started to investigate this issue. 
+
+The issue(#771) itself is pretty straightforward, and Tim suggested that we should return a warning when we have duplicated method names. I am not sure where to make the change/fix/test so I am reviewing https://github.com/umple/Umple/wiki/Architecture and other documents to have a better understanding of the development process. 
 
 
 ###January 14th
