@@ -2,13 +2,13 @@ Ant can be configured as an External Tool in Eclipse. Once properly setup, this 
 
 1. In Eclipse, open Run -> External Tools -> External Tool Configurations...
 
-2. Double-click on Ant Build to create a new Ant build. This guide will create an Ant build that will do a full build of Umple for us, but with minor modifications you can configure any type of Umple build you want.
+2. Double-click on `Program` to add the version of Ant you installed as part of the [Development Environment Setup](https://github.com/umple/umple/wiki/DevelopmentSetUp) to Eclipse. This guide will use Ant to do a full build of Umple for us, but with minor modifications you can configure any type of Umple build you want.
 
-3. Name the build (e.g. Full Build)
+3. Name the build (e.g. External Ant Build)
 
-4. Specify the Buildfile. In the Buildfile box, click `Browse File System`, and select `.../umple/build/build.xml`, replacing `...` with the path to the Umple repository on your system. 
+4. Specify the location of the copy of Ant you installed as part of the Development Environment Setup (i.e. the version of Ant you would use to do a command-line build). This location will vary from OS to OS and machine to machine, but on my Windows machine it was found here: `C:\ProgramData\chocolatey\lib\ant\apache-ant-1.9.7\bin\ant.bat`.  You should make sure your version matches whatever version was installed when you set up your development environment.
 
-5. Specify the Base Directory. In the Base Directory box, select `Browse File System`, and select the umple repository.
+5. Specify the Working Directory. In the Working Directory box, select `Browse File System`, and select the `...\umple\build` repository.
 
 6. Specify Ant arguments. To do a full build on Windows enter `-Dmyenv=wlocal`. On Linux or Mac OS enter `-Dmyenv=local`.
 
@@ -18,7 +18,7 @@ See the screenshot below for an example of what the External Tool Configuration 
 
 ![](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-ant-setup/1.png)
 
-Now whenever you want to run a full build, simple navigate to Run -> External Tools -> {Full Build}, where {Full Build} is whatever you named the Ant build in step 1. The build output will be printed to the Eclipse console.
+Now whenever you want to run a full build, simple navigate to Run -> External Tools -> {External Ant Build}, where {External Ant Build} is whatever you named the Ant build in step 1. The build output will be printed to the Eclipse console.
 
 ## Troubleshooting
 
