@@ -40,4 +40,4 @@ You will want to read the [instructions for downloading the command line and Ecl
 
 ## Avoiding and Dealing with a mess
 
-To avoid getting messed up, and to recover from a messed up environment, see the following page: [Avoiding Mess In Development Environment](AvoidingMessInDevelopmentEnvironment)
+To avoid getting messed up, and to recover from a messed up environment, see the following page: [Avoiding Mess In Development Environment](Avoiding Mess In Development Environment)
