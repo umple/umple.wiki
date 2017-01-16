@@ -16,7 +16,7 @@ Ant can be configured as an External Tool in Eclipse. Once properly setup, this 
 
 See the screenshot below for an example of what the External Tool Configuration window might look like after following steps 1-6.
 
-![](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-ant-setup/1.png)
+![](https://github.com/umple/umple/blob/master/wiki-resources/eclipse/eclipse-ant-setup/template.png)
 
 Now whenever you want to run a full build, simple navigate to Run -> External Tools -> {External Ant Build}, where {External Ant Build} is whatever you named the Ant build in step 1. The build output will be printed to the Eclipse console.
 
