@@ -4,7 +4,7 @@
 
 The following are the key software engineering best practices to be used by all developers contributing to Umple. [See this page for information about the current development activities in Umple.](ProjectPortfolio)
 
-See also a [sequential list of steps to follow](DevelopmentStyle) when contributing
+See also a [sequential list of steps to follow](Development-Style) when contributing
 
 And read the [user manual](http://manual.umple.org) and learn about the [Architecture](Architecture) of Umple before attempting to contribute.
 
