@@ -9,6 +9,8 @@ Please record entries in reverse chronological order
 ### Jan 17
 I got sick over the weekend, and so I have not been able to make much more progress since last week. I am feeling somewhat better today, so my goals for today and tomorrow are to set up a local version of Umple Online, and to find an easy issue to start looking into before the code sprint, so that I can become more familiar with the Umple codebase.
 
+Looking at the suggested first issues, this interests me in that it seems very straightforward, but would definitely allow me to look deeper into code generation: https://github.com/umple/umple/issues/26
+
 ### Jan 12
 I installed the Eclipse plugin for Umple, and used UmpleOnline to explore more Umple examples.
 
