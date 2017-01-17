@@ -21,7 +21,7 @@
 9) Create a pull request for your work and post it on the issue page for the
 change, and also ask people to do a code review via Umple-dev.
 
-See also [ContributionProcessToUmple](ContributionProcessToUmple.md) for a list of best practices to follow when following the above stems.
+See also [ContributionProcessToUmple](ContributionProcessToUmple.md) for a list of best practices to follow when following the above steps.
 
 10) Iterate the above as needed.
 
