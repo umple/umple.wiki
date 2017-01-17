@@ -7,11 +7,11 @@ they can build properly and create proper patches or commits. Following the tips
 
 ## Things NOT to do
 
-* DO NOT move or copy directories in your working set (checkout from svn) from one place to another. If you do this you will be inadvertently moving copying hidden files that will result in corruption. Instead use svn mv to move items.
+* DO NOT move or copy directories in your git repo from one place to another. If you do this you will be inadvertently moving copying hidden files that will result in corruption. Instead use git mv to move items.
 
 * DO NOT add manifest files, .git files to a commit.
 
-* DO NOT rely on a 'SUCCESS' message after a build. Aways check the QA page to see if there are errors or failures.
+* DO NOT rely on a simple 'SUCCESS' message after a build. Use  Aways search the log for 'fail' and/or use the 'bumple' command and/or check the QA page to see if there are errors or failures.
 
 
 ## Things you SHOULD do in normal situations
