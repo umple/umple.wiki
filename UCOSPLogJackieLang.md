@@ -3,8 +3,23 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+
+### January 16th
+I submitted a pull request for [issue #593](https://github.com/umple/umple/issues/593). I found the "Traffic Lights B" example in the umpleonline/ump/ directory. I used the following command to confirm that my fix corrected the issue:   
+`ant -Dmyenv=local -f build.exampletests.xml allUserManualAndExampleTests`  
+However, before I made any changes, I executed the above command and the following UmpleOnline examples failed their Java compilation: 
+
+* CollisionAvoidance.ump
+* CollisionAvoidanceA1.ump
+* CollisionAvoidanceA2.ump
+* CollisionAvoidanceA3.ump
+* GeometricSystem.ump
+* HomeHeater.ump
+
+I emailed Vahdat to see if a new issue should be created to fix these examples.
+#
 ### January 15th
-Today I believe I was able to identify the cause of issue #593. I came up with two general solutions for the issue. I updated https://github.com/umple/umple/issues/593 with my findings, and to see if I can implement either of my solutions. I also need to determine where I will write my tests and the actual fix. So far I have looked through the directories listed in https://github.com/umple/umple/wiki/UmpleArchitectureStateMachines. I have asked for guidance on the issue page. 
+Today I believe I was able to identify the cause of [issue #593](https://github.com/umple/umple/issues/593). I came up with two general solutions for the issue. I updated the issue page with my findings, and to see if I can implement either of my solutions. I also need to determine where I will write my tests and the actual fix. So far I have looked through the directories listed in https://github.com/umple/umple/wiki/UmpleArchitectureStateMachines. I have asked for guidance on the issue page. 
 
 I also reviewed the "State Machine" section in the Umple User Manual, and notified Adam to include a typo fix for the "Pooled State Machine" page in his fixes for the user manual. 
 
