@@ -28,4 +28,4 @@
 
 12) If you are a committer, then merge "everything" required to keep the repository in a valid state.  
 
-See also [ContributionProcessToUmple](ContributionProcessToUmple.md) for a list of best practices to follow when following the above steps.
+See also [ContributionProcessToUmple](ContributionProcessToUmple) for a list of best practices to follow when following the above steps.
