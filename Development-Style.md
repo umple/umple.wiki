@@ -1,28 +1,31 @@
-**FIXME** **REVIEW**
+1) If you have not done so already, create a fork of the Umple repository and clone it to your local machine. 
+  * To set up your fork, see **Step 1** under ["Pull Requests" in umple/CONTRIBUTION.md](https://github.com/umple/umple/blob/master/CONTRIBUTING.md#pull-requests)
+  * If you already have a fork, see **Step 2** in the above link
 
-1) Before you start working, create a git branch to work in.
+2) Create a new branch to make your changes in.
 
-2) Run all existing tests - they should all pass.
-  * If not, see if there are local issue (i.e. not using the latest version of umple internally, a "refresh" F5 issue with Eclipse, etc)
-  * If still failing "and" the fix is easy, make the fix, commit it and then notify the team (looking at the logs will show you the last persons that have committed, but you cannot assume the last to commit was the person that introduced the issue)
+3) Run all existing tests and make sure that they all pass.
+  * If there are failures, check if there is a local issue (i.e. not using the latest version of umple internally, a "refresh" F5 issue with Eclipse, etc.)
+  * If the tests are still failing **and** the fix is easy, make the fix, commit it, and then notify the team (viewing the logs will show you the most recent committers, but you cannot assume that the most recent committer introduced the issue)
 
-3) Create an issue for the work you are planning to do, or edit an existing issue to include your design for your work, and also to assign the issue to yourself. If the issue is non-trivial, discuss it on the umple-dev group before going further.
+4) Create an issue for the work you are planning to do, or edit an existing issue. 
+  * For an existing issue, assign yourself to it, and provide the design for your work in a comment on its page. 
+  * For a non-trivial issue, discuss it on the umple-dev group before going further.
 
-4) Write test cases (that will initially fail) for the expected results of your work
+5) Write test cases (which initially fail) for the expected results of your work.
 
-5) Write code to implement your change
+6) Implement your changes. As you make them, commit them in logical chunks and keep your commit messages organized.
 
-6) Make sure your test cases no longer fail
+7) Ensure that your test cases pass after you finish your implementation.
 
-7) When you are done, "git pull" again and merge any changes
+8) When you are done, update your fork as shown in **Step 8** under ["Pull Requests" in umple/CONTRIBUTION.md](https://github.com/umple/umple/blob/master/CONTRIBUTING.md#pull-requests)
 
-8) Run all tests yet again
+9) Run your tests and all existing tests, and ensure that everything passes.
 
-9) Create a pull request for your work and post it on the issue page for the
-change, and also ask people to do a code review via Umple-dev.
+10) Create a pull request for your work, post it on its corresponding the issue page, and ask for a code review through the "Reviewers" section of the pull request, or Umple-dev.
+
+11) Iterate the above as needed.
+
+12) If you are a committer, then merge "everything" required to keep the repository in a valid state.  
 
 See also [ContributionProcessToUmple](ContributionProcessToUmple.md) for a list of best practices to follow when following the above steps.
-
-10) Iterate the above as needed.
-
-11) If you are a committer, then merge "everything" required to keep the repository in a valid state.  
