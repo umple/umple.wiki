@@ -4,6 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### January 18th
+I have two new issues that I will be working on during the code sprint in Calgary:
+* [issue #758 Activate testing of UmpleOnline and User Manual examples during the build](https://github.com/umple/umple/issues/758)
+* [issue #923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923)
+
+I gave Tim my revisions for the "Development Style" page so that some of the steps mapped to umple/CONTRIBUTING.md . I also updated issue #593 and it's corresponding pull request to show that it is now closed. I am busy finishing up my school assignments as much as I can before the code sprint.  
+
+# 
 ### January 16th
 I submitted a pull request for [issue #593](https://github.com/umple/umple/issues/593). I found the "Traffic Lights B" example in the umpleonline/ump/ directory. I used the following command to confirm that my fix corrected the issue:   
 `ant -Dmyenv=local -f build.exampletests.xml allUserManualAndExampleTests`  
