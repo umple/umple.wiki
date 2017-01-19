@@ -13,6 +13,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
     + [issue 593 State machines with capitalized names fail when referenced within other state machines (Closed)] (https://github.com/umple/umple/issues/593)
     + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758)
+    + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
 
   * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
