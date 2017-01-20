@@ -17,7 +17,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
 
   * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
-
+    + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
 
 ### Resources for UCOSP Students
 
