@@ -7,7 +7,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 ### This Semester's group: Jan-April 2017
 
   * [UCOSPLogChangDing](UCOSPLogChangDing) Chang Ding, Brock University
-
+    + [issue 771 duplicate methods with the same name but different return types] (https://github.com/umple/umple/issues/771)  
   * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
 
   * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
