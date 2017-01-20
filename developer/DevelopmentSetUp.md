@@ -85,7 +85,7 @@ Run the following in the 'build' directory in the trunk
 
   * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself, which is obtained from the most recent successful push to git and built by http://cc.umple.org, and stored at http://dl.umple.org . You only need to do this the first time you compile, and then to grab the latest release.
 
-  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 2 and 6 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet)
+  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 2 and 6 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet). If the build takes excessive time, see the Troubleshooting section below.
 
 On Windows replace 'local' above with 'wlocal', so
 
@@ -367,6 +367,16 @@ ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpl
 ```
 
 ## Troubleshooting
+
+### If a full build takes more than about 7 minutes on a modern (post 2013) machine, especially on MacOS
+
+Try to do the full build using
+
+```
+ant -Dmyenv=local -Donline=false
+```
+
+Also try disconnecting from the network if it gets stuck doing template.test and/orbefore issuing the above command. There seems to be a problem on some wifi networks where DNS queries done in every test take excessive time.
 
 ### Upgrading to Java 1.8 on Mac OSX
 
