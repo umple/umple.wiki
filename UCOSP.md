@@ -9,7 +9,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogChangDing](UCOSPLogChangDing) Chang Ding, Brock University
     + [issue 771 duplicate methods with the same name but different return types] (https://github.com/umple/umple/issues/771)  
   * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
-
+    + [issue 958 conflict between auto-generated constructor and hard-coded constructor](https://github.com/umple/umple/issues/958)
   * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
     + [issue 593 State machines with capitalized names fail when referenced within other state machines (Closed)] (https://github.com/umple/umple/issues/593)
     + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758)
