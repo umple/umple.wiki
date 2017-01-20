@@ -15,6 +15,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758)
     + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
+    + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
 
   * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
     + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
@@ -40,7 +41,6 @@ UCOSP students can work this semester on any issue approved by the team, however
 THIS LIST NEEDS TO BE CHECKED AND UPDATED
 
 * Suggested initial ones (move up to student when they are assigned)  
-    + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
     + [issue 757 Clean up all tests marked @Ignore] (https://github.com/umple/umple/issues/757)
     + [issue 756 Set up homebrew install of Umple command line] (https://github.com/umple/umple/issues/756)
     + [issue 673 Make GraphViz the default for generated diagrams] (https://github.com/umple/umple/issues/673)
