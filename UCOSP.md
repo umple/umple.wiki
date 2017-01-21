@@ -16,6 +16,8 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26)
+    + [issue 328 Class with attribute name that is the same as an attribute it inherits from a superclass generates code instead of throwing error] (https://github.com/umple/umple/issues/328)
+
 
   * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
     + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
