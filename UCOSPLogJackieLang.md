@@ -3,7 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-
+### January 20th
+Today was a productive day. I worked through all of the Umple examples that were failing their Java and PHP compilation. As I fixed the examples, I also spent time reviewing the Umple User manual whenever I came across unfamiliar syntax, as well as to review Umple's features. This was my first time working with PHP code as well, so I also spent some time exploring the generated PHP code, and understanding its syntax and semantics. I have submitted a PR for [issue #758](https://github.com/umple/umple/issues/758). I have started to investigate [issue #923](https://github.com/umple/umple/issues/923), and will be focusing on this issue tomorrow.
+#
 ### January 18th
 I have two new issues that I will be working on during the code sprint in Calgary:
 * [issue #758 Activate testing of UmpleOnline and User Manual examples during the build](https://github.com/umple/umple/issues/758)
