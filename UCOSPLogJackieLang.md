@@ -3,6 +3,17 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### January 21st
+As a result of modifying the "GeometricSystem.ump" UmpleOnline example, I discovered a bug with Umple's PHP code generation. I noticed that Umple's PHP code generation does not correctly convert method parameters to valid PHP method parameters. I was instructed by Vahdat to open the following [issue #964](https://github.com/umple/umple/issues/964). Before posting the issue, I spent some time checking how PHP processes method parameters.  
+
+For the rest of the day, I continued my investigation of [issue #923](https://github.com/umple/umple/issues/923). After a lot of "grepping", and reading the JavaDocs, I determined the location in which I need to implement my change. In "class_MethodDeclaration.ump", there is the following line:  
+ `String override =  aMethod.getIsImplemented() ? "  @Override\n" : "";`   
+There is no code that checks if the method has been implemented by a state machine. I confirmed my findings with Vahdat. My next steps are to create test cases for the issue, and then implement my solution.  
+
+At the end of the day, I ran into an issue with git when I tried to make one last change for [issue #758's](https://github.com/umple/umple/issues/758) PR. After my committing my change, and performing the steps in "Step 8" of [CONTRIBUTING.md](https://github.com/umple/umple/blob/master/CONTRIBUTING.md) I could not push my changes up to my branch. In the end, Vahdat and I found the following git command which resolved my issue:  
+`git push -f origin resolve_issue_758` 
+
+#
 ### January 20th
 Today was a productive day. I worked through all of the Umple examples that were failing their Java and PHP compilation. As I fixed the examples, I also spent time reviewing the Umple User manual whenever I came across unfamiliar syntax, as well as to review Umple's features. This was my first time working with PHP code as well, so I also spent some time exploring the generated PHP code, and understanding its syntax and semantics. I have submitted a PR for [issue #758](https://github.com/umple/umple/issues/758). I have started to investigate [issue #923](https://github.com/umple/umple/issues/923), and will be focusing on this issue tomorrow.
 #
