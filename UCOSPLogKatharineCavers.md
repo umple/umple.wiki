@@ -19,7 +19,7 @@ Jan 21:
 - After coming up with an implementation, I found that some tests were failing, and used the Eclipse debugger to find out why, and make the necessary changes to my implementation
 
 Jan 22:
-- Continued with debugging. All tests pass, now working on writing my own tests for this bug fix.
+- Continued with debugging. All tests pass, now working on writing my own tests for this bug fix. I used closed [issue 84](https://github.com/umple/umple/issues/841) to find where my test should go, as it expects an error in generation.
 - I ran into a problem where I would make changes, and then build, but my changes were not being picked up. Running the first-build again before building solved this issue.
 
 ### Jan 17
