@@ -9,6 +9,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
   * [UCOSPLogChangDing](UCOSPLogChangDing) Chang Ding, Brock University
     + [issue 771 duplicate methods with the same name but different return types (fixed)] (https://github.com/umple/umple/issues/771)  
     + [issue 682 Comma separated values in after/before statements don't execute properly] (https://github.com/umple/umple/issues/682)  
+    + [use jointJS to improve UML modeling graph (term)] (http://www.jointjs.com/opensource)  
   * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
     + [issue 958 conflict between auto-generated constructor and hard-coded constructor](https://github.com/umple/umple/issues/958)
     + [issue 969 Not having return types for the methdos](https://github.com/umple/umple/issues/969)
