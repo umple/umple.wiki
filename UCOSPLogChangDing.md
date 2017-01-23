@@ -5,6 +5,17 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+###20-Jan-2017 - 22-jan-2017 (Sprint)
+- fixed issue #771: the issue was easy to fix, however, I spent hours to figure how the reason of the txt file I created won't parse to HTML properly for a warning message. Here are some spots to check if you have the same issue:   
+  1. Make sure the @@example has no space after it.  
+  2. Ensure the file is using Unix line endings  
+  3. Check the permissions for the two example files you have added.  
+  4. Try running ant -Dmyenv=local -f build.umple.xml packageDocs  
+
+  I eventually got it fixed by creating a new txt file with vim instead of gedit, I believe that was gedit created some issues.  
+- working on issue #681 (almost finished),: after investigating, I realize the issue is no longer exist(fixed by some other student), however, there is some related issue, I know how to fix them, and I am just waiting to confirm that my design is correct.
+- chose my term project: using JoiuntJS to make the UI of UML looks better and more powerful in umpleonline. this project requires to know basic umple architectural, and web development skills.
+
 
 ###January 15th
 My environment is ready and I have picked two issues I am interested in, they are:  
