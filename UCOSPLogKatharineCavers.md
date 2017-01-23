@@ -6,6 +6,20 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 20-22: Code Sprint in Calgary
+
+Jan 20:
+- worked on [issue 26](https://github.com/umple/umple/issues/26), fixing generation of abstract classes in PHP. Although it was an easy bug, I feel I have a much better understanding of the architecture of Umple, as well as testing procedure. Submitted a PR at the end of the day for the fix.
+- I am having trouble running a full build. It takes almost 40 minutes, and after following Tim's suggestions in regards to disconnecting from the network I am seeing no improvement.
+Jan 21:
+- started on [issue 961](https://github.com/umple/umple/issues/961), which Vahdat and I came across while looking into another issue.
+- I spent a good amount of time looking at the Umple.ump to understand what I have to work with in terms of the meta model, and UmpleInternalParser_CodeClass to find where to make my change
+- I found a method in UmpleInternalParser_CodeClass called checkDuplicateAssociationNames(). It is very similar to what I need to do, and I am using it as a guide.
+- After coming up with an implementation, I found that some tests were failing, and used the Eclipse debugger to find out why, and make the necessary changes to my implementation
+Jan 22:
+- Continued with debugging. All tests pass, now working on writing my own tests for this bug fix.
+- I ran into a problem where I would make changes, and then build, but my changes were not being picked up. Running the first-build again before building solved this issue.
+
 ### Jan 17
 I got sick over the weekend, and so I have not been able to make much more progress since last week. I am feeling somewhat better today, so my goals for today and tomorrow are to set up a local version of Umple Online, and to find an easy issue to start looking into before the code sprint, so that I can become more familiar with the Umple codebase.
 
