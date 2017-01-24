@@ -6,8 +6,12 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 24
+Today I was working on the UBC campus, and did a full build - IT WAS FAST! Only took about 4.5 minutes. Until I can find a solution, I will definitely build at UBC instead of at home.
+Today I am working on adding more complex test cases for issue 961, and cleaning up/commenting the code. I hope to have it done and in a PR by Friday.
+
 ### Jan 23
-I created and got a test going for issue 961. It passed, so I decided to try a full build. A bunch of association specialization tests failed, and I realized I was not accounting for these cases in my implementation. These should not be errors. I am fixing the code, and will build again tomorrow.
+I created and got a test going for issue 961. It passed, and so did all the other JUnit tests I ran in Eclipse, so I decided to try a full build. A bunch of association specialization tests failed, and I realized I was not accounting for these cases in my implementation. A specialized association would have the same role name and possibly be to a different class, but is not an error. I am fixing the code using the isSpecialization boolean that is part of the Association class, and will build again tomorrow.
 
 ### Jan 20-22: Code Sprint in Calgary
 
