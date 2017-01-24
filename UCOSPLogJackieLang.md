@@ -3,6 +3,13 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### January 22nd
+One of my accomplishments on the last day of the code sprint was completing my fixes for the UmpleOnline examples so that their generated Java and PHP files could be compiled. From my pull request, Vahdat identified a new issue regarding Umple traits. I spent some time investigating the issue with him, and he will be developing a fix for it. Once the fix is completed, [issue #758](https://github.com/umple/umple/issues/758) will be closed.  
+
+I also developed Java test cases for issue [issue #923](https://github.com/umple/umple/issues/923). I added my tests to JavaClassTemplateTest.java, and confirmed that they were being executed. I am aiming to submit a pull request for this issue by Friday evening.  I am currently catching up with the coursework that I missed last Friday, and reviewing my school assignments that are due this week.  
+
+For my term project, I have chosen to concentrate on Umple's state machines. I will be looking for new state machine issues to work on over the next few days.  
+#
 ### January 21st
 As a result of modifying the "GeometricSystem.ump" UmpleOnline example, I discovered a bug with Umple's PHP code generation. I noticed that Umple's PHP code generation does not correctly convert method parameters to valid PHP method parameters. I was instructed by Vahdat to open the following [issue #964](https://github.com/umple/umple/issues/964). Before posting the issue, I spent some time checking how PHP processes method parameters.  
 
