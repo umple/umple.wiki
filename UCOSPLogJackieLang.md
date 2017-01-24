@@ -9,6 +9,8 @@ One of my accomplishments on the last day of the code sprint was completing my f
 I also developed Java test cases for issue [issue #923](https://github.com/umple/umple/issues/923). I added my tests to JavaClassTemplateTest.java, and confirmed that they were being executed. I am aiming to submit a pull request for this issue by Friday evening.  I am currently catching up with the coursework that I missed last Friday, and reviewing my school assignments that are due this week.  
 
 For my term project, I have chosen to concentrate on Umple's state machines. I will be looking for new state machine issues to work on over the next few days.  
+
+Overall, I really enjoyed my time at the code sprint. It was great to get to know everyone in person, and I am much more familiar with Umple's system architecture, as well as its syntax and semantics. I am looking forward to continuing to develop my knowledge of the system, and resolving more issues.  
 #
 ### January 21st
 As a result of modifying the "GeometricSystem.ump" UmpleOnline example, I discovered a bug with Umple's PHP code generation. I noticed that Umple's PHP code generation does not correctly convert method parameters to valid PHP method parameters. I was instructed by Vahdat to open the following [issue #964](https://github.com/umple/umple/issues/964). Before posting the issue, I spent some time checking how PHP processes method parameters.  
