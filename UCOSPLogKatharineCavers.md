@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 23
+I created and got a test going for issue 961. It passed, so I decided to try a full build. A bunch of association specialization tests failed, and I realized I was not accounting for these cases in my implementation. These should not be errors. I am fixing the code, and will build again tomorrow.
+
 ### Jan 20-22: Code Sprint in Calgary
 
 Jan 20:
