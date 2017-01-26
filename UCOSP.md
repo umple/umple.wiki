@@ -16,8 +16,8 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [Umple is using the system default encoding scheme 960](https://github.com/umple/umple/issues/960)
     + [Remove unnecessary String variable "outputString" in generated Java code #947 ](https://github.com/umple/umple/issues/947)
   * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
-    + [issue 593 State machines with capitalized names fail when referenced within other state machines (Closed)] (https://github.com/umple/umple/issues/593)
-    + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758)
+    + [issue 593 State machines with capitalized names fail when referenced within other state machines ] (https://github.com/umple/umple/issues/593) (Closed)
+    + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758) (Closed)
     + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
     + [issue 26 Complete generation of abstract in various generators (Closed)] (https://github.com/umple/umple/issues/26)
