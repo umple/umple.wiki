@@ -3,6 +3,24 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### January 24th
+I submitted a [pull request] (https://github.com/umple/umple/pull/978) for [issue #923](https://github.com/umple/umple/issues/923) . The most difficult part of solving this issue was determining which file I needed to modify for both the Java and PHP code generation. As a result of working on this issue, I now have a much better understanding of how Umple's code generation works. I also know how to create tests for the "ClassTemplateTest" files.  
+
+I browsed through the current state machine issues to see what I will be working on next. After finding the following four issues, I sent Tim and Vahdat an email to see which one they would like me to work on.  
+
+[Issue 925: Final states should not have do activity, exit and entry actions, and any outgoing transition]  
+(https://github.com/umple/umple/issues/925)  
+  
+[Issue 963: Being able to extend state machines through classes (Single inheritance)]  
+(https://github.com/umple/umple/issues/963)  
+  
+[Issue 935: the sequence of exit actions are not executed correctly]  
+(https://github.com/umple/umple/issues/935)  
+  
+[Issue 778: parallel state machines must not have the same name]  
+(https://github.com/umple/umple/issues/778)  
+    
+#
 ### January 22nd
 One of my accomplishments on the last day of the code sprint was completing my fixes for the UmpleOnline examples so that their generated Java and PHP files could be compiled. From my pull request, Vahdat identified a new issue regarding Umple traits. I spent some time investigating the issue with him, and he will be developing a fix for it. Once the fix is completed, [issue #758](https://github.com/umple/umple/issues/758) will be closed.  
 
