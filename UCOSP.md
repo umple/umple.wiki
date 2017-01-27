@@ -20,7 +20,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758) (Closed)
     + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
-    + [issue 26 Complete generation of abstract in various generators] (Closed) (https://github.com/umple/umple/issues/26)
+    + [issue 26 Complete generation of abstract in various generators (Closed)] (https://github.com/umple/umple/issues/26)
     + [issue 961 Associations with the same role name but to different classes in superclasses and subclasses should produce an error.] (https://github.com/umple/umple/issues/961)
 
 
