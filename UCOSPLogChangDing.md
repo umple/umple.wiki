@@ -8,6 +8,7 @@ Please record entries in reverse chronological order
 
 ###26-Jan-2017
 - fixed issue 681 and sent the pull request.
+- Studying JointJS (http://resources.jointjs.com/tutorial/)
 
 ###20-Jan-2017 - 22-jan-2017 (Sprint)
 - fixed issue #771: the issue was easy to fix, however, I spent hours to figure how the reason of the txt file I created won't parse to HTML properly for a warning message. Here are some spots to check if you have the same issue:   
