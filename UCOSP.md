@@ -59,7 +59,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     
     + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)   
     + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
-    + [issue 819 Umple doesn't react properly to definition of guards](https://github.com/umple/umple/issues/819)
         
     + [issue 778 parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
