@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+###January 27th
+In progress. Fixing tests which failed after fixing issue 964.
+
+###January 20th-22nd
+Code sprint at the University of Calgary. I spent the first two days attempting to solve [issue 656](https://github.com/umple/umple/issues/656), running into a few roadblocks which made solving this issue very much more difficult than it seems at the surface. More information about these problems can be found in [the issue's](https://github.com/umple/umple/issues/656) comments. Luckily, attempting to solve this issue allowed me to explore (in depth) and understand the architecture of Umple. I spent the final day (morning) of the sprint learning some PHP and working on [issue 964](https://github.com/umple/umple/issues/964). It was a quick fix, but it allowed me to find another issue, which I mentioned in the comments of [the issue](https://github.com/umple/umple/issues/964).
+
 ###January 17th
 I got the environment set up in eclipse by performing a command line build and following Ahmed's steps. I started looking into solving my first issue. To do so, I have been getting a stronger understanding of Umple's architecture by referring to the architecture page and analysing the directory structure and reading through files.
 
