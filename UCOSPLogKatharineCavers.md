@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 25-26
+I looked at past commits and emailed Vahdat to understand what I needed to do to add a new error message. I worked on creating the necessary files, and wording the error message for issue 961.
+I also encountered another case I had not thought of previously for issue 961. I was not handling cases where the superclass had a reflexive association, which I came across while creating another test. I spent some time debugging to find the root of the problem, and fixed my code.
+I am almost finished issue 961, but want to clean up my code a little first before issuing a PR.
+
 ### Jan 24
 Today I was working on the UBC campus, and did a full build - IT WAS FAST! Only took about 4.5 minutes. Until I can find a solution, I will definitely build at UBC instead of at home.
 Today I am working on adding more complex test cases for issue 961, and cleaning up/commenting the code. I hope to have it done and in a PR by Friday.
