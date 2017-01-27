@@ -62,7 +62,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
         
     + [issue 778 parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
-    + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build](https://github.com/umple/umple/issues/758)
     + [issue 734 Parser not parsing transitions with the following kinds of guard](https://github.com/umple/umple/issues/734)
     + [issue 729 Internationalization of Umple](https://github.com/umple/umple/issues/729)
     + [issue 698 Associations between a class and a class hierarchy can lead to Null Pointer Exception in Java with common usage](https://github.com/umple/umple/issues/698)
