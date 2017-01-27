@@ -25,7 +25,9 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
 
   * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
-    + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656)
+    + [issue 656 a wrong warnning for two events in a state machine with the same name but different parameters (Closed)] (https://github.com/umple/umple/issues/656)
+    + [issue 964 Umple's PHP method generation fails to create valid method parameters](https://github.com/umple/umple/issues/964)
+
 
 ### Resources for UCOSP Students
 
