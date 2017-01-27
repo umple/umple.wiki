@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ###January 27th
-In progress. Fixing tests which failed after fixing issue 964.
+In progress. Fixing tests which failed after fixing issue 964. While fixing some of these tests, I've noticed that some of the generated code has method parameters of type Integer, int, and integer (which is now a typeless parameter after fixing [issue 964](https://github.com/umple/umple/issues/964)). Only integer is a primitive PHP type.
 
 ###January 20th-22nd
 Code sprint at the University of Calgary. I spent the first two days attempting to solve [issue 656](https://github.com/umple/umple/issues/656), running into a few roadblocks which made solving this issue very much more difficult than it seems at the surface. More information about these problems can be found in [the issue's](https://github.com/umple/umple/issues/656) comments. Luckily, attempting to solve this issue allowed me to explore (in depth) and understand the architecture of Umple. I spent the final day (morning) of the sprint learning some PHP and working on [issue 964](https://github.com/umple/umple/issues/964). It was a quick fix, but it allowed me to find another issue, which I mentioned in the comments of [the issue](https://github.com/umple/umple/issues/964).
