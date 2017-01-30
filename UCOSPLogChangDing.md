@@ -7,10 +7,10 @@ Please record entries in reverse chronological order
 ## Date
 
 ###29-Jan-2017
-- fixed bugs of #681 and added tests for it. (we are supposed to add tests for any bug we found & fixed.
+- fixed bugs of #682 and added tests for it. (we are supposed to add tests for any bug we found & fixed).
 
 ###26-Jan-2017
-- fixed issue 681 and sent the pull request.
+- fixed issue 682 and sent the pull request.
 - Studying JointJS (http://resources.jointjs.com/tutorial/)
 
 ###20-Jan-2017 - 22-jan-2017 (Sprint)
