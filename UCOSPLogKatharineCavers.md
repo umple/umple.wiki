@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Jan 29
+Today, I finished up with issue 961. I cleaned up my code to make it both more readable and more logical, and submitted a pull request.
+
 ### Jan 25-26
 I looked at past commits and emailed Vahdat to understand what I needed to do to add a new error message. I worked on creating the necessary files, and wording the error message for issue 961.
 I also encountered another case I had not thought of previously for issue 961. I was not handling cases where the superclass had a reflexive association, which I came across while creating another test. I spent some time debugging to find the root of the problem, and fixed my code.
