@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### January 29th
+I began my investigation on [issue 925] (https://github.com/umple/umple/issues/925), and posted a couple of questions on the issue page. I have a very busy week ahead with interviews for summer coop positions, and performing usability tests for my "User Interface" group project. I am aiming to have this issue resolved by the end of the week.  
+
+I also posted an observation I made on [UmpleOnline's slow loading time] (https://github.com/umple/umple/issues/949)
+
+#
 ### January 26th
 I submitted a [pull request] (https://github.com/umple/umple/pull/978) for [issue #923](https://github.com/umple/umple/issues/923) . The most difficult part of solving this issue was determining which file I needed to modify for both the Java and PHP code generation. As a result of working on this issue, I now have a much better understanding of how Umple's code generation works. I also know how to create tests for the "ClassTemplateTest" files.  
 
