@@ -6,6 +6,15 @@ Please record entries in reverse chronological order
 
 ## Date
 
+##January 29-30th
+I've been working to resolve all the issues that have been assigned to me so I can start in on the term project (to convert the Umple build process from Ant to Gradle). 
+
+The biggest challenge in tackling the issues has been getting familiar enough with the Umple code base to make changes with confidence. A secondary challenge has been adapting my working style to a project as large as Umple. Gone are the days of careless builds! Since a full build takes around 8 minutes on my machine, I've had to think carefully about the best way to get my changes to show up in Umple. Most of the time a full build is not the best option.
+
+I've also had a couple false starts keeping my local repository organized. It's been awhile since I used Git and Github, and I've already learned the hard way the downsides of not keeping commits organized and not maintaining my fork of Umple properly (note to self: don't push changes to master!)
+
+However, I finally feel like I'm familiar enough with the project to start in on the actually changes I need to make. I've already submitted a PR to fix issue 948, and am planning on submitting several more PRs over the next few days to fix the remaining issues that are assigned to me.
+
 ##January 20th - 22nd (UCOSP code sprint in Calgary)
 * Spent several hours become more familiar with the implementation details of Umple while fixing small bugs and identifying new issues. I stepped through the parser and analyzer code in the Eclipse debugger and recognized many similiarities between Umple and the compilers I've studied at school (the parser tokenizes the input and produces an AST, the compiler (i.e. UmpleInternalParser) analyzes the tree to compile the Umple code into whatever the target code is.)
 * Noticed that Umple relies on the system default encoding to read in .ump files and produce generated code. Discussed this issue with Vahdat and explained why I think UTF-8 is a more sensible default. Created issue 960 to track this. Will start working on a fix once Tim has had a chance to comment.
