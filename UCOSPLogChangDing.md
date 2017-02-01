@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ## Date
 ###31-Jan-2017
 Read comments in issue600 (https://github.com/umple/umple/issues/600)  
-Read Marc's log (https://github.com/umple/umple/wiki/UCOSPLogMarcdeNiverville)
+Read Marc's log (https://github.com/umple/umple/wiki/UCOSPLogMarcdeNiverville)  
 Read Marc's commits to understand how everything set up. （They're great but not easy to understand :(, might need another few days)
 
 ###29-Jan-2017
