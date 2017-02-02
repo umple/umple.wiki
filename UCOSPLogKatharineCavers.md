@@ -6,6 +6,12 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 1
+I started looking into the comments Vahdat made on my PR for issue 961. I fixed the issue where the error printed twice when there was a reflexive association in the superclass and the subclass had an association with this name as well. I have a really busy week this week, so I am hoping to finish the other bug tomorrow night, but if not will fix it Friday night. I will also be devoting a lot of time this weekend to starting on my term project.
+
+### Jan 30
+Today, I had a google hangout with Vahdat to talk more about my term project. He showed me some of the situations I will be handling, and took me some of the code that will be impacted. I will be starting with adding the API methods for attributes first.
+
 ### Jan 29
 Today, I finished up with issue 961. I cleaned up my code to make it both more readable and more logical, and submitted a pull request.
 
