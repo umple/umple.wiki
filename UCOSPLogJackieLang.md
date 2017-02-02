@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 ### January 31st - February 1st
 I have successfully implemented my fix for [issue 925] (https://github.com/umple/umple/issues/925). One of the tricky parts to resolving this issue was determining where to place the fix in UmpleInternalParser_CodeStateMachine.ump . Initially, I tried fixing the issue in "postTokenStateMachineAnalysis". I ran into problems though when I tried modifying the final states activity, transition, action, and nested state machine lists. I then realized that I could analyze the final state, and refactor it, in the "analyzeState" method.  
 
-Another issue I ran into during my work was that I did not realize that line number comments had to be removed from the .java.txt files when performing template tests. The Eclipse debugger helped me realize this.  
+Another issue I ran into during my work was that I did not realize that line number comments had to be removed from the .java.txt files for template tests. The Eclipse debugger helped me realize this.  
 
 I am now implementing the warning that will be generated when a final state has been refactored (i.e. do activities, transitions, exit actions, and/or nested state machines have been removed from it).  
 
