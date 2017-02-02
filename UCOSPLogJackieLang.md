@@ -8,7 +8,7 @@ I have successfully implemented my fix for [issue 925] (https://github.com/umple
 
 Another issue I ran into during my work was that I did not realize that line number comments had to be removed from the .java.txt files for template tests. The Eclipse debugger helped me realize this.  
 
-I am now implementing the warning that will be generated when a final state has been refactored (i.e. do activities, transitions, exit actions, and/or nested state machines have been removed from it).  
+I have added a warning (W072RefactoredFinalState) that will be generated if Umple detects and omits do activities, nested state machines, exit actions, and/or outgoing transitions in a final state. I have also added tests for the warning to "UmpleParserStateMachineTests.java".  Tomorrow, I will finish the Umple User Manual page for the W072, and I will submit a PR.
 
 #
 ### January 29th
