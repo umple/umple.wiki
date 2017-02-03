@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 2
+I finished up the second bug fix for the PR for issue 961. I am going to run a full build at UBC tomorrow, and then submit my changes.
+My plan for my term project:
+- I will be starting with moving getX and setX API methods for simple attributes.
+- I need to familiarize myself with the code in the meta model that builds these components.
+- Whenever an attribute is encountered, the meta model needs to have the API methods added for this attribute as well
+- I also need to look into what warnings/errors/hacks can be removed/modified as this information becomes available in the meta model
+
 ### Feb 1
 I started looking into the comments Vahdat made on my PR for issue 961. I fixed the issue where the error printed twice when there was a reflexive association in the superclass and the subclass had an association with this name as well. I have a really busy week this week, so I am hoping to finish the other bug tomorrow night, but if not will fix it Friday night. I will also be devoting a lot of time this weekend to starting on my term project.
 
