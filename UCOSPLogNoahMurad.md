@@ -3,8 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+###February 2nd
+Fixed up a small issue with my pull request. Started learning about Eclipse Orion on the [wiki](https://wiki.eclipse.org/Orion) and set up and started to get acquainted with Orion by following some of the [getting started guide](https://wiki.eclipse.org/Orion/Documentation/User_Guide/Getting_started).
+
 ###January 27th
-Fixing tests which failed after fixing issue 964. While fixing some of these tests, I've noticed that some of the generated code has method parameters of type `Integer`, `int`, and `integer` (which is now a typeless parameter after fixing [issue 964](https://github.com/umple/umple/issues/964)). Only integer is a primitive PHP type. I have commented further in comments of issue 964.
+Fixing tests which failed after fixing issue 964. While fixing some of these tests, I've noticed that some of the generated code has method parameters of type `Integer`, `int`, and `integer` (which is now a typeless parameter after fixing [issue 964](https://github.com/umple/umple/issues/964)). Only integer is a primitive PHP type. I have commented further in comments of issue 964. Issued my pull request for 964.
 
 Another oddity that I ran into is that all `ClassCodeInjections_*` tests which were failing continued to fail after generating and placing appropriate code. All reasons for failure were due to the test expecting a comment line but receiving a line of executable code. I fixed this by removing all lines of the form `// line *` from the generated files for `ClassCodeInjections_*` tests.
 
