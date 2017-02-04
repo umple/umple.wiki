@@ -23,6 +23,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758) (Closed)
     + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923) (Closed)
     + [issue 925 Final states should not have do activity, exit and entry actions, and any outgoing transition] (https://github.com/umple/umple/issues/925) (Closed)
+    + [issue 935 The sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26) (Closed)
     + [issue 961 Associations with the same role name but to different classes in superclasses and subclasses should produce an error.] (https://github.com/umple/umple/issues/961)
