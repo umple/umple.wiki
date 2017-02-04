@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 3rd
+I submitted my [PR](https://github.com/umple/umple/pull/987) for [issue 925] (https://github.com/umple/umple/issues/925) yesterday, and it has now been merged into Umple's master branch. The next issue I will work on is [issue 931 the sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935). I will begin my investigation in the next couple of days.  
+#
 ### January 31st - February 1st
 I have successfully implemented my fix for [issue 925] (https://github.com/umple/umple/issues/925). One of the tricky parts to resolving this issue was determining where to place the fix in UmpleInternalParser_CodeStateMachine.ump . Initially, I tried fixing the issue in "postTokenStateMachineAnalysis". I ran into problems though when I tried modifying the final states activity, transition, action, and nested state machine lists. I then realized that I could analyze the final state, and refactor it, in the "analyzeState" method.  
 
