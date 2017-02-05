@@ -12,11 +12,11 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 600 Use jointJS to improve UML modeling graph (term)] (https://github.com/umple/umple/issues/600)  
   * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
     + [issue 958 conflict between auto-generated constructor and hard-coded constructor](https://github.com/umple/umple/issues/958)
-    + [issue 969 Not having return types for the methdos](https://github.com/umple/umple/issues/969)
+    + [issue 969 Not having return types for the methdos](https://github.com/umple/umple/issues/969) (Closed)
     + [Umple is using the system default encoding scheme 960](https://github.com/umple/umple/issues/960)
     + [Remove unnecessary String variable "outputString" in generated Java code #947 ] (https://github.com/umple/umple/issues/947) (Closed)
 + [Bug in assertFileContent function # 984] (https://github.com/umple/umple/issues/984)
-+ [Threading code being generated for any function named main #986] (https://github.com/umple/umple/issues/986)
++ [Threading code being generated for any function named main #986] (https://github.com/umple/umple/issues/986) (Closed)
 
   * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
     + [issue 593 State machines with capitalized names fail when referenced within other state machines ] (https://github.com/umple/umple/issues/593) (Closed)
