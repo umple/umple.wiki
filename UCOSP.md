@@ -25,7 +25,9 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 935 The sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26) (Closed)
-    + [issue 961 Associations with the same role name but to different classes in superclasses and subclasses should produce an error.] (https://github.com/umple/umple/issues/961)
+    + [issue 961 Associations with the same role name but to different classes in superclasses and subclasses should produce an error.] (https://github.com/umple/umple/issues/961) (Closed)
+    + [issue 962 Bringing Umple's APIs to the metamodel and runtime (term)] (https://github.com/umple/umple/issues/962) 
+
 
 
   * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
