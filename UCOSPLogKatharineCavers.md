@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 3
+Fixed one more issue and closed [issue 961](https://github.com/umple/umple/issues/962)
+
 ### Feb 2
 I finished up the second bug fix for the PR for issue 961. I am going to run a full build at UBC tomorrow, and then submit my changes.
 My plan for my term project:
