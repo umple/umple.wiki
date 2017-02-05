@@ -6,6 +6,10 @@ Please record entries in reverse chronological order
 
 ## Date
 
+#February 2nd
+
+Today has been quite productive. I submitted a PR that closed two issues, 969 and 986. I'll let the commits and PR logs provide the details, but essentially I fixed an issue where Java methods were being generated without a return type if none was specified (now if none are specified `void` is the return type) and an issue that was causing threading code to be generated incorrectly in some cases.
+
 ##January 29-30th
 I've been working to resolve all the issues that have been assigned to me so I can start in on the term project (to convert the Umple build process from Ant to Gradle). 
 
