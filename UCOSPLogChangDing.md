@@ -5,6 +5,16 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+###3-Feb-2017
+As discussed with Vahdat, here are the spots I should work on with JointJS：  
+1. Edit on the graph (like add class, association and etc.)  
+2. When changes made in the graph, it should also change the code.  
+3. Editable HTML in the element (like, change the class name, type, attributes name, and etc.)  
+4. A prettier styling for the elements. (font size, color, and etc.)  
+5. a small bug to fix: when selecting the background, the focus is grabbed (yellow border), however, when de-selecting, the focus is still there (or I should say the yellow border is still there).  
+6. highlight the respective code when clicking on the element.  
+7. state machine (Marc has done the basic functions)  
+
 ###31-Jan-2017
 Read comments in issue600 (https://github.com/umple/umple/issues/600)  
 Read Marc's log (https://github.com/umple/umple/wiki/UCOSPLogMarcdeNiverville)  
