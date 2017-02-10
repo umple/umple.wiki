@@ -3,6 +3,17 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+###February 9th
+Today was a day of research. I continued learning about Orion, but this time I went more in depth, gathering knowledge that I will implement Umple code generation (among other features) into Orion.
+
+Earlier this week I fixed my Docker problem, and today I came across another issue with restarting the Docker application. I ended up learning the basics of using Docker to understand and fix the issue.
+
+Today I read through all the commits in the [umple.orion](https://github.com/nwam/umple.orion/commits/master) repository (there are only 7 small commits) to see what has been done so far. I then read a little bit of the [Orion server admin guide](http://wiki.eclipse.org/Orion/Server_admin_guide), all of the [Orion architecture](http://wiki.eclipse.org/Orion/Documentation/Developer_Guide/Architecture), and [made my first Orion plugin](http://wiki.eclipse.org/Orion/Documentation/Developer_Guide/Simple_plugin_example), which lead me to [learn JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript).
+
+As for the future, I now know how to make a plugin for Orion, but the code generation needs to happen on the Orion server. So I will dive deeper into server-side development in my next work session, hopefully coming out with some implementation of Umple code generation in Orion.
+
+
+
 ###February 2nd
 Fixed up a small issue with my pull request concerning the format a comment in the generated code of the test templates. Started learning about Eclipse Orion on the [wiki](https://wiki.eclipse.org/Orion) and set up and started to get acquainted with Orion by following some of the [getting started guide](https://wiki.eclipse.org/Orion/Documentation/User_Guide/Getting_started). I also attempted to set up the [Orion repository](https://github.com/umple/umple.orion) but I am getting an error related to a dependency when I try to start docker with `sudo systemctl start docker` on Manjaro. I will try solving this error during my next Umple session, perhaps by installing docker from another source. 
 
