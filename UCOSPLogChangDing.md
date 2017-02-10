@@ -5,6 +5,9 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+###4-Feb-2017 To 11-Feb-2017
+Not able to make progress due to personal reason, and I will catch up next week.
+
 ###3-Feb-2017
 As discussed with Vahdat, here are the spots I should work on with JointJS：  
 1. Edit on the graph (like add class, association and etc.)  
