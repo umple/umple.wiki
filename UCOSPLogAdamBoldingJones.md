@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 
 ## Date
 
+##February 9th
+I spent last weekend working on several open issues and have made good progress on them. I made a PR that was merged and in so doing closed two issues. I've got another PR pending that's just waiting forreview from some senior Umple devs, and a fix for the final outstanding issue ready to go (I'm just waiting for approval to implement it as it involves a non-trivial change to the way Umple processes files). I'll be particularly gratified once the pending PR goes through because it fixes two issues that I personally identified. Taking issues all the way from the creation to fix stage has been a great learning experience for me.
+
+Unfortunately, working on the issues means I'm a bit behind on my main project. I talked this over with Tim and Vahdat and they're ok with that, but I'm still a bit concerned that I might not have time to finish the project properly. We'll have to see. I start "real work" on it tonight!
+
 ##February 2nd
 
 Today has been quite productive. I submitted a PR that closed two issues, 969 and 986. I'll let the commits and PR logs provide the details, but essentially I fixed an issue where Java methods were being generated without a return type if none was specified (now if none are specified `void` is the return type) and an issue that was causing threading code to be generated incorrectly in some cases.
