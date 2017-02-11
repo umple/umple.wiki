@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 10th
+This past week was a "week from hell" with regards to my other three courses. I unfortunately did not make progress on issue 935. However, I spent a lot of time today investigating both [issue 935]() and [issue 778](). I added my questions and comments to both of the issue's discussion feeds. While waiting for feedback, my plan is to use the Eclipse debugger to see what areas of the code are being called in each issue's example. I am hoping that this will give me a general idea of where changes should be made.  
+
+As I mentioned in the group meeting today, I hope to be finished with both of these issues by next Friday. I also sent Vahdat an email asking how I should prioritize the remaining state machine issues. I will be devoting all of Sunday to Umple to get caught up with my missed time this past week.  
+
+#
 ### February 3rd
 I submitted my [PR](https://github.com/umple/umple/pull/987) for [issue 925] (https://github.com/umple/umple/issues/925) yesterday, and it has now been merged into Umple's master branch. The next issue I will work on is [issue 931 the sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935). I will begin my investigation in the next couple of days.  
 #
