@@ -3,6 +3,13 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 12th
+For both [issue 935](https://github.com/umple/umple/issues/935), and [issue 778](https://github.com/umple/umple/issues/778), I am waiting for feedback on my comments and questions. Before I can create solutions for either of these issues, I need a better understanding of the expected behaviour. I spent a lot of time today walking through the current execution of the code in both cases.   
+
+For issue 935, I believe the file that will need to be modified is state_machine_Event.ump . From my understanding, the UmpleInternalParser creates all of the State objects, and associates their exit and entry actions with them. It is up to the code generator to correctly write the event methods. I also noticed differences between the PHP and Java code generated for the example in issue 935. I posted a comment in the issue regarding this observation.  
+
+For issue 778, I believe I have found the section in UmpleInternalParser where the parallel state machines are being created and added to the UmpleModel. I posted a comment in the issue regarding this.
+#
 ### February 10th
 This past week was a "week from hell" with regards to my other three courses. I unfortunately did not make progress on issue 935. However, I spent a lot of time today investigating both [issue 935](https://github.com/umple/umple/issues/935) and [issue 778](https://github.com/umple/umple/issues/778). I added my questions and comments to both of the issue's discussion feeds. While waiting for feedback, my plan is to use the Eclipse debugger to see what areas of the code are being called in each issue's example. I am hoping that this will give me a general idea of where changes should be made.  
 
