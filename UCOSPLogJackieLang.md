@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ### February 12th
-For both [issue 935](https://github.com/umple/umple/issues/935), and [issue 778](https://github.com/umple/umple/issues/778), I am waiting for feedback on my comments and questions. Before I can create solutions for either of these issues, I need a better understanding of the expected behaviour. I spent a lot of time today walking through the current execution of the code in both cases.   
+For both [issue 935](https://github.com/umple/umple/issues/935), and [issue 778](https://github.com/umple/umple/issues/778), I am waiting for feedback on my comments and questions. Before I can create solutions for either of these issues, I need a better understanding of the expected behaviour. I spent a lot of time today walking through the current execution of the code in both cases using Eclipse's debugger.   
 
 For issue 935, I believe the file that will need to be modified is state_machine_Event.ump . From my understanding, the UmpleInternalParser creates all of the State objects, and associates their exit and entry actions with them. It is up to the code generator to correctly write the event methods. I also noticed differences between the PHP and Java code generated for the example in issue 935. I posted a comment in the issue regarding this observation.  
 
