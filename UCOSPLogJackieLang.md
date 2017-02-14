@@ -3,6 +3,13 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 13th
+I have now received feedback and answers for my questions and comments in [issue 935](https://github.com/umple/umple/issues/935) and [issue 778](https://github.com/umple/umple/issues/778). For issue 778 I now have a good understanding of the change I need to make. I also have a good understanding of issue 935, but I have a remaining question which I posted on the issue's page.  
+
+I also noted that Vahdat mentioned me in [issue 140](https://github.com/umple/umple/issues/140). I will begin investigating this issue after I have finished issues 935 and 778.
+
+I also spent some time reading the following document on [UML State Machine Diagrams] (https://classes.soe.ucsc.edu/cmpe013/Spring11/LectureNotes/A_Crash_Course_in_UML_State_Machines.pdf) . 
+#
 ### February 12th
 For both [issue 935](https://github.com/umple/umple/issues/935), and [issue 778](https://github.com/umple/umple/issues/778), I am waiting for feedback on my comments and questions. Before I can create solutions for either of these issues, I need a better understanding of the expected behaviour. I spent a lot of time today walking through the current execution of the code in both cases using Eclipse's debugger.   
 
