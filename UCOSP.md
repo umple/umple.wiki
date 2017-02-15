@@ -11,6 +11,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 682 Comma separated values in after/before statements don't execute properly] (https://github.com/umple/umple/issues/682)  
     + [issue 600 Use jointJS to improve UML modeling graph (term)] (https://github.com/umple/umple/issues/600)  
   * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
+    + Term Project: [Replacing the current build system (Ant) with Gradle # 984] (https://github.com/umple/umple/issues/751)
     + [issue 969 Not having return types for the methdos](https://github.com/umple/umple/issues/969) (Closed)
     + [Remove unnecessary String variable "outputString" in generated Java code #947 ] (https://github.com/umple/umple/issues/947) (Closed)
 + [Bug in assertFileContent function # 984] (https://github.com/umple/umple/issues/984)
