@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+##February 15th
+I've spent time this week going through some simple Gradle tutorials as well as reading the comments in issue 751 to get a sense for what work has already been done. I've been in contact with Vahdat and Kevin to get their input on the workflow I've been proposing. Looks like it'll be a challenging project, but I think I'll learn a lot.
+
 ##February 9th
 I spent last weekend working on several open issues and have made good progress on them. I made a PR that was merged and in so doing closed two issues. I've got another PR pending that's just waiting forreview from some senior Umple devs, and a fix for the final outstanding issue ready to go (I'm just waiting for approval to implement it as it involves a non-trivial change to the way Umple processes files). I'll be particularly gratified once the pending PR goes through because it fixes two issues that I personally identified. Taking issues all the way from the creation to fix stage has been a great learning experience for me.
 
