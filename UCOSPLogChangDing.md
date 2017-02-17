@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+###17-Feb-2017
+- Still trying to figure out how to edit the diagram using graphical tools. When I click a tool (like Class/Association...), method `Page.togglPageToolItem` is called. But I feel hard to understand how to create/drag the item in the canvas. Still need to spend more time reading the code before I can write code.
+- I found the bug with background focusing is this code in umple_action.js. It set a click listener to focus on jjsPaper, but there is not a blur listener to unfocus it. Should be easy to fix.  
+```
+  jQuery("#jjsPaper").click(function(){ Action.focusOn(Page.umpleCanvasId(), true);});
+```  
 ###16-Feb-2017
 - working on issue #682: the original bug in the issue was fixed. However, because before/after statements do not support methods, it creates some new bugs. I am discussing those issues with Vahdat.
 - discovering how to edit the diagram (class, association) using graphical tools so that I can apply it to JointJS.
