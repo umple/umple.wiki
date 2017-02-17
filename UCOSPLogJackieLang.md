@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 17th
+Following our meeting today, and Vahdat's comments on my [PR](https://github.com/umple/umple/pull/997) for [issue 778](https://github.com/umple/umple/issues/778), I have created a [new issue](https://github.com/umple/umple/issues/1001), and I have assigned it to myself. My plan now is to update my PR so that it can be merged to resolve issue 778. I will begin working on the new issue this weekend. 
+
+#
 ### February 15th
 Had a productive past couple of days! I submitted a [PR](https://github.com/umple/umple/pull/997) for [issue 778](https://github.com/umple/umple/issues/778). I will now start working on [issue 935](https://github.com/umple/umple/issues/935). I have two midterms, and another assignment due next week, so I will likely not have this issue completed by Friday.  
 
