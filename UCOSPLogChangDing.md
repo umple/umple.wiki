@@ -7,6 +7,7 @@ Please record entries in reverse chronological order
 ## Date
 ###17-Feb-2017
 - Still trying to figure out how to edit the diagram using graphical tools. When I click a tool (like Class/Association...), method `Page.togglPageToolItem` is called. But I feel hard to understand how to create/drag the item in the canvas. Still need to spend more time reading the code before I can write code.
+- I also realize that when I make change on the graphic, I should be working the following methods to update the text.`DiagramEdit.doTextUpdate`, `Action.updateUmpleTextCallback`  
 - I found the bug with background focusing is this code in umple_action.js. It set a click listener to focus on jjsPaper, but there is not a blur listener to unfocus it. Should be easy to fix.  
 ```
   jQuery("#jjsPaper").click(function(){ Action.focusOn(Page.umpleCanvasId(), true);});
