@@ -25,6 +25,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 925 Final states should not have do activity, exit and entry actions, and any outgoing transition] (https://github.com/umple/umple/issues/925) (Closed)
     + [issue 935 The sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935)
     + [issue 778 Parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
+    + [issue 1001 Duplicate enums in Java code for parallel state machines with the same names that are in different states](https://github.com/umple/umple/issues/1001)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
     + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26) (Closed)
     + [issue 961 Associations with the same role name but to different classes in superclasses and subclasses should produce an error.] (https://github.com/umple/umple/issues/961) (Closed)
@@ -66,8 +67,6 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     
     + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)   
     + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
-        
-    + [issue 778 parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
     + [issue 734 Parser not parsing transitions with the following kinds of guard](https://github.com/umple/umple/issues/734)
     + [issue 729 Internationalization of Umple](https://github.com/umple/umple/issues/729)
