@@ -5,6 +5,10 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+###16-Feb-2017
+- working on issue #682: the original bug in the issue was fixed. However, because before/after statements do not support methods, it creates some new bugs. I am discussing those issues with Vahdat.
+- discovering how to edit the diagram (class, association) using graphical tools so that I can apply it to JointJS.
+
 ###4-Feb-2017 To 11-Feb-2017
 Not able to make progress due to personal reason, and I will catch up next week.
 
