@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 16
+I had many midterms/projects/assignments due for my other courses this week, and so was unable to make progress with Umple. However, I am on reading break next week and will have no trouble more than making up the time.
+
 ### Feb 9
 I continued working on generating the correct names for get/set methods. My research into Umple brought me to the StringFormatter class which I am now using.
 I am running into a NullPointerException when I build and try to test my changes; I am currently debugging this, and have a workaround in terms of building for now so that I can build successfully and test some of my changes.
