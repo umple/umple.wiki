@@ -8,7 +8,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
   * [UCOSPLogChangDing](UCOSPLogChangDing) Chang Ding, Brock University
     + [issue 771 duplicate methods with the same name but different return types](https://github.com/umple/umple/issues/771) (Closed)   
-    + [issue 682 Comma separated values in after/before statements don't execute properly] (https://github.com/umple/umple/issues/682)  
+    + [issue 682 Comma separated values in after/before statements don't execute properly] (https://github.com/umple/umple/issues/682) (Closed)  
     + [issue 600 Use jointJS to improve UML modeling graph (term)] (https://github.com/umple/umple/issues/600)  
   * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
     + Term Project: [Replacing the current build system (Ant) with Gradle # 984] (https://github.com/umple/umple/issues/751)
