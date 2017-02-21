@@ -6,6 +6,12 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 19
+I am happy with the progress I made.
+I debugged an issue I had where my changes caused a Null Pointer Exception in the build process - this was fixed by setting positions (i.e. Position class) for the get method I was adding.
+After I fixed this, I then ran the build again. It was unsuccessful again, because duplicate methods were being added. This made sense, as I add get methods for attributes at the model level, so then in compilation/code generation two get methods get generated. To solve this, I added another type to the Method.Source enum I am calling fAutoAPI. At the Java code generation level, I then check a method's source before generating code for it - if it is fAutoAPI, it is skipped. I will have to look into the other generators to ensure the same issue is not repeated.
+I am also anticipating that I may have to work on some of the tests as there are additional methods being added to the model now.
+
 ### Feb 16
 I had many midterms/projects/assignments due for my other courses this week, and so was unable to make progress with Umple. However, I am on reading break next week and will have no trouble more than making up the time.
 
