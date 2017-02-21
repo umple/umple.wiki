@@ -23,7 +23,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758) (Closed)
     + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923) (Closed)
     + [issue 925 Final states should not have do activity, exit and entry actions, and any outgoing transition] (https://github.com/umple/umple/issues/925) (Closed)
-    + [issue 778 Parallel state machines must not have the same name](https://github.com/umple/umple/issues/778)
+    + [issue 778 Parallel state machines must not have the same name](https://github.com/umple/umple/issues/778) (Closed)
     + [issue 1001 Duplicate enums generated for parallel state machines with the same names that are in    different states](https://github.com/umple/umple/issues/1001)
     + [issue 935 The sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935)
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
