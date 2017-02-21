@@ -6,6 +6,15 @@ Please record entries in reverse chronological order
 
 ## Date
 
+##February 20th
+I've spent several hours researching and experimenting with Gradle since my last log entry. I've also had detailed discussions with Kevin and Vahdat regarding the best way to approach this Gradle build project. It's been a long time coming, but I think we're all finally on the same page regarding what needs to be done and (more or less) how it will be done and I feel like I can start coding. 
+
+The first task is to refactor and expand the functionality of the existing Gradle plugin for Umple. The existing plugin is a good start, but it doesn't have enough features for it to be useful in the build process. I'm going to change the way configuration is set for the plugin, add new default configuration options, and dynamic tasks to compile the generated source code (e.g. .java -> .class files, .cpp -> .o).
+
+Once this is finished, I'm going to use the plugin to build the Umple compiler jar. This will involve creating a multi-project Gradle build, and creating some new tasks for packing the compile files into the Umple jar. 
+
+These two tasks should keep me busy for at least the rest of this week. Hopefully, they go smoothly.
+
 ##February 15th
 I've spent time this week going through some simple Gradle tutorials as well as reading the comments in issue 751 to get a sense for what work has already been done. I've been in contact with Vahdat and Kevin to get their input on the workflow I've been proposing. Looks like it'll be a challenging project, but I think I'll learn a lot.
 
