@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 20th
+I began my work on [issue 1001](https://github.com/umple/umple/issues/1001) yesterday. Using Eclipse's debugger, I arrived at a solution today. However, there are 37 existing tests that need to be updated as a result of my change. I am unsure if there is a specific process to follow when updating existing tests, so I have posted a question regarding this on the issue page.     
+
+The main cause of issue 1001 was that a parallel state machine's parent state name was not included when the parent state's state machine name differed from it.     
+ 
+#
 ### February 17th
 Following our meeting today, and Vahdat's comments on my [PR](https://github.com/umple/umple/pull/997) for [issue 778](https://github.com/umple/umple/issues/778), I have created a [new issue](https://github.com/umple/umple/issues/1001), and I have assigned it to myself. My plan now is to update my PR so that it can be merged to resolve issue 778. I will begin working on the new issue this weekend. 
 
