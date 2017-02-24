@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 23rd
+I am currently updating existing tests that involve parallel state machines as I have been given the "go-ahead" by Vahdat. They are currently failing because the generated enum names no longer match the expected enum names. In total, there are 36 tests. These tests are in "JavaGeneratorTest", "NuSMVTemplateTest", "StateMachineTest" ("JavaStateMachineTest" and "PhpStateMachineTest"). I also added a couple of test cases that included exit and entry actions in the parallel state machines, and from what I observed, the output is correct. I am aiming to have a pull request ready by the end of the day tomorrow.  
+ 
+The next issue I will be working on is [issue 935](https://github.com/umple/umple/issues/935).  
+
+# 
 ### February 20th
 I began my work on [issue 1001](https://github.com/umple/umple/issues/1001) yesterday. Using Eclipse's debugger, I arrived at a solution today. However, there are 37 existing tests that need to be updated as a result of my change. I am unsure if there is a specific process to follow when updating existing tests, so I have posted a question regarding this on the issue page.     
 
