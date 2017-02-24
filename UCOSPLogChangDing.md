@@ -4,6 +4,13 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+###19-Feb-2017 - 23-Feb-2017
+- closed issue #682, merged the PR, and created a new issue with before/after statements 
+- on my own computer, I've tried to build the UML diagram with JointJS. I am able to drag/drop object to the canvas, parse the graph to JSON, edit it and rerender it, which are the basic functions for umple. I am still working on linking those functions to umple online, and I should have some functions (drag/drop object into the graph) implemented in umpleonline before tomorrows' meeting.
+- when I am able to draw the graph in umpleonline using tools, my next step is to sync the umple code with the graph. It doesn't look hard because Marc has already written a jjsParser.js to parse the response from serve to JointJS graph. My code should be very similar to his (maybe I could just reuse some of his jjsParser).
+- to keep the consistency, I will still use the draw tools in the center of the web page to select objects(class/Association/interface/etc.). If any additional options are required, I might use the property box in the graph(discuss it below).
+- one of the function I am still not sure how to implement is editing the UML in the graph. JointJs doesn't seem to provide the function that allows you to edit the objects(class name/function/attributes) in the graph out of the box. It is complicated for me to implement this feature(I will still take a look). So, I think when the user clicks any object without dragging, I will pop up a property box beside it and the user can modify the object in the box as he wants. The graph will be rerendered when the user clicks ok.
+
 ## Date
 ###17-Feb-2017
 - Still trying to figure out how to edit the diagram using graphical tools. When I click a tool (like Class/Association...), method `Page.togglPageToolItem` is called. But I feel hard to understand how to create/drag the item in the canvas. Still need to spend more time reading the code before I can write code.
