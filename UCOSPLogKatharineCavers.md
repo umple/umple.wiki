@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 22/23
+I spent time adding changes to add a set method for attributes at the model level. I also updated the other language generators to skip fAutoAPI methods. I then ran the test suite, and spent a lot of time debugging failing Ruby tests. It seems additional empty lines are being inserted into the generated code, and I haven't been able to figure out why yet.
+
 ### Feb 19
 I am happy with the progress I made.
 I debugged an issue I had where my changes caused a Null Pointer Exception in the build process - this was fixed by setting positions (i.e. Position class) for the get method I was adding.
