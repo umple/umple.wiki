@@ -6,6 +6,13 @@ Please record entries in reverse chronological order
 
 ## Date
 
+##February 24th
+I've expanded the existing Umple plugin so that it is now source-set aware. In short, once a .ump file is used to generate Java files, the plugin now adds all generated Java files to the `generatedSource` source set. This source set is used to compile the generated files later in the build. I've also refactored the plugin to include default values for plugin configuration values, and also extracted the plugin default names as constants. This makes it easier to view and change the plugin configuration options.
+
+I've also added integration test functionality to the plugin at the suggestion of Kevin. Currently there's only one lonely test, but now that the framework is in place it should be easy to add more tests in the future. I'm going to try to add more in the next couple of days.
+
+Finally, I've built a prototype build system that performs a simplified version of the build tasks required to package the umple compiler jar (using the umple plugin). It's working, so the next step is to expand the process to the actual Umple build. I'll probably start a fresh project for this, but I'll keep the "hello world" project around. I think I can use it in integration testing.
+
 ##February 20th
 I've spent several hours researching and experimenting with Gradle since my last log entry. I've also had detailed discussions with Kevin and Vahdat regarding the best way to approach this Gradle build project. It's been a long time coming, but I think we're all finally on the same page regarding what needs to be done and (more or less) how it will be done and I feel like I can start coding. 
 
