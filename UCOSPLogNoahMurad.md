@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+###February 17th-26th
+I made a very basic plugin which adds a button to the Orion UI which says "Umple Generation" but does not have functionality. I hosted this plugin on [my GitHub pages](https://nwam.github.io/umple.orion/umpleGenerator.html) so that Orion can install the plugin. Aside from this, I have been putting in **many** hours, across 4 sessions, reading through the Orion documentation and forums, making [a post of my own](https://www.eclipse.org/forums/index.php/t/1084595/) attempting to learn how to send requests from the client to the server and how to make the server generate code with umple.jar upon receiving these requests, however, I cannot seem to find any guidance as to what my next steps should be.
+
 ###February 9th
 Today was a day of research. I continued learning about Orion, but this time I went more in depth, gathering knowledge that I will implement Umple code generation (among other features) into Orion.
 
