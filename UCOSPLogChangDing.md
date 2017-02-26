@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+###25-Feb-2017
+- Function added: draw classes/associations in graph
+- Still working on editing the class in graph.
+
 ###19-Feb-2017 - 23-Feb-2017
 - closed issue #682, merged the PR, and created a new issue with before/after statements 
 - on my own computer, I've tried to build the UML diagram with JointJS. I am able to drag/drop object to the canvas, parse the graph to JSON, edit it and rerender it, which are the basic functions for umple. I am still working on linking those functions to umple online, and I should have some functions (drag/drop object into the graph) implemented in umpleonline before tomorrows' meeting.
