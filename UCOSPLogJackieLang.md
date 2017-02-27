@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### February 26th
+Using the Eclipse debugger, I have been observing how Umple generates exit methods for its state machines. I have also been observing the code that Umple generates when there are no exit actions and no entry actions, only entry actions, and both entry and exit actions. I have an idea for how to go about the fix for [issue 935](https://github.com/umple/umple/issues/935) , but before I start making changes in state_machine_Event.ump , I would like to see if I am taking the right approach. I have posted my question on the issue page. I am anticipating that I will have to update a few existing tests when implement the fix.
+
+#
 ### February 23rd
 I am currently updating existing tests that involve parallel state machines as I have been given the "go-ahead" by Vahdat. They are currently failing because the generated enum names no longer match the expected enum names. In total, there are 36 tests. These tests are in "JavaGeneratorTest", "NuSMVTemplateTest", "StateMachineTest" ("JavaStateMachineTest" and "PhpStateMachineTest"). I also added a couple of test cases that included exit and entry actions in the parallel state machines, and from what I observed, the output is correct. I am aiming to have a pull request ready by the end of the day tomorrow.  
  
