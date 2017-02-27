@@ -14,9 +14,9 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + Term Project: [Replacing the current build system (Ant) with Gradle # 984] (https://github.com/umple/umple/issues/751)
     + [issue 969 Not having return types for the methdos](https://github.com/umple/umple/issues/969) (Closed)
     + [Remove unnecessary String variable "outputString" in generated Java code #947 ] (https://github.com/umple/umple/issues/947) (Closed)
-+ [Bug in assertFileContent function # 984] (https://github.com/umple/umple/issues/984)
++ [Bug in assertFileContent function # 984] (https://github.com/umple/umple/issues/984) (Closed)
 + [Threading code being generated for any function named main #986] (https://github.com/umple/umple/issues/986) (Closed)
-+ [Multi-level interfaces are broken # 992] (https://github.com/umple/umple/issues/992)
++ [Multi-level interfaces are broken # 992] (https://github.com/umple/umple/issues/992) (Closed)
 
   * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
     + [issue 593 State machines with capitalized names fail when referenced within other state machines ] (https://github.com/umple/umple/issues/593) (Closed)
