@@ -6,6 +6,13 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Feb 26
+Today was an extremely productive day devoted entirely to Umple. I went through the last failing test cases I had after fixing the Ruby generator, fixed more generators that I had missed, created a new test for the added feature of get/set methods at the model level, and cleaned up/did minor fixes for the code I had written to add these methods.
+I created a pull request for my work so far. Next, I will add the functionality to remove these API methods from the model and add constructors and constructor parameters upon reaching an attribute.
+
+### Feb 24
+I looked more into the issue of new lines with Ruby generated code. Because of the added methods, we were hitting a new if case (the class being analyzed now has methods because of the get and set API methods). I added logic in the Ruby generator to avoid going into this if case to add methods if there exists no method whose source is not fAutoAPI (i.e. not an API auto-generated method).
+
 ### Feb 22/23
 I spent time adding changes to add a set method for attributes at the model level. I also updated the other language generators to skip fAutoAPI methods. I then ran the test suite, and spent a lot of time debugging failing Ruby tests. It seems additional empty lines are being inserted into the generated code, and I haven't been able to figure out why yet.
 
