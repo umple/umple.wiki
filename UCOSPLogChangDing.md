@@ -9,7 +9,7 @@ Please record entries in reverse chronological order
   - add class to paper
   - edit class (name only)
   - generate umple code when adding/editing class (only works for name now)  
-- I've fixed the bug with jjspaper size when window is resized.
+- <s>I've fixed the bug with jjspaper size when window is resized</s>.
 
 - My plan for next week:  
   - improve the functions on the class (methods, attributes, etc.)
