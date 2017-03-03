@@ -4,6 +4,17 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+###2-Mar02017
+- I've implemented the following basic functions for a class:  
+  - add class to paper
+  - edit class (name only)
+  - generate umple code when adding/editing class (only works for name now)  
+- I've fixed the bug with jjspaper size when window is resized.
+
+- My plan for next week:  
+  - improve the functions on the class (methods, attributes, etc.)
+  - expand the functions on class to other objects (association, generalization, etc.)  
+
 ###25-Feb-2017
 - Function added: draw classes/associations in graph
 - Still working on editing the class in graph.
