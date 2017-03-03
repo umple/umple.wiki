@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-###2-Mar02017
+###2-Mar-2017
 - I've implemented the following basic functions for a class:  
   - add class to paper
   - edit class (name only)
