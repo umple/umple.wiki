@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+###March 3rd-4th
+I started building my [server](https://github.com/nwam/umple.orion/tree/master/umple-orion-server) and connecting it to the [plugin](https://github.com/nwam/umple.orion/tree/master/plugin) I have previously created. There we're some dependency issues setting up the server, and further, getting the plugin to make HTTP requests to the server. The latter issue arose because the Orion client runs over HTTPS and my server is hosted on HTTP. I solved this by disabling some security settings in Firefox for the Orion client.
+
+My next steps are to send the filename(s) and username to my server via the Orion plugin. I have done some surface research and will probably need to change the Orion plugin's service from [orion.edit.command](https://wiki.eclipse.org/Orion/Documentation/Developer_Guide/Plugging_into_the_editor#orion.edit.command) to [orion.page.command](https://wiki.eclipse.org/Orion/Documentation/Developer_Guide/User_interface_services#orion.page.command) to be able to send multiple filenames to the server.
+
 ###February 27th
 "The current Orion server is written in Java, using Jetty and Equinox server infrastructure. This server does not currently define any Java API for extending or augmenting its behavior" ([Orion Architecture](https://wiki.eclipse.org/Orion/Documentation/Developer_Guide/Architecture)). Since extending the Orion server is not supported, and modifying/hacking at the [Orion server source code](https://github.com/eclipse/orion.server) would lead to problems in future updates of the source and be incredibly difficult, I have come to an alternate solution after reading through [Eclipse Orion based projects](https://github.com/search?utf8=%E2%9C%93&q=Orion+Eclipse), [Orion news](http://planetorion.org/news/), and other sources of information such as [the Orion Developer Guide](https://wiki.eclipse.org/Orion/Documentation/Developer_Guide) and communicating with a member of IBM.
 
