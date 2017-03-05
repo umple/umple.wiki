@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 4th
+After my work today, I have a good understanding for why the "exitOn" method is generated, and an idea for how I will modularize the exit methods for state machines. I posted my observations, and my solution in [issue 935](https://github.com/umple/umple/issues/935). I am going to start experimenting with my fix tomorrow.
+
+#
 ### March 2nd
 After receiving feedback from Vahdat yesterday on [issue 935](https://github.com/umple/umple/issues/935), I continued my investigation on how I will modularize the exit methods for state machines. It appears that I will have to make modifications to the prepareNestedStateFor, and the prepareNestedStateMachine methods in the "JavaGenerator". I added my modifications to Vahdat's proposal, and I am waiting to see if it is the expected result. I also added my recent findings to the issue page.
 
