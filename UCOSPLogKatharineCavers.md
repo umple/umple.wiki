@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### Week of Feb 27-Mar 3
+During multiple different this times this week, I was fixing up my [pull request](https://github.com/umple/umple/pull/1007) as per Vahdat's comments. It is now ready to be merged!
+
 ### Feb 26
 Today was an extremely productive day devoted entirely to Umple. I went through the last failing test cases I had after fixing the Ruby generator, fixed more generators that I had missed, created a new test for the added feature of get/set methods at the model level, and cleaned up/did minor fixes for the code I had written to add these methods.
 I created a pull request for my work so far. Next, I will add the functionality to remove these API methods from the model and add constructors and constructor parameters upon reaching an attribute.
