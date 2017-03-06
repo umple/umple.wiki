@@ -4,7 +4,27 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ### March 5th
-Today, I implemented the fix for [issue 935](https://github.com/umple/umple/issues/935) for Java code generation. My test cases are all passing. My next step is to check and update the existing tests that are currently failing as a result of my change. After I have completed this, I will implement the fix in the PHP code generation. 
+Today, I implemented the fix for [issue 935](https://github.com/umple/umple/issues/935) for Java code generation. My test cases are all passing, however there are issues with "template.test". 
+
+Currently, template.test fails (see output below)
+```
+template.test:
+    [junit] WARNING: multiple versions of ant detected in path for junit 
+    [junit]          jar:file:/usr/local/Cellar/ant/1.9.8/libexec/lib/ant.jar!/org/apache/tools/ant/Project.class
+    [junit]      and jar:file:/Users/JackieLang/umple_fork/dist/libs/core/ant.jar!/org/apache/tools/ant/Project.class
+    [junit] TEST cruise.umple.compiler.GeneratorHelperTest FAILED
+    [junit] TEST cruise.umple.compiler.JavaGeneratorTest FAILED
+    [junit] TEST cruise.umple.compiler.PhpGeneratorTest FAILED
+    [junit] TEST cruise.umple.implementation.umpleself.UmpleSelfGeneratorTest FAILED
+    [junit] Tests FAILED (crashed)
+[junitreport] Processing /Users/JackieLang/umple_fork/dist/qa/cruise.umple/TESTS-TestSuites.xml to /var/folders/38/r17wdxmd24353ll4334jtmkm0000gp/T/null1721027514
+[junitreport] Loading stylesheet jar:file:/usr/local/Cellar/ant/1.9.8/libexec/lib/ant-junit.jar!/org/apache/tools/ant/taskdefs/optional/junit/xsl/junit-frames.xsl
+[junitreport] Transform time: 1455ms
+[junitreport] Deleting: /var/folders/38/r17wdxmd24353ll4334jtmkm0000gp/T/null1721027514
+     [echo] Using myenv=local
+     [echo] Last Version: 1.25.0-963d2bd
+```
+As a result, when the build gets to "testJava" it seems to hang. I confirmed that it had something to do with my change by switching over to my master branch, and successfully doing a full build on it. My next step is to figure out why this is happening.
 
 #
 ### March 4th
