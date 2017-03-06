@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 5th
+Today, I implemented the fix for [issue 935](https://github.com/umple/umple/issues/935) for Java code generation. My test cases are all passing. My next step is to check and update the existing tests that are currently failing as a result of my change. After I have completed this, I will implement the fix in the PHP code generation. 
+
+#
 ### March 4th
 After my work today, I have a good understanding for why the "exitOn" method is generated, and an idea for how I will modularize the exit methods for state machines. I posted my observations, and my solution in [issue 935](https://github.com/umple/umple/issues/935). I am going to start experimenting with my fix tomorrow.
 
