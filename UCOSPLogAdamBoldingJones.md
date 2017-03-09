@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+##March 8th
+It's been awhile since my last update. I'm made a lot of progress since my last entry. I've completely reworked the Umple Gradle plugin so that we can use it for the main Gradle build. In addition to changing core functionality to make it work with out build, I've added unit and integration tests, and continuous integration via Travis-CI. Check out https://github.com/umple/umple.gradle for details.
+
+I've also worked on getting the Umple compiler built using the new plugin. It's tricky, but I'm making progress. I've compiled a few of the sub projects (`UmpleToJava`, `UmpleParser`, etc.). That means using the plugin to generate the java files, storing the java files in the right place, then compiling them into `.class` files. 
+
+I'm currently stuck on what appears to be an Umple bug. I'm really reluctant to working on fixing an Umple bug right now because I'm already so pressed for time on the Gradle build. I'm really hoping that Vahdat or Kevin will have an idea for a work around or fix.
 
 ##February 26th
 Finally closed my last outstanding PR today. That brings my closed issue count up to five! I'm quite proud of that. I've also added more integration tests to the Umple Gradle plugin. I'm quite happy with how the integration testing has turned out -- I now have separate integration and unit test tasks, and one of my integration tests uses the plugin to generate Java, compile it, and then check that both of those steps were done correctly. It was a lot of work to figure out how to set something like that up (lots of JUnit and Gradle reading, as if I haven't done enough of that already!), but it's done now and I'm happy with it. Kevin has a couple review comments that I need to address before I merge the integration testing stuff, but they're relatively minor. Should be able to merge in the next couple of days.
