@@ -6,9 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 ##March 8th
-It's been awhile since my last update. I'm made a lot of progress since my last entry. I've completely reworked the Umple Gradle plugin so that we can use it for the main Gradle build. In addition to changing core functionality to make it work with out build, I've added unit and integration tests, and continuous integration via Travis-CI. Check out https://github.com/umple/umple.gradle for details.
+It's been awhile since my last update. I'm made a lot of progress since my last entry. I've completely reworked the Umple Gradle plugin so that we can use it for the main Gradle build. In addition to changing core functionality to make it work with our build, I've added unit and integration tests, and continuous integration via Travis-CI. Check out https://github.com/umple/umple.gradle for details.
 
-I've also worked on getting the Umple compiler built using the new plugin. It's tricky, but I'm making progress. I've compiled a few of the sub projects (`UmpleToJava`, `UmpleParser`, etc.). That means using the plugin to generate the java files, storing the java files in the right place, then compiling them into `.class` files. 
+I've also worked on getting the Umple compiler built using the new plugin. It's tricky, but I'm making progress. I've successfully build a few of the sub projects (`UmpleToJava`, `UmpleParser`, etc.). That means using the plugin to generate the java files, storing the java files in the right place, then compiling them into `.class` files. 
 
 I'm currently stuck on what appears to be an Umple bug. I'm really reluctant to working on fixing an Umple bug right now because I'm already so pressed for time on the Gradle build. I'm really hoping that Vahdat or Kevin will have an idea for a work around or fix.
 
