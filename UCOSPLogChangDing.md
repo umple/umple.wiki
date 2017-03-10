@@ -7,9 +7,9 @@ Please record entries in reverse chronological order
 ###8-Mar2017 - 10-Mar-2017
 - edit JointJS graph:
   - open a dialog beside the class object when click the class.  
-  - edit the class name/attributes
-  - add association to graph (default is *--*)
-  - add generalization to graph (the first one is clicked is the parent)
+  - edit the class name/attributes (umple code will be updated)
+  - add association to graph (default is *--*) (umple code will be updated)  
+  - add generalization to graph (the first one is clicked is the parent) (umple code will be updated)  
 - bug fixed
   - change paper size when browser windows size changed
 - bug
