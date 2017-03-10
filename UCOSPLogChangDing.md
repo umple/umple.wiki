@@ -4,6 +4,19 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+###8-Mar2017 - 10-Mar-2017
+- edit JointJS graph:
+  - open a dialog beside the class object when click the class.  
+  - edit the class name/attributes
+  - add association to graph (default is *--*)
+  - add generalization to graph (the first one is clicked is the parent)
+- bug fixed
+  - change paper size when browser windows size changed
+- bug
+  - red 'x' should be displayed when remove association. This feature is implemented in JointJS already, some code in umpleonline disabled it. Still investigating.
+- reference
+  - http://resources.jointjs.com/tutorial/html-elements this tutorial shows that we can customize the class objects.
+
 ###2-Mar-2017
 - I've implemented the following basic functions for a class:  
   - add class to paper
