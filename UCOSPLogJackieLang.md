@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 13th
+I have been able to figure out how to get StateMachineTemplateTest to not run the PHP versions of the failing existing tests for [issue 935](https://github.com/umple/umple/issues/935). As I have been checking, and updating the Java existing tests, I came across issues with my solution for handling the exit methods for concurrent states. Luckily, after a bit of investigation, I was able to correct my mistakes. I am still working on thoroughly checking, and updating the existing tests.
+
+ 
+#
 ### March 8th - 12th
 For March 8th - 9th, I ironed out how to apply the fix for [issue 935](https://github.com/umple/umple/issues/935) with Vahdat. Due to family events, and another major project in my Networking course, I was delayed in working on the concurrent state machine portion of the fix. Today, I succeeded in implementing the solution! Unfortunately, it took me much longer than I thought it was going to take me (about 5h).   
 
