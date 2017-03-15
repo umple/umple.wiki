@@ -12,7 +12,7 @@ I've been working with Kevin to address some outstanding issues in a [pending PR
 
 I'm trying to keep these updates less frequent and less verbose because I find I'm often repeating what's already been written in the PRs and issues that I've been working on. To get more detail on what I've been up to, please have a look at the issue tracker and PR history of the [Umple Gradle repo](https://github.com/umple/umple.gradle). In particular, have a look at [issue 10](https://github.com/umple/umple.gradle/issues/10)
 
-##March 8th
+## March 8th
 
 It's been awhile since my last update. I'm made a lot of progress since my last entry. I've completely reworked the Umple Gradle plugin so that we can use it for the main Gradle build. In addition to changing core functionality to make it work with our build, I've added unit and integration tests, and continuous integration via Travis-CI. Check out https://github.com/umple/umple.gradle for details.
 
