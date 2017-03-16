@@ -8,33 +8,35 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
   * [UCOSPLogChangDing](UCOSPLogChangDing) Chang Ding, Brock University
     + [issue 771 duplicate methods with the same name but different return types](https://github.com/umple/umple/issues/771) (Closed)   
-    + [issue 682 Comma separated values in after/before statements don't execute properly] (https://github.com/umple/umple/issues/682) (Closed)  
-    + [issue 600 Use jointJS to improve UML modeling graph (term)] (https://github.com/umple/umple/issues/600)  
+    + [issue 682 Comma separated values in after/before statements don't execute properly](https://github.com/umple/umple/issues/682) (Closed)  
+    + [issue 600 Use jointJS to improve UML modeling graph (term)](https://github.com/umple/umple/issues/600)
+  
   * [UCOSPLogAdamBoldingJones](UCOSPLogAdamBoldingJones) Adam Bolding-Jones, Simon Fraser University
-    + Term Project: [Replacing the current build system (Ant) with Gradle # 984] (https://github.com/umple/umple/issues/751)
+    + Term Project: [Replacing the current build system (Ant) with Gradle # 984](https://github.com/umple/umple/issues/751)
     + [issue 969 Not having return types for the methdos](https://github.com/umple/umple/issues/969) (Closed)
-    + [Remove unnecessary String variable "outputString" in generated Java code #947 ] (https://github.com/umple/umple/issues/947) (Closed)
-+ [Bug in assertFileContent function # 984] (https://github.com/umple/umple/issues/984) (Closed)
-+ [Threading code being generated for any function named main #986] (https://github.com/umple/umple/issues/986) (Closed)
-+ [Multi-level interfaces are broken # 992] (https://github.com/umple/umple/issues/992) (Closed)
+    + [Remove unnecessary String variable "outputString" in generated Java code #947](https://github.com/umple/umple/issues/947) (Closed)
+    + [Bug in assertFileContent function # 984](https://github.com/umple/umple/issues/984) (Closed)
+    + [Threading code being generated for any function named main #986](https://github.com/umple/umple/issues/986) (Closed)
+    + [Multi-level interfaces are broken # 992](https://github.com/umple/umple/issues/992) (Closed)
 
-  * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
-    + [issue 593 State machines with capitalized names fail when referenced within other state machines ] (https://github.com/umple/umple/issues/593) (Closed)
-    + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build] (https://github.com/umple/umple/issues/758) (Closed)
+ * [UCOSPLogJackieLang](UCOSPLogJackieLang) Jackie Lang, Simon Fraser University
+    + [issue 593 State machines with capitalized names fail when referenced within other state machines](https://github.com/umple/umple/issues/593) (Closed)
+    + [issue 758 Activate testing of UmpleOnline and User Manual examples during the build](https://github.com/umple/umple/issues/758) (Closed)
     + [issue 923 No need for default implementations of interface while they are implemented by state machines](https://github.com/umple/umple/issues/923) (Closed)
-    + [issue 925 Final states should not have do activity, exit and entry actions, and any outgoing transition] (https://github.com/umple/umple/issues/925) (Closed)
+    + [issue 925 Final states should not have do activity, exit and entry actions, and any outgoing transition](https://github.com/umple/umple/issues/925) (Closed)
     + [issue 778 Parallel state machines must not have the same name](https://github.com/umple/umple/issues/778) (Closed)
     + [issue 1001 Duplicate enums generated for parallel state machines with the same names that are in    different states](https://github.com/umple/umple/issues/1001) (Closed)
     + [issue 935 The sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935)
+
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
-    + [issue 26 Complete generation of abstract in various generators] (https://github.com/umple/umple/issues/26) (Closed)
-    + [issue 961 Associations with the same role name but to different classes in superclasses and subclasses should produce an error.] (https://github.com/umple/umple/issues/961) (Closed)
-    + [issue 962 Bringing Umple's APIs to the metamodel and runtime (term)] (https://github.com/umple/umple/issues/962) 
+    + [issue 26 Complete generation of abstract in various generators](https://github.com/umple/umple/issues/26) (Closed)
+    + [issue 961 Associations with the same role name but to different classes in superclasses and subclasses should produce an error.](https://github.com/umple/umple/issues/961) (Closed)
+    + [issue 962 Bringing Umple's APIs to the metamodel and runtime (term)](https://github.com/umple/umple/issues/962) 
 
 
 
   * [UCOSPLogNoahMurad](UCOSPLogNoahMurad) Noah Murad, Western University
-    + [issue 656 a wrong warning for two events in a state machine with the same name but different parameters] (https://github.com/umple/umple/issues/656) (Closed)
+    + [issue 656 a wrong warning for two events in a state machine with the same name but different parameters](https://github.com/umple/umple/issues/656) (Closed)
     + [issue 964 Umple's PHP method generation fails to create valid method parameters](https://github.com/umple/umple/issues/964) (Closed)
 
 
