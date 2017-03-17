@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-###8-Mar2017 - 10-Mar-2017
+### 8-Mar2017 - 10-Mar-2017
 - edit JointJS graph:
   - open a dialog beside the class object when click the class.  
   - edit the class name/attributes (umple code will be updated)
@@ -17,7 +17,7 @@ Please record entries in reverse chronological order
 - reference
   - http://resources.jointjs.com/tutorial/html-elements this tutorial shows that we can customize the class objects.
 
-###2-Mar-2017
+### 2-Mar-2017
 - I've implemented the following basic functions for a class:  
   - add class to paper
   - edit class (name only)
@@ -28,33 +28,32 @@ Please record entries in reverse chronological order
   - improve the functions on the class (methods, attributes, etc.)
   - expand the functions on class to other objects (association, generalization, etc.)  
 
-###25-Feb-2017
+### 25-Feb-2017
 - Function added: draw classes/associations in graph
 - Still working on editing the class in graph.
 
-###19-Feb-2017 - 23-Feb-2017
+### 19-Feb-2017 - 23-Feb-2017
 - closed issue #682, merged the PR, and created a new issue with before/after statements 
 - on my own computer, I've tried to build the UML diagram with JointJS. I am able to drag/drop object to the canvas, parse the graph to JSON, edit it and rerender it, which are the basic functions for umple. I am still working on linking those functions to umple online, and I should have some functions (drag/drop object into the graph) implemented in umpleonline before tomorrows' meeting.
 - when I am able to draw the graph in umpleonline using tools, my next step is to sync the umple code with the graph. It doesn't look hard because Marc has already written a jjsParser.js to parse the response from serve to JointJS graph. My code should be very similar to his (maybe I could just reuse some of his jjsParser).
 - to keep the consistency, I will still use the draw tools in the center of the web page to select objects(class/Association/interface/etc.). If any additional options are required, I might use the property box in the graph(discuss it below).
 - one of the function I am still not sure how to implement is editing the UML in the graph. JointJs doesn't seem to provide the function that allows you to edit the objects(class name/function/attributes) in the graph out of the box. It is complicated for me to implement this feature(I will still take a look). So, I think when the user clicks any object without dragging, I will pop up a property box beside it and the user can modify the object in the box as he wants. The graph will be rerendered when the user clicks ok.
 
-## Date
-###17-Feb-2017
+### 17-Feb-2017
 - Still trying to figure out how to edit the diagram using graphical tools. When I click a tool (like Class/Association...), method `Page.togglPageToolItem` is called. But I feel hard to understand how to create/drag the item in the canvas. Still need to spend more time reading the code before I can write code.
 - I also realize that when I make change on the graphic, I should be working the following methods to update the text.`DiagramEdit.doTextUpdate`, `Action.updateUmpleTextCallback`  
 - I found the bug with background focusing is this code in umple_action.js. It set a click listener to focus on jjsPaper, but there is not a blur listener to unfocus it. Should be easy to fix.  
 ```
   jQuery("#jjsPaper").click(function(){ Action.focusOn(Page.umpleCanvasId(), true);});
 ```  
-###16-Feb-2017
+### 16-Feb-2017
 - working on issue #682: the original bug in the issue was fixed. However, because before/after statements do not support methods, it creates some new bugs. I am discussing those issues with Vahdat.
 - discovering how to edit the diagram (class, association) using graphical tools so that I can apply it to JointJS.
 
-###4-Feb-2017 To 11-Feb-2017
+### 4-Feb-2017 To 11-Feb-2017
 Not able to make progress due to personal reason, and I will catch up next week.
 
-###3-Feb-2017
+### 3-Feb-2017
 As discussed with Vahdat, here are the spots I should work on with JointJS：  
 1. Edit on the graph (like add class, association and etc.)  
 2. When changes made in the graph, it should also change the code.  
@@ -64,19 +63,19 @@ As discussed with Vahdat, here are the spots I should work on with JointJS：
 6. highlight the respective code when clicking on the element.  
 7. state machine (Marc has done the basic functions)  
 
-###31-Jan-2017
+### 31-Jan-2017
 Read comments in issue600 (https://github.com/umple/umple/issues/600)  
 Read Marc's log (https://github.com/umple/umple/wiki/UCOSPLogMarcdeNiverville)  
 Read Marc's commits to understand how everything set up. （They're great but not easy to understand :(, might need another few days)
 
-###29-Jan-2017
+### 29-Jan-2017
 - fixed bugs of #682 and added tests for it. (we are supposed to add tests for any bug we found & fixed).
 
-###26-Jan-2017
+### 26-Jan-2017
 - fixed issue 682 and sent the pull request.
 - Studying JointJS (http://resources.jointjs.com/tutorial/)
 
-###20-Jan-2017 - 22-jan-2017 (Sprint)
+### 20-Jan-2017 - 22-jan-2017 (Sprint)
 - fixed issue #771: the issue was easy to fix, however, I spent hours to figure how the reason of the txt file I created won't parse to HTML properly for a warning message. Here are some spots to check if you have the same issue:   
   1. Make sure the @@example has no space after it.  
   2. Ensure the file is using Unix line endings  
@@ -88,7 +87,7 @@ Read Marc's commits to understand how everything set up. （They're great but no
 - chose my term project: using JoiuntJS to make the UI of UML looks better and more powerful in umpleonline. this project requires to know basic umple architectural, and web development skills.
 
 
-###January 15th
+### January 15th
 My environment is ready and I have picked two issues I am interested in, they are:  
 https://github.com/umple/umple/issues/673  
 https://github.com/umple/umple/issues/771  
@@ -100,13 +99,13 @@ Issue #771 was assigned to me by Vahdat, I started to investigate this issue.
 The issue(#771) itself is pretty straightforward, and Tim suggested that we should return a warning when we have duplicated method names. I am not sure where to make the change/fix/test so I am reviewing https://github.com/umple/Umple/wiki/Architecture and other documents to have a better understanding of the development process. 
 
 
-###January 14th
+### January 14th
 
 - Build&Test: tried the fix that Ahmed Mohamed gave us for the "cruise.umple.cpp.gen" issue. All tests passed except for those are skipped(Vahdat told us not to worry about them) issue #948
 - My environment is all set, and I am ready to read some interesting issues and fix them, I will post some issues I interested in tomorrow.
 
 
-###January 11th
+### January 11th
 
 - Build: ubuntu-14.04.5-desktop-amd64, Oracle VM VirtualBox
   - rvm package by ubuntu is broken, follow this link you will be able to re-install rvm: https://stackoverflow.com/a/9056395/497756
@@ -118,7 +117,7 @@ The issue(#771) itself is pretty straightforward, and Tim suggested that we shou
   - tried to run the tests in Eclipse, tests failed.
 
 
-###January 6th
+### January 6th
 
 - Reading
   - read logs from former groups of students to have a brief idea of the process
