@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 14th - 16th
+I submitted my PR for [issue 935](https://github.com/umple/umple/issues/935) , and received feedback from Vahdat. I needed to modify my fix so that the event methods don't call the exit methods for all super states, but rather the super state that the event occurs in. It took some time to get the right logic, but I was able update my fix, and the existing tests that were affected by my change. Today, I organized my examples for my presentation in tomorrow's meeting.  
+
+#
 ### March 13th
 I have been able to figure out how to get StateMachineTemplateTest to not run the PHP versions of the failing existing tests for [issue 935](https://github.com/umple/umple/issues/935). As I have been checking, and updating the Java existing tests, I came across issues with my solution for handling the exit methods for concurrent states. Luckily, after a bit of investigation, I was able to correct my mistakes. I am still working on thoroughly checking, and updating the existing tests.
 
