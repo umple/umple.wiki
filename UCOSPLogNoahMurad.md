@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+###March 11th
+The Umple server can now parse properly formatted requests. The Orion plugin currently sends a fake request with a constant username and file name. 
+
+My next step is to make the Orion plugin send the current user's username and file selection.
+
 ###March 3rd-4th
 I started building my [server](https://github.com/nwam/umple.orion/tree/master/umple-orion-server) and connecting it to the [plugin](https://github.com/nwam/umple.orion/tree/master/plugin) I have previously created. There we're some dependency issues setting up the server, and further, getting the plugin to make HTTP requests to the server. The latter issue arose because the Orion client runs over HTTPS and my server is hosted on HTTP. I solved this by disabling some security settings in Firefox for the Orion client.
 
