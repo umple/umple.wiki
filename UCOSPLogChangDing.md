@@ -4,7 +4,22 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-### 8-Mar2017 - 10-Mar-2017
+### 13-Mar-2017 To 17-Mar-2017
+- Fixed JointJS link element display issue
+  - Spent some time to debug and I found the outdated jQuery library is the main reason that JointJS element didn't display properly, so I send a PR to update the jQuery library.
+- edit in JointJS elements
+  - Followed this [Link](http://resources.jointjs.com/tutorial/html-elements), I wrote my own UML Class element for umple: joint.shapes.umpleuml.Class.
+  - It creates a custom JointJS view that render HTML.
+  - It allows the user to edit class names/ associations/ generalizations.
+  - You can also drag an element over another to create generalization
+- Issues
+  - I still need to do some coding to make sure my part works well with Marc's, and I will send a PR when they works fine.
+  - The layout of the graph is not saved properly, I will work on it next week.
+  - The default color of the element should be changed back to black/white, and the user will be able to change it.
+  - I should also work the adding/editing method in the JointJS elements
+  - Also, 'Undo' function is not working properly for JointJS
+
+### 8-Mar-2017 To 10-Mar-2017
 - edit JointJS graph:
   - open a dialog beside the class object when click the class.  
   - edit the class name/attributes (umple code will be updated)
