@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+###March 18th
+The Orion plugin now sends the filename of the currently opened file, along with the username. The Umple server gracefully handles the request.
+
 ###March 11th
 The Umple server can now parse properly formatted requests. The Orion plugin currently sends a fake request with a constant username and file name. 
 
