@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 19th
+Now that my PR for [issue 935](https://github.com/umple/umple/issues/935) has been merged in (yay!), I am now working on [issue 1019](https://github.com/umple/umple/issues/1019). It was easy for me to find the code that needed to be modified because of my work on issue 935. I am currently updating the existing tests that have been affected by my change. After I've tackled this issue, I am going to move on to [issue 140](https://github.com/umple/umple/issues/140).
+
+#
 ### March 14th - 16th
 I submitted my PR for [issue 935](https://github.com/umple/umple/issues/935) , and received feedback from Vahdat. I needed to modify my fix so that the event methods don't call the exit methods for all super states, but rather the super state that the event occurs in. It took some time to get the right logic, but I was able update my fix, and the existing tests that were affected by my change. Today, I organized my examples for my presentation in tomorrow's meeting.  
 
