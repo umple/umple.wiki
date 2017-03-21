@@ -3,6 +3,42 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 21st
+Today, I submitted a PR for [issue 1019](https://github.com/umple/umple/issues/1019). I actually had to restart my work because my fix initially was not working properly for concurrent state machines. This was because getType() was returning "Simple" since some of the states no longer had the enter method. As a result, I added an additional check to getType() which checks if a state has no actions.
+
+When I was updating the UmpleSelfGenerator StateMachine test, I realized that the "Null" state should be the last state generated for a nested state machine, since it no longer has a default "enter" method. See my example below:
+
+#### Original
+```
+StatusOn {
+   Null {
+       enterOn -> Play
+   }
+   Play {
+       exit / { setStatusOn(StatusOn.Null); }
+       p -> Pause;
+   }
+   Pause {
+       exit / { setStatusOn(StatusOn.Null); }
+       p -> Play;
+   }
+}
+```
+#### Updated
+```
+StatusOn {
+  Play {
+     exit / { setStatusOn(StatusOn.Null); }
+     p -> Pause;
+  }
+  Pause {
+     exit / { setStatusOn(StatusOn.Null); }
+     p -> Play;
+  }
+  Null {        } // moved Null state to be the last state in the nested state machine
+}
+```
+#
 ### March 19th
 Now that my PR for [issue 935](https://github.com/umple/umple/issues/935) has been merged in (yay!), I am now working on [issue 1019](https://github.com/umple/umple/issues/1019). It was easy for me to find the code that needed to be modified because of my work on issue 935. I am currently updating the existing tests that have been affected by my change. After I've tackled this issue, I am going to move on to [issue 140](https://github.com/umple/umple/issues/140).
 
