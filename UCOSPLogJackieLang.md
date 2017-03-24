@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 23rd
+I spent a good amount of time today looking into the semantics for final states, and how Umple is currently implementing them. I updated [issue 140](https://github.com/umple/umple/issues/140) with my findings. I am waiting to hear back on my comment for my [PR](https://github.com/umple/umple/pull/1020) for issue 1019.
+
+# 
 ### March 21st
 Today, I submitted a PR for [issue 1019](https://github.com/umple/umple/issues/1019). I actually had to restart my work because my fix initially was not working properly for concurrent state machines. This was because getType() was returning "Simple" since some of the states no longer had the enter method. As a result, I added an additional check to getType() which checks if a state has no actions.
 
