@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 22-Mar-2017 - 23-Mar-2017
+- Now the locations of elements are saved. The locations of the end points of the links are not saved because it is not supported by JointJS. More details are discussed in issue#600.
+- elements are changed back to their default color.
+- delete functions are added to associations and generalizations
+- some other minor bugs fixed
+- I don't have a lot of updates because of some tests of other courses I have this week.
 
 ### 13-Mar-2017 To 17-Mar-2017
 - Fixed JointJS link element display issue
@@ -13,7 +19,7 @@ Please record entries in reverse chronological order
   - It allows the user to edit class names/ associations/ generalizations.
   - You can also drag an element over another to create generalization
 - Issues
-  - I still need to do some coding to make sure my part works well with Marc's, and I will send a PR when they works fine.
+  - I still need to do some coding to make sure my part works well with Marc's, and I will send a PR when they work fine.
   - The layout of the graph is not saved properly, I will work on it next week.
   - The default color of the element should be changed back to black/white, and the user will be able to change it.
   - I should also work the adding/editing method in the JointJS elements
