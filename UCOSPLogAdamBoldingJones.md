@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+## March 24th
+
+I hit a big roadblock with the umple.jar build. It appears that some sub projects must be compiled together, which makes the dream of building and compiling each sub project individually not fully realizable. I've talked to Vahdat and Kevin about this, and the plan is to build as many projects independently as possible. For those that can't be generated independently, we'll build as a unit.
+
+The good news is that the framework for building the projects independently is there. If down the road the sub projects can be refactored to allow independent building it will be very easy to adapt the Gradle build to take advantage of this. 
+
+Kevin has also created a branch that changes the way the plugin handles configuration. It's a pretty big shift with around 600 changes. Kevin has asked me to take the lead on completing the changes (it's currently broken) and getting them merged. The problem is that neither Kevin nor I know how to resolve one of the breaking issues. He's posted on the Gradle forums and I've posted on Stack Overflow, hopefully someone there has an idea of how to resolve the problem.
+
 ## March 15th
 
 I've been working with Kevin to address some outstanding issues in a [pending PR](https://github.com/umple/umple.gradle/pull/13) that contains enhancements for the plugin. I've also been continuing work on getting the Umple compiler jar built. It's slow going, but I made a big breakthrough yesterday! I finally figured out how to add dependencies to the source set that we're using to compile each of the sub projects. Now I can generate and build `cruise.umple`! It was a really big job to sift through all the documentation and forum posts to find that information. 3/4 of the work with Gradle is just reading -- there seems to be a shortage of Gradle experts out there, so many Gradle questions on SO go unanswered. 
