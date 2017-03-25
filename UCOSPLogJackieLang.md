@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 24th
+I had a great meeting with Vahdat today. We went through some more examples of [issue 140](https://github.com/umple/umple/issues/140) and I believe that I have a good understanding of how final states are meant to be treated in Umple. I created a new example that tries to encompass the aspects we discussed, and posted it in the issue discussion to confirm if my understanding is correct. Once we have finished ironing out the details, I am hoping to begin working on the implementation this weekend. This is likely going to be a bit of a challenge to implement, but I am looking forward to it.
+
+#
 ### March 23rd
 I spent a good amount of time today looking into the semantics for final states, and how Umple is currently implementing them. I updated [issue 140](https://github.com/umple/umple/issues/140) with my findings. I am waiting to hear back on my comment for my [PR](https://github.com/umple/umple/pull/1020) for issue 1019.
 
