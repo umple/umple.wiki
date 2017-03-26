@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ## Date
 
+## March 25th
+
+I made some great progress yesterday. I was able to use Gradle to compile the Java files of all the umple jar subprojects, and then I was able to package the resulting class files up into a jar! And it ran! I can use the jar I built to run umple from the command line.
+
+This is great, but my solution still involves a lot of duct tape. It'll definitely need to be cleaned up before it's pushed to the repo. Also, I'll need to incorporate generating all the Java files from the .ump files into the Gradle build process. This shouldn't be too tough though, as it'll just a be matter of pointing the Umple Gradle plugin at the right sub projects. 
+
+I've got a few other projects I need to get finished before I can sit down and work on the next steps, but I'm looking forward to moving forward some more in a couple of days!
+
 ## March 24th
 
 I hit a big roadblock with the umple.jar build. It appears that some sub projects must be compiled together, which makes the dream of building and compiling each sub project individually not fully realizable. I've talked to Vahdat and Kevin about this, and the plan is to build as many projects independently as possible. For those that can't be generated independently, we'll build as a unit.
