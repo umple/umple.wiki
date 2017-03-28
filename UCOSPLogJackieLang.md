@@ -3,6 +3,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 27th
+So far with [issue 140](https://github.com/umple/umple/issues/140) , I have done the following:
+- Created a new error that is thrown when a user-defined state is named "Final", added test cases for it, and updated existing tests
+- When Umple detects a transition to "Final" (aka. Big Final, the Final keyword), it now strictly adds the "Final" state to the top-level state machine. I had to make modifications in createStateFromTransition in UmpleInternalParser
+
+My next step is to implement how regional final states are handled. I am going to start diving into this to get a sense of where I will need to make changes, but I won't complete the implementation until I know that my understanding is correct. I posted an example that shows my current understanding on the issue page.
+
+#
 ### March 24th
 I had a great meeting with Vahdat today. We went through some more examples of [issue 140](https://github.com/umple/umple/issues/140) and I believe that I have a good understanding of how final states are meant to be treated in Umple. I created a new example that tries to encompass the aspects we discussed, and posted it in the issue discussion to confirm if my understanding is correct. Once we have finished ironing out the details, I am hoping to begin working on the implementation this weekend. This is likely going to be a bit of a challenge to implement, but I am looking forward to it.
 
