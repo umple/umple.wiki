@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### March 29th
+I finished implementing how regional final states are handled for [issue 140](https://github.com/umple/umple/issues/140). I'd still like to try out a few more cases before submitting a PR, but I am aiming submit one by the end of the day tomorrow!
+
+#
 ### March 27th
 So far with [issue 140](https://github.com/umple/umple/issues/140) , I have done the following:
 - Created a new error that is thrown when a user-defined state is named "Final", added test cases for it, and updated existing tests
