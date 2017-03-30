@@ -3,10 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-## March 28-30th
+### March 28-30th
 Vahdat has been having issues building and running the Docker image. Based on his error, it seems like either [Docker has issues handling wildcards](https://github.com/docker/docker/issues/30833), or the umple-orion server is not building correctly. To fix this, I made removed wildcards from the Dockerfile, and updated the README to specify that the setup script must be run from the repository's root directory. 
 
-## March 25th
+### March 25th
 I modified the Dockerfile and built some other scripts to automate the deployment and running of the Umple-Orion and Orion servers. The biggest challenge today was to be patient while testing.
 
 ### March 22nd
