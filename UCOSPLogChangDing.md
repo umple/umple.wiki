@@ -3,6 +3,16 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 30-Mar-2017
+- fixed bugs
+- JointJS class will use the background color that received from server
+- Undo function is partly working
+
+### 28-Mar-2017
+- fixed bugs
+- edit/display methods of classes
+- Now umplecode --> graph and graph --> umplecode are using the same JointJS object
+
 ### 22-Mar-2017 - 23-Mar-2017
 - Now the locations of elements are saved. The locations of the end points of the links are not saved because it is not supported by JointJS. More details are discussed in issue#600.
 - elements are changed back to their default color.
