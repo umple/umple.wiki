@@ -7,6 +7,9 @@ Please record entries in reverse chronological order
 - fixed bugs
 - JointJS class will use the background color that received from server
 - Undo function is partly working
+- hightlight umple code text when item is clicked
+
+I will start working on state machine next week.
 
 ### 28-Mar-2017
 - fixed bugs
