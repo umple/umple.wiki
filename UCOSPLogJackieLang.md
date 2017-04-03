@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### April 2
+After receiving Vahdat's response to my comments in my PR for [issue 140](https://github.com/umple/umple/issues/140) , I worked on correcting my solution. This took some time as I had to re-work some of my changes for [issue 935](https://github.com/umple/umple/issues/935) with respect to the exit actions in concurrent state machines. I also discovered a few more quirks along the way that I resolved. 
+
+The issue I am now working on is [issue 963](https://github.com/umple/umple/issues/963). I am having a Skype meeting with Vahdat to clarify its details.
+
+#
 ### March 29th
 I finished implementing how regional final states are handled for [issue 140](https://github.com/umple/umple/issues/140). I'd still like to try out a few more cases before submitting a PR, but I am aiming submit one by the end of the day tomorrow!
 
