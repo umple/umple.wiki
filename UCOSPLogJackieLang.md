@@ -4,13 +4,13 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ### April 3 - 4
-After having a meeting with Vahdat yesterday, I was assigned [issue 1035](https://github.com/umple/umple/issues/1035), [issue 1033](https://github.com/umple/umple/issues/1033), and [issue 1008](https://github.com/umple/umple/issues/1008). 
+After having a meeting with Vahdat yesterday (April 3), I was assigned [issue 1035](https://github.com/umple/umple/issues/1035), [issue 1033](https://github.com/umple/umple/issues/1033), and [issue 1008](https://github.com/umple/umple/issues/1008). 
 
-For issue 1035, I finished writing a user manual entry for "Final States" and submitted a PR for it.  
+April 3 - For issue 1035, I finished writing a user manual entry for "Final States" and submitted a PR for it.  
 
-For issue 1033, I was asked to do some research regarding the behaviour that Vahdat described in his example. As a result, I discovered the "Completion Transitions and Completion Events" state machine concept. I updated the issue page with my findings.  
+April 3 - For issue 1033, I was asked to do some research regarding the behaviour that Vahdat described in his example. As a result, I discovered the "Completion Transitions and Completion Events" state machine concept. I updated the issue page with my findings.  
 
-For issue 1008, I added the grammar for enumerations to umple_classes.grammar as `enumerationDefinition` and I   
+April 3 & 4 - For issue 1008, I added the grammar for enumerations to umple_classes.grammar as `enumerationDefinition` and I   
 ` | [[enumerationDefinition]]` onto `classContent`, however, the parser seems to be overriding this definition with `malformedStateMachine2`. After spending a good amount of time trying to tweak `malformedStateMachine2`, I decided to post a question in the issue page about how to deal with it. I am not very familiar with defining parsing rules, so I'd like some guidance.
 
 #
