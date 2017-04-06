@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### April 5 - 6
+Thanks to Vahdat's tip, I was able to resolve the parsing issue with enumerations, and continue on with my work for [issue 1008](https://github.com/umple/umple/issues/1008). The logic for the remaining portion of this issue was not difficult, however, getting the code generation to work correctly was a bit tedious. Enumerations are now generated for Java. I posted this update in the issue page, and I also had a couple of questions for the remaining steps. I am really hoping that I can get this whole issue complete by tomorrow.
+
+#
 ### April 3 - 4
 After having a meeting with Vahdat yesterday (April 3), I was assigned [issue 1035](https://github.com/umple/umple/issues/1035), [issue 1033](https://github.com/umple/umple/issues/1033), and [issue 1008](https://github.com/umple/umple/issues/1008). 
 
