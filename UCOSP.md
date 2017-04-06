@@ -29,7 +29,7 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 935 The sequence of exit actions are not executed correctly](https://github.com/umple/umple/issues/935) (Closed)
     + [issue 1019 Remove generated "enter" methods from state machine code](https://github.com/umple/umple/issues/1019) (Closed)
     + [issue 140 Support for Final state and End state in Umple along with Done and automatic transition](https://github.com/umple/umple/issues/140) (Closed)
-    + [issue 1035 Add documentation for final states to the Umple User Manual](https://github.com/umple/umple/issues/1035)
+    + [issue 1035 Add documentation for final states to the Umple User Manual](https://github.com/umple/umple/issues/1035) (Closed)
     + [issue 1033 better clarification for semantics of orthogonal regions and the final states for each regions](https://github.com/umple/umple/issues/1033)
     + [issue 1008 support enumeration types in Umple](https://github.com/umple/umple/issues/1008)
 
