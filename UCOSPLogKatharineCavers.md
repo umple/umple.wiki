@@ -6,6 +6,13 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### April 4/5
+I realized I had missed a bunch of the association UmpleTL files because they are used in JavaSpecGenerator, not JavaClassGenerator. I added the debug statements to these files as well. Debug statements for generated association methods are completed.
+
+I then created a test file which has all of the Java generator association tests. These are all set to debug mode, and the idea is that whoever works on this project can run and compare the output from the generator to the methods in the model, as their signatures will be output to the console.
+
+Next, I will use this verbose testing environment to continue with adding association methods at the model level; I'm not sure how far I will get, but I will try to complete as much as I am able. I will not be able to finish it before the end of term, as it is a huge amount of work. However, whoever takes on this project next should have an easier time as really everything is set up for them to go forward, and I will write documentation on what I have done and how to proceed.
+
 ### April 2/3
 I went forward with putting in debug statements into the UmpleTL files for the Java Generator. If in debugMode, whenever the generator creates an association API method the signature is output to the console. Similarly, the method signatures I have added at the model level are also output to the console so comparison can take place. While this was not necessarily a difficult task, it was time consuming. Next, I am creating a test file which will contain all the tests already used to validate association generated code in the generator, except they will be run in debug mode so these debug statements can be used to verify the implementation at the model level.
 
