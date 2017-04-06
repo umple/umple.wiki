@@ -8,7 +8,7 @@ Please record entries in reverse chronological order
 
 ## April 6th
 
-Making good progress. The changes to the plugin are (finally) more-or-less complete, and I've been able to use Gradle to build the umple jar from scratch! I use the plugin the generate all the Java files from the `.ump` files, then compile all the Java files, and package everything up into a runnable jar. There are still a few kinks to work out, though. The biggest issue will be updating the build to use the new Umple Gradle plugin syntax. There's also the mysterious "extra `{`" issue when `DocumenterMain.java` is generated, but that seems to be an `Umple` bug rather than a Gradle bug. Using the jar from the command line seems to fix the problem. I'm also having a bit of trouble with parts of the build showing up as "up-to-date" when they aren't. 
+Making good progress. See the commit history for https://github.com/umple/umple.gradle/tree/ss-config-n2 for details. Here's the short version. The changes to the plugin are (finally) more-or-less complete, and I've been able to use Gradle to build the umple jar from scratch! I use the plugin the generate all the Java files from the `.ump` files, then compile all the Java files, and package everything up into a runnable jar. There are still a few kinks to work out, though. The biggest issue will be updating the build to use the new Umple Gradle plugin syntax. There's also the mysterious "extra `{`" issue when `DocumenterMain.java` is generated, but that seems to be an `Umple` bug rather than a Gradle bug. Using the jar from the command line seems to fix the problem. I'm also having a bit of trouble with parts of the build showing up as "up-to-date" when they aren't. 
 
 I think I can finally set the light at the end of the tunnel.
 
