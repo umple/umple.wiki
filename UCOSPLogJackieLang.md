@@ -4,7 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ### April 5 - 6
-Thanks to Vahdat's tip, I was able to resolve the parsing issue with enumerations, and continue on with my work for [issue 1008](https://github.com/umple/umple/issues/1008). The logic for the remaining portion of this issue was not difficult, however, getting the code generation to work correctly was a bit tedious. Enumerations are now generated for Java. I posted this update in the issue page, and I also had a couple of questions for the remaining steps. I am really hoping that I can get this whole issue complete by tomorrow.
+Thanks to Vahdat's tip, I was able to resolve the parsing issue with enumerations, and continue on with my work for [issue 1008](https://github.com/umple/umple/issues/1008). The logic for the remaining portion of this issue was not difficult, however, getting the code generation to work correctly was a bit tedious. Enumerations are now generated for Java. 
+
+Today (April 6th), I made an addition to my solution so that enumerations can be defined outside of classes. In this case, they will be shared by all classes in an Umple model. I also created a new entry in the Umple User Manual. I then submitted my [PR](https://github.com/umple/umple/pull/1040)
 
 #
 ### April 3 - 4
