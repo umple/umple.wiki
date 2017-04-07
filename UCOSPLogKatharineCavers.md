@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ## Date
 
 ### April 6
-I went back and looked at my original job, which was adding the API methods for associations to the model. I used the generator as a guide to determine the order/logic in which methods should be added, multiplicity checked, etc. There is still a lot of work to be done, but whoever takes on the project next should find that everything is set up for them to be successful; a lot of the initial research/set up is complete.
+I went back and looked at my original job, which was adding the API methods for associations to the model. I used the generator as a guide to determine the order/logic in which methods should be added, multiplicity checked, etc for querying link methods. There is still a lot of work to be done, but whoever takes on the project next should find that everything is set up for them to be successful; a lot of the initial research/set up that was time consuming to do is complete.
 
 While building, I found that something I had done had messed up the VioletGenerator, so I am currently trying to figure out what I did. Then, to finish up the term, I will write up documentation for the next student who continues this project so that they have solid information to start with, and can understand what I have done so far.
 
