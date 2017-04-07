@@ -3,6 +3,20 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 4-Apr, 6-Apr, 7-Apr
+- fixed bugs
+- wrote the editable UML state (works like the class object)
+  - making changes in graph won't affect the umple code for now
+- still working on the auto-layout and links overlapping issues.
+
+Plans for the next few weeks:
+- week of 10-Apr:
+  - fix known bugs
+  - improve the layout and the display of nested state machine
+  - Editing state machine diagram will update the umple code (not sure)
+- week of 17-Apr: Exams
+- week of 24-Apr: code refactoring, documentation, and final PR.
+
 ### 30-Mar-2017
 - fixed bugs
 - JointJS class will use the background color that received from server
