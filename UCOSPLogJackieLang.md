@@ -3,24 +3,33 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-### April 5 - 6
+### April 7th
+After our final meeting today, I finalized what I need to do for my remaining two issues.  
+
+[Issue 1008](https://github.com/umple/umple/issues/1008)
+I retracted my PR because I would like to continue refining the solution offline until I am satisfied with its stability. I discovered quite a few more cases today, and because of this, I was unable to finish the remainder of the issue. I wrote this in the issue page. I am now stopping work due to finals, and I am travelling the day after my last final. I am going to resume work on issue 1008 when I return (starting April 22nd).  
+
+[Issue 1033](https://github.com/umple/umple/issues/1033)
+I received Tim's feedback yesterday, so I was not able to make any further progress on this issue. When I resume work on April 22nd, I will also provide a detailed comment in this issue explaining the areas of the code that need to be modified.  
+#
+### April 5th - 6th
 Thanks to Vahdat's tip, I was able to resolve the parsing issue with enumerations, and continue on with my work for [issue 1008](https://github.com/umple/umple/issues/1008). The logic for the remaining portion of this issue was not difficult, however, getting the code generation to work correctly was a bit tedious. Enumerations are now generated for Java. 
 
 Today (April 6th), I made an addition to my solution so that enumerations can be defined outside of classes. In this case, they will be shared by all classes in an Umple model. I also created a new entry in the Umple User Manual. I then submitted my [PR](https://github.com/umple/umple/pull/1040)
 
 #
-### April 3 - 4
+### April 3rd - 4th
 After having a meeting with Vahdat yesterday (April 3), I was assigned [issue 1035](https://github.com/umple/umple/issues/1035), [issue 1033](https://github.com/umple/umple/issues/1033), and [issue 1008](https://github.com/umple/umple/issues/1008). 
 
-April 3 - For issue 1035, I finished writing a user manual entry for "Final States" and submitted a PR for it.  
+April 3rd - For issue 1035, I finished writing a user manual entry for "Final States" and submitted a PR for it.  
 
-April 3 - For issue 1033, I was asked to do some research regarding the behaviour that Vahdat described in his example. As a result, I discovered the "Completion Transitions and Completion Events" state machine concept. I updated the issue page with my findings.  
+April 3rd - For issue 1033, I was asked to do some research regarding the behaviour that Vahdat described in his example. As a result, I discovered the "Completion Transitions and Completion Events" state machine concept. I updated the issue page with my findings.  
 
-April 3 & 4 - For issue 1008, I added the grammar for enumerations to umple_classes.grammar as `enumerationDefinition` and I   
+April 3rd & 4th - For issue 1008, I added the grammar for enumerations to umple_classes.grammar as `enumerationDefinition` and I   
 ` | [[enumerationDefinition]]` onto `classContent`, however, the parser seems to be overriding this definition with `malformedStateMachine2`. After spending a good amount of time trying to tweak `malformedStateMachine2`, I decided to post a question in the issue page about how to deal with it. I am not very familiar with defining parsing rules, so I'd like some guidance.
 
 #
-### April 2
+### April 2nd
 After receiving Vahdat's response to my comments in my PR for [issue 140](https://github.com/umple/umple/issues/140) , I worked on correcting my solution. This took some time as I had to re-work some of my changes for [issue 935](https://github.com/umple/umple/issues/935) with respect to the exit actions in concurrent state machines. I also discovered a few more quirks along the way that I resolved. 
 
 The issue I am now working on is [issue 963](https://github.com/umple/umple/issues/963). I am having a Skype meeting with Vahdat to clarify its details.
