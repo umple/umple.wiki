@@ -320,7 +320,7 @@ I also went through the coop program class diagram example, and the garage door 
   
 My next steps are to review the "Umple Testing Architecture", and to review the current issues to determine the areas of Umple I would like to work on.  
 #
-###January 5th
+### January 5th
 
 Progress on UCOSP resources:  
 1. Umple User Manual - Finished reviewing all material except the "Examples" section, planning on finishing this section by the end of the weekend (January 8th)  
