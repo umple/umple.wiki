@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### April 13th
+Resuming work. Spent the day testing different scenarios for the system to build on Windows. The outcome (as expect with a Windows system) is that it is horribly unstable. I did mange to get it running on Windows. I did not have to change anything, except for the line endings in the `run` file (I opened it in Sublime and saved). The behaviour of Maven, Docker, the server, and the plugin are all very odd because they seem to function inconsistently, but regardless, I expect the system will be deployed on Linux servers so the instability should not be an issue except for developers using Windows to work on this project. For that case, I suggest using a VM or installing Linux (even though it can work on Windows).
+
 ### March 28-30th
 Vahdat has been having issues building and running the Docker image. Based on his error, it seems like either [Docker has issues handling wildcards](https://github.com/docker/docker/issues/30833), or the umple-orion server is not building correctly. To fix this, I removed wildcards from the Dockerfile, and updated the README to specify that the setup script must be run from the repository's root directory. I did a few final tests to make sure that everything build properly from source. 
 
