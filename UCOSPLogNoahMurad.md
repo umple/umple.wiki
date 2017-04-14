@@ -3,12 +3,15 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-### April 13th
-Today I resumed work. I planned on making the system Windows compatible today, but it already was Windows compatible. I spent *the day* installing, using and configuring Maven, Firefox, Chrome, Docker, Java, Windows, Orion, the Dockerfile, umple-orion-server, and umple.orion/plugin on Windows in attempts to get my system running on Windows. The outcome is that it is horribly tedious to get running. At the end of this work session, I performed the almighty `git add .; git commit` to learn that `Your branch is up-to-date with 'origin/master'. nothing to commit, working tree clean`: after all of the configuring and tweaking, the system was working all along. 
+### April 13th (Evening-Night)
+I spent this work session atomizing umple-orion-server to make it testable. During this session, I learned how to make JUnit tests and refactored the server accordingly. The server now uses two new classes which are minimally exhaustively tested. The server is now more flexible for the future in case there is a change in the request syntax, and more importantly, the server is testable.
+
+### April 13th (Morning-Afternoon)
+Today I resumed work. I planned on making the system Windows compatible today, but it already was Windows compatible. I spent *the day* installing, using and configuring Maven, Firefox, Chrome, Docker, Java, Windows, Orion, the Dockerfile, umple-orion-server, and umple.orion/plugin on Windows in attempts to get my system running on Windows. The outcome is that it is horribly tedious to get running because some of these apps (Maven, Docker) do not have user friendly set-ups and configurations on Windows. At the end of this work session, I performed the almighty `git add .; git commit` to learn that `Your branch is up-to-date with 'origin/master'. nothing to commit, working tree clean`: after all of the configuring and tweaking, the system was working all along. 
 
 The only *possible* changes that were made were that I changed line endings in the `run` file from Windows line endings (inconclusive of why or how Windows decided to change this file's line endings without asking) back to Unix line endings (since it is run in an Ubuntu image). I say *possibly* because, once again, I never opened this file until I realised that Docker was getting confused by its instructions and it printed `\r` in one of my debugging sessions. The behaviour of Maven, Docker, the server, and the plugin are all very odd because they seem to function inconsistently, but regardless, I expect (and suggest) the system will be deployed on Linux machines so the instability should not be an issue. These issues will only be raised for developers using Windows to work on this project. For that case, I suggest using a VM or installing Linux. Although this system does run on Windows, it is not worth the trouble.
 
-From this session, I have added to the documentation.
+This session allowed me to add to the documentation and confirm that the system is Windows compatible, but make the strong recommendation to deploy (and develop) on Linux.
 
 ### March 28-30th
 Vahdat has been having issues building and running the Docker image. Based on his error, it seems like either [Docker has issues handling wildcards](https://github.com/docker/docker/issues/30833), or the umple-orion server is not building correctly. To fix this, I removed wildcards from the Dockerfile, and updated the README to specify that the setup script must be run from the repository's root directory. I did a few final tests to make sure that everything build properly from source. 
