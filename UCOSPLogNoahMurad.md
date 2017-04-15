@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### April 15th
+Today I mainly focused on refining the `README` for `umple.orion`. This involved me running through the setup of the system and using the system to identify information that I should include in the documentation and writing this information in a clear and concise language. I understand that this is not programming, but I am logging this work because it was sufficient (4+ hours) and because documentation is a very important part of the software development cycle. I also made a minor change to my cleanup script since I was bound to find one minor quirk with all of the setting up and tearing down of the system.
+
 ### April 14th
 I woke up to some of the strangest Java errors which seemed to spawn overnight. I believe the errors were related to my build path. Regardless, I needed to change my project structure because the tests were not in a pretty plac (I have not ever made first tests for a Java project). Luck was on my side when restructuring the project solved my "cannot resolve the class of a file in the same package" issues.
 
