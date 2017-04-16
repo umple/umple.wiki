@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 12-Apr to 15-Apr
+This is the last week that I am working on the project before the final exams. During this week, I've fixed all the known bugs, and I implemented all the elements of the state machine. Auto-layout of state machine works for some cases but still needs improvement.
+
+I've pushed all the changes to my branch to that Tim and Vahdat could test on it to see all the features, and I will work on the code refactoring and documentation when I finish all my exams. 
+
 ### 4-Apr, 6-Apr, 7-Apr
 - fixed bugs
 - wrote the editable UML state (works like the class object)
