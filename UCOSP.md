@@ -30,7 +30,6 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
     + [issue 1019 Remove generated "enter" methods from state machine code](https://github.com/umple/umple/issues/1019) (Closed)
     + [issue 140 Support for Final state and End state in Umple along with Done and automatic transition](https://github.com/umple/umple/issues/140) (Closed)
     + [issue 1035 Add documentation for final states to the Umple User Manual](https://github.com/umple/umple/issues/1035) (Closed)
-    + [issue 1033 better clarification for semantics of orthogonal regions and the final states for each regions](https://github.com/umple/umple/issues/1033)
     + [issue 1008 support enumeration types in Umple](https://github.com/umple/umple/issues/1008)
 
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
@@ -66,12 +65,12 @@ UCOSP students can work this semester on any issue approved by the team, however
 THIS LIST NEEDS TO BE CHECKED AND UPDATED
 
 * Suggested initial ones (move up to student when they are assigned)  
-    + [issue 757 Clean up all tests marked @Ignore] (https://github.com/umple/umple/issues/757)
-    + [issue 756 Set up homebrew install of Umple command line] (https://github.com/umple/umple/issues/756)
-    + [issue 673 Make GraphViz the default for generated diagrams] (https://github.com/umple/umple/issues/673)
+    + [issue 757 Clean up all tests marked @Ignore](https://github.com/umple/umple/issues/757)
+    + [issue 756 Set up homebrew install of Umple command line](https://github.com/umple/umple/issues/756)
+    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
   
 * Medium difficulty - to do as your second or third task
-    
+    + [issue 1033 better clarification for semantics of orthogonal regions and the final states for each regions](https://github.com/umple/umple/issues/1033)
     + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)   
     + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
     + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
