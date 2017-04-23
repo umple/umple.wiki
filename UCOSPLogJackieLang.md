@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### April 22nd
+I've returned from my travels! I finished up my work with [issue 1008](https://github.com/umple/umple/issues/1008), and am waiting for feedback on my [PR](https://github.com/umple/umple/pull/1047). I added a comment to [issue 1033](https://github.com/umple/umple/issues/1033) to give whomever is assigned the issue a head start as well. Issue 1008 was definitely an interesting piece to work on. I got to learn more about how Umple's grammar is defined, and how Umple's parsing works. It's been a great experience to build a new feature from the ground up.  
+
+#
 ### April 7th
 After our final meeting today, I finalized what I need to do for my remaining two issues.  
 
