@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ### 27-Apr to ?
-Working on code refactoring and documentation
+Working on code refactoring and documentation.    
 I am trying to rewrite some of the code I wrote before, hopefully, it will look better this time.
 
 ### 12-Apr to 15-Apr
