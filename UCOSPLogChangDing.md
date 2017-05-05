@@ -3,9 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-### 27-Apr to ?
+### 27-Apr to 2-May
 Working on code refactoring and documentation.    
-I am trying to rewrite some of the code I wrote before, hopefully, it will look better this time.
+I am trying to rewrite some of the code I wrote before, hopefully, it will look better this time. A PR was submitted.
 
 ### 12-Apr to 15-Apr
 This is the last week that I am working on the project before the final exams. During this week, I've fixed all the known bugs, and I implemented all the elements of the state machine. Auto-layout of state machine works for some cases but still needs improvement.
