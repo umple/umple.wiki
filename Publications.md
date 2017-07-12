@@ -287,6 +287,8 @@ See also the Mendeley page for Umple: http://www.mendeley.com/groups/3493941/ump
 
 # PhD and Master's Theses
 
+11. [Opeyemi Adesina](https://ruor.uottawa.ca/handle/10393/36269): (PhD in Computer Science, July 2017: Integrating Formal Methods with Model-Driven Engineering
+
 10. [Vahdat Abdelzad](https://ruor.uottawa.ca/handle/10393/36246): (PhD in Electrical and Computer Engineering, July 2017): Promoting Traits into Model-Driven Development
 
 9. [Hamoud Aljamaan](https://www.ruor.uottawa.ca/handle/10393/33419) (PhD in Computer Science, December 2015): Model-Oriented Tracing Language: Producing Execution Traces from Tracepoints Injected into Code Generated from UML Models
