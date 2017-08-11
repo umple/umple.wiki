@@ -287,7 +287,11 @@ See also the Mendeley page for Umple: http://www.mendeley.com/groups/3493941/ump
 
 # PhD and Master's Theses
 
-11. [Opeyemi Adesina](https://ruor.uottawa.ca/handle/10393/36269): (PhD in Computer Science, July 2017: Integrating Formal Methods with Model-Driven Engineering
+13. [Mahmoud Orabi](https://ruor.uottawa.ca/handle/10393/36452): (PhD in Computer Science, July 2017) Facilitating the Representation of Composite Structure, Active objects, Code Generation, and Software Component Descriptions in the Umple Model-Oriented Programming Language
+
+12. [Ahmed Orabi](https://ruor.uottawa.ca/handle/10393/36451): (PhD in Computer Science, July 2017) Multi-Modal Technology for User Interface Analysis including Mental State Detection and Eye Tracking Analysis - UmpleOnline was used for testing
+
+11. [Opeyemi Adesina](https://ruor.uottawa.ca/handle/10393/36269): (PhD in Computer Science, July 2017): Integrating Formal Methods with Model-Driven Engineering
 
 10. [Vahdat Abdelzad](https://ruor.uottawa.ca/handle/10393/36246): (PhD in Electrical and Computer Engineering, July 2017): Promoting Traits into Model-Driven Development
 
