@@ -4,4 +4,22 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-### Date
+<table>
+
+<tr>
+    <th>Date</th>
+    <th>Entry</th>
+    <th>Next tasks</th>
+</tr>
+
+<tr>
+<td> 12/09/2017 </td>
+<td> dev environment is working </td>
+<td> <ul>
+<li> E-mail about strange left <-> right issue in C++ </li>
+<li> Run  UmpleOnline locally </li>
+<li> Look at outstanding issues </li>
+</ul> </td>
+</tr>
+
+</table>
