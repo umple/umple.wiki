@@ -30,4 +30,4 @@ Please record entries in reverse chronological order
 
 **These Questions is more likely to be a personal interest so I don't want to use meeting time for them**
 * Why umpleOnline does not allow users to edit the label on association or transition (not really sure if it is my problem though)
-    
+
