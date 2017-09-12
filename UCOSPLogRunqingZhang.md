@@ -26,7 +26,7 @@ Please record entries in reverse chronological order
 * My operating system is MacOs Sierra with php 5.5
 
 * While playing with umpleOnline tool, at some point the diagram area reject to allow any editing (No response when clicking any diagram). I will keep track of this and see if it is something easily reproducible (It doesn't cause further issue as refreshing the page will fix it).
-* Although local umpleOnline works, I receive this message from php "PHP Notice:  Undefined index: languageStyle in /Users/Run/Desktop/umpleProject/umple/umpleonline/scripts/compiler.php on line 76" (As for the security permission mentioned in the meeting, it seems only using apache will have such issue)
+* Although local umpleOnline works, I receive this message from php "PHP Notice:  Undefined index: languageStyle in UMPLEPATH/umpleonline/scripts/compiler.php on line 76" (As for the security permission mentioned in the meeting, it seems only using apache will have such issue)
 
 **These Questions is more likely to be a personal interest so I don't want to use meeting time for them**
 * Why umpleOnline does not allow users to edit the label on association or transition (not really sure if it is my problem though)
