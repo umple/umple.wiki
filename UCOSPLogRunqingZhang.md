@@ -5,3 +5,8 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### Date
+
+**2017-09-12**
+
+* 
+**
