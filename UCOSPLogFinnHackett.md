@@ -13,6 +13,20 @@ Please record entries in reverse chronological order
 </tr>
 
 <tr>
+<td> 13/09/2017 </td>
+<td> <ul>
+<li> Sent e-mail to umple-dev about strange C++ codegen </li>
+<li> Encountered error setting up UmpleOnline; troubleshooting + e-mailed Vahdat </li>
+<li> Briefly scanned outstanding issues; I am generally interested in language features/bugs.
+I might also be able to help set up an Umple Docker container if people like. </li>
+</ul> </td>
+<td> <ul>
+<li> Run  UmpleOnline locally </li>
+<li> Look at outstanding issues some more </li>
+</ul> </td>
+</tr>
+
+<tr>
 <td> 12/09/2017 </td>
 <td> dev environment is working </td>
 <td> <ul>
