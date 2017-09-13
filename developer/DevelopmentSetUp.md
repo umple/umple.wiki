@@ -59,8 +59,10 @@ For Ubuntu-based distributions:
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
     sudo apt-get install ant git php oracle-java8-installer
-    gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-    \curl -sSL https://get.rvm.io | bash -s stable --rails
+    sudo apt-add-repository -y ppa:rael-gc/rvm
+    sudo apt-get install rvm
+   
+    rvm install ruby
 
     ``` 
 Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby, Umple is known to work on --version=2.0.0 and --version=2.2.3. For Php, Umple is known to work on --version=5.5.26 and --version=5.5.34 --version=5.6.17
