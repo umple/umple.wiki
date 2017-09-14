@@ -4,6 +4,21 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-09-14
+#### Environment Set-up
+* Decided against running a VM as it was quite slow, instead I am now dual-booting my computer with Ubuntu.
+* Re-set-up my environment in Ubuntu
+* Updated the [wiki page](https://github.com/umple/umple/wiki/DevelopmentSetUp) to remove outdated instructions such as installing a particular version of PHP. I have left a note stating what versions are known to work in case this fails for someone in the future.
+
+#### Familiarization
+* Played around with the UmpleOnline tool some more and tried using more of the features.
+* Ran UmpleOnline locally
+* Tested making a simple Umple file and compiled it locally
+
+#### Notes / Concerns
+* While using the UmpleOnline tool on my Windows machine + Chrome I noticed that trying to add a class to the UML diagram was quite difficult. I may be using it wrong but a lot of times my clicks were not registering and I had to move the new class around the diagram a fair amount before I could place it.
+* I am also curious why the C++ generated code is so much more convoluted than the Java (though I'm guessing that's due to me not using C++ in a while and forgetting just how messy it likes to be)
+
 ### 2017-09-09
 #### Prep
 * Visited http://cruise.eecs.uottawa.ca/umple/ and explored the site, reading into the different features of the software.
