@@ -14,10 +14,12 @@ Please record entries in reverse chronological order
 * Played around with the UmpleOnline tool some more and tried using more of the features.
 * Ran UmpleOnline locally
 * Tested making a simple Umple file and compiled it locally
+* Browsed through the open issues in GitHub for something that I can tackle. Nothing really jumped out at me, but there seems to be a reasonable amount to choose from. Hopefully I can find something to work on and create a pull before the sprint next week.
 
 #### Notes / Concerns
 * While using the UmpleOnline tool on my Windows machine + Chrome I noticed that trying to add a class to the UML diagram was quite difficult. I may be using it wrong but a lot of times my clicks were not registering and I had to move the new class around the diagram a fair amount before I could place it.
 * I am also curious why the C++ generated code is so much more convoluted than the Java (though I'm guessing that's due to me not using C++ in a while and forgetting just how messy it likes to be)
+* I'm not sure if I need to find an issue to work on myself or if one will be assigned to me, I'll reach out tomorrow if I don't get something to work on. I am still familiarizing myself with the project so it's hard for me to gauge what is a good starting point or not.
 
 ### 2017-09-09
 #### Prep
