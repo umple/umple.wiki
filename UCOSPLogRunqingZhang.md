@@ -31,3 +31,9 @@ Please record entries in reverse chronological order
 **These Questions is more likely to be a personal interest so I don't want to use meeting time for them**
 * Why umpleOnline does not allow users to edit the label on association or transition (not really sure if it is my problem though)
 
+**2017-9-14**
+* Browsed all open issue, find one small issue that should be easy for me to tackle (1058).
+* Emailed Timothy and got assigned to the issue.
+* Familiaring with the project, reading Architecture page and the project try to find where the bug should happened
+* Narrowed down to \cruise.umple\UmpleInternalParse_CodeClass.ump, \cruise.umple\UmpleInternalParse_CodeConstraints.ump, \cruise.umple\UmpleInternalParse_CodeTraceAssoication.ump,\cruise.umple\src\Main_Code.ump
+(not sure if it is correctly though, kind of stuck here)
