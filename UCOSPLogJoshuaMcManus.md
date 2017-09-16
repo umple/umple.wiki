@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### 2017-09-16
-* Was assigned task (1026)[https://github.com/umple/umple/issues/1026], began working on it today
+* Was assigned task [1026](https://github.com/umple/umple/issues/1026), began working on it today
 
 ### 2017-09-14
 #### Environment Set-up
