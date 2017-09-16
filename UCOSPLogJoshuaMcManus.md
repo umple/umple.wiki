@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-09-16
+* Was assigned task (1026)[https://github.com/umple/umple/issues/1026], began working on it today
+
 ### 2017-09-14
 #### Environment Set-up
 * Decided against running a VM as it was quite slow, instead I am now dual-booting my computer with Ubuntu.
@@ -13,7 +16,6 @@ Please record entries in reverse chronological order
 #### Familiarization
 * Played around with the UmpleOnline tool some more and tried using more of the features.
 * Ran UmpleOnline locally
-* Tested making a simple Umple file and compiled it locally
 * Browsed through the open issues in GitHub for something that I can tackle. Nothing really jumped out at me, but there seems to be a reasonable amount to choose from. Hopefully I can find something to work on and create a pull before the sprint next week.
 
 #### Notes / Concerns
