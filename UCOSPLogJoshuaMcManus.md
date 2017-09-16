@@ -10,7 +10,7 @@ Please record entries in reverse chronological order
 * Created a test project in Eclipse and generated code using the same umple source file
 
 #### Tasks
-  **New Task** [1026](https://github.com/umple/umple/issues/1026) assigned to me
+New Task **[1026](https://github.com/umple/umple/issues/1026)** assigned to me
 * Identified the issue and reproduced it locally
 
 #### Notes
