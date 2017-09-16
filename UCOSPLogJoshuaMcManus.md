@@ -15,6 +15,7 @@ New Task **[1026](https://github.com/umple/umple/issues/1026)** assigned to me
 
 #### Notes
 * Need to figure out a way to add the umple compiler to my command line path so I don't have to navigate to the umple folder every time I want to build something.
+* Noticed a typo on [the architecture page](https://github.com/umple/umple/wiki/Architecture) under code generation, not sure if I should just fix it or ask first? Will bring it up at next meeting and see what the protocol for fixing simple typos is.
 
 ### 2017-09-14
 #### Environment Set-up
