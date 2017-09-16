@@ -12,7 +12,7 @@ Please record entries in reverse chronological order
 #### Tasks
 New Task **[1026](https://github.com/umple/umple/issues/1026)** assigned to me
 * Identified the issue and reproduced it locally
-* Not sure what tests I need to write for this. I'm guessing that I'll need a Testbed Test to make sure that the code can now compile and I'll likely have to modify template tests that had expected the output to be incorrect.
+* Not sure what [tests](https://github.com/umple/umple/wiki/UmpleArchitectureTestingView) I need to write for this. I'm guessing that I'll need a Testbed Test to make sure that the code can now compile and I'll likely have to modify template tests that had expected the output to be incorrect.
 
 #### Notes
 * Need to figure out a way to add the umple compiler to my command line path so I don't have to navigate to the umple folder every time I want to build something.
