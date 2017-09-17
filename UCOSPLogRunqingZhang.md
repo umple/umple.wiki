@@ -45,3 +45,6 @@ Method 'setExtraCode' has a name conflict with automatic generated getter/setter
 "
 * Run full test on Eclipse but failed some test (further look into the test, those are some part that I haven't added to the eclipse work bench)
 * Not sure if test is needed for this issue since it is just a warning log issue
+* Comment a few notes on the issue page
+*** QUESTION ***
+* Edited error message error code 19. However after a full build, the change does not show up when I run a local umpleonline.
