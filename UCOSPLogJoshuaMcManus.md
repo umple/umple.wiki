@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ### 2017-09-17
 #### Tasks
 **[1026](https://github.com/umple/umple/issues/1026)**
-* Found that isDerived should likely be set [here](https://github.com/umple/umple/blob/9ab3ea14cb40bfb61bc6375940a2b990495adbcf/cruise.umple/src/UmpleInternalParser_CodeClass.ump#L4003}, but I'm not sure why it's not being set for key attributes (or if that is really the case). I think I need to run a debugger to really see what's going on as manual tracing has me stuck at this point. I will send an email to see how to go about this.
+* Found that isDerived should likely be set [here](https://github.com/umple/umple/blob/9ab3ea14cb40bfb61bc6375940a2b990495adbcf/cruise.umple/src/UmpleInternalParser_CodeClass.ump#L4003), but I'm not sure why it's not being set for key attributes (or if that is really the case). I think I need to run a debugger to really see what's going on as manual tracing has me stuck at this point. I will send an email to see how to go about this.
 
 ### 2017-09-16
 #### Familiarization
