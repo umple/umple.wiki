@@ -37,3 +37,11 @@ Please record entries in reverse chronological order
 * Familiaring with the project, reading Architecture page and the project try to find where the bug should happened
 * Narrowed down to \cruise.umple\UmpleInternalParse_CodeClass.ump, \cruise.umple\UmpleInternalParse_CodeConstraints.ump, \cruise.umple\UmpleInternalParse_CodeTraceAssoication.ump,\cruise.umple\src\Main_Code.ump
 (not sure if it is correctly though, kind of stuck here)
+
+**2017-9-16**
+* Still familiarize with the project as well as finding the problem related to issue 1058
+* When setting up Eclipse in the step to compiling Umple_Code.ump, received error "[Warning 1009 on line 866 of file "Umple_Code.ump":
+Method 'setExtraCode' has a name conflict with automatic generated getter/setter methods for attribute 'extracode' in class 'MethodBody'. Please use a different method name]
+"
+* Run full test on Eclipse but failed some test (further look into the test, those are some part that I haven't added to the eclipse work bench)
+* Not sure if test is needed for this issue since it is just a warning log issue
