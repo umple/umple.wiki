@@ -14,6 +14,7 @@ Please record entries in reverse chronological order
 New Task **[1026](https://github.com/umple/umple/issues/1026)** assigned to me
 * Identified the issue and reproduced it locally
 * Not sure what [tests](https://github.com/umple/umple/wiki/UmpleArchitectureTestingView) I need to write for this. I'm guessing that I'll need a Testbed Test to make sure that the code can now compile and I'll likely have to modify template tests that had expected the output to be incorrect.
+* Figured out that isDerived is not being set for a key value and that's why the getter is not being called. Will keep trying to trace this down (there's a lot of code to sift through, most of my time is being spent on understanding how everything communicates and interacts)
 
 #### Notes
 * Need to figure out a way to add the umple compiler to my command line path so I don't have to navigate to the umple folder every time I want to build something.
