@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ### Date
 **2017-9-17**
-* Set up Umple project in Eclipse. The project now successfully build.
+* Set up Umple project in Eclipse. The project now successfully build (warning on 9-16 still exists, but now crash the project for what I am doing now).
 * Spent some good hours hook Eclipse to a remote umple command line tool, put down example in a umple file and stepping through the code.
 * Narrowed down the problem at few functions, left break points there. I will keep digging into this problem in the next couple of days. 
 
