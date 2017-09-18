@@ -5,6 +5,28 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### Date
+**2017-9-17**
+* Set up Umple project in Eclipse. The project now successfully build.
+* Spent some good hours hook Eclipse to a remote umple command line tool, put down example in a umple file and stepping through the code.
+* Narrow down the problem at few function, leave break points there. I will keep digging into this problem in the next couple of days 
+
+**2017-9-16**
+* Still familiarize with the project as well as finding the problem related to issue 1058
+* When setting up Eclipse in the step to compiling Umple_Code.ump, received error "[Warning 1009 on line 866 of file "Umple_Code.ump":
+Method 'setExtraCode' has a name conflict with automatic generated getter/setter methods for attribute 'extracode' in class 'MethodBody'. Please use a different method name]
+"
+* Run full test on Eclipse but failed some test (further look into the test, those are some part that I haven't added to the eclipse work bench)
+* Not sure if test is needed for this issue since it is just a warning log issue
+* Comment a few notes on the issue page
+*** QUESTION ***
+* Edited error message error code 19. However after a full build, the change does not show up when I run a local umpleonline.
+
+**2017-9-14**
+* Browsed all open issue, find one small issue that should be easy for me to tackle (1058).
+* Emailed Timothy and got assigned to the issue.
+* Familiaring with the project, reading Architecture page and the project try to find where the bug should happened
+* Narrowed down to \cruise.umple\UmpleInternalParse_CodeClass.ump, \cruise.umple\UmpleInternalParse_CodeConstraints.ump, \cruise.umple\UmpleInternalParse_CodeTraceAssoication.ump,\cruise.umple\src\Main_Code.ump
+(not sure if it is correctly though, kind of stuck here)
 
 **2017-09-12**
 
@@ -31,20 +53,3 @@ Please record entries in reverse chronological order
 **These Questions is more likely to be a personal interest so I don't want to use meeting time for them**
 * Why umpleOnline does not allow users to edit the label on association or transition (not really sure if it is my problem though)
 
-**2017-9-14**
-* Browsed all open issue, find one small issue that should be easy for me to tackle (1058).
-* Emailed Timothy and got assigned to the issue.
-* Familiaring with the project, reading Architecture page and the project try to find where the bug should happened
-* Narrowed down to \cruise.umple\UmpleInternalParse_CodeClass.ump, \cruise.umple\UmpleInternalParse_CodeConstraints.ump, \cruise.umple\UmpleInternalParse_CodeTraceAssoication.ump,\cruise.umple\src\Main_Code.ump
-(not sure if it is correctly though, kind of stuck here)
-
-**2017-9-16**
-* Still familiarize with the project as well as finding the problem related to issue 1058
-* When setting up Eclipse in the step to compiling Umple_Code.ump, received error "[Warning 1009 on line 866 of file "Umple_Code.ump":
-Method 'setExtraCode' has a name conflict with automatic generated getter/setter methods for attribute 'extracode' in class 'MethodBody'. Please use a different method name]
-"
-* Run full test on Eclipse but failed some test (further look into the test, those are some part that I haven't added to the eclipse work bench)
-* Not sure if test is needed for this issue since it is just a warning log issue
-* Comment a few notes on the issue page
-*** QUESTION ***
-* Edited error message error code 19. However after a full build, the change does not show up when I run a local umpleonline.
