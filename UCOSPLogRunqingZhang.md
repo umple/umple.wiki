@@ -8,7 +8,7 @@ Please record entries in reverse chronological order
 **2017-9-17**
 * Set up Umple project in Eclipse. The project now successfully build.
 * Spent some good hours hook Eclipse to a remote umple command line tool, put down example in a umple file and stepping through the code.
-* Narrow down the problem at few function, leave break points there. I will keep digging into this problem in the next couple of days 
+* Narrowed down the problem at few functions, left break points there. I will keep digging into this problem in the next couple of days. 
 
 **2017-9-16**
 * Still familiarize with the project as well as finding the problem related to issue 1058
