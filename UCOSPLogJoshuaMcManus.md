@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### 2017-09-18
+#### Tasks
+**[1026](https://github.com/umple/umple/issues/1026)**
+* To the suggestion of the mentors I have made it so only getter methods are called. 
+* I have created a pull request for my changes after committing the code to my own branch
+
+### 2017-09-18
 #### Environment Set-up
 * Got the debugger working on my Ubuntu machine running Eclipse, for those that want to set it up here is how I did it:
     * In Eclipse, go to Run > Debug Configurations...
