@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ### Date
 **2017-9-18**
+**Meeting update**
+**TODO:**
+* write a few tests for the error message then make the pull request for the error message.
+* start fixing .grammar file and internalParser for possible way to adapt fixing to this issue to association class
+* following up from the last entry, confirm with Tim check hammer the syntax
+* check the php permission problem
+ 
+**2017-9-18**
 * Fix the error message to print out more informative descriptions of the problem. However a few question is still left (commented in the issue ticket [1058](https://github.com/umple/umple/issues/1058))
 * The problem I encounter earlier seems like I might fail to full build a project while I thought I did.
 
