@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-### 2017-09-18
+### 2017-09-19
 #### Tasks
 **[1026](https://github.com/umple/umple/issues/1026)**
 * To the suggestion of the mentors I have made it so only getter methods are called. 
