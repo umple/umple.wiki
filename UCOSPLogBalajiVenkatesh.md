@@ -4,4 +4,19 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-### Date
+### September 7, 2017
+
+- Skimmed through the umple user manual and tried different uml concepts on umple online tool to generate uml diagrams, java and c++ code. Code generated compiled with no issues.
+- Skimmed through the rest of the material pointed out.
+
+### September 13, 2017
+- Worked on learning the umple syntax.
+- Built a toy project and compiled it successfully using the command line tool, generating java code that run with no problems.
+
+### September 14, 2017
+#### Development set up
+- cloned the umple repo and did a local build on my machine running **Ubuntu 16.04** , Build was successful with 
+no issues. Umple executable worked as expected with no issues.
+- Explored open issues on github.
+
+
