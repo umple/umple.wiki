@@ -4,6 +4,11 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-09-18
+#### Tasks
+**[1026](https://github.com/umple/umple/issues/1026)**
+* Fixed the issue by outputting a get() method instead of directly accessing the variable, but as stated before I believe the issue has to do with a variable not being set upon the creation of the key object from the token. I am going to look into it further before creating a pull request.
+
 ### 2017-09-17
 #### Tasks
 **[1026](https://github.com/umple/umple/issues/1026)**
