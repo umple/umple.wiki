@@ -86,7 +86,7 @@ THIS LIST NEEDS TO BE CHECKED AND UPDATED
     + [issue 1019 Remove generated "enter" methods from state machine code](https://github.com/umple/umple/issues/1019) (Closed)
     + [issue 140 Support for Final state and End state in Umple along with Done and automatic transition](https://github.com/umple/umple/issues/140) (Closed)
     + [issue 1035 Add documentation for final states to the Umple User Manual](https://github.com/umple/umple/issues/1035) (Closed)
-    + [issue 1008 support enumeration types in Umple](https://github.com/umple/umple/issues/1008)
+    + [issue 1008 support enumeration types in Umple](https://github.com/umple/umple/issues/1008) (Closed)
 
   * [UCOSPLogKatharineCavers](UCOSPLogKatharineCavers) Katharine Cavers, University of British Columbia
     + [issue 26 Complete generation of abstract in various generators](https://github.com/umple/umple/issues/26) (Closed)
