@@ -4,6 +4,13 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-09-22
+UCOSP Meetings started today in Toronto
+
+#### Tasks
+**[1026](https://github.com/umple/umple/issues/1026)**
+* While working on writing more tests for this issue, I came across another bug, [1089](https://github.com/umple/umple/issues/1089). I assigned it to myself since it is a blocking issue to get out this issue.
+
 ### 2017-09-19
 #### Tasks
 **[1026](https://github.com/umple/umple/issues/1026)**
