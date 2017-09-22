@@ -5,7 +5,10 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### Date
-**2017-9-18**
+**2017-9-19**
+Fix the error message of umple compiler, however it seems that the complier using by local umpleonline. However I copy the umple.jar under ..\umpleonline\scripts it works as expected. 
+
+**2017-9-19**
 **Meeting update**
 **TODO:**
 * write a few tests for the error message then make the pull request for the error message.
