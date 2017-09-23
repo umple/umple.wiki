@@ -29,7 +29,7 @@ ant -f build.umple.xml template.test
 Use the following to do a **quick run of the testbed tests** that use the compiler to compile umple examples to java, ruby and PhP and then actually run the PhP.
 
 ```
-ant -f build.testbed.xml -Dmyenv=loca
+ant -f build.testbed.xml -Dmyenv=local
 ```
 
 Use the following to do a **quick run testing all the examples in the user manual and umpleonline**
