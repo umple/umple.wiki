@@ -4,6 +4,16 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-09-23
+#### Tasks
+**[1026](https://github.com/umple/umple/issues/1026)** + **[1089](https://github.com/umple/umple/issues/1089)**
+* Committed code to fix both issue 1026 and 1089 as well as added 4 or 5 tests to verify that the outputted Java code is correct (since no testbed tests had existed previously for this code).
+* I had to make a specification change to the system due to an existing contradiction in code. When taking the equality between two objects (e.x. obj1.equals(obj2)) we stated that two objects are not the same if a key that was of type String was *null* for obj1 and "" for obj2. However, since we changed the way the *equals* function works (that it now calls *get* methods instead of accessing variables directly), the *equals* function now returns *true*. This is because the *get* methods generated for String attributes will return an empty string if the attribute is *null*. 
+    * This decision was made because I figured there would be less impact in changing the way the equals function works than changing the functionality of a *get* method for all attributes.
+
+**[1084](https://github.com/umple/umple/issues/1084)**
+* I have been assigned issue #1084, I will begin working on that today and continue for the remainder of the Sprint.
+
 ### 2017-09-22
 UCOSP Meetings started today in Toronto
 
