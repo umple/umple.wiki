@@ -8,9 +8,10 @@ Please record entries in reverse chronological order
 #### Tasks
 **[1026](https://github.com/umple/umple/issues/1026)** + **[1089](https://github.com/umple/umple/issues/1089)**
 * The tests all pass on my machine, but for some reason they are failing on the Travis server. Vahdat ran the tests on his machine and they also pass. I am not sure what is going on and will have to follow up at a later point, I will move onto the next task so I can get that to work.
+
 **[1084](https://github.com/umple/umple/issues/1084)**
 * The issue appears to be that superclass loops are not detected upon the declaration of an isA relationship, they are only detected after all classes have been analyzed.
-* The key searching process runs during the class analysis, so loops are not caught.
+* The key searching process runs during the class analysis, so loops are not caught. I can possibly do a cycle check upon each isA relationship declaration, or just check before each key is searched (this might not be the only time an infinite loop is created)
 
 ### 2017-09-23
 #### Tasks
