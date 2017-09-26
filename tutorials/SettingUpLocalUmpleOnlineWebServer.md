@@ -84,10 +84,10 @@ If you have httpd.conf then search for 'Virtual hosts' in the file, and add it t
 
 If you have httpd.conf do the following. If you have apache2.conf skip to step 2c
 
-, search for the following and make sure it is not commented out; in other words make sure there is no # before it:
+, search for the following and make sure it is not commented out; in other words make sure there is no # before it (note that if you had an earlier version of php, it may say php5:
 
 ```
-LoadModule php5_module        libexec/apache2/libphp5.so
+LoadModule php7_module libexec/apache2/libphp7.so
 ```
 
 The above gives the path for php5\_module on Mac OS. On other operating systems, the path will be different. The key is to make sure it is not commented out.
@@ -171,6 +171,11 @@ On MAC OS X:
   sudo apachectl restart  
 ```
 
+And of High Sierra, make sure that the php load line says
+
+```
+LoadModule php7_module libexec/apache2/libphp7.so
+```
 
 You may also need to ensure that httpd is started whenever you reboot: (the requirement for this is new in Yosemite)
 
