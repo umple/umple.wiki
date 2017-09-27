@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-09-26
+#### Tasks
+**[1026](https://github.com/umple/umple/issues/1026)** + **[1089](https://github.com/umple/umple/issues/1089)**
+* There was an issue with the merge into mainline where one of the tests is failing, but everything works on my local machine after I do a first build + full build. The test that fails relies on the AssociationEnd java class, so my guess is that this is not being regenerated properly to reflect my changes to the equals() function.
+    * I verified that all of my commits are present and the tests that I added also pass
+
 ### 2017-09-24
 #### Tasks
 **[1026](https://github.com/umple/umple/issues/1026)** + **[1089](https://github.com/umple/umple/issues/1089)**
