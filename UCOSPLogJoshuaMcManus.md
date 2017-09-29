@@ -4,11 +4,27 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-09-28
+#### Tasks
+**[1084](https://github.com/umple/umple/issues/1084)**
+* I have gone through the code, and stepped through a debugger for a known failure case. I have a good understanding of the interactions and the variables being passed around now.
+* The unlinkedExtends attribute for the compiler holds the references to each class and the class that it extends. This is what is iterated through by the analyzeKey() method. The function analyzeDependentTokens() (which calls analyzeKey) is only executed after all tokens have been processed.
+I believe there are a few of solution to this issue:
+* Add a self-reference check when addExtendsTo() is called to preemptively stop cyclical references.
+    * Not sure if it would be possible to detect a cycle across multiple classes, though it should be
+* Check for a cycle when analyzing a key
+    * I have already added a limit to the number of levels to search for a key
+    * Though this would fix the issues with the key, I'm not sure if it would fix other possibly existing issues or prevent further issues in the future
+* Refactor the code so that keys are stored in the same way as unlinkedExtends, then only add them to the class after extended relationships have been added and cycles have been checked for.
+    * Not sure if I would want to move all of the analyzeDependentTokens() code there, or just keys
+    * This would probably be the most work and I'm not sure if it's more effective than the first option, but it would also allow me to rewrite the analyzeKeys() code to be more clear.
+
 ### 2017-09-26
 #### Tasks
 **[1026](https://github.com/umple/umple/issues/1026)** + **[1089](https://github.com/umple/umple/issues/1089)**
 * There was an issue with the merge into mainline where one of the tests is failing, but everything works on my local machine after I do a first build + full build. The test that fails relies on the AssociationEnd java class, so my guess is that this is not being regenerated properly to reflect my changes to the equals() function.
     * I verified that all of my commits are present and the tests that I added also pass
+* **UPDATE** Timothy has confirmed that the code does work and that the master branch just needed to be recompiled. These issues are complete
 
 ### 2017-09-24
 #### Tasks
