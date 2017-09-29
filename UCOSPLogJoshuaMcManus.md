@@ -9,6 +9,7 @@ Please record entries in reverse chronological order
 **[1084](https://github.com/umple/umple/issues/1084)**
 * I have gone through the code, and stepped through a debugger for a known failure case. I have a good understanding of the interactions and the variables being passed around now.
 * The unlinkedExtends attribute for the compiler holds the references to each class and the class that it extends. This is what is iterated through by the analyzeKey() method. The function analyzeDependentTokens() (which calls analyzeKey) is only executed after all tokens have been processed.
+
 I believe there are a few of solution to this issue:
 * Add a self-reference check when addExtendsTo() is called to preemptively stop cyclical references.
     * Not sure if it would be possible to detect a cycle across multiple classes, though it should be
