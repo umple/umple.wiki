@@ -13,6 +13,28 @@ Please record entries in reverse chronological order
 </tr>
 
 <tr>
+<td> 29/09/2017 </td>
+<td> <ul>
+<li> Docker container implementation has progressed; basic functionality works
+There are still some rough edges though. </li>
+</ul> </td>
+<td> <ul>
+<li> Test all the features </li>
+<li> Polish any defects </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 17/09/2017 </td>
+<td> <ul>
+<li> UmpleOnline works; raised issue 1081 </li>
+</ul> </td>
+<td> <ul>
+<li> Hackathon </li>
+</ul> </td>
+</tr>
+
+<tr>
 <td> 13/09/2017 </td>
 <td> <ul>
 <li> Sent e-mail to umple-dev about strange C++ codegen </li>
