@@ -19,8 +19,34 @@ See also the Mendeley page for Umple: http://www.mendeley.com/groups/3493941/ump
 
 > http://dx.doi.org/10.1007/s10270-015-0505-x
 
+ * **C111. Adesina, O., Somé, S., and Lethbridge, T., (2016) "Modeling State Diagrams with And-Cross Transitions", MoDeVVa 2016, Models 2016, France, CEUR**
 
-  * **C104. Husseini Orabi, M., Husseini Orabi,A., Lethbridge, T.C. (2016) “Umple as a component-based language for the development of real-time and embedded applications”, Modelsward 2016**
+> #### Abstract
+
+> We propose an approach to encode state diagrams with and-cross transitions. The notion of and-cross transitions is being rejected by researchers and practitioners in model-driven engineering community for reasons that include limited use-in-practice, unmanageable underlying complexity, and availability of alternative modeling solutions. In this paper, we show that and-cross transitions can be useful in practice and its underlying structural complexity can be managed for the purpose of analysis.
+
+> https://pdfs.semanticscholar.org/8a08/27abb01b70e467a0eaf3fe782adfa969edf4.pdf
+
+
+ * **C110. Lethbridge, T.C., Abdelzad, V., Husseini Orabi, M., Husseini Orabi, A., Adesina, O., (2016) "Merging Modeling and Programming using Umple", ISOLA 2016, Corfu, Springer LNCS 9953, pp. 187–197.**
+
+> #### Abstract
+
+> We discuss how Umple merges modeling and programming by adding modeling constructs to programming languages and vice-versa. Umple has what we call model-code duality; we show how it fulfills key attributes of being both a programming language and a modeling technology. Umple also has what we call text-diagram duality in that the model or code can be updated by editing the textual or diagram form. We give an example of Umple, and explain how key benefits of textual programming languages are found in Umple, as are important features of modeling technology.
+
+> https://link.springer.com/chapter/10.1007/978-3-319-47169-3_14
+
+
+ * **C109. Adesina, O., Lethbridge, T., and Somé, S., (2016) "A fully automated approach to discovering non-determinism in state machine diagrams", 10th Int. Conf. On the Quality of Information and Communications Technology, Portugal.**
+
+> #### Abstract
+
+> We present a fully automated technique to detect nondeterminism in state diagrams. Although nondeterminism is a tool often adopted by requirement engineers for specification of a system under development (SUD), it is normally undesirable in actual implementation. Discovering nondeterminism manually is infeasible for industrial-sized systems. Solutions in the literature lack the capability to analyze infinite-state systems. We leverage the nuXmv model checker to analyze unbounded domains and implement an algorithm that systematically computes a minimal set of comparable transitions for the SUD yet eliminates false positives by model checking. To validate our approach, we analyze a real-world system and report discovered cases of nondeterminism. We employ Umple's capability to convert state machines to nuXmv.
+
+> https://www.researchgate.net/profile/Opeyemi_Adesina/publication/308405372_A_Fully_Automated_Approach_to_Discovering_Nondeterminism_in_State_Machine_Diagrams/links/57e3082d08ae0e3158a6b9e2.pdf
+
+
+  * **C104. Husseini Orabi, M., Husseini Orabi,A., Lethbridge, T.C. (2016) "Umple as a component-based language for the development of real-time and embedded applications", Modelsward 2016**
 
 > #### Abstract
 
