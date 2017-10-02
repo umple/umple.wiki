@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-01
+#### Tasks
+**[1084](https://github.com/umple/umple/issues/1084)**
+* I implemented a function that checks to see if a cycle exists each time an inheritance token is parsed. It fixes the issue described in the GitHub issue as well as a couple others I have tested
+* 5 tests are failing from this, but they appear to be due to the test expecting the parser to throw the error later than it does now. I will investigate further and begin to create tests.
+
 ### 2017-09-28
 #### Tasks
 **[1084](https://github.com/umple/umple/issues/1084)**
