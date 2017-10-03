@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ### 2017-10-02
 #### Tasks
-**[1084](https://github.com/umple/umple/issues/1084)**
+**[1084](https://github.com/umple/umple/issues/1084)** infinite loop with key in a subclass with infinite cycle
 * I ran 3 builds each using the old code and my new code (2 first/quick, 1 first/quick) and noticed no significant changes in run-times. They all averaged out to be roughly the same time. My tests were not very scientific, but they at least didn't show any immediate increase in compile time.
 * I had two tests that were failing (1 of them was repeated 4 times for some reason, which is why I said 5 below):
     * The first was expecting the dependency cycle to be detected at the first class, but mine detects it in the second class. I changed this to pass since it has no impact to the user either way (both show that there was a cycle detected).
@@ -14,13 +14,13 @@ Please record entries in reverse chronological order
 
 ### 2017-10-01
 #### Tasks
-**[1084](https://github.com/umple/umple/issues/1084)**
+**[1084](https://github.com/umple/umple/issues/1084)** infinite loop with key in a subclass with infinite cycle
 * I implemented a function that checks to see if a cycle exists each time an inheritance token is parsed. It fixes the issue described in the GitHub issue as well as a couple others I have tested
 * 5 tests are failing from this, but they appear to be due to the test expecting the parser to throw the error later than it does now. I will investigate further and begin to create tests.
 
 ### 2017-09-28
 #### Tasks
-**[1084](https://github.com/umple/umple/issues/1084)**
+**[1084](https://github.com/umple/umple/issues/1084)** infinite loop with key in a subclass with infinite cycle
 * I have gone through the code, and stepped through a debugger for a known failure case. I have a good understanding of the interactions and the variables being passed around now.
 * The unlinkedExtends attribute for the compiler holds the references to each class and the class that it extends. This is what is iterated through by the analyzeKey() method. The function analyzeDependentTokens() (which calls analyzeKey) is only executed after all tokens have been processed.
 
