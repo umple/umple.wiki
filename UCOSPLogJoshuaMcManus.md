@@ -4,6 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-02
+#### Tasks
+**[1084](https://github.com/umple/umple/issues/1084)**
+* I ran 3 builds each using the old code and my new code (2 first/quick, 1 first/quick) and noticed no significant changes in run-times. They all averaged out to be roughly the same time. My tests were not very scientific, but they at least didn't show any immediate increase in compile time.
+* I had two tests that were failing (1 of them was repeated 4 times for some reason, which is why I said 5 below):
+    * The first was expecting the dependency cycle to be detected at the first class, but mine detects it in the second class. I changed this to pass since it has no impact to the user either way (both show that there was a cycle detected).
+    * The second is involving a duplicated class / trait name where the first declaration also has a self-referencing cycle. I ran the same input on the current running version of UmpleOnline and noticed that only the duplicated name is thrown as an error, and the dependency cycle is left out. My implementation would do the inverse. I'm not sure if this is okay, but I don't feel as if the user is really losing out on any functionality.
+
 ### 2017-10-01
 #### Tasks
 **[1084](https://github.com/umple/umple/issues/1084)**
