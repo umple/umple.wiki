@@ -5,6 +5,8 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### Date
+**2017-10-3**
+Further implementation on grammar after discussed in the git issue comment [1058}(https://github.com/umple/umple/issues/1058) cause some issue that the parser treat inline association as singleEndassociation it treat * -- * Location as a single end asscociation [multiplicity: *][otherEndruleName: --][type: *][roleName: Location], which is super suspicious. I tried to switch the order of inlineAssociation and singleEndAssociation, but it seems not fix the problem. I may also corrupted my local repository somehow such that my debugger in Eclipse does not work. I will do some further investigate with a fresh check out either tomorrow, however I may not be able to fix it before Thursday as I have a midterm.
 **2017-9-28**
 Solidate how multiple roleNames in association class, added a few test before actual implementation, test failed as expected. I will start on the actual implementation tomorrow.
 **2017-9-19**
