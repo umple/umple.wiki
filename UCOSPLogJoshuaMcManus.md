@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-05
+#### Tasks
+**[1084](https://github.com/umple/umple/issues/1084)** infinite loop with key in a subclass with infinite cycle
+* Changed my approach to factoring out the analyzeKey code to be executed after the inheritance is handled per Vahdat's request. All tests pass.
+* Created a pull request.
+
 ### 2017-10-02
 #### Tasks
 **[1084](https://github.com/umple/umple/issues/1084)** infinite loop with key in a subclass with infinite cycle
