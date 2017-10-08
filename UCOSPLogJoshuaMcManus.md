@@ -4,6 +4,15 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-07
+#### Tasks
+**[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
+* Began my investigation into why this is failing. I am not familiar with this part of the code so there is a lot for me to try to understand.
+* In the generate() method of JsonGenerator there are calls to a function extractClassName() within the part which builds the json for the associations. This is where the error occurs. The function does not handle the case where one side of the association is a Trait and a null pointer exception is thrown.
+  * I'm guessing that associations involving traits should not exist anymore at this point in the application as they should have been applied to the classes that call upon them already.
+  * It appears associations from traits are applied to classes in the applyTraits() function, which is called after postTokenAnalysis(). In applyTraits(), my intuition is that the traits' associations should be removed from the model's list of associations after they've been applied to all relevant classes because it no longer makes sense to have an association between the temporary Trait and another class.
+  * The position of an object is determined in the postTokenAnalysis() function, which is called before applyTraits(), this looks like it'll be an issue since the position is needed to form the json and build the output for the user to see.
+
 ### 2017-10-05
 #### Tasks
 **[1084](https://github.com/umple/umple/issues/1084)** infinite loop with key in a subclass with infinite cycle
