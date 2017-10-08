@@ -5,6 +5,12 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### Date
+
+**2017-10-8**
+* Finished the implementation on association class issue related to [1058](https://github.com/umple/umple/issues/1058). Tests were added. PR waiting for review.
+* Start working on issue [600](https://github.com/umple/umple/issues/600). Read through recent comment, getting familiar with the project.
+* Question: Should I working on the existing 600 branch or my own one (not yet start any changes, but poking around the project with my local branch)?
+
 **2017-10-3**
 Further implementation on grammar after discussed in the git issue comment [1058](https://github.com/umple/umple/issues/1058) cause some issue that the parser treat inline association as singleEndassociation it treat` * -- * Location `as a single end association ` [multiplicity: *][otherEndruleName: --][type: *][roleName: Location] `, which is super suspicious. Further investigation shows that order will have some influence on the result. I will do more investigate on order of different role under association class on Friday, I may not be able to do much before Thursday as I have a midterm.
 
