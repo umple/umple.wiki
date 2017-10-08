@@ -12,15 +12,15 @@ Please record entries in reverse chronological order
 * Question: Should I working on the existing 600 branch or my own one (not yet start any changes, but poking around the project with my local branch)?
 
 **2017-10-3**
-Further implementation on grammar after discussed in the git issue comment [1058](https://github.com/umple/umple/issues/1058) cause some issue that the parser treat inline association as singleEndassociation it treat` * -- * Location `as a single end association ` [multiplicity: *][otherEndruleName: --][type: *][roleName: Location] `, which is super suspicious. Further investigation shows that order will have some influence on the result. I will do more investigate on order of different role under association class on Friday, I may not be able to do much before Thursday as I have a midterm.
+* Further implementation on grammar after discussed in the git issue comment [1058](https://github.com/umple/umple/issues/1058) cause some issue that the parser treat inline association as singleEndassociation it treat` * -- * Location `as a single end association ` [multiplicity: *][otherEndruleName: --][type: *][roleName: Location] `, which is super suspicious. Further investigation shows that order will have some influence on the result. I will do more investigate on order of different role under association class on Friday, I may not be able to do much before Thursday as I have a midterm.
 
 
 **2017-9-28**
-Solidate how multiple roleNames in association class, added a few test before actual implementation, test failed as expected. I will start on the actual implementation tomorrow.
+* Solidate how multiple roleNames in association class, added a few test before actual implementation, test failed as expected. I will start on the actual implementation tomorrow.
 
 
 **2017-9-19**
-Fix the error message of umple compiler, however it seems that the complier using by local umpleonline. However I copy the umple.jar under ..\umpleonline\scripts it works as expected. 
+* Fix the error message of umple compiler, however it seems that the complier using by local umpleonline. However I copy the umple.jar under ..\umpleonline\scripts it works as expected. 
 
 **2017-9-19**
 **Meeting update**
