@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-09
+#### Tasks
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Began my investigation into this issue, checked out the branch needed.
+* I am a bit confused as to the scope of this task and will bring it up at tomorrow's meeting. Primarily, I don't get what this ExceptionDumper function is supposed to do. I have never worked on a debugger before so I am going to need to learn how this relates to debugging.
+
 ### 2017-10-07
 #### Tasks
 **[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
