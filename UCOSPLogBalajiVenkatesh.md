@@ -19,4 +19,23 @@ Please record entries in reverse chronological order
 no issues. Umple executable worked as expected with no issues.
 - Explored open issues on github.
 
+### September 18, 2017 - September 20, 2017
+- Explored the code base and familiarised myself with the architecture.
+
+### September 22,2017 - September 24, 2017
+#### Code Sprint
+- Started work on issue#322. 
+- Explored how the grammar, parser and code generator work and started expanding them to support the new feature.
+
+### September 26, 2017 - September 29, 2017
+- Noticed that removing const from attribute grammar caused test cases to fail. The parser was not picking up the internal keyword in the constant declaration in the way I defined it. 
+- Redefined the grammar and changed the parser to fix the issue pointed out above.
+- Tested the use case and it was satisfied. Created a pull request for Issue#322.
+
+### October 3, 2017 - October 5, 2017
+- Was assigned the project of migrating the build system to Gradle.
+- Fixed merge conflicts and some other issues( some test cases where failing ) with pull request.
+- Started familiarising myself with Gradle.
+
+
 
