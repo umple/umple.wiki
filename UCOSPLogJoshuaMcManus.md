@@ -4,6 +4,15 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-10
+#### Tasks
+**[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
+* I went through the code some more, but some changes were made and when I rebased my branch the way the traits are handled is different. I have emailed Vahdat about this and hopefully he can help me understand what was changed.
+   * I found a way to get it to work with the way I believed the code used to behave, but now it seems that when the traits' associations are applied to the classes, they are not added to the model level and only to a list of associationVariables, not even the list of associations, within the classes. 
+
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* I've begun stepping through the program and it appears that the current implementation is iterating through the java file looking for a line matching a certain format. I think this might be outdated and so changing this is what I am going to start with.
+
 ### 2017-10-09
 #### Tasks
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
