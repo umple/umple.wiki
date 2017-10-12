@@ -5,7 +5,9 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### Date
-
+**2017-10-11**
+* Finish update to umple user manual and added example for new syntax of association class
+* Start working on JointJS, read through the code, try to fix some rendering problem to have better graph display
 **2017-10-8**
 * Finished the implementation on association class issue related to [1058](https://github.com/umple/umple/issues/1058). Tests were added. PR waiting for review.
 * Start working on issue [600](https://github.com/umple/umple/issues/600). Read through recent comment, getting familiar with the project.
