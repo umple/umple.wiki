@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-12
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Updated the regex expression to match the "// line ## "FILEPATH"" expressions placed before each custom function made in the java files.
+* Made a bunch of other functionality changes to get it to pick up the right umple lines for simple cases.
+* I'm having troubles creating an umple file with multiple classes in it, I keep getting unrecognized symbols when trying to reference them in my functions. I assume I'm doing something dumb and it's an easy fix, but I do notice that the auto-generated methods for the umple class that isn't properly linked has incorrect line numbers since the functions aren't defined in the umple file itself. I will have to investigate how to solve this more deeply later.
+
 ### 2017-10-10
 #### Tasks
 **[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
