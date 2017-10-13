@@ -8,8 +8,8 @@ Please record entries in reverse chronological order
 
 ***2017-10-12***
 
-* Fix render Class box with Attributes
- * Fix input element height, the one using before cannot display some attribute text completely(e.g. String)
+* Fix render Class box with Attribute
+* Fix input element height, the one using before cannot display some attribute text completely(e.g. String)
 * Fix Class box height, it used to render the box too thick
 * Fix break line between class name and attribute, used to be too thick
 * Add margin to the class name input, it used to overlay with class icon
