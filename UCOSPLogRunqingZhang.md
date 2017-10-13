@@ -6,6 +6,15 @@ Please record entries in reverse chronological order
 
 ### Date
 
+***2017-10-12***
+
+* Fix render Class box with Attributes
+ * Fix input element height, the one using before cannot display some attribute text completely(e.g. String)
+* Fix Class box height, it used to render the box too thick
+* Fix break line between class name and attribute, used to be too thick
+* Add margin to the class name input, it used to overlay with class icon
+* Cosmetic fixing (typo) on inline comment
+
 **2017-10-11**
 * Finish update to umple user manual and added example for new syntax of association class
 * Start working on JointJS, read through the code, try to fix some rendering problem to have better graph display
