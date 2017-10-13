@@ -14,6 +14,7 @@ Please record entries in reverse chronological order
 * Fix break line between class name and attribute, used to be too thick
 * Add margin to the class name input, it used to overlay with class icon
 * Cosmetic fixing (typo) on inline comment
+* As discussed in meeting, I will make a PR soon after I check nothing breaks with the changes
 
 **2017-10-11**
 * Finish update to umple user manual and added example for new syntax of association class
