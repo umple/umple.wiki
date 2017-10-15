@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 #### Tasks
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Continued investigating the issues with my stack tracing. I spent quite a while trying to figure out how to compile java code that references multiple classes, but I am still getting a symbol not found error. I tried copying one of the online examples and had the same issue with any association. I will bring this up in the meeting on Tuesday.
-* I noticed that there are "before" and "after" statements that inject code into Umple generated code. My current method almost works with these statments, they are just off by one line - will fix this. But I noticed in the wiki that there are plans to allow "before" and "after" statements  to work on user-defined methods as well. I'm not sure how to handle this is the future.
+* I noticed that there are "before" and "after" statements that inject code into Umple generated code. I updated my code to work in these situations, but I noticed in the wiki that there are plans to allow "before" and "after" statements to work on user-defined methods as well. I'm not sure how to handle this is the future.
 
 **[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
 * I looked over the changes Vahdat reverted to and everything looks good. I will rebase my code as soon as he merges the changes. I should be able to generate the coordinates and json for the associations now that they are part of the model.
