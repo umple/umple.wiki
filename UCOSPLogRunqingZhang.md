@@ -6,7 +6,13 @@ Please record entries in reverse chronological order
 
 ### Date
 
-***2017-10-12***
+**2017-10-15**
+* Add a new PR on the modification I made to fine tuning rendering.
+* Looking into implementing feature that will make moving the association in the graph updating the umple code (trying a first approach today)
+* Did not find JointJs State option (in a branch?)
+
+
+**2017-10-12**
 
 * Fix render Class box with Attribute
 * Fix input element height, the one using before cannot display some attribute text completely(e.g. String)
