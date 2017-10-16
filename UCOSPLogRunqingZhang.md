@@ -9,7 +9,7 @@ Please record entries in reverse chronological order
 **2017-10-15**
 * Add a new PR on the modification I made to fine tuning rendering.
 * Looking into implementing feature that will make moving the association in the graph updating the umple code
-+ implemented first approach by adding new action to on(cell:pointerdown) and on(cell:pointerup), however there is a problem that clicking the remove button is also pick by theses two on(event), find or propose walk around to this problem.
+* implemented first approach by adding new action to on(cell:pointerdown) and on(cell:pointerup), however there is a problem that clicking the remove button is also pick by theses two on(event), find or propose walk around to this problem tomorrow.
 * Did not find JointJs State option (in a branch?)
 
 
