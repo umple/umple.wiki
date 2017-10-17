@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ### Date
 
 **2017-10-15**
-* After a few experiment and investigation, I think the best way to fix the problem is by adding a new action that will modify the current association in the cell (source, target) then update the umple code.
+* After a few experiment and investigation, I think the best way to fix the problem might be by adding a new action that will modify the current association in the cell (source, target) then update the umple code.
 * Currently I'm trying using remove on pointerdown, add on pointerup, but it is causing issue mentioned earlier, I will still try to figure if there is a way to avoid this, if not I will start implementing the feature above.
 
 **2017-10-15**
