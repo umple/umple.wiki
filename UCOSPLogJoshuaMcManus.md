@@ -3,6 +3,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+
+### 2017-10-15
+#### Tasks
+**[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
+* Pulled in the changes made by Vahdat. Verified that his changes allowed my code to work.
+* Tested the changes and added two new tests. While creating the tests I noticed that the classes are all created in a vertical line by default in UmpleOnline, making it difficult to see the associations? Is this normal? The sample code in UmpleOnline doesn't do this, but I'm guessing there is something hidden in the backend to control this.
+* Created a PR
+
 ### 2017-10-15
 #### Tasks
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
