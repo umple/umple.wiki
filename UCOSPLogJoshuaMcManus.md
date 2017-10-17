@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-### 2017-10-15
+### 2017-10-16
 #### Tasks
 **[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
 * Pulled in the changes made by Vahdat. Verified that his changes allowed my code to work.
