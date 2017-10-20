@@ -13,6 +13,40 @@ Please record entries in reverse chronological order
 </tr>
 
 <tr>
+<td> 18/10/2017 </td>
+<td> <ul>
+<li> Travis semantics finalised </li>
+<li> Published PR for testing and approval </li>
+</ul> </td>
+<td> <ul>
+<li> Monitor production to make sure it works </li>
+<li> Plan next steps </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 15/10/2017 </td>
+<td> <ul>
+<li> First implementation of Travis build </li>
+<li> Issue 1081 is resolved and no longer blocks 901 </li>
+</ul> </td>
+<td> <ul>
+<li> Discuss Travis build semantics and policy </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 07/10/2017 </td>
+<td> <ul>
+<li> Integrated Docker image build into Ant </li>
+<li> Updated and refined some image components </li>
+</ul> </td>
+<td> <ul>
+<li> Automate the build process; probably use Travis </li>
+</ul> </td>
+</tr>
+
+<tr>
 <td> 29/09/2017 </td>
 <td> <ul>
 <li> Docker container implementation has progressed; basic functionality works
