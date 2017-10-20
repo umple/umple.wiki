@@ -4,6 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### 2017-10-19
+#### Tasks
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Verified that the compilation traceback works for state machines. Will need to conduct more in depth tests later, though.
+* Began investigating the issue with the run-time traceback:
+  * I found the point that was causing the values to be off by one, changed the values
+  * Not sure what the umpleLengths are supposed to be representing in the UmpleSourceData class, but I know that that is the other issue with outputting the proper Umple lines. I will investigate more this weekend. 
+
 ### 2017-10-16
 #### Tasks
 **[1101](https://github.com/umple/umple/issues/1101)** Umple json generation fails
