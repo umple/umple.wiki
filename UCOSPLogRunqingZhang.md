@@ -6,7 +6,13 @@ Please record entries in reverse chronological order
 
 ### Date
 
-**2017-10-15**
+**2017-10-23**
+* The last week I was experimenting and investigating ways to implementation of allowing user to edit associations in JointJs graph
+* The most proper event to catch is paper.on(link:disconnect) and (link:connect) which will return both old vertices and new vertices as parameter of call back function.
+* The most proper action code I am currently using is remove and add. From my understanding that current editAssociation will need to use two class name to identify the Association it is editing so we cannot use that to update (work flow will be remove->add->update model association index)
+* However in further debugging, I found that the remove action stop working after a few add and remove, this week I will first investigate into this issue before any further implementation on editing association
+
+**2017-10-16**
 * After a few experiment and investigation, I think the best way to fix the problem might be by adding a new action that will modify the current association in the cell (source, target) then update the umple code.
 * Currently I'm trying using remove on pointerdown, add on pointerup, but it is causing issue mentioned earlier, I will still try to figure if there is a way to avoid this, if not I will start implementing the feature above.
 
