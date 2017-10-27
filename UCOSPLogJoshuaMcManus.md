@@ -3,8 +3,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-10-26
+#### Tasks
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* There were still some issues that I found with the type B error printing that I came across while creating tests. I spent a while fixing those and confirming that everything works.
+* I wrote out a bunch of things that I want to test, not actually implementing them yet. I don't know exactly where to put them so I've left a question on the GitHub page.
+* The changes that I have made are rebased and pushed to remote so others can look at it if they want. It is still under the branch CL-StackTraceUmple
 
-### 2017-10-19
+### 2017-10-21
 #### Tasks
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * UmpleLengths is supposed to be the length of the function (how many LOC), but it was always returning 3. I have fixed this and the traceback appears to be working correctly now.
