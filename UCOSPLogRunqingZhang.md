@@ -6,6 +6,33 @@ Please record entries in reverse chronological order
 
 ### Date
 
+**2017-10-26**
+* Further investigation on the problem of deleting association in JointJs, it does not work on a simplest case
+```
+class NewClass1
+{
+}
+
+class NewClass2
+{
+  * -- * NewClass1;
+}
+```
+However, it works correctly on
+```
+class NewClass1
+{
+  * -- * NewClass2;
+}
+
+class NewClass2
+{
+}
+```
+I think this implies that the error is not really a race condition.
+
+* As discussed in the meeting, I will implement in a new action that modifies association ends after fixing the issue with remove
+
 **2017-10-23**
 * The last week I was experimenting and investigating ways to implementation of allowing user to edit associations in JointJs graph
 * The most proper event to catch is paper.on(link:disconnect) and (link:connect) which will return both old vertices and new vertices as parameter of call back function.
