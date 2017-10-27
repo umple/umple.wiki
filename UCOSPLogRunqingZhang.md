@@ -6,6 +6,10 @@ Please record entries in reverse chronological order
 
 ### Date
 
+**2017-10-27**
+* After some investigation, I found the problem is actually cause by umplesync. In the buggy case described below, the association generate by JointJs graph is ` NewClass2_NewClass1 `, where the parser remove operation is trying to find association with name ` NewClass1_NewClass2 `. This inconsistency will cause the remove operation incorrectly skip the association.
+* Debug will start ASAP
+
 **2017-10-26**
 * Further investigation on the problem of deleting association in JointJs, it does not work on a simplest case
 ```
