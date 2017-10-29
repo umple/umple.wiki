@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-10-29
+#### Tasks
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Spent a fair amount of time working on tests for the runtime errors, and I believe that these tests are not possible in Junit either. The reason for this is that Junit handles all thrown exceptions in a function, which means that our custom UncaughtExceptionHandler is ignored, thus the output cannot be tested.
+   * I'll continue looking into this as well, but I believe a full set of integration tests are required instead. That's the only way we'll be able to test the full procedure of parsing -> compiling handling -> runtime error handling
+
 ### 2017-10-28
 #### Tasks
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
