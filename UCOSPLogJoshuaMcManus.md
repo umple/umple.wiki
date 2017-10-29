@@ -12,7 +12,7 @@ Please record entries in reverse chronological order
 ### 2017-10-28
 #### Tasks
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
-* Configured the testbed tests to use another set of tests for the runtime exceptions. Wrote a few tests just to verify it works.
+* Configured the testbed tests to use another set of tests for the runtime exceptions. Wrote a few tests that I will verify work tomorrow.
 * Investigated how to write tests for the compile time tests. I'm fairly certain that I won't be able to use testbed tests here since the build file for testbed precompiles all of the java before trying to run all of the tets. In large applications these types of errors are normally caught by integration tests, which test the whole process. I think this is what the testbed tests are trying to do, but I can't immediately find a solution.
    * I'm going to focus on the runtime errors for now and will ask about the compile-time errors during our meeting since it's not blocking me.
 
