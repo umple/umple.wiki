@@ -8,6 +8,7 @@ Please record entries in reverse chronological order
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Spent a fair amount of time working on tests for the runtime errors, and I believe that these tests are not possible in Junit either. The reason for this is that Junit handles all thrown exceptions in a function, which means that our custom UncaughtExceptionHandler is ignored, thus the output cannot be tested.
    * I'll continue looking into this as well, but I believe a full set of integration tests are required instead. That's the only way we'll be able to test the full procedure of parsing -> compiling handling -> runtime error handling
+* Also, while going through some of the tests that I wrote I found an issue with the code that generates the "line ## "FILENAME"" for before/after statements. Normal user defined functions have line numbers defining the first line in an umple file that the function starts, but in before/after statements the line number is the line where the function is defined. I'm not yet sure if this is something that I caused, or is an existing issue. Will investigate.
 
 ### 2017-10-28
 #### Tasks
