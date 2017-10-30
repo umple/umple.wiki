@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 
 ### Date
 
+**2017-10-30**
+* Last weekend I fixed the issue that Association failed to removed from code if it is removed from the graph
+* Fist approach is done by modifying the complier, however it fail some test that expected it works the old way. Thus For consistency, I force the JJs to name association the way compiler is expecting.
+* Now I will focus more on implement the new action that allows modifying association end
+
 **2017-10-27**
 * After some investigation, I found the problem is actually cause by umplesync. In the buggy case described below, the association generate by JointJs graph is ` NewClass2_NewClass1 `, where the parser remove operation is trying to find association with name ` NewClass1_NewClass2 `. This inconsistency will cause the remove operation incorrectly skip the association.
 * Debug will start ASAP
