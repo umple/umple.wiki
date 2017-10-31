@@ -37,5 +37,9 @@ no issues. Umple executable worked as expected with no issues.
 - Fixed merge conflicts and some other issues( some test cases where failing ) with pull request.
 - Started familiarising myself with Gradle.
 
+### October 26, 2017 - October 28, 2017
+- worked on adding requested test case for the pull request.
+
+
 
 
