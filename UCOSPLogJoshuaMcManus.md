@@ -3,6 +3,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-10-31
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* We discussed the issue of testing during our meeting today and concluded that I will in fact need to create a new testing methodology to test the console output. This will certainly take a fair amount of time as I don't have any experience doing this from the ground up.
+
+**[1128](https://github.com/umple/umple/issues/1128)** Before / After code injection line numbers differ from user defined methods
+* I created this issue today after verifying with Tim and Vahdat that the line number output for code injections is incorrect. This is required to be completed before I can fully complete issue 882.
+* I've made the changes and didn't receive any errors when testing. I was expecting to fail at least one or two tests which verify the output is correct. I suppose this was never done, so I'll make some tests myself and add it to my commit.
+
 ### 2017-10-29
 #### Tasks
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
