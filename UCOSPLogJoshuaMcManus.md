@@ -11,7 +11,8 @@ Please record entries in reverse chronological order
 **[1128](https://github.com/umple/umple/issues/1128)** Before / After code injection line numbers differ from user defined methods
 * I created this issue today after verifying with Tim and Vahdat that the line number output for code injections is incorrect. This is required to be completed before I can fully complete issue 882.
 * I've made the changes and didn't receive any errors when testing. I was expecting to fail at least one or two tests which verify the output is correct.
-* After creating some tests to test the output, I realized that there is in fact another bug in the code that I have to fix before I can proceed; If two before/after statements reference the same method, then only one has a line number comment generated. I updated the GitHub issue.
+* After creating some tests to test the output, I realized that there is in fact another bug in the code; if two before/after statements reference the same method, then only one has a line number comment generated. I updated the GitHub issue.
+* I created a PR for all the changes that I made today fixing this issue.
 
 
 ### 2017-10-29
