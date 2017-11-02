@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 ### 2017-10-31
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * We discussed the issue of testing during our meeting today and concluded that I will in fact need to create a new testing methodology to test the console output. This will certainly take a fair amount of time as I don't have any experience doing this from the ground up.
-* I've also noticed that you can in fact inject code into custom functions. This will break the current method since there is no way to determine where the original code starts, and where the injected code ends. I will likely need to enhance the "// line ## <file>" comment made above _after_ statements. I will handle issue 1128 first.
+* I've also noticed that you can inject code into custom functions. This will break the current method since there is no way to determine where the original code starts, and where the injected code ends. I will likely need to enhance the "// line ## <file>" comment made above _after_ statements. I will handle issue 1128 first.
 
 **[1128](https://github.com/umple/umple/issues/1128)** Before / After code injection line numbers differ from user defined methods
 * I created this issue today after verifying with Tim and Vahdat that the line number output for code injections is incorrect. This is required to be completed before I can fully complete issue 882.
