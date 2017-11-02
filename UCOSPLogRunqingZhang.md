@@ -6,8 +6,13 @@ Please record entries in reverse chronological order
 
 ### Date
 
+**2017-11-3**
+* Added a new feature that after user to modifying the association link [#1127](https://github.com/umple/umple/issues/1127)
+* I am starting working on making JJS diagram fully functional
+
+
 **2017-10-30**
-* Last weekend I fixed the issue that Association failed to removed from code if it is removed from the graph
+* Last weekend I fixed the issue that Association failed to removed from code if it is removed from the graph issue [#1125](https://github.com/umple/umple/issues/1125)
 * Fist approach is done by modifying the complier, however it fail some test that expected it works the old way. Thus For consistency, I force the JJs to name association the way compiler is expecting.
 * Now I will focus more on implement the new action that allows modifying association end
 
