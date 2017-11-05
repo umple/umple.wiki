@@ -7,6 +7,11 @@ Please record entries in reverse chronological order
 ### Date
 
 **2017-11-3**
+* Start improving JointJs State machine
+* Currently I am working on making the JointJs state machine to be a separate option under option list, however, I kind of stuck right now as the event does not hooked to the button.
+* After fixing this issue, I will start implementing new feature that allows modification of JointJs state diagram to update corresponding umple cd=ode 
+
+**2017-11-3**
 * Added a new feature that after user to modifying the association link [#1127](https://github.com/umple/umple/issues/1127)
 * I am starting working on making JJS diagram fully functional
 
