@@ -40,6 +40,14 @@ no issues. Umple executable worked as expected with no issues.
 ### October 26, 2017 - October 28, 2017
 - worked on adding requested test case for the pull request.
 
+### Nov 1
+- Added test case for code generation for Issue#322, Test case passed on full build.
+
+### Nov 4 - Nov 5
+- Refactored the compiler to use "internal const" wherever "private static final" occurs.
+- Build failed. Problem is with "Token.isValidIdentifier"
+- Worked on resolving the problem with no success.
+
 
 
 
