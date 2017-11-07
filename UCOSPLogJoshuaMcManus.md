@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-11-04
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Began creating tests for Type A issues. Each test creates a subprocess which then makes a call to the command line to build umple files outside of the main src folder (so they won't be precompiled prior to testing). The tests then intercept the output and checks against a txt file to verify they are correct. These tests use JUnit so they will all be called when the testbed tests are called.
+  * I am still having the same issue as I was the past couple weeks where I am getting an error saying the file cannot be read. I asked Runqing to test my code and he's receiving the same issue, so I don't think it's an environment issue. The result of this is that I will likely need to modify the way Java files are opened.
+
 ### 2017-10-31
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * We discussed the issue of testing during our meeting today and concluded that I will in fact need to create a new testing methodology to test the console output. This will certainly take a fair amount of time as I don't have any experience doing this from the ground up.
