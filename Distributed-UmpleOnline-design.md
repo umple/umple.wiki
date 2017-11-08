@@ -33,4 +33,4 @@ Some alternatives:
   - Disadvantages: non-standard API, risk of vendor lock-in
 - Distributed Docker Volumes
   - Advantages: in principle, may require the least in terms of modification to UmpleOnline code
-  - Disadvantages: requires special OS drivers, may suffer from UmpleOnline's current obliviousness to concurrency
+  - Disadvantages: requires special OS drivers, may suffer from UmpleOnline's current obliviousness to concurrency, requires Docker
