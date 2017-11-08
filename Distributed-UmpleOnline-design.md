@@ -1,0 +1,36 @@
+As it is, we have a Docker container that runs UmpleOnline but does not have a proper persistent storage implementation. The reason UmpleOnline makes persistent storage difficult is that it stores any and all data directly to the server's file system in the same directory `ump/`, mixing semi-permanent user data, scratch files, documentation and example code.
+
+A distributed UmpleOnline must replicate properly. Here are the principal concerns surrounding that:
+- All distributed copies of UmpleOnline must provide the same response to the same query
+- UmpleOnline must work under load balancing
+- UmpleOnline must, as much as possible, be resilient to spontaneous hardware and software failure such that if an instance dies, becomes unresponsive or disappears another can take its place
+
+Current suggestion is to have UmpleOnline store the model source along with enough metadata to regenerate the appropriate compilation outputs in a centralised database of some kind. If one instance of UmpleOnline gets a request for data it doesn't have, it can then fetch that data from the database and serve the result. This fulfills the requirement that all UmpleOnlines provide the same response to the same query, and as a result UmpleOnline should be resilient to both load balancing and spontaneous failure.
+
+## Detailed breakdown of operations
+
+- Keep all the existing lookup code so old data stores still work
+- If some configuration is present (maybe an environment variable, credentials, etc), do the following for a set of containers running across a cloud network:
+  - If a certain directory is requested, look it up according to the old rules (and in a folder like `ump/data` where we would keep "new" things)
+  - If it is not found, look it up on a storage system and download it into a folder under `ump/data`
+  - Perform the request as usual
+  - Back up the resulting model and any metadata to the storage system
+
+## How to store distributed data
+
+Currently, it is suggested that distributed UmpleOnline instances interface with a SQL server (maybe Postgres). This has several advantages:
+- As an interface, SQL is very mature and basic uses of it are portable across a wide variety of database servers. It is also built into PHP.
+- Any compliant SQL server supports ACID transactions, nullifying the various concurrency concerns (#1122 is a known issue) surrounding UmpleOnline's current filesystem-based storage
+- Several SQL servers are well-supported out of the box by Docker, and as a result an assembly of UmpleOnline and a SQL server is fairly trivial to package and distribute
+- Since SQL databases support sophisticated optimisations, using an SQL database may be faster in some of our use cases than the current filesystem store (not accounting for network overhead which can be mitigated by well-designed queries and good practice).
+
+Some alternatives:
+- CouchDB:
+  - Advantages: optimised for high volume data volume, very sophisticated replication and reliability
+  - Disadvantages: uses a specialised REST/JSON API, may have a higher engineering cost
+- Amazon S3:
+  - Advantages: deals with replication and large-scale storage automatically, vendor support
+  - Disadvantages: non-standard API, risk of vendor lock-in
+- Distributed Docker Volumes
+  - Advantages: in principle, may require the least in terms of modification to UmpleOnline code
+  - Disadvantages: requires special OS drivers, may suffer from UmpleOnline's current obliviousness to concurrency
