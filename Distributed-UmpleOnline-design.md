@@ -24,6 +24,8 @@ Currently, it is suggested that distributed UmpleOnline instances interface with
 - Several SQL servers are well-supported out of the box by Docker, and as a result an assembly of UmpleOnline and a SQL server is fairly trivial to package and distribute
 - Since SQL databases support sophisticated optimisations, using an SQL database may be faster in some of our use cases than the current filesystem store (not accounting for network overhead which can be mitigated by well-designed queries and good practice).
 
+_TL: SQL has the disadvantage of requiring a schema. I anticipate allowing multiple umple files to co-exist and be editable by tabs. I want to do this soon. Also I anticipate other changes where files would need to be backed up to the DB. I think we should try to exoeriment with S3 first (below)_
+
 Some alternatives:
 - CouchDB:
   - Advantages: optimised for high volume data volume, very sophisticated replication and reliability
@@ -32,5 +34,5 @@ Some alternatives:
   - Advantages: deals with replication and large-scale storage automatically, vendor support
   - Disadvantages: non-standard API, risk of vendor lock-in
 - Distributed Docker Volumes
-  - Advantages: in principle, may require the least in terms of modification to UmpleOnline code
-  - Disadvantages: requires special OS drivers, may suffer from UmpleOnline's current obliviousness to concurrency, requires Docker
+  - Advantages: in principle, may require the least in terms of modification to UmpleOnline code. _TL: This is a major advantage. In fact, it might be possible to do this without special drivers by using. Fuse [https://github.com/s3fs-fuse/s3fs-fuse/wiki/Fuse-Over-Amazon](https://github.com/s3fs-fuse/s3fs-fuse/wiki/Fuse-Over-Amazon). [See also](https://cloud.netapp.com/blog/amazon-s3-as-a-file-system)_
+  - Disadvantages: requires special OS drivers, may suffer from UmpleOnline's current obliviousness to concurrency, requires Docker. _TL May be worth experimenting with it regardless, even for a single instance_
