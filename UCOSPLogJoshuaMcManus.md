@@ -3,6 +3,15 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-11-09
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Continued creating tests. Made a bunch of corner case tests, found a number of issues that are going to need to be addressed.
+#### Issues
+* Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)
+* Statemachines with an error defined in the "do" statement outputs the wrong umple line because the Java source that is generated never writes a // line ## directive. (explained in more detail in the Github issue)
+* Injecting a before statement into custom code, with the custom code containing an error (not the before statement), the wrong output line is produced since there is no way to determine where the before statement ends and the custom code begins.
+* I am receiving the same error as I was before where two classes in a single umple file that interact with one another cannot find each other when generated and compiled into Java (Object not found exception). I will investigate this further as it's probably just a config issue, rather than an issue with the debugging code.
+
 ### 2017-11-04
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Began creating tests for Type A issues. Each test creates a subprocess which then makes a call to the command line to build umple files outside of the main src folder (so they won't be precompiled prior to testing). The tests then intercept the output and checks against a txt file to verify they are correct. These tests use JUnit so they will all be called when the testbed tests are called.
