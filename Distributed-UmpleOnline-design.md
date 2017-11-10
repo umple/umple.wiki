@@ -16,6 +16,14 @@ Current suggestion is to have UmpleOnline store the model source along with enou
   - Perform the request as usual
   - Back up the resulting model and any metadata to the storage system
 
+_TL: So let's say someone opens two browser windows on the same data. Now what happens. Case 1: They are pointing to the same instance of the data. Browser a makes changes; it backs up to storage system. Browser b, however doesn't know anything has happened and doesn't know to reload from the file on disk; any attempt to generate code, however, will generate code from the data that browser a saved, but any attempt to edit will overwrite the data browser a edited. Case 2: They are pointing two different instances of the data. Similar problem; the data gets saved where browser a is pointing 2, but browser b data does not get touched. This time any attempt to generate code will not generate from what browser a saved; and any attempt to edit will overwrite the central store_
+
+_TL: The only way to overcome this would require: 1) As a minimum some mechanism to check for changes and reload if needed whenever a browser window gets focus. But even this wouldn't be as good as Google Docs, where changes appear dynamically. I am looking at together.js to see if we could use it. 2) The check for changes would have to check the disk and also the database if there is one._
+
+_TL: See also my other comments about schema below._
+
+
+
 ## How to store distributed data
 
 Currently, it is suggested that distributed UmpleOnline instances interface with a SQL server (maybe Postgres). This has several advantages:
