@@ -12,7 +12,7 @@ Please record entries in reverse chronological order
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Continued creating tests. Made a bunch of corner case tests, found a number of issues that are going to need to be addressed.
 #### Issues
-~~1. Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)~~
+1. ~~Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)~~
 
 2. Statemachines with an error defined in the "do" statement outputs the wrong umple line because the Java source that is generated never writes a // line ## directive. (explained in more detail in the Github issue)
 3. Injecting a before statement into custom code, with the custom code containing an error (not the before statement), the wrong output line is produced since there is no way to determine where the before statement ends and the custom code begins.
