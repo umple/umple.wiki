@@ -7,6 +7,7 @@ Please record entries in reverse chronological order
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Added 3 more tests to cover more scenarios. Each test seems to add ~1 second to the build-time, so I think this is enough tests. I might try to remove some and give the existing ones more than one error. This will be handled once everything works, though.
 * Fixed issue 1. Not going to bother to create a separate PR for this since it was just 3 lines of code that needed to be modified and it's not really a bug that affects any other part of the system.
+* Fixed issue 2. Created a PR: https://github.com/umple/umple/pull/1135 since I was modifying some tests and was adding something to the outputted code.
 
 ### 2017-11-09
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
@@ -14,7 +15,8 @@ Please record entries in reverse chronological order
 #### Issues
 1. ~~Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)~~
 
-2. Statemachines with an error defined in the "do" statement outputs the wrong umple line because the Java source that is generated never writes a // line ## directive. (explained in more detail in the Github issue)
+2. ~~Statemachines with an error defined in the "do" statement outputs the wrong umple line because the Java source that is generated never writes a // line ## directive. (explained in more detail in the Github issue)~~
+
 3. Injecting a before statement into custom code, with the custom code containing an error (not the before statement), the wrong output line is produced since there is no way to determine where the before statement ends and the custom code begins.
 4. I am receiving the same error as I was before where two classes in a single umple file that interact with one another cannot find each other when generated and compiled into Java (Object not found exception). I will investigate this further as it's probably just a config issue, rather than an issue with the debugging code.
 
