@@ -20,6 +20,10 @@ _TL: So let's say someone opens two browser windows on the same data. Now what h
 
 _TL: The only way to overcome this would require: 1) As a minimum some mechanism to check for changes and reload if needed whenever a browser window gets focus. But even this wouldn't be as good as Google Docs, where changes appear dynamically. I am looking at together.js to see if we could use it. 2) The check for changes would have to check the disk and also the database if there is one._
 
+_Finn: Interesting, I hadn't considered that possibility. I've looked into together.js but am not hopeful - since we would then have two different systems (the Together server and UmpleOnline) synchronising the same data, I imagine it would just break the problem you described above into smaller parts which would crop up whenever there was network lag and the older version pressed "compile" before Together.js got round to updating it._
+
+_Finn: I suppose the other issue is that this whole concurrent editing thing is getting out of scope compared to allowing horizontal scaling of UmpleOnline. It's really a whole other issue, perhaps worth considering separately. I can think of conceptually better ways to get around this but they would require large-scale refactors and some fundamental changes to how UmpleOnline handles requests._
+
 _TL: See also my other comments about schema below._
 
 
@@ -33,6 +37,10 @@ Currently, it is suggested that distributed UmpleOnline instances interface with
 - Since SQL databases support sophisticated optimisations, using an SQL database may be faster in some of our use cases than the current filesystem store (not accounting for network overhead which can be mitigated by well-designed queries and good practice).
 
 _TL: SQL has the disadvantage of requiring a schema. I anticipate allowing multiple umple files to co-exist and be editable by tabs. I want to do this soon. Also I anticipate other changes where files would need to be backed up to the DB. I think we should try to exoeriment with S3 first (below)_
+
+_Finn: You raise a valid point about making sure the system is extensible for the sake of future plans. I didn't know about the tabs idea. I would however note that formal SQL schema or no, any system we put in place will have an interface and any work that breaks prior assumptions will require corresponding assumptions. Whether this is done formally via SQL or by juggling subfolders seems like the same kind of thing to me, give or take the affordances, advantages, disadvantages of each specific technology._
+
+_Finn: If we are OK with locking ourselves into S3, sure trying to use FUSE sounds interesting. I shied away from platform-specific tools like that in my initial search - the links you posted look a lot more workable than the generic tools I found previously. Regarding concurrent access from multiple instances, I can have a look at file locking in issue 1122, it should at least limit the problems to those you highlighted above rather than causing random data loss and file corruption. We will also have to move UmpleOnline's data storage into a subfolder, or the mounts will not work well with the documentation, etc..._
 
 Some alternatives:
 - CouchDB:
