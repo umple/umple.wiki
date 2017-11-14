@@ -24,6 +24,53 @@ Please record entries in reverse chronological order
 </ul> </td>
 </tr>
 
+
+<tr>
+<td> 14/11/2017 </td>
+<td> <ul>
+<li> Respond to comments on issue 1123 </li>
+<li> Propose implementation for 1124 </li>
+</ul> </td>
+<td> <ul>
+<li> Further 1123 discussion </li>
+<li> Implement PR for 1124 </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 7/11/2017 </td>
+<td> <ul>
+<li> Refine comments on issue 1123 </li>
+<li> Initial reading on issue 1122 </li>
+</ul> </td>
+<td> <ul>
+<li> Further 1123 discussion </li>
+<li> Further 1122 reading </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 27/10/2017 </td>
+<td> <ul>
+<li> Initial research on issue 1123 </li>
+</ul> </td>
+<td> <ul>
+<li> Continue discussion on issue 1123 </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 18/10/2017 </td>
+<td> <ul>
+<li> Travis semantics finalised </li>
+<li> Published PR for testing and approval </li>
+</ul> </td>
+<td> <ul>
+<li> Monitor production to make sure it works </li>
+<li> Plan next steps </li>
+</ul> </td>
+</tr>
+
 <tr>
 <td> 15/10/2017 </td>
 <td> <ul>
