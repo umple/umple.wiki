@@ -4,6 +4,11 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ### 2017-11-11
+**[1134](https://github.com/umple/umple/issues/1134)** No Umple // line traceback for State Machine do statements
+* Fixed an issue with the tests where the filepath generated in the // line comment varied between Eclipse and command line builds. This was because there was a specified namespace. I fixed this by modifying an existing test which did not have a namespace specified.
+
+
+### 2017-11-11
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Added 3 more tests to cover more scenarios. Each test seems to add ~1 second to the build-time, so I think this is enough tests. I might try to remove some and give the existing ones more than one error. This will be handled once everything works, though.
 * Fixed issue 1. Not going to bother to create a separate PR for this since it was just 3 lines of code that needed to be modified and it's not really a bug that affects any other part of the system.
