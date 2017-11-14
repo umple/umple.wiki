@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 
 ### Date
 
+**2017-11-13**
+* Implemented and tested add new and delete transition action of umple sync
+* Start working on new action allows editing states, transition labels
+* After that I will hook those up with umple online and a few UI improvement for JointJS state diagram
+
 **2017-11-4**
 * Start improving JointJs State machine
 * Currently I am working on making the JointJs state machine to be a separate option under option list, however, I kind of stuck right now as the event does not hooked to the button.
