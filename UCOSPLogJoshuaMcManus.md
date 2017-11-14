@@ -3,7 +3,7 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-### 2017-11-11
+### 2017-11-12
 **[1134](https://github.com/umple/umple/issues/1134)** No Umple // line traceback for State Machine do statements
 * Fixed an issue with the tests where the filepath generated in the // line comment varied between Eclipse and command line builds. This was because there was a specified namespace. I fixed this by modifying an existing test which did not have a namespace specified.
 
