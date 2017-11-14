@@ -13,19 +13,6 @@ Please record entries in reverse chronological order
 </tr>
 
 <tr>
-<td> 18/10/2017 </td>
-<td> <ul>
-<li> Travis semantics finalised </li>
-<li> Published PR for testing and approval </li>
-</ul> </td>
-<td> <ul>
-<li> Monitor production to make sure it works </li>
-<li> Plan next steps </li>
-</ul> </td>
-</tr>
-
-
-<tr>
 <td> 14/11/2017 </td>
 <td> <ul>
 <li> Respond to comments on issue 1123 </li>
