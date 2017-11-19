@@ -8,6 +8,9 @@ Please record entries in reverse chronological order
 * Had some problems merging in the changes to my local git repo, that took a while to resolve but everything looks fine now.
 * Modified the traceback to respond to the new comment at the end of injected code. Added one more test to validate code with multiple injections into a custom code block.
 
+#### New Issues
+I came across a bug in in the after injection code while testing my work ([#1144](https://github.com/umple/umple/issues/1153)). An inject after statement will inject the code after any line that contains "return", not just the actual *return* line. I have verified that this issue exists on the master branch and not something that I created while working on my issues.
+
 ### 2017-11-12
 **[1134](https://github.com/umple/umple/issues/1134)** No Umple // line traceback for State Machine do statements
 * Fixed an issue with the tests where the filepath generated in the // line comment varied between Eclipse and command line builds. This was because there was a specified namespace. I fixed this by modifying an existing test which did not have a namespace specified.
