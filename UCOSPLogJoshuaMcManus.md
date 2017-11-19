@@ -3,10 +3,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-11-19
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Had some problems merging in the changes to my local git repo, that took a while to resolve but everything looks fine now.
+* Modified the traceback to respond to the new comment at the end of injected code. Added one more test to validate code with multiple injections into a custom code block.
+
 ### 2017-11-12
 **[1134](https://github.com/umple/umple/issues/1134)** No Umple // line traceback for State Machine do statements
 * Fixed an issue with the tests where the filepath generated in the // line comment varied between Eclipse and command line builds. This was because there was a specified namespace. I fixed this by modifying an existing test which did not have a namespace specified.
-
 
 ### 2017-11-11
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
