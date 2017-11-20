@@ -17,6 +17,10 @@ I began investigating the 4th issue with the tests mentioned below. The problem 
 #### New Issues
 I came across a bug in in the after injection code while testing my work ([#1144](https://github.com/umple/umple/issues/1153)). An inject after statement will inject the code after any line that contains "return", not just the actual *return* line. I have verified that this issue exists on the master branch and not something that I created while working on my issues.
 
+### 2017-11-16
+**[1143](https://github.com/umple/umple/issues/1143) Add comment to end of inject statements
+* Completed this issue and created a PR for the change. This was necessary to do in order to perform a traceback of code injected into a custom function.
+
 ### 2017-11-12
 **[1134](https://github.com/umple/umple/issues/1134)** No Umple // line traceback for State Machine do statements
 * Fixed an issue with the tests where the filepath generated in the // line comment varied between Eclipse and command line builds. This was because there was a specified namespace. I fixed this by modifying an existing test which did not have a namespace specified.
