@@ -8,6 +8,12 @@ Please record entries in reverse chronological order
 * Had some problems merging in the changes to my local git repo, that took a while to resolve but everything looks fine now.
 * Modified the traceback to respond to the new comment at the end of injected code. Added one more test to validate code with multiple injections into a custom code block.
 
+I began investigating the 4th issue with the tests mentioned below. The problem is that when umple builds a file and compiles it (with the "-c -" command) from a directory that is not the same one as the umple file, the generated classes claim that they cannot find the other classes in the same directory. For some reason there is no problem when you generate and compile the umple file from the same directory it is in. It's not a configuration issue since I had Runqing run the tests on his computer and he got the same result.
+* The code is compiled in the CodeCompiler.java file
+* Executing the same umple file from multiple directories produces the same absolute path to pass to the "javac" command (which is what we want)
+   * The difference must lie in the fetching of the runtime environments, which I haven't been able to figure out how to inspect.
+* I may be able to find more information from the build process for umple as a whole, since that obviously fetches files from multiple locations and builds just fine. There is a lot of files involved though so it'll take a while.
+
 #### New Issues
 I came across a bug in in the after injection code while testing my work ([#1144](https://github.com/umple/umple/issues/1153)). An inject after statement will inject the code after any line that contains "return", not just the actual *return* line. I have verified that this issue exists on the master branch and not something that I created while working on my issues.
 
