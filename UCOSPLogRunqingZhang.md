@@ -6,6 +6,20 @@ Please record entries in reverse chronological order
 
 ### Date
 
+**2017-11-20**
+* Added feature that joint.js will provide feedback on different mode (which is consistent with the default editing mode).
+* Added a edit icon which enable/disable the text editing on joint.js rendered box. On disable, the whole box is responsible for the joint.js related event (e.g. add association/generalization)
+* Fix issues: 
+1. joint.js does not render class box properly when attribute and method display is both deselected
+2. joint.js does not update the size of the interactive region when the size of rendered box is update
+3. joint.js does not work properly on some edge cases:
+    1. when click association mode button to disable adding association mode in the middle of adding associations, joint.js graph will stop catching any actions afterwards (same applies to adding generalization)
+    2. switch between different editing mode
+* Issue going to work on:
+1. make the joint.js rendering generalization properly as well as better editing experience
+2. delete method/attribute icon does not work properly as expected
+
+
 **2017-11-13**
 * Implemented and tested add new and delete transition action of umple sync
 * Start working on new action allows editing states, transition labels
