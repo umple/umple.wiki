@@ -3,6 +3,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-11-23
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Spoke with Vahdat about the final issue that I am having with testing Type A errors, he suggested I not worry about it right now and focus on finishing the remaining parts.
+   * He was also having issues compiling my code on his machine, after quickly investigating I noticed the error has to do with a filepath being invalid on his Windows machine. I must have defined it somewhere and not made it compatible, will return to this when everything else is working on my machine.
+* Spent a significant amount of time investigating how to test Type B errors. I was able to successfully add a command to the ant build so all the umple files are automatically compiled with the other testbed files (except for those used in compile-time tests).
+* I also investigated a way to test the compiled umple code using junit, but was unable to do so without generating subprocesses for each test. This is because the unhandled exceptions are passed to Junit instead of being handled by the main function.
+* I noticed that the traceback does not work for inject statements. This will require a fix and I am not sure how difficult it will be just yet. 
+
 ### 2017-11-19
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Had some problems merging in the changes to my local git repo, that took a while to resolve but everything looks fine now.
