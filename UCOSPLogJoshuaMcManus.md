@@ -8,8 +8,8 @@ Please record entries in reverse chronological order
 * Wrote the remaining test required to test Type B errors, there are more bugs that require fixing that I did not find in my initial fixing of the system, I have detailed them below.
 
 #### Issues
-* Before / After statements are not recorded when generating the java code, so I currently have no way to traceback errors that were injected by them.
-   * In addition, there is no mechanism in place to react to the changing from an inject statement back to the original code, so incorrect line numbers are produced.
+* Before / After statements are not tracing back to the umple code.
+    * I believe this was working when I originally fixed this, so my guess is that it broke when fixing the type A stuff, so I hopefully won't have too much trouble fixing this.
 * Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
 * Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line
 * Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1. This should be a somewhat easy fix.
