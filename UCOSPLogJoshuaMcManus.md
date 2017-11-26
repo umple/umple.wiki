@@ -3,6 +3,17 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+### 2017-11-25
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Wrote the remaining test required to test Type B errors, there are more bugs that require fixing that I did not find in my initial fixing of the system, I have detailed them below.
+
+#### Issues
+* Before / After statements are not recorded when generating the java code, so I currently have no way to traceback errors that were injected by them.
+   * In addition, there is no mechanism in place to react to the changing from an inject statement back to the original code, so incorrect line numbers are produced.
+* Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
+* Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line
+* Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1. This should be a somewhat easy fix.
+
 ### 2017-11-23
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Spoke with Vahdat about the final issue that I am having with testing Type A errors, he suggested I not worry about it right now and focus on finishing the remaining parts.
