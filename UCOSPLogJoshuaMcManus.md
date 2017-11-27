@@ -4,22 +4,32 @@ Please record entries in reverse chronological order
 # Log Entries
 ### 2017-11-26
 * Partially fixed the issue with the inject statements. As I had suspected my changes for the Type A errors broke the line numbers for debugging Type B errors. However, it does not appear that there is a mechanism in place for handling injected code in custom functions. I will continue to debug this.
-* Fixed issue 2. There was no new line after an abstract statement and that was throwing off the construction of the run-time debugger line numbers. I have committed the change to the branch.
+* Fixed issue 3. There was no new line after an abstract statement and that was throwing off the construction of the run-time debugger line numbers. I have committed the change to the branch.
+
+#### Issues
+** Type A **
+1. ~~Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)~~
+
+2. ~~Statemachines with an error defined in the "do" statement outputs the wrong umple line because the Java source that is generated never writes a // line ## directive. (explained in more detail in the Github issue)~~
+
+3. ~~Injecting a before statement into custom code, with the custom code containing an error (not the before statement), the wrong output line is produced since there is no way to determine where the before statement ends and the custom code begins.~~
+
+4. I am receiving the same error as I was before where two classes in a single umple file that interact with one another cannot find each other when generated and compiled into Java (Object not found exception). I will investigate this further as it's probably just a config issue, rather than an issue with the debugging code.
+
+**Type B**
+1. Before / After statements are not tracing back to the umple code.
+    * Before / After statements are fixed for injecting into automatically generated code, but there is no immediate solution for code injected into custom functions. This will require more investigation.
+2. Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
+
+3. ~~~Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line~~~
+
+4. Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1. This should be a somewhat easy fix.
+
 
 # Log Entries
 ### 2017-11-25
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
-* Wrote the remaining test required to test Type B errors, there are more bugs that require fixing that I did not find in my initial fixing of the system, I have detailed them below.
-
-#### Issues
-* Before / After statements are not tracing back to the umple code.
-    * I believe this was working when I originally fixed this, so my guess is that it broke when fixing the type A stuff, so I hopefully won't have too much trouble fixing this.
-
-* Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
-
-* ~~~Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line~~~
-
-* Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1. This should be a somewhat easy fix.
+* Wrote the remaining test required to test Type B errors, there are more bugs that require fixing that I did not find in my initial fixing of the system.
 
 ### 2017-11-23
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
@@ -59,15 +69,7 @@ I came across a bug in in the after injection code while testing my work ([#1144
 
 ### 2017-11-09
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
-* Continued creating tests. Made a bunch of corner case tests, found a number of issues that are going to need to be addressed.
-#### Issues
-1. ~~Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)~~
-
-2. ~~Statemachines with an error defined in the "do" statement outputs the wrong umple line because the Java source that is generated never writes a // line ## directive. (explained in more detail in the Github issue)~~
-
-3. ~~Injecting a before statement into custom code, with the custom code containing an error (not the before statement), the wrong output line is produced since there is no way to determine where the before statement ends and the custom code begins.~~
-
-4. I am receiving the same error as I was before where two classes in a single umple file that interact with one another cannot find each other when generated and compiled into Java (Object not found exception). I will investigate this further as it's probably just a config issue, rather than an issue with the debugging code.
+* Continued creating tests. Made a bunch of corner case tests, found a number of issues that are going to need to be addressed. (Pined to most recent post about this issue)
 
 ### 2017-11-04
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
