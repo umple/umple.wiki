@@ -4,6 +4,7 @@ Please record entries in reverse chronological order
 # Log Entries
 ### 2017-11-26
 * Partially fixed the issue with the inject statements. As I had suspected my changes for the Type A errors broke the line numbers for debugging Type B errors. However, it does not appear that there is a mechanism in place for handling injected code in custom functions. I will continue to debug this.
+* Fixed issue 2. There was no new line after an abstract statement and that was throwing off the construction of the run-time debugger line numbers. I have committed the change to the branch.
 
 # Log Entries
 ### 2017-11-25
@@ -13,8 +14,11 @@ Please record entries in reverse chronological order
 #### Issues
 * Before / After statements are not tracing back to the umple code.
     * I believe this was working when I originally fixed this, so my guess is that it broke when fixing the type A stuff, so I hopefully won't have too much trouble fixing this.
+
 * Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
-* Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line
+
+* ~~~Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line~~~
+
 * Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1. This should be a somewhat easy fix.
 
 ### 2017-11-23
