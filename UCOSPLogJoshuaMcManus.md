@@ -25,8 +25,6 @@ Please record entries in reverse chronological order
 
 4. Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1. This should be a somewhat easy fix.
 
-
-# Log Entries
 ### 2017-11-25
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Wrote the remaining test required to test Type B errors, there are more bugs that require fixing that I did not find in my initial fixing of the system.
