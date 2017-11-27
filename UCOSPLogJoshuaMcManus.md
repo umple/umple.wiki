@@ -3,6 +3,7 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 # Log Entries
 ### 2017-11-26
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
 * Partially fixed the issue with the inject statements. As I had suspected my changes for the Type A errors broke the line numbers for debugging Type B errors. However, it does not appear that there is a mechanism in place for handling injected code in custom functions. I will continue to debug this.
 * Fixed issue 3. There was no new line after an abstract statement and that was throwing off the construction of the run-time debugger line numbers. I have committed the change to the branch.
 
