@@ -2,10 +2,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 
 Please record entries in reverse chronological order
 # Log Entries
-### 2017-11-26
+### 2017-11-28
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
-* Partially fixed the issue with the inject statements. As I had suspected my changes for the Type A errors broke the line numbers for debugging Type B errors. However, it does not appear that there is a mechanism in place for handling injected code in custom functions. I will continue to debug this.
-* Fixed issue 3. There was no new line after an abstract statement and that was throwing off the construction of the run-time debugger line numbers. I have committed the change to the branch.
+* Fixed the issue with do statements not returning the correct line
 
 #### Issues
 **Type A**
@@ -20,11 +19,19 @@ Please record entries in reverse chronological order
 **Type B**
 1. Before / After statements are not tracing back to the umple code.
     * Before / After statements are fixed for injecting into automatically generated code, but there is no immediate solution for code injected into custom functions. This will require more investigation.
+
 2. Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
+   * After discussing this with Tim and Vahdat, as suspected, it is going to be a substantial amount of work (if possible at all), and I will not attempt to fix this by the end of the program. I will post a github issue after my code is pulled into master.
 
 3. ~~~Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line~~~
 
-4. Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1. This should be a somewhat easy fix.
+4. ~~~Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1.~~~
+
+
+### 2017-11-26
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Partially fixed the issue with the inject statements. As I had suspected my changes for the Type A errors broke the line numbers for debugging Type B errors. However, it does not appear that there is a mechanism in place for handling injected code in custom functions. I will continue to debug this.
+* Fixed issue 3. There was no new line after an abstract statement and that was throwing off the construction of the run-time debugger line numbers. I have committed the change to the branch.
 
 ### 2017-11-25
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
