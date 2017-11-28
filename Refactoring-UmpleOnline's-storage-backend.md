@@ -8,7 +8,7 @@ Based on interpreting all the string manipulations it currently uses, it seems a
   - Delete it
   - Clone it
 - Acquire a working directory containing resources from a storage location in which commands may be run
-- Create permalinks to generated content
+- Create permalinks to generated content (note: does not have to be links to the UmpleOnline server, but is at the moment)
 
 My plan at this point was to create an API that does this and reimplement the existing functionality with it, removing all the assumptions embedded in the existing code as I go as well as adding concurrency-safety.
 
