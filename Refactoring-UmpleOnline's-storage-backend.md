@@ -1,6 +1,6 @@
 # Principal idea
 
-Based on interpreting all the string manipulations, it seems all UmpleOnline really needs to do is:
+Based on interpreting all the string manipulations it currently uses, it seems all UmpleOnline really needs to do is:
 - Create an anonymous storage location (atomic operation, also acquires lock)
 - Create a named storage location (atomic operation, also acquires lock)
 - Acquire an exclusive lock on a named storage location, and:
