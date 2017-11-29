@@ -28,9 +28,6 @@ My plan at this point was to create an API that does this and reimplement the ex
 simulate.php:require_once("ump/{$modelId}/model.php");
 
 umple.php:  if (!is_file("ump/".$_REQUEST["model"]."/model.ump")) {
-umple.php:  $cachedimage= "ump/imagecache/".htmlspecialchars($_REQUEST['example']).".svg";
-umple.php:    $cachedimage= "ump/imagecachesm/".htmlspecialchars($_REQUEST['example']).".svg";
-umple.php:      $cachedimage= "ump/imagecachestructure/".htmlspecialchars($_REQUEST['example']).".svg";
 umple.php:$output = readTemporaryFile("ump/" . $filename);
 
 bookmark.php:$savedModel = nextFilename("ump",date("ymd"));
@@ -47,11 +44,14 @@ scripts/compiler_vml.php:  $filename = "../ump/" . $_REQUEST["exampleCode"];
 
 scripts/simulate_config.php:    require_once "ump/{$modelId}/{$class_name}.php";
 
+-- note: not sure about these, requires review --
 scripts/compiler.php:	if (file_exists("JSFProvider/model.ump"))
 scripts/compiler.php:	  unlink("JSFProvider/model.ump");
 scripts/compiler.php:    copy("$filename", "JSFProvider/model.ump");
 scripts/compiler.php:       $theurldir = "ump/" . basename($thedir);
 
+-- note: these are indirect, in reality you want to fix $thedir but if you want flexibility on your permalinks
+-- it is unhelpful to assume they will be on the same server (see note above)
 scripts/compiler.php:       $html = "<a href=\"umpleonline/$thedir/javadocFromUmple.zip\">Download the following as a zip file</a>&nbsp;{$errhtml}
 scripts/compiler.php:      $html = "<a href=\"umpleonline/$thedir/model.gv\">Download the GraphViz file for the following</a>&nbsp;<a href=\"umpleonline/$thedir/stateDiagram.svg\">Download the SVG file for the following</a>&nbsp;<br/>{$errhtml}&nbsp;
 scripts/compiler.php:      $html = "<a href=\"umpleonline/$thedir/model" . $generatorType . ".gv\">Download the GraphViz file for the following</a>&nbsp;<a href=\"umpleonline/$thedir/classDiagram.svg\">Download the SVG file for the following</a>&nbsp;<br/>{$errhtml}&nbsp;
@@ -59,9 +59,12 @@ scripts/compiler.php:      $html = "<a href=\"umpleonline/$thedir/modelerd.gv\">
 scripts/compiler.php:      $command = "cp " . $thedir . "/model.ump.output " . $thedir .  "/yuml.txt";
 scripts/compiler.php:      $html = "<a href=\"umpleonline/$thedir/yuml.txt\">Download the Yuml text for the following</a>&nbsp;{$errhtml}";
 scripts/compiler.php:	   echo "<a href=\"umpleonline/$thedir/{$language}FromUmple.zip\" class=\"zipDownloadLink\">Download the following as a zip file</a>&nbsp;{$errhtml}<p>URL_SPLIT";
-scripts/compiler.php:	$theurldir = "ump/" . basename($thedir);
 scripts/compiler.php:	$html = "<a href=\"$theurldir/umpleUIGU.war\">Download the generated application as web archive (WAR) file.</a>&nbsp;{$errhtml}
 
+-- everything below this point falls under the general issue of "using relative paths", some of it
+-- relies on the working directory being in a specific place, see (1). generally, needs proper analysis
+
+scripts/compiler.php:	$theurldir = "ump/" . basename($thedir);
 scripts/compiler.php:  $filename = "../ump/" . $_REQUEST["exampleCode"];
 
 scripts/compiler_config.php:    $index = strpos($filename,"/model.ump");
@@ -84,7 +87,10 @@ scripts/compiler_config.php:  return substr($filename,7,strlen($filename) - strl
 scripts/compiler_config.php:function nextFilename($basedir = "../ump", $prefix = "tmp")
 scripts/compiler_config.php:    $filename = "{$dirname}/model.ump";
 scripts/compiler_config.php:	$umpDir=dirname($tempDir);
+
+-- (1)
 scripts/compiler_config.php:	$output = executeCommand("ant -DxmlFile=../../scripts/JSFProvider/UmpleProject.xml -DumpleFile=model.ump -DoutputFolder=TempApp -DprojectName=umpleUIGU");
+
 scripts/compiler_config.php:		copy("umpleUIGU.war", "TempProj/umpleUIGU.war");
 scripts/compiler_config.php:		executeCommand("jar xf umpleUIGU.war");
 scripts/compiler_config.php:		unlink('umpleUIGU.war');
@@ -106,5 +112,7 @@ scripts/compiler_config.php:      execRun("nice -10 java -jar umplesync.jar ".$o
 scripts/compiler_config.php:    executeCommand("scripts/cleanumpinbackground");
 scripts/compiler_config.php:  //  executeCommand("find ./ump -maxdepth 1 -type d -mtime +30 | grep -v .svn | grep /tmp | xargs rm -rf");
 scripts/compiler_config.php:  //executeCommand("find ./ump -maxdepth 1 -type d -empty -mtime +2 | grep -v .svn |  xargs rm -rf");
+
+-- note: what is uigu doing here? I need to look at this more carefully.
 scripts/TempProj/uigudirectories.php:  // copy this file into the umpleonline/ump/uigu directory
 ```
