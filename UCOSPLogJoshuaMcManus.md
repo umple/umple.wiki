@@ -2,13 +2,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 
 Please record entries in reverse chronological order
 # Log Entries
-### 2017-11-30
+### 2017-12-02
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
-* Fixed a few of the scenarios for runtime debugging of code injected into a custom function. Currently working is:
-   * Error in after statement injected into a function with no return statement
-   * Error in Before injection
-   * Error in custom code with an after inject statement and the function is void
-* Essentially what is not working right now is errors in after statements that are injected into possibly multiple places (i.e. the function has return statements), and error in the custom function where there is injected code before the error. I have begun working on a solution for the former.
+* Fixed runtime errors in all after statements
+
 #### Issues
 **Type A**
 1. ~~Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)~~
@@ -29,6 +26,14 @@ Please record entries in reverse chronological order
 3. ~~~Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line~~~
 
 4. ~~~Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1.~~~
+
+### 2017-11-30
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Fixed a few of the scenarios for runtime debugging of code injected into a custom function. Currently working is:
+   * Error in after statement injected into a function with no return statement
+   * Error in Before injection
+   * Error in custom code with an after inject statement and the function is void
+* Essentially what is not working right now is errors in after statements that are injected into possibly multiple places (i.e. the function has return statements), and error in the custom function where there is injected code before the error. I have begun working on a solution for the former.
 
 ### 2017-11-28
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
