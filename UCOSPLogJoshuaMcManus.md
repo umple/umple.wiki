@@ -17,8 +17,8 @@ Please record entries in reverse chronological order
 4. I am receiving the same error as I was before where two classes in a single umple file that interact with one another cannot find each other when generated and compiled into Java (Object not found exception). I will investigate this further as it's probably just a config issue, rather than an issue with the debugging code.
 
 **Type B**
-1. Before / After statements in custom functions are not tracing back to the umple code.
-    * Before / After statements are fixed for injecting into automatically generated code.
+1. ~~~Before / After statements in custom functions are not tracing back to the umple code.~~~
+   * There is a corner case which causes the line to be off by one, but it would require a fair bit of refactoring and I need to push this code eventually. I created a test for the error and ignored it, I will create an issue for it so someone else can find and fix it in the future.
 
 2. Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
    * After discussing this with Tim and Vahdat, as suspected, it is going to be a substantial amount of work (if possible at all), and I will not attempt to fix this by the end of the program. I will post a github issue after my code is pulled into master.
