@@ -2,12 +2,16 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 
 Please record entries in reverse chronological order
 # Log Entries
-### 2017-12-02
-**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
-* Fixed runtime errors in all after statements
-* Fixed runtime errors in functions that also have injected code
-   * There is a corner case which causes the line to be off by one, but it would require a fair bit of refactoring and I need to push this code eventually. I created a test for the error and ignored it, I will create an issue for it so someone else can find and fix it in the future.
+### 2017-12-03
+#### New Issues
+**[1173](https://github.com/umple/umple/issues/1173)** Command Line debugging fails to trace back to single line if statemtent
+* Addresses a small issue I found while testing where the umple run-time traceback is off by one in a corner case, not especially critical to address as it might be challenging to fix.
+**[1174](https://github.com/umple/umple/issues/1174)** Command Line debugging fails to trace back external classes
+* Addresses another small issues that I found while testing. Likely unfixable, but I created an issue just in case.
 
+### 2017-12-03
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Committed the code and fixed a couple of bugs that came up while deploying. There are a few things that are causing errors, but I will create issues in GitHub for those tomorrow.
 #### Issues
 **Type A**
 1. ~~Abstract methods that are defined in an Umple file create a line comment in the form: // line 6 ../test.ump. This is missing the quotations around the filename like all other comments. This will need to be fixed as the stacktrace skips this line and outputs the wrong offset. (explained in more detail in the GitHub issue)~~
@@ -22,11 +26,17 @@ Please record entries in reverse chronological order
 1. ~~~Before / After statements in custom functions are not tracing back to the umple code.~~~
    
 2. Abstract classes inherited from an external file using the "external" command do not traceback to an umple file.
-   * After discussing this with Tim and Vahdat, as suspected, it is going to be a substantial amount of work (if possible at all), and I will not attempt to fix this by the end of the program. I will post a github issue after my code is pulled into master.
+* https://github.com/umple/umple/issues/1174
 
 3. ~~~Abstract classes inherited from an abstract class from inside the same file (or injected using a "use" statement) are off by one line~~~
 
 4. ~~~Statemachine Do statements do not traceback to an umple file. I investigated this issue briefly and found that the Java line set by the generated code is off by 1.~~~
+
+### 2017-12-02
+**[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
+* Fixed runtime errors in all after statements
+* Fixed runtime errors in functions that also have injected code
+   * There is a corner case which causes the line to be off by one, but it would require a fair bit of refactoring and I need to push this code eventually. I created a test for the error and ignored it, I will create an issue for it so someone else can find and fix it in the future.
 
 ### 2017-11-30
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
