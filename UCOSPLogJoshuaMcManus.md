@@ -6,8 +6,15 @@ Please record entries in reverse chronological order
 #### New Issues
 **[1173](https://github.com/umple/umple/issues/1173)** Command Line debugging fails to trace back to single line if statemtent
 * Addresses a small issue I found while testing where the umple run-time traceback is off by one in a corner case, not especially critical to address as it might be challenging to fix.
+
 **[1174](https://github.com/umple/umple/issues/1174)** Command Line debugging fails to trace back external classes
 * Addresses another small issues that I found while testing. Likely unfixable, but I created an issue just in case.
+
+**[1175](https://github.com/umple/umple/issues/1175)** Command line debugging tests fail when compiling multiple umple files for one test
+* Addresses the fact that some of the tests for compile-time debugging do not compile correctly
+
+**[1176](https://github.com/umple/umple/issues/1176)** Command line debugging tests fail to run on Appveyor and cruise-control
+* While deploying yesterday we ran into an issue where the tests I created were failing on a couple of machines, Tim disabled them, but I created this issue so they are not forgotten about.
 
 ### 2017-12-03
 **[882](https://github.com/umple/umple/issues/882)** Command line debugging does not work
@@ -21,6 +28,7 @@ Please record entries in reverse chronological order
 3. ~~Injecting a before statement into custom code, with the custom code containing an error (not the before statement), the wrong output line is produced since there is no way to determine where the before statement ends and the custom code begins.~~
 
 4. I am receiving the same error as I was before where two classes in a single umple file that interact with one another cannot find each other when generated and compiled into Java (Object not found exception). I will investigate this further as it's probably just a config issue, rather than an issue with the debugging code.
+* https://github.com/umple/umple/issues/1175
 
 **Type B**
 1. ~~~Before / After statements in custom functions are not tracing back to the umple code.~~~
