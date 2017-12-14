@@ -13,6 +13,57 @@ Please record entries in reverse chronological order
 </tr>
 
 <tr>
+<td> 14/12/2017 </td>
+<td> <ul>
+<li> More testing and bugfixes for PR 1178 </li>
+</ul> </td>
+<td> <ul>
+<li> Test the implementation </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 12/12/2017 </td>
+<td> <ul>
+<li> Documentation added for PR 1178 </li>
+</ul> </td>
+<td> <ul>
+<li> Test the implementation </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 9/12/2017 </td>
+<td> <ul>
+<li> Initial PR 1178 implementing plan for 1123 </li>
+</ul> </td>
+<td> <ul>
+<li> Further testing of the implementation </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 28/11/2017 </td>
+<td> <ul>
+<li> Publish issue 1123 implementation plan </li>
+</ul> </td>
+<td> <ul>
+<li> Review plan then implement the result </li>
+</ul> </td>
+</tr>
+
+<tr>
+<td> 22/11/2017 </td>
+<td> <ul>
+<li> Further research on 1123 </li>
+<li> Initial drafting on implementation for 1123 </li>
+</ul> </td>
+<td> <ul>
+<li> Continue 1123 discussion </li>
+</ul> </td>
+</tr>
+
+<tr>
 <td> 14/11/2017 </td>
 <td> <ul>
 <li> Respond to comments on issue 1123 </li>
