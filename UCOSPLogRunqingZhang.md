@@ -6,6 +6,14 @@ Please record entries in reverse chronological order
 
 ### Date
 
+**2017-12-15**
+* joint.js now has a better interaction for deleting classes, user will need to click on the delete option button to show up the delete "cross" button on the class diagram.
+* delete and edit attribute is working properly.
+* improve the interaction when editing attributes
+* photoSync in joint.js now hide all unrelated icons (class icon, edit delete icon)
+* fix the problem with paper offset that cause flying class box not right under cursor
+* add new action to umple sync that will allows adding and deleting state transition
+
 **2017-11-20**
 * Added feature that joint.js will provide feedback on different mode (which is consistent with the default editing mode).
 * Added a edit icon which enable/disable the text editing on joint.js rendered box. On disable, the whole box is responsible for the joint.js related event (e.g. add association/generalization)
