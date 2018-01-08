@@ -4,12 +4,11 @@ This page is for various notes regarding UCOSP or Facebook Open Academy students
 
 UCOSP students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### This Semester's group: Sept-Dec 2017
+### This Semester's group: Jan-April 2018
 
-  * [UCOSPLogFinnHackett](UCOSPLogFinnHackett) Finn Hackett, UBC
-  * [UCOSPLogRunqingZhang](UCOSPLogRunqingZhang) Runqing Zhang, UBC
-  * [UCOSPLogBalajiVenkatesh](UCOSPLogBalajiVenkatesh) Balaji Venkatesh, Brock University
-  * [UCOSPLogJoshuaMcManus](UCOSPLogJoshuaMcManus) Joshua  McManus , Simon Fraser
+  * [UCOSPLogDanielMitchell](UCOSPLogDanielMitchell) Daniel Mitchell, U. Alberta
+  * [UCOSPLogBernardYuan](UCOSPLogBernardYuan) Bernard Yuan, Simon Fraser
+  * [UCOSPLogRichardHugessen](UCOSPLogRichardHugessen) Richard Hugessen, Laurier
 
 ### Resources for UCOSP Students
 
@@ -25,40 +24,28 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 
 The page [UCOSPIssues](UCOSPIssues) expands on the above.
 
-The page [SuggestedIssues](SuggestedIssues) is occasionally updated to give further guidance as to starting points
+UCOSP students can work this semester on any issue approved by the team, however the list of issues found in the mile set up for each semester is suggested.
 
-UCOSP students can work this semester on any issue approved by the team, however the following are suggested, starting with the easiest
-
-THIS LIST NEEDS TO BE CHECKED AND UPDATED
-
-* Suggested initial ones (move up to student when they are assigned)  
+* Other possible issues
     + [issue 757 Clean up all tests marked @Ignore](https://github.com/umple/umple/issues/757)
-    + [issue 756 Set up homebrew install of Umple command line](https://github.com/umple/umple/issues/756)
-    + [issue 673 Make GraphViz the default for generated diagrams](https://github.com/umple/umple/issues/673)
   
-* Medium difficulty - to do as your second or third task
+* Medium difficulty - additional possibilities
     + [issue 1033 better clarification for semantics of orthogonal regions and the final states for each regions](https://github.com/umple/umple/issues/1033)
-    + [issue 882 HIGH PRIORITY. Umple command line debugging does not work - points to Java errors in compiled code](https://github.com/umple/umple/issues/882)   
-    + [issue 834 Duplicate methods generated when a class implements an interface and has association](https://github.com/umple/umple/issues/834)
-    + [issue 767 Duplicate lines produced when a class with a many to many association has subclasses](https://github.com/umple/umple/issues/767)
-    + [issue 734 Parser not parsing transitions with the following kinds of guard](https://github.com/umple/umple/issues/734)
     + [issue 729 Internationalization of Umple](https://github.com/umple/umple/issues/729)
-    + [issue 698 Associations between a class and a class hierarchy can lead to Null Pointer Exception in Java with common usage](https://github.com/umple/umple/issues/698)
-    + [issue 689 Arrays marked const lose their array qualifier in translation](https://github.com/umple/umple/issues/689)
-    + [issue 687 defaulted array doesn't seem to have defaulted-specific methods created](https://github.com/umple/umple/issues/687)
-    + [issue 686 After/before incorrectly generates warnings when inserting into Umple generated methods for associations](https://github.com/umple/umple/issues/686)
-    + [issue 682 Comma separated values in after/before statements don't execute properly](https://github.com/umple/umple/issues/682)
     + [issue 672 Having two arrows for initial states for concurrent states](https://github.com/umple/umple/issues/672)
     + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
     + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
     + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
-    + [issue 40 Add before/after filters for specific signatures to support polymorphism] (https://github.com/umple/umple/issues/40)
-    + [issue 428 Defining a derived attribute "name" and a method "setName" causes the containing class to become abstract when generating Java code](https://github.com/umple/umple/issues/428)
-
-* Term project-sized
-    + [issue 379 Allow specification of requirements in Umple including use cases and perhaps GRL] (https://github.com/umple/umple/issues/379)
 
 ## Logs from former groups of students
+
+
+### Sept-Dec 2017 Code Sprint In Toronto
+
+  * [UCOSPLogFinnHackett](UCOSPLogFinnHackett) Finn Hackett, UBC
+  * [UCOSPLogRunqingZhang](UCOSPLogRunqingZhang) Runqing Zhang, UBC
+  * [UCOSPLogBalajiVenkatesh](UCOSPLogBalajiVenkatesh) Balaji Venkatesh, Brock University
+  * [UCOSPLogJoshuaMcManus](UCOSPLogJoshuaMcManus) Joshua  McManus , Simon Fraser
 
 ### Jan-April 2017 (Code Srint in Toronto)
 
