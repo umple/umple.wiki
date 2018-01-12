@@ -56,19 +56,15 @@ doing it when we move to be an Eclipse project.
 
   * Run a regular full build. 
 
-  * Run a build of the Eclipse plugin. ant -f build.eclipseplugin.xml
+  * SKIP for now. Run a build of the Umplificator:. ant -Dmyenv=local -f build.umple.xml packageUmplificator
 
-  * Test the Eclipse plugin by replacing the existing plugin in your plugins directory
+  * SKIP for now.   Run a build of the Validator:. ant -Dmyenv=local -f build.umple.xml packageValidator
 
-  * Run a build of the Umplificator:. ant -Dmyenv=local -f build.umple.xml packageUmplificator
+  * SKIP for now.  Run a build of the umplificator (cruise.umplificator.X.X.X.jar) plugin: ant -Dmyenv=local -f build.umplificatorplugin.xml
 
-  * Run a build of the Validator:. ant -Dmyenv=local -f build.umple.xml packageValidator
+  * Promote the main jars to your UmpleOnline directory ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
 
-  * Run a build of the umplificator (cruise.umplificator.X.X.X.jar) plugin: ant -Dmyenv=local -f build.umplificatorplugin.xml
-
-  * Promote the main jars to the UmpleOnline directory ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
-
-  * Examine changed files to make sure everything is fine
+  * Examine changed files to make sure everything is fine. Try running your local copy of UmpleOnline and generating files to ensure that the generating files have the latest release number.
 
   * do pull request and merge it to finalize.
 
@@ -76,31 +72,29 @@ doing it when we move to be an Eclipse project.
 
 ## 5. Upload the newly built files to Github for the release
 
-  * Write some release notes for the Github release
+  * Write some release notes for the Github release (follow the format in previous releases
 
-  * In github create a new release with the tag v.x.x.x.x based on the actual release number
+  * In github create a new release with the tag v.x.x.x based on the actual release number
 
-  * copy the just-built files umple.jar, and Eclipse plugin jars to Githubwith the new release number in their filenames. Consider doing this for the validator and umplificator.
+  * copy the just-built files umple.jar to Github with the new release number in their filenames. Consider doing this for the validator and umplificator.
 
-  * At this stage, announce the release to umple-dev, since everybody should update their environment and load the new Eclipse plugin
+## 5. Build the Eclipse plugin update site
 
-## 6. Update other mirrors such as sourceForge and black duck
+  * [Follow the directions on this separate Wiki page](BuildingEclipsePlugin)
 
-  * Load the new jars in SourceForge too
-
-## 7. Build the Eclipse Update site
-
-  * Details to come. See the end of [DeployingNewVersionOfUmpleOnline](DeployingNewVersionOfUmpleOnline)
-
-## 8. Deploy any changes to the UmpleOnline UI code if not done prior to the release
+## 6. Ensure scripts on Umpleonline and manual pages are updated. 
 
   * The UmpleOnline UI can be deployed at any time: [Instructions are here](DeployingNewVersionOfUmpleOnline). But make sure recent changes have been deployed when a release occurs. Note that this is done using the promoteuol script in the bin directory on ralph
 
-## 9. Announce the release
+## 7. Update other mirrors such as sourceForge and black duck
+
+  * Load the new jars in SourceForge too
+
+## 8. Announce the release
 
 At the following: (follow the links from http://code.umple.org
 
-  * The Umple mailing lists (umple and umple-dev on Google groups plus the cruise list)
+  * The Umple mailing lists (umple and umple-dev on Google groups, plus the cruise list). Inform developers that they ought to run a first-build.
   * Umple's wikipedia page (change the release number and link to the github release to point to the new release)
   * Facebook main Umple page (Tim Lethbridge has access to the page, and can grant others access)
   * Black duck OpenHub - formerly Ohloh https://www.openhub.net/p/Umple
