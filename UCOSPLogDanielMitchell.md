@@ -3,3 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+
+## 2018-01-13
+Started work on issue [1159](https://github.com/umple/umple/issues/1159).
+
+## 2018-01-08
+Did initial build of Umple.
