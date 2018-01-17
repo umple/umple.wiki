@@ -4,8 +4,8 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ## Week Jan8 - 12
-**Monday:** Meeting with Dr.Lethbridge, had a walkthrough of umple, and had a full build of umple.
+**Monday:** Meeting with Dr.Lethbridge, had a walkthrough of umple, and had a full build of umple. \\
 **Tuesday:** Assigned myself issue #1011 as the first task.
 ## Week Jan15 - 19
-**Monday:** Located the causing modules of issue #1011.
+**Monday:** Located the causing modules of issue #1011.\\
 **Tuesday:** Identified the change of behavior regarding issue #1011, updated the issue information.
