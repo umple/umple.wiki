@@ -313,35 +313,37 @@ See also the Mendeley page for Umple: http://www.mendeley.com/groups/3493941/ump
 
 # PhD and Master's Theses
 
-13. [Mahmoud Orabi](https://ruor.uottawa.ca/handle/10393/36452): (PhD in Computer Science, July 2017) Facilitating the Representation of Composite Structure, Active objects, Code Generation, and Software Component Descriptions in the Umple Model-Oriented Programming Language
+ 14 [Amid Zakariapour](https://ruor.uottawa.ca/handle/10393/37143): (Masters in Computer Science, January 2018) Model-Driven Development of Distributed Systems in Umple
 
-12. [Ahmed Orabi](https://ruor.uottawa.ca/handle/10393/36451): (PhD in Computer Science, July 2017) Multi-Modal Technology for User Interface Analysis including Mental State Detection and Eye Tracking Analysis - UmpleOnline was used for testing
+ 13 [Mahmoud Orabi](https://ruor.uottawa.ca/handle/10393/36452): (PhD in Computer Science, July 2017) Facilitating the Representation of Composite Structure, Active objects, Code Generation, and Software Component Descriptions in the Umple Model-Oriented Programming Language
 
-11. [Opeyemi Adesina](https://ruor.uottawa.ca/handle/10393/36269): (PhD in Computer Science, July 2017): Integrating Formal Methods with Model-Driven Engineering
+ 12 [Ahmed Orabi](https://ruor.uottawa.ca/handle/10393/36451): (PhD in Computer Science, July 2017) Multi-Modal Technology for User Interface Analysis including Mental State Detection and Eye Tracking Analysis - UmpleOnline was used for testing
 
-10. [Vahdat Abdelzad](https://ruor.uottawa.ca/handle/10393/36246): (PhD in Electrical and Computer Engineering, July 2017): Promoting Traits into Model-Driven Development
+ 11 [Opeyemi Adesina](https://ruor.uottawa.ca/handle/10393/36269): (PhD in Computer Science, July 2017): Integrating Formal Methods with Model-Driven Engineering
 
-9. [Hamoud Aljamaan](https://www.ruor.uottawa.ca/handle/10393/33419) (PhD in Computer Science, December 2015): Model-Oriented Tracing Language: Producing Execution Traces from Tracepoints Injected into Code Generated from UML Models
+ 10 [Vahdat Abdelzad](https://ruor.uottawa.ca/handle/10393/36246): (PhD in Electrical and Computer Engineering, July 2017): Promoting Traits into Model-Driven Development
 
-8. [Miguel Garzon](https://www.ruor.uottawa.ca/handle/10393/32615) (PhD in Computer Science, July 2015): Reverse Engineering Object-Oriented Systems into Umple: An Incremental and Rule-Based Approach
+ 9 [Hamoud Aljamaan](https://www.ruor.uottawa.ca/handle/10393/33419) (PhD in Computer Science, December 2015): Model-Oriented Tracing Language: Producing Execution Traces from Tracepoints Injected into Code Generated from UML Models
 
-7. [Aliaa Alghamdi](http://www.ruor.uottawa.ca/handle/10393/31961) (Masters of Systems Science, 2014) Queued and Pooled Semantics for State Machines in the Umple Model-Oriented Programming Language, Masters Thesis
+ 8 [Miguel Garzon](https://www.ruor.uottawa.ca/handle/10393/32615) (PhD in Computer Science, July 2015): Reverse Engineering Object-Oriented Systems into Umple: An Incremental and Rule-Based Approach
 
-6. Sultan Eid (Masters of Computer Science, 2013) Generation of C++ From the Umple Model-Oriented Programming Technology
+ 7 [Aliaa Alghamdi](http://www.ruor.uottawa.ca/handle/10393/31961) (Masters of Systems Science, 2014) Queued and Pooled Semantics for State Machines in the Umple Model-Oriented Programming Language, Masters Thesis
 
-5. [Omar Badreddin](http://www.OmarBadreddin.com) (PhD in Computer Science, 2012): "A Manifestation of Model-Code Duality: Facilitating the Representation of State Machines in the Umple Model-Oriented Programming Language”.
+ 6 Sultan Eid (Masters of Computer Science, 2013) Generation of C++ From the Umple Model-Oriented Programming Technology
+
+ 5 [Omar Badreddin](http://www.OmarBadreddin.com) (PhD in Computer Science, 2012): "A Manifestation of Model-Code Duality: Facilitating the Representation of State Machines in the Umple Model-Oriented Programming Language”.
 http://www.ruor.uottawa.ca/en/handle/10393/22733
 
-4. Andrew Forward (PhD in Computer Science, 2010): "The Convergence of Modeling and Programming: Facilitating the Representation of Attributes and Associations in the Umple Model-Oriented Programming Language"
+ 4 Andrew Forward (PhD in Computer Science, 2010): "The Convergence of Modeling and Programming: Facilitating the Representation of Attributes and Associations in the Umple Model-Oriented Programming Language"
 http://www.site.uottawa.ca/~tcl/gradtheses/aforwardphd/
 
-3. Julian Solano (Masters in Computer Science, 2010): "Exploring How Model Oriented Programming can be Extended to the UI Level"
+ 3 Julian Solano (Masters in Computer Science, 2010): "Exploring How Model Oriented Programming can be Extended to the UI Level"
 http://www.site.uottawa.ca/~tcl/gradtheses/jsolano/
 
-2. Jenya Levin (MCS in Computer Science, 2010): "System Generation for Time and Activity Management Product Lines"
+ 2 Jenya Levin (MCS in Computer Science, 2010): "System Generation for Time and Activity Management Product Lines"
 http://www.site.uottawa.ca/~tcl/gradtheses/jlevin/
 
-1. Dusan Brestovansky (MCS in Computer Science, 2008): "Exploring Textual Modeling Using the Umple Language"
+ 1 Dusan Brestovansky (MCS in Computer Science, 2008): "Exploring Textual Modeling Using the Umple Language"
 http://www.site.uottawa.ca/~tcl/gradtheses/dbrestovansky/
 
 
