@@ -11,3 +11,9 @@ Please record entries in reverse chronological order
 **Monday:** Located the causing modules of issue #1011.
 
 **Tuesday:** Identified the change of behavior regarding issue #1011, updated the issue information.
+
+**Friday:** Fixed [issue #1011](https://github.com/umple/umple/issues/1011)
+
+**Saturday:** Fixed [issue #949](https://github.com/umple/umple/issues/949)
+
+**Sunday:** Assigned myself [issue #988](https://github.com/umple/umple/issues/988)
