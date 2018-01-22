@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## 2018-01-21
-Addressed issue [1181](https://github.com/umple/umple/issues/1181) and created pull request [1205](https://github.com/umple/umple/pull/1205)
+Addressed issue [1181](https://github.com/umple/umple/issues/1181) and created pull request [1205](https://github.com/umple/umple/pull/1205).
 
 ## 2018-01-20
 Finished work on issue [1159](https://github.com/umple/umple/issues/1159) and created pull request [1201](https://github.com/umple/umple/pull/1201).
