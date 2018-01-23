@@ -6,33 +6,29 @@ Deploying is **not** the same as releasing. Releasing is means creating a checkp
 
 ## UmpleOnline
 
-The only thing that needs to be manually deployed are files in UmpleOnline. We call this promoting
+The only thing that needs to be manually deployed are files in the main live version of UmpleOnline at try.umple.org. This is to protect against accidentally taking down or making sudden changes to UmpleOnline at times when hundreds of people may be using it. We call deploying script and example changes on live umpleonline 'promoting'. The test version of Umpleonline at try.umple.org/test is automatically deployed, as are Docker versions for every branch push and PR (see http://docker.umple.org). 
 
-You first commit the changed files after testing on your own local UmpleOnline.
+You first commit and do a PR for the changed files after testing on your own local UmpleOnline. Alternatively you can push to a non-master branch and then test by examining the Docker image that is built by Travis. If all is OK, the PR can be merged. After about 10 minutes, you should see the changes on try.umple.org/test
 
-Then on the server you run the script
+If alli s OK, on the server you run the script below. If you don't have access, ask the project leader to do this.
 
 ```
-  promoteuol test
+  promoteuol real
 ```
 
-This tells you the files that need to be deployed to the test Umpleonline at http://cruise.eecs.uottawa.ca/umpleonline/test/
+This tells you the files that need to be deployed to the test Umpleonline at http://cruise.eecs.uottawa.ca/umpleonline
 
 If correct then you run
 
 ```
-  promoteuol test go
+  promoteuol real go
 ```
 
-You then test the changes in the test UmpleOnline
-
-Finally you repeat the above two steps, but with the word 'real' instead of 'test' to deploy to the main UmpleOnline.
-
-Note: The above won't add new directories, If the commit adds new directories you need to add them manually first, and also add them to the promoteuol script which is in the bin directory
+Note: The above won't add new directories, If the commit adds new directories you need to add them manually first, and also add them to the promoteuol script which is in the bin directory on the cruise server.
 
 ## Deploying the User Manual
 
-The user manual is generated based on a set of simple text documents that allow you to provide a description of the language component, the basic syntax of the feature, and example umple code.  This is then passed through a generator (umpledocs.jar) to create our HTML user manual.
+The user manual is generated based on a set of simple text documents that allow you to provide a description of the language component, the basic syntax of the feature, and example umple code.  This is then passed through a generator (umpledocs.jar) to create our HTML user manual. The 'mumple' script in dev-tools will do this for you.
 
 
 ### Editing the User Manual
@@ -69,7 +65,7 @@ class Student
 @@endexample
 ```
 
-A page is comprised of the following
+A page comprises the following
 
 + A title (in the example above, the title is isA
 + A group (e.g. Classes)
@@ -93,7 +89,7 @@ ant -Dmyenv=local -f build.umple.xml packageDocs
 
 ### Deploy to Server
 
-When you are satisfied with the look, commit your code. The server now deploys the user manual automatically
+When you are satisfied with the look, commit your code and make a pull request. The server now deploys the user manual automatically when any PR is merged.
 
 The manual is found at [http://manual.umple.org](http://manual.umple.org)
 
