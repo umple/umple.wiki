@@ -3,11 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-## Week Jan8 - 12
-**Monday:** Meeting with Dr.Lethbridge, had a walkthrough of umple, and had a full build of umple.
 
-**Tuesday:** Assigned myself issue #1011 as the first task.
-## Week Jan15 - 19
+## Week Jan 22 - 28
+**Monday -- Friday:** Reading the code and looking for the code generator for attribute accessor in derived class, but very little progress.
+
+## Week Jan15 - 21
 **Monday:** Located the causing modules of issue #1011.
 
 **Tuesday:** Identified the change of behavior regarding issue #1011, updated the issue information.
@@ -17,3 +17,8 @@ Please record entries in reverse chronological order
 **Saturday:** Fixed [issue #949](https://github.com/umple/umple/issues/949)
 
 **Sunday:** Assigned myself [issue #988](https://github.com/umple/umple/issues/988)
+
+## Week Jan8 - 14
+**Monday:** Meeting with Dr.Lethbridge, had a walkthrough of umple, and had a full build of umple.
+
+**Tuesday:** Assigned myself issue #1011 as the first task.
