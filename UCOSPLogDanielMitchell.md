@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-01-28
+Continued work on issue [1164](https://github.com/umple/umple/issues/1164).
+
+## 2018-01-27
+Started work on issue [1164](https://github.com/umple/umple/issues/1164).
+
 ## 2018-01-21
 Addressed issue [1181](https://github.com/umple/umple/issues/1181) and created pull request [1205](https://github.com/umple/umple/pull/1205).
 
