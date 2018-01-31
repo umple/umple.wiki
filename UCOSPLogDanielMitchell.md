@@ -5,6 +5,9 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## 2018-01-28
+Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Multiple constraints on a single variable are now all represented in the setter instead of just the last one.
+
+## 2018-01-28
 Continued work on issue [1164](https://github.com/umple/umple/issues/1164).
 
 ## 2018-01-27
