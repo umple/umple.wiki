@@ -10,3 +10,21 @@ Please record entries in reverse chronological order
 * Successfully completed all instructions in the DevelopmentSetUp page
 * Read through the Philosophy and Vision, Best Practices, Contribution Process, and User Manual
 * Read through pages on the official Umple page, like [State Machines](http://cruise.eecs.uottawa.ca/umple/BasicStateMachines.html)
+
+## Saturday, January 17, 2018
+* Began working on Issue #1191, an issue with user code conflicting with API-Generated getters and setters
+* Determined probable cause of the issue, and began to construct a fix for it
+* Installed Eclipse and got the debugging tools working properly
+
+## Sunday, January 18, 2018
+* Nearly completed Issue #1191
+
+## Saturday, January 24, 2018
+* Opened a PR for Issue #1191
+* Realized that my PR doesn't completely solve the issue. I later created Issue #1215 for that
+
+## Thursday, February 1, 2018
+* Fixed a number of failing tests regarding my PR #1210
+* Read through issue #958 and its discussion. I will likely take this issue on.
+* I'm stumped by a failing test that seems to be happening in the testbed directory. I can't test it directly as it's outside the cruise.umple directory.
+* Created issue #1215 and began working on it
