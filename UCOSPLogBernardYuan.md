@@ -3,6 +3,8 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## Week Jan 29 - Feb 4
+**Wednesday:** Investigating Umple's user manual on "Templates".
 
 ## Week Jan 22 - 28
 **Monday -- Friday:** Reading the code and looking for the code generator for attribute accessor in derived class, but very little progress.
