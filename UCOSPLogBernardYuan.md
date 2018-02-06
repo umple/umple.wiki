@@ -3,12 +3,17 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## Week Jan 5 - Feb 11
+*Monday:* Figured out the mechanism of CodeInjection.
+
 ## Week Jan 29 - Feb 4
 **Wednesday:** Investigating Umple's user manual on "Templates".
 
 **Thursday:** Fixed the case mentioned in [Issue#988](https://github.com/umple/umple/issues/988), writing tests for the issue.
 
 **Friday:** Found that the same problem mentioned in [Issue#988](https://github.com/umple/umple/issues/988) actually exists in all cases with inheritance. Trying to write test cases and fix all of them.
+
+**Saturday -- Sunday: ** Started working on the setters, but was stuck at investigating the CodeInjection mechanism.
 
 ## Week Jan 22 - 28
 **Monday -- Friday:** Reading the code and looking for the code generator for attribute accessor in derived class, but very little progress.
