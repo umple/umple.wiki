@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ## Week Jan 5 - Feb 11
-*Monday:* Figured out the mechanism of CodeInjection.
+**Monday:** Figured out the mechanism of CodeInjection.
 
 ## Week Jan 29 - Feb 4
 **Wednesday:** Investigating Umple's user manual on "Templates".
