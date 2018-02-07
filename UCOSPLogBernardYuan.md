@@ -6,6 +6,8 @@ Please record entries in reverse chronological order
 ## Week Jan 5 - Feb 11
 **Monday:** Figured out the mechanism of CodeInjection.
 
+**Tuesday:** Fixing more cases of "_relatedSpecialization".
+
 ## Week Jan 29 - Feb 4
 **Wednesday:** Investigating Umple's user manual on "Templates".
 
