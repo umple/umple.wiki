@@ -6,6 +6,7 @@ Please record entries in reverse chronological order
 
 ## Friday, February 9, 2018
 * Started looking into issue #1215
+* Created a pull request to fix issue #1215
 
 ## Thursday, February 1, 2018
 * Fixed a number of failing tests regarding my PR #1210
