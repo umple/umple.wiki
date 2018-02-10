@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Saturday, February 10, 2018
-* Determined the root cause of my failing tests on PR #1224. Some multi-language tests explicitly write the same class twice with the same method defined in many languages. Some of the languages have no method body in the first class, but define it in the second. This is exactly the kind of thing I was trying to eliminate with this PR, so I have asked for clarification. See cruise.umple/test/cruise/umple/compiler/015_multLanguageImplementation.ump for an example.
+* Determined the root cause of my failing tests on PR #1224. Some multi-language tests explicitly write the same class twice with the same method defined in many languages. Some of the languages have no method body in the first class, but define it in the second. This is exactly the kind of thing I was trying to eliminate with this PR, so I have asked for clarification. See _cruise.umple/test/cruise/umple/compiler/015_multLanguageImplementation.ump_ for an example.
 * Assigned myself #1002. This is the core issue preventing users from adding before/after methods to their own generated code.
 * Determined the issue: a critical piece of the .ump code isn't being transferred over into the .java file, so the result becomes buggy. See my comment on the thread.
 
