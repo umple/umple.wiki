@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-02-08
+Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Error messages now display constraint that was violated instead of just the variable name. Discovered new issue where errors 28 and 29 are not getting thrown.
+
 ## 2018-01-28
 Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Multiple constraints on a single variable are now all represented in the setter instead of just the last one, and all constraints over multiple variables show up in the constructor.
 
