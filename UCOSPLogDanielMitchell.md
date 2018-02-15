@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-02-14
+Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Implemented tests. Discovered that previously implemented method of displaying constraint only works for java.
+
 ## 2018-02-08
 Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Error messages now display constraint that was violated instead of just the variable name. Discovered new issue where errors 28 and 29 are not getting thrown.
 
