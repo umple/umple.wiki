@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-02-18
+Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Finished tests. Reimplemented displaying of constraints to be uniform across all languages.
+
 ## 2018-02-14
 Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Implemented tests. Discovered that previously implemented method of displaying constraint only works for java.
 
