@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## Week Feb 19 - Feb 28
+**Monday - Tuesday:** Applying the change of adder function to the templates, it turns out that lots of files needs modifying.
+
 ## Week Jan 5 - Feb 11
 **Monday:** Figured out the mechanism of CodeInjection.
 
