@@ -8,6 +8,7 @@ Please record entries in reverse chronological order
 
 **Tuesday:** Continuing working on [Issue#988](https://github.com/umple/umple/issues/988). Fixing more cases of "_relatedSpecialization".
 
+
 ## Week Jan 29 - Feb 4
 **Wednesday:** Investigating Umple's user manual on "Templates".
 
