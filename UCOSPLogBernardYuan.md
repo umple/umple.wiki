@@ -8,6 +8,8 @@ Please record entries in reverse chronological order
 
 **Wednesday:** Finished applying the boundcheck methods to some templates, but get stuck with some expected behaviours of some non-trivial associations.
 
+**Thursday:** Investigating the possibility of reducing the volume of generated code.
+
 ## Week Jan 5 - Feb 11
 **Monday:** Figured out the mechanism of CodeInjection.
 
