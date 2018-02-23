@@ -6,6 +6,8 @@ Please record entries in reverse chronological order
 ## Week Feb 19 - Feb 28
 **Monday - Tuesday:** Applying the change of adder function to the templates, it turns out that lots of files needs modifying.
 
+**Wednesday:** Finished applying the boundcheck methods to some templates, but get stuck with some expected behaviours of some non-trivial associations.
+
 ## Week Jan 5 - Feb 11
 **Monday:** Figured out the mechanism of CodeInjection.
 
