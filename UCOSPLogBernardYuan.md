@@ -10,6 +10,8 @@ Please record entries in reverse chronological order
 
 **Thursday:** Investigating the possibility of reducing the volume of generated code.
 
+**Friday:** Stuck with the problem of association with inheritance. There are some confusions on which cases should be errors, which cases results in additional association and in which cases there is no new variables.
+
 ## Week Jan 5 - Feb 11
 **Monday:** Figured out the mechanism of CodeInjection.
 
