@@ -4,6 +4,17 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## Tuesday, February 27, 2018
+* Updated the method to return user-generated methods.
+
+## Monday, February 26, 2018
+* Talked with Dr. Lethbridge at our weekly meeting about issue #1002. The issue is that `getMethods()` under UmpleClass only returns generated methods, excluding user ones. We determined that we either need to rename the `getAllMethodNames()` to `getGeneratedMethodNames()` or change its functionality so it does return all methods.
+*  I determined that this malfunction is likely an oversight than an intended function. It is also not widely used, so I will amend the functionality so it returns all methods.
+
+## Tuesday, February 20, 2018
+* After extensive frustrated debugging, I decided to ditch my previous PR and start over. Thankfully the scope had been reduced, and it was a very small and easy PR to make. It was quickly merged.
+* Determined that my initial diagnosis of issue #1002 was wrong. After conducting some analysis, I commented my new diagnosis. See comment for elaboration.
+
 ## Saturday, February 10, 2018
 * Determined the root cause of my failing tests on PR #1224. Some multi-language tests explicitly write the same class twice with the same method defined in many languages. Some of the languages have no method body in the first class, but define it in the second. This is exactly the kind of thing I was trying to eliminate with this PR, so I have asked for clarification. See _cruise.umple/test/cruise/umple/compiler/015_multLanguageImplementation.ump_ for an example.
 * Assigned myself #1002. This is the core issue preventing users from adding before/after methods to their own generated code.
