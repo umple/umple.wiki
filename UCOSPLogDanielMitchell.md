@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-02-27
+Continued work on issue [1164](https://github.com/umple/umple/issues/1164). Began looking for way to implement errors [28](http://cruise.eecs.uottawa.ca/umple/E028ConstraintIdentifierIncorrect.html) and [29](http://cruise.eecs.uottawa.ca/umple/E029ConstraintTypeMismatch.html).
+
 ## 2018-02-19
 Continued work on issue [1164](https://github.com/umple/umple/issues/1164) and created pull request. Fixed additional issue with const attributes being treated as regular variables (with "aVar" or "getVar()", instead of "var").
 
