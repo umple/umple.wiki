@@ -4,10 +4,11 @@
 * [Wiki Home and News](Home)
 * [FAQ Frequently asked questions](FAQ) 
 * [Examples](Examples) 
-* [Tutorials](Tutorials)
+* [Presentations](Presentations)
 * [PhilosophyAndVision](PhilosophyAndVision)
 * [Best practices for using Umple](BestUmpleUsePractices)
-* [Publications and presentations](Publications)
+* [Publications and theses](Publications)
+* [Tutorials](Tutorials)
 * [Installing Eclipse plugin](InstallEclipsePlugin)
 
 ## Developers
