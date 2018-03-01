@@ -1,7 +1,7 @@
 
 ## General
 
-* [Wiki Home and News](Home)
+* [Wiki Home](Home)
 * [FAQ Frequently asked questions](FAQ) 
 * [Examples](Examples) 
 * [Presentations](Presentations)
