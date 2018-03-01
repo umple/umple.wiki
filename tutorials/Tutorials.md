@@ -8,7 +8,7 @@ The entries below are for _users_of Umple , i.e. those who want to model or prog
 
   * [Umple mixins. (Umple tutorial 3 from Tim Lethbridge's Blog)](http://tims-ideas.blogspot.com/2011/06/umple-tutorial-3-mixins.html)
 
-  * [The Umple User Manual.](You can work through this sequentially, or search it. It contains links to live examples that you can experiment with through UmpleOnline)
+  * [The Umple User Manual. You can work through this sequentially, or search it. It contains links to live examples that you can experiment with through UmpleOnline](http://manual.umple.org)
 
   * [Presentations about Umple](Presentations)
 
