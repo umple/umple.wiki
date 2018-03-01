@@ -2,15 +2,19 @@
 
 The entries below are for _users_of Umple , i.e. those who want to model or program various types of systems using Umple.
 
-  * [How to install the Eclipse Plugin for Umple. Note that we have developed an XText based plugin that will soon supercede this.](Install_Eclipse_Plugin)
-
   * [Representing basic attributes and associations (Umple tutorial 1 from Tim Lethbridge's Blog)](http://tims-ideas.blogspot.com/2010/11/umple-tutorial-1-basic-attributes-and.html)
 
   * [Basic state machines (Umple tutorial 2 from Tim Lethbridge's Blog)](http://tims-ideas.blogspot.com/2011/04/umple-totorial-2-basic-state-machines.html)
 
   * [Umple mixins. (Umple tutorial 3 from Tim Lethbridge's Blog)](http://tims-ideas.blogspot.com/2011/06/umple-tutorial-3-mixins.html)
 
+  * [The Umple User Manual.](You can work through this sequentially, or search it. It contains links to live examples that you can experiment with through UmpleOnline)
+
+  * [Presentations about Umple](Presentations)
+
   * [A wide variety of examples](Examples)
+
+  * [How to install the Eclipse Plugin for Umple](Install_Eclipse_Plugin)
 
   * [VIDEO A: Using UmpleOnline](http://www.youtube.com/watch?v=welHeEqEM7Q) Tim Lethbridge walks you through the features of the UmpleOnline website, including editing models textually and graphically, and generating Java code.
 
