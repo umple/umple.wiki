@@ -6,6 +6,14 @@ For additional information about Umple, please consult the [user manual](http://
 
 We recommend teaching Umple using [UmpleOnline](http://try.umple.org). Many of the presentations have embedded links to UmpleOnline, or to manual pages (which in turn have links to UmpleOnline). We also recommend teaching about software engineering in general by exploring Umple's own development as a case study.
 
+  * [Full day tutorial about Umple, presented to industrial practitioners in February, 2018: Practical Model-Based Programming: When Agile and Modeling Meet.](http://www.site.uottawa.ca/~tcl/presentations/AgileAndModelingMeetWithUmple.pptx) Extensively covers all key features of Umple, but with an introduction in the beginning to MDD and agility. Also covers case studies, including Umple itself. Presentation time: 7 hours, including considerable discussion time.
+
+  * [Keynote talk in February 2018 at the Kinneret Conference on Software Engineering education: Teaching Effective UML Modeling by Combining it with Programming.](http://www.site.uottawa.ca/~tcl/presentations/KinneretUmpleKeynote.pptx) Presentation time: 50 minutes.
+
+  * Three-day concentrated course presented to undergraduate and graduate students in May, 2017. Presentation time: 18 hours, including considerable time working on examples and discussing student solutions. [Part 1](http://www.site.uottawa.ca/~tcl/presentations/UmpleMini-Course1.pptx).  [Part 2](http://www.site.uottawa.ca/~tcl/presentations/UmpleMini-Course2.pptx). [Part 3](http://www.site.uottawa.ca/~tcl/presentations/UmpleMini-Course3.pptx).
+
+  * [Umple Tutorial, Models 2015](http://www.site.uottawa.ca/~tcl/presentations/AllSlidesForUmpleTutorial_Models15.ppt)
+
   * [Umple presentation at OSS Conference, June 2013.](http://obahy.files.wordpress.com/2013/06/modeling-practices-in-open-source-software.ppt)
 
   * [NECSIS Webinar about Umple and Model-Oriented Programming, May 2013](http://www.site.uottawa.ca/~tcl/presentations/UmpleWebinar-NECSIS-May2013.ppt)
