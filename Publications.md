@@ -1,6 +1,8 @@
-# List of peer-reviewed papers, theses and powerpoint presentations describing Umple
+# List of peer-reviewed papers and theses describing Umple
 
 Below you will find detailed technical material about Umple.
+
+See also the [user manual](http://manual.umple.org), and the [presentations](Presentations) page for further information.
 
 
 # Refereed Papers
@@ -338,7 +340,6 @@ Contributions — A systematic approach to encode state machines with and-cross 
 > Umple is a set of extensions to existing object-oriented languages (currently PHP and Java) that provides a concrete syntax for UML abstractions like associations as well as certain software patterns. Umple, we argue, will help increase software program comprehension by allowing developers to describe a system at a more abstract level, and also by significantly reducing the amount of code that needs to be written and later understood.
 
 
-
 # PhD and Master's Theses
 
  14 [Amid Zakariapour](https://ruor.uottawa.ca/handle/10393/37143): (Masters in Computer Science, January 2018) Model-Driven Development of Distributed Systems in Umple
@@ -373,25 +374,3 @@ http://www.site.uottawa.ca/~tcl/gradtheses/jlevin/
 
  1 Dusan Brestovansky (MCS in Computer Science, 2008): "Exploring Textual Modeling Using the Umple Language"
 http://www.site.uottawa.ca/~tcl/gradtheses/dbrestovansky/
-
-
-
-# Sample of Presentations Discussing Umple
-
-This section is a collection of presentations given by the core Umple team about Umple.
-
-  * [Umple presentation at OSS Conference, June 2013.](http://obahy.files.wordpress.com/2013/06/modeling-practices-in-open-source-software.ppt)
-
-  * [NECSIS Webinar about Umple and Model-Oriented Programming, May 2013](http://www.site.uottawa.ca/~tcl/presentations/UmpleWebinar-NECSIS-May2013.ppt)
-
-  * [Code Generation Cambridge 2013 presentation](http://www.site.uottawa.ca/~tcl/presentations/UmpleTutorial-CodeGeneration.ppt)
-
-  * [A PowerPoint presentation giving an overview of Umple](http://cruise.site.uottawa.ca/umple/UmpleAndModelOrientedTutorial.pptx)
-
-  * [CSEE&T 2011 presentation: Teaching UML Using Umple: Applying Model-Oriented Programming in the Classroom](http://www.site.uottawa.ca/~tcl/presentations/CSEET2011-UmpleInEducation-Lethbridge.ppt)
-
-  * [CSER 2010 presentation: Interchangability in software design notation: programs interchanged with models and visual notations interchanged with with textual ones](http://www.site.uottawa.ca/~tcl/presentations/LethbridgeTalkCSER2010.ppt)
-
-  * [WCRE 2010 Presentation: Umplification: Refactoring to Incrementally Add Abstraction to a Program](http://www.site.uottawa.ca/~tcl/presentations/WCRE2010Presentation.ppt)
-
-  * [Lecture about Umple in Dr. Lethbridge's SEG4110 course](http://www.site.uottawa.ca/~tcl/seg4210/coursenotes/Topic-C-AdvancedUMLandUmple.ppt)
