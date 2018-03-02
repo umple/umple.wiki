@@ -3,7 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-## Week Feb 19 - Feb 28
+## Week Feb 26 - March 4
+**Monday -- Friday:** Trying to figure out how associations in umple file are parsed.
+
+## Week Feb 19 - Feb 25
 **Monday - Tuesday:** Applying the change of adder function to the templates, it turns out that lots of files needs modifying.
 
 **Wednesday:** Finished applying the boundcheck methods to some templates, but get stuck with some expected behaviours of some non-trivial associations.
