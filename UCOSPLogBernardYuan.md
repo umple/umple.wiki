@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## Week March 5 -- March 9
+**Monday -- Tuesday:** Located where the associations are analyzed.
+
 ## Week Feb 26 - March 4
 **Monday -- Friday:** Trying to figure out how associations in umple file are parsed.
 
