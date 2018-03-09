@@ -8,7 +8,7 @@ Please record entries in reverse chronological order
 
 **Wednesday:** Located where the new check code should be inserted. Started coding the new check method.
 
-**Thursday:** Finished coding, however, encountered an concurrent modification exception.
+**Thursday:** Finished coding, however, encountered an concurrent modification exception, later resolved.
 
 
 ## Week Feb 26 - March 4
