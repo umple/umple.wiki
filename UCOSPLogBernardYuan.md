@@ -6,6 +6,11 @@ Please record entries in reverse chronological order
 ## Week March 5 -- March 9
 **Monday -- Tuesday:** Located where the associations are analyzed.
 
+**Wednesday:** Located where the new check code should be inserted. Started coding the new check method.
+
+**Thursday:** Finished coding, however, encountered an concurrent modification exception.
+
+
 ## Week Feb 26 - March 4
 **Monday -- Friday:** Trying to figure out how associations in umple file are parsed.
 
