@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-03-10
+Started investigating creating a Homebrew formula for Umple.
+
 ## 2018-03-05
 Further investigated way to implement errors [28](http://cruise.eecs.uottawa.ca/umple/E028ConstraintIdentifierIncorrect.html) and [29](http://cruise.eecs.uottawa.ca/umple/E029ConstraintTypeMismatch.html) for issue [1164](https://github.com/umple/umple/issues/1164).
 
