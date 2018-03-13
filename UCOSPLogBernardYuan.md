@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## Week March 12 -- March 16
+**Monday:** Removed some outdated testcases, and written new testcases. Submitted [pull request #1236](https://github.com/umple/umple/pull/1236).
+
 ## Week March 5 -- March 9
 **Monday -- Tuesday:** Located where the associations are analyzed.
 
@@ -10,6 +13,7 @@ Please record entries in reverse chronological order
 
 **Thursday:** Finished coding, however, encountered an concurrent modification exception, later resolved.
 
+**Friday:** Refactored the old code of UmpleClass class so that umple can be compiled under the new association rules.
 
 ## Week Feb 26 - March 4
 **Monday -- Friday:** Trying to figure out how associations in umple file are parsed.
