@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-03-14
+Continued investigated Homebrew formula. Currently getting error "Can not resolve dependencies without Internet connection." when building through Homebrew.
+
 ## 2018-03-10
 Started investigating creating a Homebrew formula for Umple.
 
