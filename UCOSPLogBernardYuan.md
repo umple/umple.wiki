@@ -5,7 +5,9 @@ Please record entries in reverse chronological order
 # Log Entries
 ## Week March 12 -- March 16
 **Monday:** Removed some outdated testcases, and written new testcases. Submitted [pull request #1236](https://github.com/umple/umple/pull/1236).
+
 **Tuesday:** Based on the previous change, worked on the case b) of issue 988.
+
 **Wednesday:** Finished case b) of issue988 and testing, together with previous unmerged changes, submitted [pull request #1237](https://github.com/umple/umple/pull/1237)
 
 ## Week March 5 -- March 9
