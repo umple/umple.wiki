@@ -10,6 +10,8 @@ Please record entries in reverse chronological order
 
 **Wednesday:** Finished case b) of issue988 and testing, together with previous unmerged changes, submitted [pull request #1237](https://github.com/umple/umple/pull/1237)
 
+**Thursday:** Found a new bug [Issue 1238](https://github.com/umple/umple/issues/1238) during working on 988, fixed it with [PR 1239](https://github.com/umple/umple/pull/1239).
+
 ## Week March 5 -- March 9
 **Monday -- Tuesday:** Located where the associations are analyzed.
 
