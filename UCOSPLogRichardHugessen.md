@@ -4,13 +4,13 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-##Thursday, March 15th, 2018
+## Thursday, March 15th, 2018
 * Worked for several hours to determine the cause of issue #1028.
 
-##Friday, March 9th, 2018
+## Friday, March 9th, 2018
 * Had a call with Dr. Lethbridge at 2PM to discuss the PR (which we merged) and what issues I should continue to work on. I will now be pursuing issues #1028 and #1029 which are very similar.
 
-##Thursday, March 8th, 2018
+## Thursday, March 8th, 2018
 * Solved the problem and created a PR that solved issue #1002 but also refactored three very similar methods into one. I also performed a few small refactors to make code more readable.
 * PR still had a minor issue I couldn't figure out, but was told how to fix it by Dr. Lethbridge and then everything was good.
 
