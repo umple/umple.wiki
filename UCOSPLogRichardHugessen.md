@@ -7,6 +7,7 @@ Please record entries in reverse chronological order
 ## Thursday, March 15th, 2018
 * Worked for several hours to determine the cause of issue #1028. I have determined that the cause is with the JavaClassGenerator; specifically that the `if` block to inject code doesn't inject the before block.
 * To fix this, either the `if` block will need to add it, or we have to make it arrive at a different `if` block.
+* The difficulty is that the Umple used to generate this class uses some funky syntax that I will have to figure out. Will work on this tomorrow.
 * The code is at `JavaClassGenerator:5000` if you need to see it
 
 ## Friday, March 9th, 2018
