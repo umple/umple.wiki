@@ -6,6 +6,7 @@ Please record entries in reverse chronological order
 
 ## Thursday, March 15th, 2018
 * Worked for several hours to determine the cause of issue #1028. I have determined that the cause is with the JavaClassGenerator.java; specifically that the execution is sent to the `getDerived` (line 5031) block when it should be sent to the `getDerivedCodeInjection` (line 4999) block
+* This is happening because the `getDerivedCodeInjection` requires `customGetPostfixCode != null` which I believe means that `after` functionality must be present.
 * The difficulty is that the Umple used to generate this class uses some funky syntax that I will have to figure out. Will work on this tomorrow.
 
 ## Friday, March 9th, 2018
