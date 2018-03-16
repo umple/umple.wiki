@@ -5,10 +5,8 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Thursday, March 15th, 2018
-* Worked for several hours to determine the cause of issue #1028. I have determined that the cause is with the JavaClassGenerator; specifically that the `if` block to inject code doesn't inject the `before` block.
-* To fix this, either the `if` block will need to add it, or we have to make it arrive at a different `if` block.
+* Worked for several hours to determine the cause of issue #1028. I have determined that the cause is with the JavaClassGenerator.java; specifically that the execution is sent to the `getDerived` (line 5031) block when it should be sent to the `getDerivedCodeInjection` (line 4999) block
 * The difficulty is that the Umple used to generate this class uses some funky syntax that I will have to figure out. Will work on this tomorrow.
-* The code is at `JavaClassGenerator:5000` if you need to see it
 
 ## Friday, March 9th, 2018
 * Had a call with Dr. Lethbridge at 2PM to discuss the PR (which we merged) and what issues I should continue to work on. I will now be pursuing issues #1028 and #1029 which are very similar.
