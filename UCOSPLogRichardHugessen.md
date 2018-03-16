@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## Friday, March 16th, 2018
+* Created a PR for both issues #1027 and #1028 which both pass all tests
+
 ## Thursday, March 15th, 2018
 * Worked for several hours to determine the cause of issue #1028. I have determined that the cause is with the JavaClassGenerator.java; specifically that the execution is sent to the `getDerived` (line 5031) block when it should be sent to the `getDerivedCodeInjection` (line 4999) block
 * This is happening because the `getDerivedCodeInjection` requires `customGetPostfixCode != null` which I believe means that `after` functionality must be present.
