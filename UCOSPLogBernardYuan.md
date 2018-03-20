@@ -8,6 +8,16 @@ Please record entries in reverse chronological order
 
 **Tuesday:** Based on the previous change, worked on the case b) of issue 988.
 
+## Week March 19 -- March 23
+**Monday:** Resolved conflicts in [PR#1239](https://github.com/umple/umple/pull/1239)
+
+**Tuesday:** Created [issue#1245](https://github.com/umple/umple/issues/1245) and worked on it.
+
+## Week March 12 -- March 16
+**Monday:** Removed some outdated testcases, and written new testcases. Submitted [pull request #1236](https://github.com/umple/umple/pull/1236).
+
+**Tuesday:** Based on the previous change, worked on the case b) of issue 988.
+
 **Wednesday:** Finished case b) of issue988 and testing, together with previous unmerged changes, submitted [pull request #1237](https://github.com/umple/umple/pull/1237)
 
 **Thursday:** Found a new bug [Issue 1238](https://github.com/umple/umple/issues/1238) during working on 988, fixed it with [PR 1239](https://github.com/umple/umple/pull/1239).
