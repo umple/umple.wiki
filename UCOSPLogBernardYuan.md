@@ -3,11 +3,6 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-## Week March 12 -- March 16
-**Monday:** Removed some outdated testcases, and written new testcases. Submitted [pull request #1236](https://github.com/umple/umple/pull/1236).
-
-**Tuesday:** Based on the previous change, worked on the case b) of issue 988.
-
 ## Week March 19 -- March 23
 **Monday:** Resolved conflicts in [PR#1239](https://github.com/umple/umple/pull/1239)
 
