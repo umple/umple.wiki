@@ -8,6 +8,8 @@ Please record entries in reverse chronological order
 
 **Tuesday:** Created [issue#1245](https://github.com/umple/umple/issues/1245) and worked on it.
 
+**Wednesday:** Worked on [PR#1246](https://github.com/umple/umple/pull/1246) and fixed failing tests.
+
 ## Week March 12 -- March 16
 **Monday:** Removed some outdated testcases, and written new testcases. Submitted [pull request #1236](https://github.com/umple/umple/pull/1236).
 
