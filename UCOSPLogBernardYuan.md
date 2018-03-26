@@ -12,7 +12,7 @@ Please record entries in reverse chronological order
 
 **Thursday:** Discussed with Dr.Lethbridge over the issues encountered in the past weeks, reach an conclusion of how to resolve the errors caused by previous PR's.
 
-**Friday:** Implemented the previous conclusion and refactored source code of Umple to pass the tests.
+**Friday:** Implemented the previous conclusion and refactored source code of Umple to pass the tests for [PR#1243](https://github.com/umple/umple/pull/1243).
 
 ## Week March 12 -- March 16
 **Monday:** Removed some outdated testcases, and written new testcases. Submitted [pull request #1236](https://github.com/umple/umple/pull/1236).
