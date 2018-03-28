@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-03-28
+Got Homebrew to succesfully build umple. Still need to create a keg and copy in required files.
+
+## 2018-03-27
+Looked into changes necessary to ant build for Homebrew.
+
 ## 2018-03-21
 Continued investigated Homebrew formula. Currently focussing on getting a separate Homebrew tap set up.
 
