@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## 2018-03-28
+## 2018-04-02
 Found Issue with Homebrew build. Ant checks for internet connectivity to repo1.maven.org, cruise.eecs.uottawa.ca, and github.com, (and fails if it cannot connect), but the second host cannot be resolved from the terminal.
 
 ## 2018-03-28
