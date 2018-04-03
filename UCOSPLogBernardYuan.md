@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## Week March 26 -- March 30
+This week is mostly spent on trying to trigger error causing *_relatedSpecialization* tamplates and fix them.
+
 ## Week March 19 -- March 23
 **Monday:** Resolved conflicts in [PR#1239](https://github.com/umple/umple/pull/1239)
 
