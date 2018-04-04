@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-04-03
+Fixed issue with connectivity, it was caused by the URL specified in the release 1.27.0 tar to only specify the domain, but not the specific webpage (http://cruise.eecs.uottawa.ca instead of http://cruise.eecs.uottawa.ca/index.shtml).
+
 ## 2018-04-02
 Found Issue with Homebrew build. Ant checks for internet connectivity to repo1.maven.org, cruise.eecs.uottawa.ca, and github.com, (and fails if it cannot connect), but the second host cannot be resolved from the terminal.
 
