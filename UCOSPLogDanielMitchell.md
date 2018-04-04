@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-04-04
+Got formula to install files to keg and create a symlink on user's path. Once 1.27.1 is released, I will make the final updates to the formula to use the new version.
+
 ## 2018-04-03
 Fixed issue with connectivity, it was caused by the URL specified in the release 1.27.0 tar to only specify the domain, but not the specific webpage (http://cruise.eecs.uottawa.ca instead of http://cruise.eecs.uottawa.ca/index.shtml).
 
