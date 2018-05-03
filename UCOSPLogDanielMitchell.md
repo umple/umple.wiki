@@ -4,6 +4,15 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-04-23
+Added handling for error 29 (incompatible types compared in constraint).
+
+## 2018-04-17
+Added handling for error 28 (constraint on undefined variable name).
+
+## 2018-04-10
+Finalized homebrew formula.
+
 ## 2018-04-04
 Got formula to install files to keg and create a symlink on user's path. Once 1.27.1 is released, I will make the final updates to the formula to use the new version.
 
