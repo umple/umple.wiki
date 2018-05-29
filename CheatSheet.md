@@ -79,7 +79,7 @@ ant -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile package
 ant -DshowJunitOutput=true -Djunit=USEGeneratorTest -Dmyenv=local -f build.umple.xml template.test
 ```
 
-To compile the system and then run a single test c;ass
+To compile the system and then run a single test class
 
 ```
 ant -Dmyenv=local -DshowJunitOutput=true -Djunit=USEGeneratorTest -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars template.test
