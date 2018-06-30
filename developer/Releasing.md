@@ -40,7 +40,7 @@ doing it when we move to be an Eclipse project.
 
   * Update and stage for commit the file umpleversion.txt (git add umpleversion.txt) in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
 
-  * Do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built. If this fails saying it can't find a jar with the new release number, then copy the most recent one and give it the name it is looking for ... this is only temporary)
+  * Do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built. If this fails saying it can't find a jar with the new release number, then copy the most recent one in dist and give it the name it is looking for starting with the new release code ... this is only temporary) For example `cp ../dist/umple-1.27.1.3860.40605acef.jar ../dist/umple-1.28.0.4073.939459210.jar`
 
   * Note for the above step if on windows, temporarily change the rake command in the to rake.bat (as in wlocal)
 
