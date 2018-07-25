@@ -6,7 +6,7 @@ Currently, the Umple build process does not support the automatic build of Umple
 
 1. Download the latest version of Eclipse and run it. You need to do this if you want to make sure the plugin will work on the latest version of Eclipse.
 
-2.  Import the following three project into the Eclipse environment: (For each, use the menu item 'Open Projects from File System; use the Directory button to browse, and then select 'Finish')
+2.  Import the following three projects found in the Umple git repository into the Eclipse environment: (For each, use the menu item 'Open Projects from File System; use the Directory button to browse, and then select 'Finish')
 
      `org.cruise.umple.eclipse.plugin` the main plugin which has a copy of umple.jar in.
 
@@ -14,9 +14,9 @@ Currently, the Umple build process does not support the automatic build of Umple
 
      `org.cruise.umple.eclipse.plugin.update.site` a folder which is generated automatically in the build process and used to install the plugin online.
 
-3. Replace the `umple.jar` file in the project `org.cruise.umple.eclipse.plugin` with the latest version of the Umple compiler (drag and drop it, and select 'Overwrite').
+3. Replace the `umple.jar` file in the project `org.cruise.umple.eclipse.plugin` with the latest version of the Umple compiler (download from the Github release page, rename it as umple.jar, drag and drop it, and select 'Overwrite').
 
-4.  open `plugin.xml` in `org.cruise.umple.eclipse.plugin` and change the version of the plugin in the tab `overview`.
+4.  open `plugin.xml` in `org.cruise.umple.eclipse.plugin` and change the version of the plugin in the tab `overview` to be consistent with the current release.
 
 5.  open `feature.xml` in `org.cruise.umple.eclipse.plugin.feature` and change the version of the feature in the tab `overview`.
 
@@ -30,4 +30,4 @@ Currently, the Umple build process does not support the automatic build of Umple
 
 10. Replace the content of the Umple Eclipse plugin's update site (in the cruise server) with the content of `org.cruise.umple.eclipse.plugin.update.site` (to do this, zip the directory, ftp to the cruise server and replace it)
 
-11. It is done. Instructions to install are here: [Installing Eclipse plugin](InstallEclipsePlugin)
+11. It is done. The final step is to install and test. Instructions to install are here: [Installing Eclipse plugin](InstallEclipsePlugin)
