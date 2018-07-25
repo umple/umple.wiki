@@ -4,7 +4,7 @@ At every release a new version of the Eclipse plugin should be created. People c
 
 Currently, the Umple build process does not support the automatic build of Umple Eclipse plugin. This has been created as an [issue](https://github.com/umple/umple.gradle/issues/15) in the Gradle project. Until there is no automatic build process in `Ant` or `Gradle`, the following steps should be followed to build the Umple Eclipse plugin.
 
-1. Download the latest version of Eclipse and run it. You need to do this if you want to make sure the plugin will work on the latest version of Eclipse.
+1. Download the latest version of Eclipse and run it. You need to do this if you want to make sure the plugin will work on the latest version of Eclipse. Make sure to install and run the Eclipse IDE for Eclipse Committers for these steps.
 
 2.  Import the following three projects found in the Umple git repository into the Eclipse environment: (For each, use the menu item 'Open Projects from File System; use the Directory button to browse, and then select 'Finish')
 
