@@ -66,7 +66,11 @@ doing it when we move to be an Eclipse project.
 
   * Examine changed files to make sure everything is fine. Try running your local copy of UmpleOnline and generating files to ensure that the generating files have the latest release number.
 
+  * On the server (as mentioned above) make sure there is a jar in dist that has exactly the name of the release, and also the same jar in dist/libs
+
   * do pull request and merge it to finalize.
+
+  * put the newly built jars in the server in dist and dist/libs
 
   * Wait for builds to work to make sure all is OK, and test built version.
 
