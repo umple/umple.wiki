@@ -4,41 +4,39 @@ This page is for various notes regarding UCOSP or Facebook Open Academy students
 
 UCOSP students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### This Semester's group: Jan-April 2018
+### This Semester's group: September-December 2018
 
-  * [UCOSPLogDanielMitchell](UCOSPLogDanielMitchell) Daniel Mitchell, U. Alberta
-  * [UCOSPLogBernardYuan](UCOSPLogBernardYuan) Bernard Yuan, Simon Fraser
-  * [UCOSPLogRichardHugessen](UCOSPLogRichardHugessen) Richard Hugessen, Laurier
+  * [UCOSPLogGloriaLaw](UCOSPLogGloriaLaw) Gloria Law, Simon Fraser
+  * [UCOSPLogYiranShu](UCOSPLogYiranShu) Yiran Shu, Simon Fraser
+  * [UCOSPLogEvgeniyaVashkevich](UCOSPLogEvgeniyaVashkevich) Evgeniya Vashkevich, Laurier
+  * [UCOSPLogPaulWang](UCOSPLogPaulWang) Paul Wang, UBC
 
 ### Resources for UCOSP Students
 
   * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](Home), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
 
-  * Your development environment must have: Ant, PhP 5, Java 8, Ruby, Eclipse up to date version. Minimum OS configuration in general is Mac OS Mavericks, recent Linux or WIndows 8. Unix flavors are suggested over Windows.
+  * Your development environment must have: Ant, PhP 5, Java 8-10, Ruby, Eclipse up to date version. Minimum OS configuration in general a version of Mac, Linux or Windows from the last two years. Unix flavors (i.e. Mac or Linux) are suggested over Windows, since development of Umple on Unix-like platforms tends to be easier.
 
   * A page of sample Umple/UML modeling problems students can try to model in at [SampleModelingProblems](SampleModelingProblems). Actually doing some modelling is a great way to learn the strengths of Umple, and to find things that need improvement.
 
-  * The page of tasks suggested for Ucosp students this semester is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
+  * The page of tasks suggested for Ucosp students is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
 
   * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
 
 The page [UCOSPIssues](UCOSPIssues) expands on the above.
 
-UCOSP students can work this semester on any issue approved by the team, however the list of issues found in the mile set up for each semester is suggested.
+UCOSP students can work this semester on any issue approved by the team, however the list of issues found in the milestone set up for each semester is suggested.
 
 * Other possible issues
     + [issue 757 Clean up all tests marked @Ignore](https://github.com/umple/umple/issues/757)
   
-* Medium difficulty - additional possibilities
-    + [issue 1033 better clarification for semantics of orthogonal regions and the final states for each regions](https://github.com/umple/umple/issues/1033)
-    + [issue 729 Internationalization of Umple](https://github.com/umple/umple/issues/729)
-    + [issue 672 Having two arrows for initial states for concurrent states](https://github.com/umple/umple/issues/672)
-    + [issue 599 PhP generates wrong code in certain association cases](https://github.com/umple/umple/issues/599)
-    + [issue 598 PhP method declaration issue] (https://github.com/umple/umple/issues/598)
-    + [issue 31  Implement unique on an association] (https://github.com/umple/umple/issues/31)
-
 ## Logs from former groups of students
 
+### Jan-April 2018 Code Sprint in Ottawa
+
+  * [UCOSPLogDanielMitchell](UCOSPLogDanielMitchell) Daniel Mitchell, U. Alberta
+  * [UCOSPLogBernardYuan](UCOSPLogBernardYuan) Bernard Yuan, Simon Fraser
+  * [UCOSPLogRichardHugessen](UCOSPLogRichardHugessen) Richard Hugessen, Laurier
 
 ### Sept-Dec 2017 Code Sprint In Toronto
 
