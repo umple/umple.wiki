@@ -11,11 +11,13 @@ The notes below are for installing specific versions of PHP and Ruby.
 
 ### Installing ruby-2.2.3
 ```
-# Following the steps to install rvm, it actually wasn't on PATH. So I created a symlink for now.
-sudo ln -s /usr/share/rvm/bin/rvm /usr/bin/
+# Add RVM to PATH
+echo "export PATH=$PATH:/usr/share/rvm/bin/rvm" >> ~.bashrc
 
 # If you aren't always running in login shell (my version of WSL doesn't), a workaround is to source the script file
-echo "source /usr/share/rvm/scripts/rvm" >> ~/.bashrc && source ~/.bashrc
+echo "source /usr/share/rvm/scripts/rvm" >> ~/.bashrc
+
+source ~/.bashrc
 
 # Install ruby-2.2.3 and set it to the default version
 rvm install ruby-2.2.3
@@ -36,7 +38,7 @@ tar -xvzf /tmp/php-5.6.17.tar.gz -C /tmp/
 
 # Compile the source
 pushd /tmp/php-5.6.17
-./configure
+./configure --enable-sockets # this option is needed for socket methods
 make
 sudo make install
 popd
@@ -47,10 +49,6 @@ rm /tmp/php-5.6.17.tar.gz
 # This should tell you that you have version 5.6.17
 php -v
 ```
-
-### Error when running Umple Online
-Umple online running now, but it seems like there's an error? Not sure if this is a known issue, will need to follow up on this.
-![Umple online error message](https://i.imgur.com/xwdjGti.jpg)
 
 ### Other comments
 * Took a brief look at the design philosophy and user manual. Will still need to run through some Umple examples.
