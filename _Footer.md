@@ -1,2 +1,1 @@
 [Umple.org](http://www.umple.org) • [User Manual](http://manual.umple.org) • [UmpleOnline](http://try.umple.org) • [Dev setup](DevelopmentSetUp) • [Wiki home](Home) • [Code](http://code.umple.org) • [UCOSP](UCOSP)
-September 7th: Installed Eclipse for Java EE. Read the Umple manual to know a little about this language. Maybe tomorrow start to use Umple to design some classes and systems and read some source code.  
