@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ## 2018-09-08
 Today I continued the setting up process. Cloned the project from github and built the project. Unfortunately, I encountered some failures.
 
-When I ran the full build: ant -Dmyenv=wlocal, it said "BUILD SUCCESSFUL" but there indeed existed some failing test cases on the terminal:
+When I ran the full build: "ant -Dmyenv=wlocal", it said "BUILD SUCCESSFUL" but there indeed existed some failing test cases on the terminal:
 
 testJava:
     [echo] Running JAVA tests via junit
