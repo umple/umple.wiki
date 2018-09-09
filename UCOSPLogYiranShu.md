@@ -9,6 +9,7 @@ Today I continued the setting up process. Cloned the project from github and bui
 
 When I ran the full build: "ant -Dmyenv=wlocal", it said "BUILD SUCCESSFUL" but there indeed existed some failing test cases on the terminal:
 
+```
 testJava:
     [echo] Running JAVA tests via junit
     [junit] WARNING: multiple versions of ant detected in path for junit
@@ -17,6 +18,7 @@ testJava:
     [junit] TEST cruise.compiler.CompilerErrorOutputTests FAILED
     [junit] TEST cruise.runtime.RuntimeErrorOutputTests FAILED
     [junit] Tests FAILED 
+```
 
 But other steps went well. I skipped Step 2d (Setting up local UmpleOnline). I installed the Eclipse IDE for Java EE, the Umple plugin, the IvyDE plugin. I found a mistake on the instruction page (https://github.com/umple/umple/wiki/InstallEclipsePlugin) when I was installing the Umple plugin at Step 2. I think "PREREQUISITE: Eclipse Modeling tools running" should be "PREREQUISITE: Eclipse IDE running". After the installation, I imported the working copy project and it runs. Tomorrow I will attempt to set up local UmpleOnline and study the architecture of Umple.
 
