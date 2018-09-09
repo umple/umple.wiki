@@ -6,17 +6,19 @@ Please record entries in reverse chronological order
 
 ## 2018-09-08
 
-Finished the setup steps for Umple (bar Eclipse, for now).
-The notes below are for installing specific versions of PHP and Ruby.
+Whew. Finished all the setup steps for Umple, including the plugin and web app. Eclipse tests all pass now too; I was able to fix thousands of failing tests with another `ant -Dmyenv=local` as suggested in the steps.
+
+Below are some special steps I took to install specific versions of PHP and Ruby in WSL:
 
 ### Installing ruby-2.2.3
 ```
 # Add RVM to PATH
-echo "export PATH=$PATH:/usr/share/rvm/bin/rvm" >> ~.bashrc
+echo 'export PATH=$PATH:/usr/share/rvm/bin/rvm' >> ~.bashrc
 
 # If you aren't always running in login shell (my version of WSL doesn't), a workaround is to source the script file
-echo "source /usr/share/rvm/scripts/rvm" >> ~/.bashrc
+echo 'source /usr/share/rvm/scripts/rvm' >> ~/.bashrc
 
+# Set bash profile
 source ~/.bashrc
 
 # Install ruby-2.2.3 and set it to the default version
@@ -36,7 +38,7 @@ sudo apt-get install build-essential libxml2-dev
 wget -O /tmp/php-5.6.17.tar.gz http://ca1.php.net/get/php-5.6.17.tar.gz/from/this/mirror
 tar -xvzf /tmp/php-5.6.17.tar.gz -C /tmp/
 
-# Compile the source
+# Compile and install from the source
 pushd /tmp/php-5.6.17
 ./configure --enable-sockets # this option is needed for socket methods
 make
