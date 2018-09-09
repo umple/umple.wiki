@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ## 2018-09-08
 
-Whew. Finished all the setup steps for Umple, including the plugin and web app. Eclipse tests all pass now too; I was able to fix thousands of failing tests with another `ant -Dmyenv=local` as suggested in the steps.
+Whew. Finished all the setup steps for Umple, including the plugin and web app. Eclipse tests all pass now too; I was able to fix thousands of failing tests with another `ant -Dmyenv=local` as suggested in the setup page.
 
 Below are some special steps I took to install specific versions of PHP and Ruby in WSL:
 
