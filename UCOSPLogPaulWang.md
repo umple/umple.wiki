@@ -13,7 +13,7 @@ Below are some special steps I took to install specific versions of PHP and Ruby
 ### Installing ruby-2.2.3
 ```
 # Add RVM to PATH
-echo 'export PATH=$PATH:/usr/share/rvm/bin/rvm' >> ~.bashrc
+echo 'export PATH=$PATH:/usr/share/rvm/bin/rvm' >> ~/.bashrc
 
 # If you aren't always running in login shell (my version of WSL doesn't), a workaround is to source the script file
 echo 'source /usr/share/rvm/scripts/rvm' >> ~/.bashrc
