@@ -6,4 +6,9 @@ Please record entries in reverse chronological order
 
 ## 2018-09-07
 
-your content
+2018-09-11
+I tried to set up Umple on my machine. I got it working up to the step 3d Additional projects in Eclipse.
+I am still getting errors in cruise.umple project after I finish this step. I had no errors after step 3c.
+I am planning to confirm during the call what is referred as "Working copy". In particular, project is displayed in Eclipse as "umple master", so I am not sure if it was supposed to be a branch.
+
+I also tried UmpleOnline.
