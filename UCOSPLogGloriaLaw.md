@@ -53,5 +53,4 @@ I saw that the source link had moved to the archives page, so I added a source a
 ```
 choco source add -n=phparchives -s="https://windows.php.net/downloads/releases/archives/"
 choco install php --version=5.6.17 -n=phparchives
-
 ```
