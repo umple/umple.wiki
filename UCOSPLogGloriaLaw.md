@@ -47,3 +47,11 @@ Failures
  - php (exited 404) - Error while running 'C:\ProgramData\chocolatey\lib\php\tools\chocolateyInstall.ps1'.
  See log for details.
 ```
+
+I saw that the source link had moved to the archives page, so I added a source and installed it from that source in Chocolatey. 
+
+```
+choco source add -n=phparchives -s="https://windows.php.net/downloads/releases/archives/"
+choco install php --version=5.6.17 -n=phparchives
+
+```
