@@ -12,7 +12,7 @@ After following the environment set up instructions for Umple, I realized I may 
 
 After realizing I had the wrong versions of ruby and php, I uninstalled the packages and installed the correct versions. There was no problem with ruby, but php had this error:
 
-``
+```
 PS C:\WINDOWS\system32> choco install php --version=5.6.17
 Chocolatey v0.10.11
 Installing the following packages:
@@ -46,4 +46,4 @@ Chocolatey installed 0/1 packages. 1 packages failed.
 Failures
  - php (exited 404) - Error while running 'C:\ProgramData\chocolatey\lib\php\tools\chocolateyInstall.ps1'.
  See log for details.
-``
+```
