@@ -4,6 +4,37 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-09-12
+Today I solved some failures I encountered on 2018-09-08. At first, I thought the failures are due to incompatible version of my Java jdk. But after I reinstalled jdk1.8.0_65 (I used jdk1.8.0_144 previously), the problem still existed. Then I check the failure information provided by Junit. I found:
+The failure of "CompilerErrorOutputTests" is because of
+
+```
+java.lang.ExceptionInInitializerError
+at cruise.compiler.CompilerErrorOutputTests.AbstractMethodTest(CompilerErrorOutputTests.java:80)
+Caused by: java.lang.IllegalArgumentException: character to be escaped is missing
+at java.util.regex.Matcher.appendReplacement(Matcher.java:809)
+at java.util.regex.Matcher.replaceAll(Matcher.java:955)
+at java.lang.String.replaceAll(String.java:2223)
+at cruise.compiler.CompilerErrorUtil.<clinit>(CompilerErrorUtil.java:15)
+```
+
+The failure of "RuntimeErrorOutputTests" is because of
+
+```
+java.lang.ExceptionInInitializerError
+at cruise.runtime.RuntimeErrorOutputTests.InMain(RuntimeErrorOutputTests.java:10)
+Caused by: java.lang.IllegalArgumentException: character to be escaped is missing
+at java.util.regex.Matcher.appendReplacement(Matcher.java:809)
+at java.util.regex.Matcher.replaceAll(Matcher.java:955)
+at java.lang.String.replaceAll(String.java:2223)
+at cruise.runtime.RuntimeErrorUtil.<clinit>(RuntimeErrorUtil.java:17)
+```
+
+Then I opened ```CompilerErrorUtil.java``` and ```RuntimeErrorUtil.java```. Line 15 of ```CompilerErrorUtil.java``` and Line 17 of ```RuntimeErrorUtil.java``` both use ```replaceAll("/", File.separator)```. Since my operating system is Windows 10, File.operator is "\\", while on Linux, File.operator is "/". This use of ```replaceAll``` method is erroneous. After I replaced ```replaceAll``` with ```replace```, The failure of "RuntimeErrorOutputTests" disappeared. However, the failure of CompilerErrorOutputTests still existed. 
+
+But the failure information changed, it is due to some errors of the generated Java code in ```SomePath\umple\testbed\test\cruise\compiler\src-gen-umple```. I will work on the errors tomorrow!
+
+
 ## 2018-09-08
 Today I continued the setting up process. Cloned the project from github and built the project. Unfortunately, I encountered some failures.
 
@@ -29,6 +60,7 @@ should be
 "PREREQUISITE: Eclipse IDE running".
 ```
 After the installation, I imported the working copy project and it runs. Tomorrow I will attempt to set up local UmpleOnline and study the architecture of Umple.
+
 
 ## 2018-09-07
 Once I received the email from Timothy, I started to use UmpleOnline. I consulted the manual and knew a little about the syntax of Umple and how it works. Then I finished the first few steps of setting up -- installed PHP 5.6.17, Ruby 2.1.9, Ant 1.10.5 and git 2.18.0.
