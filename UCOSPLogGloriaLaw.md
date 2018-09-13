@@ -4,6 +4,46 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## 2018-09-07
+## 2018-09-13
 
-your content
+After following the environment set up instructions for Umple, I realized I may have installed the wrong versions. I checked which versions of ruby and php I was running by listing the Chocolately.
+
+``clist -l``
+
+After realizing I had the wrong versions of ruby and php, I uninstalled the packages and installed the correct versions. There was no problem with ruby, but php had this error:
+
+``
+PS C:\WINDOWS\system32> choco install php --version=5.6.17
+Chocolatey v0.10.11
+Installing the following packages:
+php
+By installing you accept licenses for the packages.
+Progress: Downloading php 5.6.17... 100%
+
+php v5.6.17 [Approved]
+php package files install completed. Performing other installation steps.
+The package php wants to run 'chocolateyInstall.ps1'.
+Note: If you don't run this script, the installation will fail.
+Note: To confirm automatically next time, use '-y' or consider:
+choco feature enable -n allowGlobalConfirmation
+Do you want to run the script?([Y]es/[N]o/[P]rint): Y
+
+Please make sure you have CGI installed in IIS for local hosting
+Locating package .
+Get-BinRoot is going to be deprecated in v1 and removed in v2. It has been replaced with Get-ToolsLocation (starting with v0.9.10), however many packages no longer require a special separate directory since package folders no longer have versions on them. Some do though and should continue to use Get-ToolsLocation.
+Attempt to get headers for http://windows.php.net/downloads/releases/php-5.6.17-nts-Win32-VC11-x64.zip failed.
+  The remote file either doesn't exist, is unauthorized, or is forbidden for url 'http://windows.php.net/downloads/releases/php-5.6.17-nts-Win32-VC11-x64.zip'. Exception calling "GetResponse" with "0" argument(s): "The remote server returned an error: (404) Not Found."
+Downloading php 64 bit
+  from 'http://windows.php.net/downloads/releases/php-5.6.17-nts-Win32-VC11-x64.zip'
+ERROR: The remote file either doesn't exist, is unauthorized, or is forbidden for url 'http://windows.php.net/downloads/releases/php-5.6.17-nts-Win32-VC11-x64.zip'. Exception calling "GetResponse" with "0" argument(s): "The remote server returned an error: (404) Not Found."
+The install of php was NOT successful.
+Error while running 'C:\ProgramData\chocolatey\lib\php\tools\chocolateyInstall.ps1'.
+ See log for details.
+
+Chocolatey installed 0/1 packages. 1 packages failed.
+ See the log for details (C:\ProgramData\chocolatey\logs\chocolatey.log).
+
+Failures
+ - php (exited 404) - Error while running 'C:\ProgramData\chocolatey\lib\php\tools\chocolateyInstall.ps1'.
+ See log for details.
+``
