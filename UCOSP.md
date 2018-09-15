@@ -7,9 +7,13 @@ UCOSP students are asked to log all their accomplishments, difficulties and othe
 ### This Semester's group: September-December 2018
 
   * [UCOSPLogGloriaLaw](UCOSPLogGloriaLaw) Gloria Law, Simon Fraser
+       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Aglorialaw)
   * [UCOSPLogYiranShu](UCOSPLogYiranShu) Yiran Shu, Simon Fraser
+       [Issues](https://github.com/umple/umple/issues?q=assignee%3AYiranShu)
   * [UCOSPLogEvgeniyaVashkevich](UCOSPLogEvgeniyaVashkevich) Evgeniya Vashkevich, Laurier
+       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Avash-evg)
   * [UCOSPLogPaulWang](UCOSPLogPaulWang) Paul Wang, UBC
+       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Apwang347)
 
 ### Resources for UCOSP Students
 
