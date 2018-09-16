@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-09-15
+
+I was finishing up the environment set up but ran into trouble with the JUnit tests. There were 312 errors and 2413 failures. 
+
 ## 2018-09-13
 
 After following the environment set up instructions for Umple, I realized I may have installed the wrong versions. I checked which versions of ruby and php I was running by listing the Chocolately.
