@@ -4,6 +4,18 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-09-16
+
+As I tried to fix the problem by doing a build on the command line, the build kept failing, showing this message at the bottom:
+```
+BUILD FAILED
+C:\Users\glori\Documents\Umple\umple\build\build.xml:9: C:\Users\glori\Documents\Umple\umple\build\build.xml:17: The following error occurred while executing this line:
+C:\Users\glori\Documents\Umple\umple\build\build.umple.xml:673: The following error occurred while executing this line:
+C:\Users\glori\Documents\Umple\umple\build\build.umple.xml:262: Compile failed; see the compiler error output for details.
+
+Total time: 22 minutes 26 seconds
+```
+
 ## 2018-09-15
 
 I was finishing up the environment set up but ran into trouble with the JUnit tests. There were 312 errors and 2413 failures. 
