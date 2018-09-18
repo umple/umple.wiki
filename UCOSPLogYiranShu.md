@@ -4,6 +4,38 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-09-16
+Today, I worked on issue #487. I tested the behavior of UmpleOnline when I input an ordinary "if" statement and a guard in a state machine. The generated code is good when I input an ordinary "if" statement. The problem is related to guard. Here are test cases and results for a guard (On the left of "->" is the original umple code. Generated Java code is on the right hand side):
+
+If a and b are strings,
+```
+1. a.equals(b)  ->  getA().equals(getB())          --Right
+2. a == b  ->  getA().equals(getB())               --Wrong
+3. getA().equals(b)  ->  getA().equals(getB())     --Right
+4. getA() == b  ->  getA().equals(getB())          --Wrong
+```
+
+If a and b are boolean variables,
+```
+a == b  ->  getA()==getB()                         --Right
+getA() == b  ->  getA()==getB()                    --Right
+a == getB()  ->  getA()==getB()                    --Right
+getA() == getB()  ->  getA().equals(getB())        --Wrong
+a == false  ->  getA()==false                      --Right
+getA() == false  ->  getA().equals(false)          --Wrong
+false == a  ->  false==getA()                      --Right
+false == getA()  ->  false.equals(getA())          --Wrong
+```
+I looked for patterns in the output. I found if we compare 2 objects, the generator will generate ".equals()" no matter whether we use ".equals()" or "==". If we compare 2 boolean variables, the behavior is complex. 
+
+If the boolean variables are both declared in the class, it will generate "==". 
+If the boolean variables are both in the "getSomething()" format, it will generate ".equals()".
+If one of them is declared in the class, it will generate "==". 
+If we compare a declared boolean variable with "false", it will generate "==". 
+If we compare a boolean method with "false", it will generate ".equals()".
+
+It seems that the generated code is good only if at least one of the stuff we compare is a declared variable. If both of them are functions, "true", "false", undeclared variables, it will generate bad code.
+
 ## 2018-09-12
 Today I solved some failures I encountered on 2018-09-08. At first, I thought the failures are due to incompatible version of my Java jdk. But after I reinstalled jdk1.8.0_65 (I used jdk1.8.0_144 previously), the problem still existed. Then I check the failure information provided by Junit. I found:
 The failure of "CompilerErrorOutputTests" is because of
