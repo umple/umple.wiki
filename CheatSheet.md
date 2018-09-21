@@ -75,6 +75,7 @@ ant -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile package
 
 ## Run Tests for a Particular class
 
+To just run a test class without compiling first (e.g. you have compiled, and now want to run a single test)
 ```
 ant -DshowJunitOutput=true -Djunit=USEGeneratorTest -Dmyenv=local -f build.umple.xml template.test
 ```
