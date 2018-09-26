@@ -18,7 +18,7 @@ A bit higher up was this message:
 ln: failed to create symbolic link './app': Read-only file system
 ```
 
-Interestingly, there is a security mechanism for VBox VMs to disable symlinks by default. There's a setting for it [here](https://superuser.com/a/446908). I ended up just swapping back to WSL since it's already set up anyways.
+Interestingly, there is a security mechanism for VBox VMs to disable symlinks by default. There's a setting for it [here](https://superuser.com/a/446908). I ended up just swapping back to WSL (where it *is* enabled by default) since was already set up anyways.
 
 ## 2018-09-24
 
