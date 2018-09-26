@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-09-26
+Set up a new PR for #1362. It seems that #messageArea is not a valid place to dump diagrams; rather, it should only be used for error messages. Upon closer inspection, generated code that doesn't have a particular delimiter is treated as error code due to the control flow setup. I *presume* that this isn't by design and have addressed this, though an alternate solution would be to modify the ER diagram generator to output the delimiter.
+
 ## 2018-09-25
 
 #460 merged! Next up, #1362 and #1351.
