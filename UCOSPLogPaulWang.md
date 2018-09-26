@@ -8,6 +8,18 @@ Please record entries in reverse chronological order
 
 #460 merged! Next up, #1362 and #1351.
 
+As I was running umpleonline from within a VM, I noticed an exception when generating code:
+```
+ /ump/tmp158961/index.php - require_once(): Failed opening required 'app/kissmvc_uigu2.php' (include_path='.:/usr/local/lib/php') in /mnt/zenas/tmp/test/umple-bak/umpleonline/ump/tmp158961/index.php on line 8
+```
+
+A bit higher up was this message:
+```
+ln: failed to create symbolic link './app': Read-only file system
+```
+
+Interestingly, there is a security mechanism for VBox VMs to disable symlinks by default. There's a setting for it [here](https://superuser.com/a/446908). I ended up just swapping back to WSL since it's already set up anyways.
+
 ## 2018-09-24
 
 After tracing through executions within the UmpleGenerator module, I realized that the type token was indeed being passed around with the attribute container context; except that it is now no longer a direct child of an attribute (rather, it is an "otherrule" that is processed independently). Changing the rules in this case simply modified the execution time and location in code for the type token.
