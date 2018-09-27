@@ -79,7 +79,9 @@ Should be
 I was learning about the overall architecture and trying to find what generates this line. 
 
 2018-09-27
+
 During the Code sprint I fixed this bug by changing the generated error message to escape the double quotes. After that I was trying to see why Umple Online is not working on Windows. I was able to find the part of build.umple.xml that makes umple online build to fail:
+
 ---
 <java jar="${dist.dir}/libs/build/yuicompressor.jar"
           fork="true"
