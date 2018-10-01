@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## Code Sprint - 2018-09-20 to 2018-09-23
+
+To summarize, in the code sprint, I fixed issue #546 and started on issue #755. I wanted to set up Umple online to make testing easier, but kept running into errors on my current platform (Windows). Therefore, I decided to set up the same environment as Paul, since his Umple online was working.
+
 ## 2018-09-16
 
 As I tried to fix the problem by doing a build on the command line, the build kept failing, showing this message at the bottom:
