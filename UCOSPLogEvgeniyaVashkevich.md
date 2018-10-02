@@ -94,3 +94,13 @@ During the Code sprint I fixed this bug by changing the generated error message 
     </delete>
 ----
 After taking out this part of the code, the build compiled successfully, however, UmpleOmline was still giving an error. Currently, I am configuring Apache to see if using it resolves the problem
+
+2018-10-02
+I am getting an error when trying to install Apache. I tried to start UmpleOnline on Ubuntu, but building umpleOnline fails with the error:
+Traget package "UmpleOnline" doesn't exist in the project "UmpleCore".
+Full compliation suceeds without any errors. 
+When I try to start UmpleOnline after full build, I am getting an error:" unable to access jarfile umplesync.jar" . This file does not exist in my umple/umpleonline/scripts directory.
+I picked issue 
+Some test cases in testbed are never executed #1254 to work on wile I am fixing my UmpleOnline installation.
+
+
