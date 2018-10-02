@@ -8,7 +8,8 @@ Please record entries in reverse chronological order
 #1362 merged, so did a bit of investigation into #1351. The general plan of approach for now is as follows:
 1) Update the state machine grammar file to accept method syntax
 2) Update the mixset files defining state machine behaviour to handle the method syntax
-3) Write implementation tests and verify that new mechanism works as intended across languages
+3) Update the UmpleTLTemplates to produce language-specific code generation
+4) Write implementation tests and verify that new mechanism works as intended across languages
 
 I was originally hoping to be able to test this directly in UmpleOnline, but it looks like a build is required for each change. Will most likely stick with eclipse debugging for this.
 
