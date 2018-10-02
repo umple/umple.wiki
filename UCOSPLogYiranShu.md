@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## 2018-09-30
-I installed Ubuntu on my virtual machine and set up the development environment completely, including UmpleOnline. The performance of the virtual machine is quite good (finish a quick build within 40 seconds)! From next week, I will read the code of UmpleOnline and start fixing issue #535.
+I installed Ubuntu on my virtual machine and set up the development environment completely, including UmpleOnline. The performance of the virtual machine is quite good (finish a quick build within 40 seconds)! From next week, I will read the code related to UmpleOnline and start fixing issue #535.
 
 ## 2018-09-28
 My new laptop arrived!
