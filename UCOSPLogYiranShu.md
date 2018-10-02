@@ -10,6 +10,9 @@ I installed Ubuntu on my virtual machine and set up the development environment 
 ## 2018-09-28
 My new laptop arrived!
 
+## 2018-09-27
+Partially fixed issue #1176 and did a pull request.
+
 ## 2018-09-20 ~ 2018-09-23 Code Sprint
 With the generous help of Tim, I figured out how to compile, or do a quick build and where my problem is. The issue (#487) is because the super code generator does not distinguish primitives from objects well. The issue was fixed by modifying and adding some logic to distinguish primitives from objects. Then I was assigned issue #535. It is labeled hard. I will try my best. Since Gloria and Geniya found it really difficult to set up UmpleOnline on Windows, I am waiting for my new laptop and planning to install Ubuntu and work on Ubuntu.
 
