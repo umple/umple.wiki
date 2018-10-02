@@ -6,18 +6,19 @@ Please record entries in reverse chronological order
 
 ## 2018-09-07
 
-2018-09-11
+## 2018-09-11
 I tried to set up Umple on my machine. I got it working up to the step 3d Additional projects in Eclipse.
 I am still getting errors in cruise.umple project after I finish this step. I had no errors after step 3c.
 I am planning to confirm during the call what is referred as "Working copy". In particular, project is displayed in Eclipse as "umple master", so I am not sure if it was supposed to be a branch.
 
 I also tried UmpleOnline.
 
-2018-09-11
+## 2018-09-11
 
 I have tried to re-configure Eclipse, I believe original errors I had are gone.
 Current error:
 
+```
 deps-manual:
      [echo] Fetching manual dependencies
      [echo] Fetching org.eclipse.cdt.core_5.5.0.jar
@@ -46,10 +47,12 @@ deps-manual:
     [javac] 1 error
 
 BUILD FAILED
+```
 
 I spent time learning more about testing in Umple.
 I picked up bug "String constants in constraints generate invalid code #1327". The problem there is that we are not escaping double quotes with a backslash in the resulting Java code:
 Instead of 
+```
   //------------------------
   // CONSTRUCTOR
   //------------------------
@@ -62,7 +65,9 @@ Instead of
       throw new RuntimeException("Please provide a valid s1 ["cat"object!=s1]");
     }
   }
+```
 Should be 
+```
   //------------------------
   // CONSTRUCTOR
   //------------------------
@@ -75,14 +80,15 @@ Should be
       throw new RuntimeException("Please provide a valid s1 [\"cat\"object!=s1]");
     }
   }
+```
 
 I was learning about the overall architecture and trying to find what generates this line. 
 
-2018-09-27
+## 2018-09-27
 
 During the Code sprint I fixed this bug by changing the generated error message to escape the double quotes. After that I was trying to see why Umple Online is not working on Windows. I was able to find the part of build.umple.xml that makes umple online build to fail:
 
----
+```
 <java jar="${dist.dir}/libs/build/yuicompressor.jar"
           fork="true"
           failonerror="true">
@@ -92,15 +98,14 @@ During the Code sprint I fixed this bug by changing the generated error message 
     <delete>
       <fileset file="${tmpScript}"/>
     </delete>
-----
+```
 After taking out this part of the code, the build compiled successfully, however, UmpleOmline was still giving an error. Currently, I am configuring Apache to see if using it resolves the problem
 
-2018-10-02
+## 2018-10-02
 I am getting an error when trying to install Apache. I tried to start UmpleOnline on Ubuntu, but building umpleOnline fails with the error:
 Traget package "UmpleOnline" doesn't exist in the project "UmpleCore".
 Full compliation suceeds without any errors. 
 When I try to start UmpleOnline after full build, I am getting an error:" unable to access jarfile umplesync.jar" . This file does not exist in my umple/umpleonline/scripts directory.
 I picked issue 
 Some test cases in testbed are never executed #1254 to work on wile I am fixing my UmpleOnline installation.
-
 
