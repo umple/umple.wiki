@@ -4,6 +4,19 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-3
+Started some work on #1351.
+My idea of creating "stateful method" (that is, a method that depends on state) so far is to categorize the methods and then store the State-Method pairings within a StateMachine. To categorize a method is simply to compute a hash using properties that require uniqueness--ie. the name, parameter list, as well as return type. For now I've been successful in outputting switch cases for non-nested state machines. Nested may be a bit trickier, given that the hierarchical information would need to be captured within the map that stores the methods themselves but should be pretty doable.
+
+I took a look at Umple templating as it is used pretty heavily in code generation (for state machines at least), but it seemed like for the current task a bit more logic is necessary (which is a bummer, since the syntax seemed pretty nice and straightforward to use).
+
+Current changes are visible [here](https://github.com/umple/umple/compare/issue_1351).
+
+TODO:
+* Make sure that the migration to Umple code from Java works as before
+* Make sure that nested generation works as intended
+* Make sure that the test files are accurate and are passing
+
 ## 2018-09-30
 #1362 merged, so did a bit of investigation into #1351. The general plan of approach for now is as follows:
 1) Update the state machine grammar file to accept method syntax
