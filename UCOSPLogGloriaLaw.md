@@ -4,6 +4,32 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-07
+
+I was setting up Umple and on the step for running my first build, I got an error which caused it to fail.
+
+```
+codegen:
+     [java] Error: Unable to access jarfile /home/glorialaw/umple/umple/dist/umple-1.29.1.4260.b21abf3a3.jar
+     [java] Error: Unable to access jarfile /home/glorialaw/umple/umple/dist/umple-1.29.1.4260.b21abf3a3.jar
+     [java] Error: Unable to access jarfile /home/glorialaw/umple/umple/dist/umple-1.29.1.4260.b21abf3a3.jar
+     [java] Error: Unable to access jarfile /home/glorialaw/umple/umple/dist/umple-1.29.1.4260.b21abf3a3.jar
+     [java] Error: Unable to access jarfile /home/glorialaw/umple/umple/dist/umple-1.29.1.4260.b21abf3a3.jar
+     [java] Error: Unable to access jarfile /home/glorialaw/umple/umple/dist/umple-1.29.1.4260.b21abf3a3.jar
+
+BUILD FAILED
+/home/glorialaw/umple/umple/build/build.umple.xml:667: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.umple.xml:162:
+Java returned: 1
+Java returned: 1
+Java returned: 1
+Java returned: 1
+Java returned: 1
+Java returned: 1
+
+Total time: 5 seconds
+```
+
 ## 2018-10-06
 
 Most of the set up process for the sub environment went smoothly, however, I was having difficulties setting up XMing for the GUI. 
@@ -18,7 +44,12 @@ Unable to init server: Could not connect: Connection refused
 
 (gedit:213): Gtk-WARNING **: cannot open display: 
 ```
-To finally open Gedit, I used `export DISPLAY=:0` but it ended up triggering a few more errors regarding the improper setup of the D-Bus library.
+To finally open Gedit, I used `export DISPLAY=:0` but it ended up triggering a few more errors.
+
+Running `dbus-uuidgen > /var/lib/dbus/machine-id` fixed the dbus issue regarding machine-id.
+
+I also had warnings about dconf failed to execute child process dbus-launch. Running `Sudo apt install dbus-x11` fixed that warning.
+
 
 ## Code Sprint - 2018-09-20 to 2018-09-23
 
