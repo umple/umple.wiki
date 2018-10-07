@@ -18,6 +18,7 @@ Unable to init server: Could not connect: Connection refused
 
 (gedit:213): Gtk-WARNING **: cannot open display: 
 ```
+To finally open Gedit, I used `export DISPLAY=:0` but it ended up triggering a few more errors regarding the improper setup of the D-Bus library.
 
 ## Code Sprint - 2018-09-20 to 2018-09-23
 
