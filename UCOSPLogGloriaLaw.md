@@ -4,6 +4,21 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-06
+
+Most of the set up process for the sub environment went smoothly, however, I was having difficulties setting up XMing for the GUI. 
+
+To set it up the GUI, I was following the instructions [here](https://gist.github.com/DestinyOne/f236f71b9cdecd349507dfe90ebae776). 
+
+On the last step, I downloaded putty and used 127.0.0.1 as my host name, which allowed me to ssh to the sub linux from putty. However when I tried to open any window, I got this error:
+
+```
+Failed to connect to Mir: Failed to connect to server socket: No such file or directory
+Unable to init server: Could not connect: Connection refused
+
+(gedit:213): Gtk-WARNING **: cannot open display: 
+```
+
 ## Code Sprint - 2018-09-20 to 2018-09-23
 
 To summarize, in the code sprint, I fixed issue #546 and started on issue #755. I wanted to set up Umple online to make testing easier, but kept running into errors on my current platform (Windows). Therefore, I decided to set up the same environment as Paul, since his Umple online was working.
