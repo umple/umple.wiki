@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ## 2018-10-09
 Set up my PR for #1351. Seems like the only build that is failing is the (Mac) travis PR - test case being ```MultipleQueuedStateMachinesTest_nestedStates_EventlessStateMachine```. This is most likely because I haven't pulled yet since my previous merge, so I'll need to do that to further investigate (though it is strange that it is passing for Linux).
 
-After tests pass, I'll do a bit more code cleanup and test various fringe-cases listed in my request.
+After tests pass, I'll do a bit more minor spacing cleanup and test various fringe-cases listed in my request.
 
 In terms of the core functionality introduced, it seems that the change is largely working as intended.
 
