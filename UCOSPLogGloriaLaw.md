@@ -8,7 +8,10 @@ Please record entries in reverse chronological order
 
 I was able to fix the issues with my first build after restarting my ubuntu. I also ran into issues with my full build, which was fixed with reinstalling php. 
 
-For setting up UmpleOnline, I ran into `Unable to find umpleSync.jar`
+For setting up UmpleOnline, I ran into `Unable to find umpleSync.jar`. This error can be fixed by:
+
+`ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline `
+
 
 ## 2018-10-07
 
