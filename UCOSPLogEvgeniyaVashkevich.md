@@ -8,6 +8,7 @@ Please record entries in reverse chronological order
 I was working on issues #911 and #1254
 
 Updates:
+
 #911: 
 I was learning the overall structure of UmpleOnline and relationships between scripts.
 When Class data is being passed to umple_class.js, the data for interface object is already missing methods. I am trying to find part of the code that parses class objects from umpleonline/ump/tempfolder/model.ump into actual data, that is being passed to umple_class.js
