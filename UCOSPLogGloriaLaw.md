@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-08
+
+I was able to fix the issues with my first build after restarting my ubuntu. I also ran into issues with my full build, which was fixed with reinstalling php. 
+
+For setting up UmpleOnline, I ran into `Unable to find umpleSync.jar`
+
 ## 2018-10-07
 
 I was setting up Umple and on the step for running my first build, I got an error which caused it to fail.
