@@ -4,6 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-08
+Tim thinks the different behaviors of my system and Appveyor may be due to my Chinese localization of Java. However, the outcome does not change after I run a full build on Windows of English system. I am not familiar with Appveyor. But I doubt the different behaviors are due to the system difference and configuration difference between my local system and Appveyor. 
+
+Furthermore, I almost fixed issue 1056. I make Ctrl+A still toggle attributes and Ctrl-Shift+A select all text on non-mac computers. This modification will ensure that the bindings still work in the same way on mac and popup labels remain consistent. Since I don't have a mac and Ctrl+A is a public shortcut to toggle attributes on both mac and non-mac, I am not sure whether it will change the bindings for mac if I make Ctrl+A select all text on non-mac machines. Thus, I am asking Tim if I can make Ctrl-Shift+A select all text on non-mac computers.
+
+## 2018-10-07
+I pulled the branch "Java11AndIssue1176". Oddly enough, I see 16 failures in CompilerErrorOutputTests which is different from the actual behavior of Appveyor, 6 failures in RuntimeErrorOutputTests. Based on the 16 failures in CompilerErrorOutputTests, I guess the program does not compare the compiler error messages with the expected error messages. Instead, it just outputs the compiler error messages and terminates the tests with failure.
+
 ## 2018-09-30
 I installed Ubuntu on my virtual machine and set up the development environment completely, including UmpleOnline. The performance of the virtual machine is quite good (finish a quick build within 40 seconds)! From next week, I will read the code related to UmpleOnline and start fixing issue #535.
 
