@@ -4,7 +4,40 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
-## 2018-09-07
+## 2018-10-09
+I was working on issues #911 and #1254
+
+Updates:
+#911: 
+I was learning the overall structure of UmpleOnline and relationships between scripts.
+When Class data is being passed to umple_class.js, the data for interface object is already missing methods. I am trying to find part of the code that parses class objects from umpleonline/ump/tempfolder/model.ump into actual data, that is being passed to umple_class.js
+
+#1254
+I am going to check how to do the test during the call. The ump files from cruise.association.specializations are being tested in TestHarnessAssociationSpecializations.ump. After it is compiled, it is not checked anywhere, so I want to confirm if I need to create a new file that tests Harness set, and if so, in which languages.
+
+## 2018-10-02
+I am getting an error when trying to install Apache. I tried to start UmpleOnline on Ubuntu, but building umpleOnline fails with the error:
+Traget package "UmpleOnline" doesn't exist in the project "UmpleCore".
+Full compliation suceeds without any errors. 
+When I try to start UmpleOnline after full build, I am getting an error:" unable to access jarfile umplesync.jar" . This file does not exist in my umple/umpleonline/scripts directory.
+I picked issue 
+Some test cases in testbed are never executed #1254 to work on wile I am fixing my UmpleOnline installation.
+
+## 2018-09-27
+During the Code sprint I fixed this bug by changing the generated error message to escape the double quotes. After that I was trying to see why Umple Online is not working on Windows. I was able to find the part of build.umple.xml that makes umple online build to fail:
+
+```
+<java jar="${dist.dir}/libs/build/yuicompressor.jar"
+          fork="true"
+          failonerror="true">
+      <arg value="${tmpScript}"/>
+      <arg line="-o ${scriptPath}/allumple-min.js"/>
+    </java>
+    <delete>
+      <fileset file="${tmpScript}"/>
+    </delete>
+```
+After taking out this part of the code, the build compiled successfully, however, UmpleOmline was still giving an error. Currently, I am configuring Apache to see if using it resolves the problem
 
 ## 2018-09-11
 I tried to set up Umple on my machine. I got it working up to the step 3d Additional projects in Eclipse.
@@ -84,28 +117,4 @@ Should be
 
 I was learning about the overall architecture and trying to find what generates this line. 
 
-## 2018-09-27
-
-During the Code sprint I fixed this bug by changing the generated error message to escape the double quotes. After that I was trying to see why Umple Online is not working on Windows. I was able to find the part of build.umple.xml that makes umple online build to fail:
-
-```
-<java jar="${dist.dir}/libs/build/yuicompressor.jar"
-          fork="true"
-          failonerror="true">
-      <arg value="${tmpScript}"/>
-      <arg line="-o ${scriptPath}/allumple-min.js"/>
-    </java>
-    <delete>
-      <fileset file="${tmpScript}"/>
-    </delete>
-```
-After taking out this part of the code, the build compiled successfully, however, UmpleOmline was still giving an error. Currently, I am configuring Apache to see if using it resolves the problem
-
-## 2018-10-02
-I am getting an error when trying to install Apache. I tried to start UmpleOnline on Ubuntu, but building umpleOnline fails with the error:
-Traget package "UmpleOnline" doesn't exist in the project "UmpleCore".
-Full compliation suceeds without any errors. 
-When I try to start UmpleOnline after full build, I am getting an error:" unable to access jarfile umplesync.jar" . This file does not exist in my umple/umpleonline/scripts directory.
-I picked issue 
-Some test cases in testbed are never executed #1254 to work on wile I am fixing my UmpleOnline installation.
 
