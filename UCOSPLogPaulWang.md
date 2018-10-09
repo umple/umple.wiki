@@ -9,6 +9,8 @@ Set up my PR for #1351. Seems like the only build that is failing is the (Mac) t
 
 After tests pass, I'll do a bit more code cleanup and test various fringe-cases listed in my request.
 
+In terms of the core functionality introduced, it seems that the change is largely working as intended.
+
 ## 2018-10-05
 After some more thought, it seems that my current approach fails to address the following scenarios:
 #### 1. If a method is already defined, and then state-dependent definitions are provided then the methods should be merged.
