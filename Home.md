@@ -13,7 +13,7 @@ The following links will help you get started.
 
   * Read the Umple [Philosophy and Vision](PhilosophyAndVision)
 
-  * Browse the Umple [User manual](http://www.umple.org/GettingStarted.html)
+  * Browse the Umple [User manual](http://manual.umple.org/)
 
   * Look at a wide variety of Umple [Examples](Examples)
 
