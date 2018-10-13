@@ -4,6 +4,20 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-13
+
+I worked on issue #755 today. The test case on eclipse passed but I ran into the following error while doing a full build:
+
+```
+BUILD FAILED
+/home/glorialaw/umple/umple/build/build.xml:9: /home/glorialaw/umple/umple/build/build.xml:35: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.exampletests.xml:44: /home/glorialaw/umple/umple/build/build.exampletests.xml:46: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.exampletests.xml:126: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.exampletests.xml:128: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.exampletests.xml:208: Failed to compile Java code generated from ATempCrashCheck-5bc2465277f6e.ump
+
+Total time: 15 minutes 55 seconds
+```
 ## 2018-10-08
 
 I was able to fix the issues with my first build after restarting my ubuntu. I also ran into issues with my full build, which was fixed with reinstalling php. 
