@@ -18,6 +18,10 @@ BUILD FAILED
 
 Total time: 15 minutes 55 seconds
 ```
+With some help from Paul, we found that `git clean` fixed the issue! 
+
+PR was created for issue #755
+
 ## 2018-10-08
 
 I was able to fix the issues with my first build after restarting my ubuntu. I also ran into issues with my full build, which was fixed with reinstalling php. 
