@@ -18,7 +18,7 @@ BUILD FAILED
 
 Total time: 15 minutes 55 seconds
 ```
-With some help from Paul, we found that `git clean` fixed the issue! 
+With some help from Paul, we found that `git clean -fd` fixed the issue! 
 
 PR was created for issue #755
 
