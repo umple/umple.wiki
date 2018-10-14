@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-10-14
+A number of items to discuss for my upcoming PR which will complete 1351:
+* Multiple top level state machines. Perhaps the simplest way to deal with this is to simply nest the switch statements of more than one top level. To add a test for this. There doesn't seem like there is a good way to condition on more than one statemachine state syntactically, but it could be something explored in the future. For now, the states across statemachines are assumed to be disjoint.
+* Complicated (in terms of nesting) state machines seems to be working fine, to add a test for this.
+* Code injections and tracing should still be available. It seems like the code related to injections are simply string replacements, so I'll be replicating that behaviour. However, I'm a bit concerned with the code duplication at this point so I am considering moving method helpers into a separate file. Will add a test for this.
+* Different modifiers should produce a warning, will add a new warning message and a test for this.
 
 ## 2018-10-09
 Set up my PR for #1351. Seems like the only build that is failing is the (Mac) travis PR - test case being ```MultipleQueuedStateMachinesTest_nestedStates_EventlessStateMachine```. This is most likely because I haven't pulled yet since my previous merge, so I'll need to do that to further investigate (though it is strange that it is passing for Linux).
