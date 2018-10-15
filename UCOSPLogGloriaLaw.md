@@ -22,6 +22,8 @@ With some help from Paul, we found that `git clean -nf` fixed the issue!
 
 PR was created for issue #755
 
+I worked on Issue #893 afterwards and created a PR. I ran into some trouble with file authorization errors for reading and writing to the text file, but it was resolved with chmod. I created a PR for this issue as well.
+
 ## 2018-10-08
 
 I was able to fix the issues with my first build after restarting my ubuntu. I also ran into issues with my full build, which was fixed with reinstalling php. 
