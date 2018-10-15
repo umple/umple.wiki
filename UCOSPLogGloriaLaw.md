@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-14
+
+I began working on issue #59 today. 
+
 ## 2018-10-13
 
 I worked on issue #755 today. The test case on eclipse passed but I ran into the following error while doing a full build:
