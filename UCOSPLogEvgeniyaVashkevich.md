@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-10-16
+Fixed issue #911. Picked up issue #552.
+
+For issue #1254, I cannot find test suite for the testbed. 
+
 
 ## 2018-10-09
 I was working on issues #911 and #1254
