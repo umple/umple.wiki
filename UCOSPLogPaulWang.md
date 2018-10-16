@@ -7,11 +7,11 @@ Please record entries in reverse chronological order
 PR merged! Looks like the [warning page](https://cruise.eecs.uottawa.ca/umple/W082ConflictingMethodModifiers.html) is working fine too.
 
 For my next task, I'm currently considering any of the following:
-https://github.com/umple/umple/issues/751 (I do see that progress has been made [here](https://github.com/umple/umple.gradle), though I'll need to figure out what the main blockers were and why it took so long)
-https://github.com/umple/umple/issues/1098
-https://github.com/umple/umple/issues/343
-https://github.com/umple/umple/issues/1207
-https://github.com/umple/umple/issues/225
+* https://github.com/umple/umple/issues/751 (I do see that progress has been made [here](https://github.com/umple/umple.gradle), though I'll need to figure out what the main blockers were and why it took so long)
+* https://github.com/umple/umple/issues/1098
+* https://github.com/umple/umple/issues/343
+* https://github.com/umple/umple/issues/1207
+* https://github.com/umple/umple/issues/225
 
 ## 2018-10-14
 A number of items to discuss for my upcoming PR which will complete 1351:
