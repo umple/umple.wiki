@@ -3,11 +3,21 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-10-16
+PR merged! Looks like the [warning page](https://cruise.eecs.uottawa.ca/umple/W082ConflictingMethodModifiers.html) is working fine too.
+
+For my next task, I'm currently considering any of the following:
+https://github.com/umple/umple/issues/751 (I do see that progress has been made [here](https://github.com/umple/umple.gradle), though I'll need to figure out what the main blockers were and why it took so long)
+https://github.com/umple/umple/issues/1098
+https://github.com/umple/umple/issues/343
+https://github.com/umple/umple/issues/1207
+https://github.com/umple/umple/issues/225
+
 ## 2018-10-14
 A number of items to discuss for my upcoming PR which will complete 1351:
 * Multiple top level state machines. Perhaps the simplest way to deal with this is to simply nest the switch statements of more than one top level. To add a test for this. There doesn't seem like there is a good way to condition on more than one statemachine state syntactically, but it could be something explored in the future. For now, the states across statemachines are assumed to be disjoint.
 * Complicated (in terms of nesting) state machines seems to be working fine, to add a test for this.
-* Code injections and tracing should still be available. It seems like the code related to injections are simply string replacements, so I'll be replicating that behaviour. However, I'm a bit concerned with the code duplication at this point so I am considering moving method helpers into a separate file. Will add a test for this.
+* Code injections should still be available. It seems like the code related to injections are simply string replacements, so I'll be replicating that behaviour. However, I'm a bit concerned with the code duplication at this point so I am considering moving method helpers into a separate file. Will add a test for this.
 * Different modifiers should produce a warning, will add a new warning message and a test for this.
 
 ## 2018-10-09
