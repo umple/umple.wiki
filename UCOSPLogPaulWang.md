@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ## 2018-10-16
+Following today's meeting, the following are work items for me:
+* Add an entry for state-dependent methods. I should add it under the method section, with about two interesting examples. There also is some macro to list the rule names below on the same page, so I'll look into that.
+* Begin work on #225. Should still use model.ump but have separate files to serve the different tabs. I may also need to do something about the editor selections; ie. it would be good if states were made per-tab as well.
+* Investigate #751. Baby step would be to have a basic build working.
+
+## 2018-10-15
 PR merged! Looks like the [warning page](https://cruise.eecs.uottawa.ca/umple/W082ConflictingMethodModifiers.html) is working fine too.
 
 For my next task, I'm currently considering any of the following:
