@@ -4,9 +4,15 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-17
+
+After the meeting on Tuesday, we concluded that I will work on issue #59 after Tim has some more time to look into the issue. I will start working on issue #1132 first. 
+
 ## 2018-10-14
 
 I began working on issue #59 today. 
+
+From searching in past pull requests and files, I believe I will need to add modifications to the umple_action.js, umple_association.js and inlineeditor.js in order to be able to edit the multiplicity. 
 
 ## 2018-10-13
 
