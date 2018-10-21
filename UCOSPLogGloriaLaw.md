@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-20
+
+After looking at issue #1132, I believe that I will need to be making the state machine diagram's transition editable by deleting the existing one and adding the new one. I am referencing issue #1127 to get a better grasp of what I need to do. 
+
+As this will be my first exposure to joint.js, I decided to learn the basics of joint.js  [here](https://resources.jointjs.com/tutorial).
+
 ## 2018-10-17
 
 After the meeting on Tuesday, we concluded that I will work on issue #59 after Tim has some more time to look into the issue. I will start working on issue #1132 first. 
