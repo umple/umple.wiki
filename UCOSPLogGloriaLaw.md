@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ## 2018-10-20
 
-After looking at issue #1132, I believe that I will need to be making the state machine diagram's transition editable by deleting the existing one and adding the new one. I am referencing issue #1127 to get a better grasp of what I need to do. 
+After looking at issue #1132, I felt that the wording of the issue was a little confusing. What I got from it is that I will need to be making the state machine diagram's transition editable by deleting the existing one and adding the new one. The changes in the diagram will also need to be reflected in Umple code as well. I am referencing issue #1127 to get a better grasp of what I need to do. 
 
 As this will be my first exposure to joint.js, I decided to learn the basics of joint.js  [here](https://resources.jointjs.com/tutorial).
 
