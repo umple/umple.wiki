@@ -68,7 +68,72 @@ sh: 1: dot: not found
 
 ###!!! [Child][MessageChannel] Error: (msgtype=0x6E0001,name=PRemoteSpellcheckEngine::Msg___delete__) Channel closing: too late to send/recv, messages will be lost
 ```
+I tried to do another full build, but that also failed. I tried the fix from last time with clean, but that also did not work. This is the full build error:
 
+```
+    [apply] Success! Processed /home/glorialaw/umple/umple/testbed/src/runtime/StateMachineDo.ump.
+    [apply] Processing -> /home/glorialaw/umple/umple/testbed/src/runtime/StateMachineEntry.ump
+    [apply] Success! Processed /home/glorialaw/umple/umple/testbed/src/runtime/StateMachineEntry.ump.
+    [javac] Compiling 726 source files to /home/glorialaw/umple/umple/testbed/bin
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+     [echo] Using myenv=local
+     [echo] Last Version: 1.29.1.4260.b21abf3a3
+
+compilePhp:
+     [java] Processing -> testbed_php/src/TestHarnessPhp.ump
+     [java] Success! Processed testbed_php/src/TestHarnessPhp.ump.
+     [echo] Using myenv=local
+     [echo] Last Version: 1.29.1.4260.b21abf3a3
+
+compileRuby:
+     [java] Processing -> testbed_ruby/src/TestHarnessRuby.ump
+     [java] Success! Processed testbed_ruby/src/TestHarnessRuby.ump.
+     [echo] Using myenv=local
+     [echo] Last Version: 1.29.1.4260.b21abf3a3
+
+test:
+     [echo] Using myenv=local
+     [echo] Last Version: 1.29.1.4260.b21abf3a3
+
+testJava:
+     [echo] Running JAVA tests via junit
+    [junit] WARNING: multiple versions of ant detected in path for junit
+    [junit]          jar:file:/usr/share/ant/lib/ant.jar!/org/apache/tools/ant/Project.class
+    [junit]      and jar:file:/home/glorialaw/umple/umple/dist/libs/core/ant.jar!/org/apache/tools/ant/Project.class
+[junitreport] Processing /home/glorialaw/umple/umple/dist/qa/testbed_java/TESTS-TestSuites.xml to /tmp/null997159182
+[junitreport] Loading stylesheet jar:file:/usr/share/ant/lib/ant-junit.jar!/org/apache/tools/ant/taskdefs/optional/junit/xsl/junit-frames.xsl
+[junitreport] Transform time: 442ms
+[junitreport] Deleting: /tmp/null997159182
+     [echo] Java tests completed!
+     [echo] Using myenv=local
+     [echo] Last Version: 1.29.1.4260.b21abf3a3
+
+testPhp:
+     [echo] Running PHP tests from command line
+     [exec] Result: 255
+     [echo] PHP tests completed!
+     [echo] Using myenv=local
+     [echo] Last Version: 1.29.1.4260.b21abf3a3
+
+testRuby:
+     [echo] Running RUBY tests via rake task
+     [exec] Result: 1
+     [echo] Using myenv=local
+     [echo] Last Version: 1.29.1.4260.b21abf3a3
+
+qaLandingPage:
+     [echo] Creating a QA Landing Page
+     [copy] Copying 1 file to /home/glorialaw/umple/umple/dist/qa
+
+BUILD FAILED
+/home/glorialaw/umple/umple/build/build.xml:9: /home/glorialaw/umple/umple/build/build.xml:32: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.testbed.xml:265: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.testbed.xml:158: The following error occurred while executing this line:
+/home/glorialaw/umple/umple/build/build.testbed.xml:228: Ruby tests failed ('rake aborted' found)
+
+Total time: 7 minutes 20 seconds
+```
 
 ## 2018-10-20
 
