@@ -64,6 +64,9 @@ sh: 1: dot: not found
 [Sun Oct 21 21:22:19 2018] 127.0.0.1:50484 [200]: /scripts/compiler.php
 [Sun Oct 21 21:22:26 2018] 127.0.0.1:50486 [200]: /scripts/compiler.php
 [Sun Oct 21 21:22:31 2018] 127.0.0.1:50488 Invalid request (Unexpected EOF)
+[Sun Oct 21 21:23:13 2018] 127.0.0.1:50496 Invalid request (Unexpected EOF)
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x6E0001,name=PRemoteSpellcheckEngine::Msg___delete__) Channel closing: too late to send/recv, messages will be lost
 ```
 
 
