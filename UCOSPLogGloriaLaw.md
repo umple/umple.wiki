@@ -4,6 +4,69 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-21
+
+After clarifying with Tim on what needs to be done for this issue, I have identified that the main task is to allow it to add transitions. 
+
+I pulled to my branch for the new changes and I now have this error for Umple online:
+
+```
+php -S localhost:8002
+PHP 5.6.17 Development Server started at Sun Oct 21 21:21:56 2018
+Listening on http://localhost:8002
+Document root is /home/glorialaw/umple/umple/umpleonline
+Press Ctrl-C to quit.
+[Sun Oct 21 21:21:59 2018] 127.0.0.1:50434 [200]: /umple.php
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50435 [200]: /scripts/_load.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50436 [200]: /scripts/umpleonline_title.jpg
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50437 [200]: /scripts/copy.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50438 [200]: /scripts/class.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50440 [200]: /scripts/generalization.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50439 [200]: /scripts/assoc.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50441 [200]: /scripts/delete.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50442 [200]: /scripts/undo.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50443 [200]: /scripts/redo.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50444 [200]: /scripts/sync_diagram.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50445 [200]: /scripts/jquery/showLoading/css/showLoading.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50446 [200]: /scripts/jquery/jquery-ui-1.10.4.custom.min.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50447 [200]: /scripts/shCore.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50448 [200]: /scripts/shThemeDefault.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50449 [200]: /scripts/CodeMirror/lib/codemirror.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50450 [200]: /scripts/dropbox/dropbox.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50451 [200]: /scripts/styles.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50452 [200]: /scripts/jjs/joint.css
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50453 [200]: /scripts/jquery/jquery-ui-1.10.4.custom.min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50454 [200]: /scripts/jquery.ui.touch-punch.min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50455 [200]: /scripts/jquery/showLoading/js/jquery.showLoading.min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50456 [200]: /scripts/mousetrap.min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50457 [200]: /scripts/allumple-min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50458 [200]: /scripts/structureDiagram.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50459 [200]: /scripts/jjs/index.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50461 [200]: /scripts/jjs/backbone.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50462 [200]: /scripts/jjs/graphlib.min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50463 [200]: /scripts/jjs/dagre.min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50464 [200]: /scripts/jjs/joint.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50465 [200]: /scripts/jjs/joint.shapes.umpleuml.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50467 [200]: /scripts/jjs/jjs_parse.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50466 [200]: /scripts/jjs/joint.shapes.uml-state-machine.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50468 [200]: /scripts/jquery/jquery-2.2.4.min.js
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50473 [200]: /scripts/jquery/images/ui-icons_70b2e1_256x240.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50474 [200]: /scripts/jquery/images/ui-icons_454545_256x240.png
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50475 [200]: /scripts/compiler.php
+[Sun Oct 21 21:22:00 2018] 127.0.0.1:50476 [200]: /scripts/jquery/showLoading/images/loading.gif
+[Sun Oct 21 21:22:03 2018] 127.0.0.1:50477 [200]: /scripts/compiler.php
+[Sun Oct 21 21:22:04 2018] 127.0.0.1:50479 [200]: /scripts/jquery/images/ui-bg_inset-soft_50_c9c9c9_1x100.png
+[Sun Oct 21 21:22:04 2018] 127.0.0.1:50480 [200]: /scripts/jquery/images/ui-icons_3383bb_256x240.png
+sh: 1: dot: not found
+[Sun Oct 21 21:22:16 2018] 127.0.0.1:50481 [200]: /scripts/compiler.php
+[Sun Oct 21 21:22:16 2018] 127.0.0.1:50483 [200]: /scripts/compiler.php
+sh: 1: dot: not found
+[Sun Oct 21 21:22:19 2018] 127.0.0.1:50484 [200]: /scripts/compiler.php
+[Sun Oct 21 21:22:26 2018] 127.0.0.1:50486 [200]: /scripts/compiler.php
+[Sun Oct 21 21:22:31 2018] 127.0.0.1:50488 Invalid request (Unexpected EOF)
+```
+
+
 ## 2018-10-20
 
 After looking at issue #1132, I felt that the wording of the issue was a little confusing. What I got from it is that I will need to be making the state machine diagram's transition editable by deleting the existing one and adding the new one. The changes in the diagram will also need to be reflected in Umple code as well. I am referencing issue #1127 to get a better grasp of what I need to do. 
