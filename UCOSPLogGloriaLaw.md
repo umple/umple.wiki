@@ -4,9 +4,17 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-22
+
+Today, I emailed Tim and was able to fix the issue with:
+
+`ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline`
+
+I also looked into the issue and I estimate that I will finish this feature by next week.
+
 ## 2018-10-21
 
-After clarifying with Tim on what needs to be done for this issue, I have identified that the main task is to allow it to add transitions. 
+After clarifying with Tim on what needs to be done for this issue, I have identified that the main task is to allow it to add and delete transitions for the state diagram.
 
 I pulled to my branch for the new changes and I now have this error for Umple online:
 
