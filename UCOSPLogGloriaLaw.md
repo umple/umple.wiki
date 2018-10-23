@@ -4,6 +4,32 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-23
+
+I still have this error for umpleonline:
+
+```
+[Tue Oct 23 10:03:21 2018] 127.0.0.1:55144 [200]: /scripts/_.gif
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:03:31 2018] 127.0.0.1:55149 [200]: /scripts/compiler.php
+[Tue Oct 23 10:03:36 2018] 127.0.0.1:55154 [200]: /scripts/compiler.php
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:03:40 2018] 127.0.0.1:55156 [200]: /scripts/compiler.php
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:03:45 2018] 127.0.0.1:55159 [200]: /scripts/compiler.php
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:03:49 2018] 127.0.0.1:55165 [200]: /scripts/compiler.php
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:03:53 2018] 127.0.0.1:55167 [200]: /scripts/compiler.php
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:03:57 2018] 127.0.0.1:55169 [200]: /scripts/compiler.php
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:04:02 2018] 127.0.0.1:55171 [200]: /scripts/compiler.php
+nice: cannot set niceness: Permission denied
+[Tue Oct 23 10:04:06 2018] 127.0.0.1:55173 [200]: /scripts/compiler.php
+[Tue Oct 23 10:04:21 2018] 127.0.0.1:55190 Invalid request (Unexpected EOF)
+```
+
 ## 2018-10-22
 
 Today, I emailed Tim and was able to fix the issue with:
