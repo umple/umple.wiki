@@ -9,6 +9,49 @@ Please record entries in reverse chronological order
 I still have this error for umpleonline:
 
 ```
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55096 [200]: /umple.php
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55097 [200]: /scripts/_load.js
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55098 [200]: /scripts/umpleonline_title.jpg
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55101 [200]: /scripts/copy.png
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55102 [200]: /scripts/generalization.png
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55099 [200]: /scripts/assoc.png
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55100 [200]: /scripts/class.png
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55103 [200]: /scripts/delete.png
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55104 [200]: /scripts/undo.png
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55105 [200]: /scripts/redo.png
+[Tue Oct 23 10:03:03 2018] 127.0.0.1:55106 [200]: /scripts/sync_diagram.png
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55110 [200]: /scripts/jquery/showLoading/css/showLoading.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55108 [200]: /scripts/shCore.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55109 [200]: /scripts/jquery/jquery-ui-1.10.4.custom.min.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55107 [200]: /scripts/shThemeDefault.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55111 [200]: /scripts/dropbox/dropbox.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55112 [200]: /scripts/CodeMirror/lib/codemirror.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55113 [200]: /scripts/styles.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55114 [200]: /scripts/jjs/joint.css
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55115 [200]: /scripts/allumple-min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55116 [200]: /scripts/jjs/backbone.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55117 [200]: /scripts/jquery/jquery-ui-1.10.4.custom.min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55119 [200]: /scripts/jjs/dagre.min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55118 [200]: /scripts/jjs/graphlib.min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55120 [200]: /scripts/jquery.ui.touch-punch.min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55121 [200]: /scripts/jquery/showLoading/js/jquery.showLoading.min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55122 [200]: /scripts/mousetrap.min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55125 [200]: /scripts/jjs/joint.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55123 [200]: /scripts/structureDiagram.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55124 [200]: /scripts/jjs/index.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55127 [200]: /scripts/jjs/joint.shapes.uml-state-machine.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55128 [200]: /scripts/jjs/jjs_parse.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55126 [200]: /scripts/jjs/joint.shapes.umpleuml.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55129 [200]: /scripts/jquery/jquery-2.2.4.min.js
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55130 [200]: /scripts/jquery/images/ui-icons_454545_256x240.png
+[Tue Oct 23 10:03:04 2018] 127.0.0.1:55131 [200]: /scripts/jquery/images/ui-icons_70b2e1_256x240.png
+[Tue Oct 23 10:03:05 2018] 127.0.0.1:55132 [200]: /scripts/compiler.php
+[Tue Oct 23 10:03:05 2018] 127.0.0.1:55133 [200]: /scripts/jquery/showLoading/images/loading.gif
+[Tue Oct 23 10:03:09 2018] 127.0.0.1:55134 [200]: /scripts/compiler.php
+[Tue Oct 23 10:03:09 2018] 127.0.0.1:55136 [200]: /scripts/jquery/images/ui-bg_inset-soft_50_c9c9c9_1x100.png
+[Tue Oct 23 10:03:16 2018] 127.0.0.1:55141 [200]: /scripts/compiler.php
+[Tue Oct 23 10:03:21 2018] 127.0.0.1:55142 [200]: /scripts/compiler.php
+[Tue Oct 23 10:03:21 2018] 127.0.0.1:55145 [200]: /scripts/delete2.jpg
 [Tue Oct 23 10:03:21 2018] 127.0.0.1:55144 [200]: /scripts/_.gif
 nice: cannot set niceness: Permission denied
 [Tue Oct 23 10:03:31 2018] 127.0.0.1:55149 [200]: /scripts/compiler.php
