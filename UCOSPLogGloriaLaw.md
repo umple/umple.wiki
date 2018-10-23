@@ -6,7 +6,7 @@ Please record entries in reverse chronological order
 
 ## 2018-10-23
 
-I still have this error for umpleonline:
+The error below was fixed by killing the process running umplesync.jar found through `ps aux | grep java`.
 
 ```
 [Tue Oct 23 10:03:03 2018] 127.0.0.1:55096 [200]: /umple.php
