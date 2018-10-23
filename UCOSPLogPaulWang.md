@@ -3,6 +3,10 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-10-22
+Set up a PR with manual example and made some minor tweaks again for #1351.
+Started a bit of work on #225 - so far I only have basic tabbing - adding, removing, etc. without state logic.
+
 ## 2018-10-16
 Following today's meeting, the following are work items for me:
 * Add an entry for state-dependent methods. I should add it under the method section, with about two interesting examples. There also is some macro to list the rule names below on the same page, so I'll look into that.
