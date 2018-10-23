@@ -3,6 +3,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-10-23
+Found the cause of the issue##552.
+Generated .java file was missing import statements:
+import java.util.TimerTask;
+import java.util.Timer;
+
+Since we are using Java's Timer, util library needs to be imported.
+
 ## 2018-10-16
 Fixed issue #911. Picked up issue #552.
 
