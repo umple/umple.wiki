@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-10-25
+Set up a PR for #225 with some various points of discussion. My biggest concerns for the change at the moment are how to deal with consistency issues arising from latency. I've also added a PHP dependency for zip utilities.
+
 ## 2018-10-22
 Set up a PR with manual example and made some minor tweaks again for #1351.
 Started a bit of work on #225 - so far I only have basic tabbing - adding, removing, etc. without state logic.
