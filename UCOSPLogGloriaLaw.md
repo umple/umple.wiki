@@ -4,6 +4,67 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-26
+
+Today, I worked on making the Umple code update when transitions are added. However, after I made the changes, the jointJS class diagrams no longer load and I get a unexpected EOF error right when I click the joint.js option.
+
+```
+php -S localhost:8002
+PHP 5.6.17 Development Server started at Fri Oct 26 22:51:06 2018
+Listening on http://localhost:8002
+Document root is /home/glorialaw/umple/umple/umpleonline
+Press Ctrl-C to quit.
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52372 [200]: /umple.php
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52375 [200]: /scripts/_load.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52376 [200]: /scripts/class.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52377 [200]: /scripts/umpleonline_title.jpg
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52378 [200]: /scripts/copy.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52380 [200]: /scripts/generalization.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52379 [200]: /scripts/assoc.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52381 [200]: /scripts/delete.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52382 [200]: /scripts/undo.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52383 [200]: /scripts/redo.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52384 [200]: /scripts/sync_diagram.png
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52385 [200]: /scripts/jquery/showLoading/css/showLoading.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52386 [200]: /scripts/jquery/jquery-ui-1.10.4.custom.min.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52387 [200]: /scripts/shCore.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52388 [200]: /scripts/shThemeDefault.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52389 [200]: /scripts/CodeMirror/lib/codemirror.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52390 [200]: /scripts/dropbox/dropbox.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52391 [200]: /scripts/styles.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52392 [200]: /scripts/jjs/joint.css
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52393 [200]: /scripts/jquery/jquery-2.2.4.min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52394 [200]: /scripts/jquery/jquery-ui-1.10.4.custom.min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52396 [200]: /scripts/jquery.ui.touch-punch.min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52397 [200]: /scripts/jquery/showLoading/js/jquery.showLoading.min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52398 [200]: /scripts/allumple-min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52399 [200]: /scripts/jjs/graphlib.min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52400 [200]: /scripts/jjs/backbone.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52401 [200]: /scripts/mousetrap.min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52402 [200]: /scripts/jjs/dagre.min.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52403 [200]: /scripts/structureDiagram.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52404 [200]: /scripts/jjs/joint.shapes.umpleuml.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52405 [200]: /scripts/jjs/joint.shapes.uml-state-machine.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52406 [200]: /scripts/jjs/index.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52407 [200]: /scripts/jjs/joint.js
+[Fri Oct 26 22:51:11 2018] 127.0.0.1:52408 [200]: /scripts/jjs/jjs_parse.js
+[Fri Oct 26 22:51:12 2018] 127.0.0.1:52413 [200]: /scripts/jquery/images/ui-icons_70b2e1_256x240.png
+[Fri Oct 26 22:51:12 2018] 127.0.0.1:52414 [200]: /scripts/jquery/images/ui-icons_454545_256x240.png
+[Fri Oct 26 22:51:12 2018] 127.0.0.1:52416 [200]: /scripts/compiler.php
+[Fri Oct 26 22:51:12 2018] 127.0.0.1:52417 [200]: /favicon.ico
+[Fri Oct 26 22:51:12 2018] 127.0.0.1:52418 [200]: /scripts/jquery/showLoading/images/loading.gif
+[Fri Oct 26 22:51:12 2018] 127.0.0.1:52419 [200]: /scripts/compiler.php
+[Fri Oct 26 22:51:13 2018] 127.0.0.1:52424 [200]: /scripts/jquery/images/ui-bg_inset-soft_50_c9c9c9_1x100.png
+[Fri Oct 26 22:51:18 2018] 127.0.0.1:52431 [200]: /scripts/compiler.php
+[Fri Oct 26 22:51:18 2018] 127.0.0.1:52432 [200]: /scripts/compiler.php
+[Fri Oct 26 22:51:18 2018] 127.0.0.1:52434 [200]: /scripts/_.gif
+[Fri Oct 26 22:51:18 2018] 127.0.0.1:52435 [200]: /scripts/delete2.jpg
+[Fri Oct 26 22:51:19 2018] 127.0.0.1:52438 [200]: /scripts/compiler.php
+[Fri Oct 26 22:51:19 2018] 127.0.0.1:52440 [200]: /scripts/compiler.php
+[Fri Oct 26 22:51:25 2018] 127.0.0.1:52454 [200]: /scripts/compiler.php
+[Fri Oct 26 22:51:33 2018] 127.0.0.1:52458 Invalid request (Unexpected EOF)
+```
+
 ## 2018-10-23
 
 The error below was fixed by killing the process running umplesync.jar found through `ps aux | grep java`.
