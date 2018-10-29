@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-29
+
+I downloaded WebStorm to try and debug my program to determine the issue. I have also made some changes according to the comments I received from Tim about the issue.
+
 ## 2018-10-26
 
 Today, I worked on making the Umple code update when transitions are added. However, after I made the changes, the jointJS class diagrams no longer load and I get a unexpected EOF error right when I click the joint.js option.
