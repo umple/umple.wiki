@@ -6,7 +6,41 @@ Please record entries in reverse chronological order
 
 ## 2018-10-29
 
-I downloaded WebStorm to try and debug my program to determine the issue. I have also made some changes according to the comments I received from Tim about the issue.
+I downloaded WebStorm to try and debug my program to determine the issue. I have also made some changes according to the comments I received from Tim about the issue. 
+
+With the use of WebStorm and the Firefox debugger, I was able to identify a problem in jjs_parse.js and fix the issue, allowing joint.js diagrams to be displayed. I am now able to create and remove transitions but this does not update on the Umple code. I am unsure what code an empty transition should be adding by default. Also, when it removes a transition, it seems to be going straight to the default option in jjs_parse.js rather than uml.Transition.
+
+```
+		this.paper.model.on('remove', _.bind(function (cell) {
+			if (cell.isLink()) {
+				switch (cell.toJSON().type) {
+					case 'uml.Association':
+						if (cell.toJSON().source.id !== undefined && cell.toJSON().target.id !== undefined){
+							JJSdiagram.makeUmpleCodeFromAssociation('removeAssociation', this.paper.model.getCell(cell.toJSON().source.id).toJSON(), this.paper.model.getCell(cell.toJSON().target.id).toJSON(), cell.toJSON());
+						}
+						break;
+					case 'uml.Transition':
+						if (cell.toJSON().source.id !== undefined && cell.toJSON().target.id !== undefined){
+							JJSdiagram.makeUmpleCodeFromTransition('removeTransition', this.paper.model.getCell(cell.toJSON().source.id).toJSON(), this.paper.model.getCell(cell.toJSON().target.id).toJSON(), cell.toJSON());
+						 }
+					 break;
+					case 'uml.Generalization':
+						if (cell.toJSON().source.id !== undefined && cell.toJSON().target.id !== undefined) {
+							JJSdiagram.makeUmpleCodeFromGeneralization('removeGeneralization', this.paper.model.getCell(cell.toJSON().target.id).toJSON(), this.paper.model.getCell(cell.toJSON().source.id).toJSON());
+						}
+						break;
+					default:
+						console.log('JJSdiagram -->initJJSDiagram -->graph remove listener--> unknown type');
+						break;
+				}
+			}
+		}, this));
+	},
+```
+
+
+
+
 
 ## 2018-10-26
 
