@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## 2018-10-28 ~ 2018-10-29
-Finished the first step of fixing issue 535 -- make the output of each object look nice. I will work on the second step on this week.
+Finished the first step of fixing issue 535 -- make the output of each object look nice. I will work on the second step -- check the type of every input on this week.
 
 ## 2018-10-23
 Fix issue 1176
