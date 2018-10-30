@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-28 ~ 2018-10-29
+Finished the first step of fixing issue 535 -- make the output of each object look nice. I will work on the second step on this week.
+
+## 2018-10-23
+Fix issue 1176
+
 ## 2018-10-20 ~ 2018-10-21
 After comparing the compiling process on Windows with that on Ubuntu, I found something wrong in the method "translateLineToUmple" of cruise.umple/src/Compiler.ump. It does not deal well with the path name on Windows. After this fix, there are no failures in CompilerErrorOutputTest and RuntimeErrorOutputTest on my own PC. I am waiting for Tim to activate the error output tests to see whether there are any failing test cases in Appveyor. 
 
