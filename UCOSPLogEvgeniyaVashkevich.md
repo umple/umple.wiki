@@ -3,6 +3,45 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-10-30
+
+I was working on issue ##552.
+
+Here is a simplified repro:
+```
+class Window
+{
+
+  WindowController
+  {
+    Stationary
+    {
+      entry/{//stopMotor(); 
+	  }
+      NormalStationary
+      {
+        entry/{System.out.println("Window is stopped");}
+        down -> SafetyMechanism;
+      }
+    }
+   
+    SafetyMechanism
+    {
+      entry/{System.out.println("Safety mechanism - please wait");}  
+      after(5000) -> Stationary;
+    }
+  }
+
+  public static void main (String[] argc) 
+  {  	
+  	new Window();
+  } 
+}
+```
+It seems that if I have a nested NormalStationary state, we never check SafetyMechanism and states that go after it if there are more. Because of that, we do not detect an event that requiires timer and do not import utilities.
+
+If I take out NormalStationary, we Generator_CodeJava goes to other states and detects the timer. I am currently working on figuring out why this is happening. 
+
 ## 2018-10-23
 
 Found the cause of the issue##552.
