@@ -4,6 +4,21 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-10-30
+
+After some more debugging, I realized that uml.Transition is actually under uml_state_machine.Transition, which allowed me to fix this error and a few others. When I add transitions, I am now passing the following variables but I am unsure if I should be using the unspecified event.
+
+```
+var actionCodeObj = {
+			"fromStateId": jjsJsonOne.name[0],
+			"toStateId": jjsJsonTwo.name[0],
+			"event": "unspecified",
+            "id": "umpleTransition_" + this.transitionIndex,
+		};
+```
+
+I no longer get any errors in the Firefox debugging console except the Invalid request (Unexpected EOF) error now. However, the Umple code still does not add and remove with the addition and deletion of transition links.
+
 ## 2018-10-29
 
 I downloaded WebStorm to try and debug my program to determine the issue. I have also made some changes according to the comments I received from Tim about the issue. 
