@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-11-04
+
+Today, I added a bunch of console.log items to help me with decoding. After a few hours of debugging, I still did not manage to pinpoint why the Umple code was not updating even though the transition arrows are working. For the rest of this week, I will try and find more ways to debug and also continue to try and determine how to replace the association button with the transition button when it is in the state diagram. Currently, it is right below the association button.
+
 ## 2018-10-30
 
 After some more debugging, I realized that uml.Transition is actually under uml_state_machine.Transition, which allowed me to fix this error and a few others. When I add transitions, I am now passing the following variables but I am unsure if I should be using the unspecified event.
