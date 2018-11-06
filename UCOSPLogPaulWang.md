@@ -4,7 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entrie
 ## 2018-11-06
-Tabbing hopefully good to go now, added file locks to make sure that operations are roughly atomic. I've also begun work on #751. I've pulled the plugin repo and running ```gradle build``` seems to work. Though the subsequent ```gradle build``` in the main project seems to have the following error message:
+Tabbing hopefully good to go now, added file locks to make sure that operations are roughly atomic.
+
+I've also begun work on #751. I've pulled the plugin repo and running ```gradle build``` seems to work. Though the subsequent ```gradle build``` in the main project seems to have the following error message:
 ```
    > Could not create plugin of type 'UmpleGradlePlugin'.
 ```
