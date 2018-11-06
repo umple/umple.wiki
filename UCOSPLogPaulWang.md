@@ -10,7 +10,10 @@ I've also begun work on #751. I've pulled the plugin repo and running ```gradle 
 ```
    > Could not create plugin of type 'UmpleGradlePlugin'.
 ```
-Could possibly be a version issue, but I'll have to investigate this further. 
+Could possibly be a version issue, but I'll have to investigate this further.
+
+UPDATE:
+* Seems like the master branch of the umple.gradle project was behind. Swapping to ```ss-config-n2``` fixed the issue.
 
 ## 2018-10-25
 Set up a PR for #225 with some various points of discussion. My biggest concerns for the change at the moment are how to deal with consistency issues arising from latency. I've also added a PHP dependency for zip utilities.
