@@ -2,7 +2,7 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 
 Please record entries in reverse chronological order
 
-# Log Entrie
+# Log Entries
 ## 2018-11-06
 Tabbing hopefully good to go now, added file locks to make sure that operations are roughly atomic.
 
