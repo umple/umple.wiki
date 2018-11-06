@@ -2,7 +2,14 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 
 Please record entries in reverse chronological order
 
-# Log Entries
+# Log Entrie
+## 2018-11-06
+Tabbing hopefully good to go now, added file locks to make sure that operations are roughly atomic. I've also begun work on #751. I've pulled the plugin repo and running ```gradle build``` seems to work. Though the subsequent ```gradle build``` in the main project seems to have the following error message:
+```
+   > Could not create plugin of type 'UmpleGradlePlugin'.
+```
+Could possibly be a version issue, but I'll have to investigate this further. 
+
 ## 2018-10-25
 Set up a PR for #225 with some various points of discussion. My biggest concerns for the change at the moment are how to deal with consistency issues arising from latency. I've also added a PHP dependency for zip utilities.
 
