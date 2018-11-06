@@ -3,6 +3,71 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-06
+
+I submitted PR for issue ##552 and started looking into [issue ##254](https://github.com/umple/umple/issues/254).
+
+For state machines (issue 552), I want to confirm my understanding of how generated Java code is supposed to look like for state machines with nested states. Here is an example of what I think is a bug:
+
+Umple code
+```
+
+class Window
+{
+
+  WindowController
+  {
+    Stationary
+    {
+      entry/{//stopMotor(); 
+	  }
+      NormalStationary
+      {
+        entry/{System.out.println("Window is stopped");}
+        down -> SafetyMechanism;
+      }
+    }
+   
+    SafetyMechanism
+    {
+      entry/{System.out.println("Safety mechanism - please wait");}  
+      after(5000) -> Stationary;
+    }
+  }
+
+  public static void main (String[] argc) 
+  {  	
+  	new Window();
+  } 
+}
+```
+
+Here is a piece of generated Java code:
+
+```
+import java.util.*;
+// line 2 "model.ump"
+// line 30 "model.ump"
+public class Window
+{
+
+//------------------------
+// MEMBER VARIABLES
+//------------------------
+ 
+//Window State Machines
+public enum WindowController { Stationary, SafetyMechanism }
+public enum WindowControllerStationary { Null, NormalStationary }
+private WindowController windowController;
+private WindowControllerStationary windowControllerStationary;
+
+//Helper Variables
+private TimedEventHandler timeoutSafetyMechanismToStationaryHandler;
+
+```
+As can be seen, Safety Mechanism and Stationary are not being treated the same way. 
+
+
 ## 2018-10-30
 
 I was working on issue ##552.
