@@ -16,6 +16,10 @@ UPDATE:
 * Seems like the master branch of the umple.gradle project was behind. Swapping to ```ss-config-n2``` fixed the issue.
 * Looks like there are a lot of changes that are in the "ambiguous PR zone". I'll take the advice in #751 to work with it as a black box first before trying to delve into it.
 
+UPDATE 2:
+* I read through many of the issues and pull request comments--now, if only I knew how to run the plugin. It's been described on numerous occasions to already have a "quick build" working, but running the one in the README ```gradle cleanUp generateAndCompileParser generateCoupledSource compileCoupledSourceJava packageSource packageUmpleCompilerJar -rerun-tasks``` seems to reference unknown tasks and fails to determine classpath for the main console.
+* TODO: will read the official [walkthrough](https://docs.gradle.org/current/userguide/userguide_single.html)
+
 ## 2018-10-25
 Set up a PR for #225 with some various points of discussion. My biggest concerns for the change at the moment are how to deal with consistency issues arising from latency. I've also added a PHP dependency for zip utilities.
 
