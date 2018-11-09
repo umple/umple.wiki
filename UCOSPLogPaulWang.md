@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-09
+I've reached out to a previous UCOSP student (Adam) regarding tips for getting started on #751, as I've been running into some issues with running the plugin.
+
 ## 2018-11-06
 Tabbing hopefully good to go now, added file locks to make sure that operations are roughly atomic.
 
