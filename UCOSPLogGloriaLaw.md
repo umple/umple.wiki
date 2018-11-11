@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-11-10
+
+Today, I found that the part which is supposed to update the diagram's code is in umple_system.js, and I added code to make it work with transitions. I also had to make a new umple_transitions.js file to make it work. 
+
 ## 2018-11-04
 
 Today, I added a bunch of console.log items to help me with decoding. After a few hours of debugging, I still did not manage to pinpoint why the Umple code was not updating even though the transition arrows are working. For the rest of this week, I will try and find more ways to debug and also continue to try and determine how to replace the association button with the transition button when it is in the state diagram. Currently, it is right below the association button.
