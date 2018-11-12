@@ -3,6 +3,24 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-9 ~ 2018-11-10
+I have added type checking for all primitives -- integer, float, double, character, boolean, time and date.
+
+## 2018-11-6
+I have fixed the bug Tim mentioned on 2018-11-3. I am considering to move forward to the second step -- type checking for input.
+
+## 2018-11-3
+Tim finds my fix does not work for the Accident example. A message with the following information appeared:
+```
+Strong offset case occurred in show_element.php on line 179
+Uninitialized strong offset: 41 in show_element.php on line 183
+```
+
+## 2018-11-2
+I keep doing the first step. It looks good for the Airline example. 
+
+## 2018-10-30
+After some tests, I realize that the first step has not been finished yet. My fix cannot deal with complex classes. 
 
 ## 2018-10-28 ~ 2018-10-29
 Finished the first step of fixing issue 535 -- make the output of each object look nice. I will work on the second step -- check the type of every input on this week.
