@@ -45,6 +45,7 @@ See https://docs.gradle.org/4.10.2/userguide/command_line_interface.html#sec:com
 BUILD SUCCESSFUL in 1m 3s
 9 actionable tasks: 8 executed, 1 up-to-date
 ```
+Next step: figure out why certain compiled Java has null TEXT strings. This is blocking Java compilation.
 
 ## 2018-11-09
 I've reached out to a previous UCOSP student (Adam) regarding tips for getting started on #751, as I've been running into some issues with running the plugin.
