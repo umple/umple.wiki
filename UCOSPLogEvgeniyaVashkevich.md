@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-13
+I did more testing related to issue ##552 and went through the code. The part I was not sure about seems right, after I understood the generated code better.
+
+For issue ##254, I was learning Parser structure and how to sue grammar. 
+
 ## 2018-11-06
 
 I submitted PR for issue ##552 and started looking into [issue ##254](https://github.com/umple/umple/issues/254).
