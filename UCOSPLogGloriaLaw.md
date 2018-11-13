@@ -4,9 +4,13 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-11-13
+
+Even after debugging, the Umple code still wouldn't update. I emailed Tim for a meeting request. 
+
 ## 2018-11-10
 
-Today, I found that the part which is supposed to update the diagram's code is in umple_system.js, and I added code to make it work with transitions. I also had to make a new umple_transitions.js file to make it work. I am debugging the files again to make sure they work. 
+Today, I found that the part which is supposed to update the diagram's code is in umple_system.js, and I added code to attempt to make it work with transitions. I also had to make a new umple_transitions.js file to make it work. I am debugging the files again to make sure they work. 
 
 ## 2018-11-04
 
