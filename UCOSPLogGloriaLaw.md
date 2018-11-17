@@ -4,6 +4,13 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-11-14
+
+From my meeting with Tim, I found that the server was not restarting, which could possibly be the reason why my umple code was not updating. To do this, the following commands are run to restart the server.
+```
+php UmpleServerTest.php server -log
+php UmpleServerTest.php server -quit
+```
 ## 2018-11-13
 
 Even after debugging, the Umple code still wouldn't update. I emailed Tim for a meeting request. 
