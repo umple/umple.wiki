@@ -10,6 +10,45 @@ generate Java "../src-gen-UmpleTL";
 ```
 
 We should be able to just use the default compile paths and then copy the files over.
+## 2018-11-20
+Pushed changes to branch issue_751. Restructured the path specifications, but now running into some other issues:
+```
+> Task :compile
+/mnt/c/Users/Paul/Desktop/zenas/tmp/test/umple-bak-2/dist/gradle/src-gen/UmpleToRTCpp/cruise/umple/cpp/gen/GenHeaderDepend.java:23: error: constructor GenDepend in class GenDepend cannot be applied to given types;
+    super(aName, aNL, aTEXT_0, aTEXT_1, aTEXT_2);
+    ^
+  required: String
+  found: String,String,String,String,String
+  reason: actual and formal argument lists differ in length
+/mnt/c/Users/Paul/Desktop/zenas/tmp/test/umple-bak-2/dist/gradle/src-gen/UmpleToRTCpp/cruise/umple/cpp/gen/GenParentMethodParameter.java:24: error: constructor GenMethodParameter in class GenMethodParameter cannot be applied to given types;
+    super(aType, aName, aNL, aTEXT_0, aTEXT_1);
+    ^
+  required: String,String
+  found: String,String,String,String,String
+  reason: actual and formal argument lists differ in length
+/mnt/c/Users/Paul/Desktop/zenas/tmp/test/umple-bak-2/dist/gradle/src-gen/cruise.umple/cruise/umple/modeling/handlers/cpp/StructurePointsHandler.java:178: error: constructor GenConstructorMethod in class GenConstructorMethod cannot be applied to given types;
+                GenConstructorMethod method = new GenConstructorMethod();
+                                              ^
+  required: Comparator<GenComment>,Comparator<GenBody>,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String
+  found: no arguments
+  reason: actual and formal argument lists differ in length
+/mnt/c/Users/Paul/Desktop/zenas/tmp/test/umple-bak-2/dist/gradle/src-gen/UmpleToRTCpp/cruise/umple/cpp/gen/GenConstructorMethod.java:22: error: constructor GenBaseConstructorMethod in class GenBaseConstructorMethod cannot be applied to given types;
+    super(aCommentPriority, aBodyPriority, aNL, aTEXT_0, aTEXT_1, aTEXT_2, aTEXT_3, aTEXT_4, aTEXT_5, aTEXT_6, aTEXT_7, aTEXT_8, aTEXT_9, aTEXT_10, aTEXT_11, aTEXT_12, aTEXT_13, aTEXT_14, aTEXT_15, aTEXT_16, aTEXT_17, aTEXT_18, aTEXT_19);
+    ^
+  required: no arguments
+  found: Comparator<GenComment>,Comparator<GenBody>,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String
+  reason: actual and formal argument lists differ in length
+/mnt/c/Users/Paul/Desktop/zenas/tmp/test/umple-bak-2/dist/gradle/src-gen/cruise.umple/cruise/umple/modeling/handlers/ModelingAssociationsGenerationPointsHandler.java:232: error: constructor GenConstructorMethod in class GenConstructorMethod cannot be applied to given types;
+                GenConstructorMethod method = new GenConstructorMethod();
+                                              ^
+  required: Comparator<GenComment>,Comparator<GenBody>,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String,String
+  found: no arguments
+  reason: actual and formal argument lists differ in length
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+5 errors
+```
+Need to figure out why this is the case since we're just running the jar at this point.
 
 ## 2018-11-11
 Figured it out. Turns out an additional step was needed to get the build running, and that was to download the latest jar file to libs/umple.jar. Quite surprising that it doesn't fail the build immediately from not finding the dependency, but I suppose it's due to it being nested in the buildScript section. Build output below in its full glory (please ignore the peculiar directory structure):
