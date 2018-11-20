@@ -44,7 +44,8 @@ Note: Recompile with -Xlint:unchecked for details.
 Need to figure out why this is the case since we're just running the jar at this point.
 
 Edit: turns out I just needed to update the branch. It's working now.
-Edit 2: and it's back. Need to find a way to reliably fix it.
+
+Edit 2: ...and it's back. Need to find a way to reliably fix it.
 
 ## 2018-11-16
 Figured out what is causing NULL statements appearing everywhere in template files. Turns out it's because of the conflicting compile options given by the plugin / cmdline and what is specified in master.ump:
