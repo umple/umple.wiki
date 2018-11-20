@@ -3,13 +3,6 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
-## 2018-11-16
-Figured out what is causing NULL statements appearing everywhere in template files. Turns out it's because of the conflicting compile options given by the plugin / cmdline and what is specified in master.ump:
-```
-generate Java "../src-gen-UmpleTL";
-```
-
-We should be able to just use the default compile paths and then copy the files over.
 ## 2018-11-20
 Pushed changes to branch issue_751. Restructured the path specifications, but now running into some other issues:
 ```
@@ -49,6 +42,15 @@ Note: Recompile with -Xlint:unchecked for details.
 5 errors
 ```
 Need to figure out why this is the case since we're just running the jar at this point.
+Edit: turns out I just needed to update the branch
+
+## 2018-11-16
+Figured out what is causing NULL statements appearing everywhere in template files. Turns out it's because of the conflicting compile options given by the plugin / cmdline and what is specified in master.ump:
+```
+generate Java "../src-gen-UmpleTL";
+```
+
+We should be able to just use the default compile paths and then copy the files over.
 
 ## 2018-11-11
 Figured it out. Turns out an additional step was needed to get the build running, and that was to download the latest jar file to libs/umple.jar. Quite surprising that it doesn't fail the build immediately from not finding the dependency, but I suppose it's due to it being nested in the buildScript section. Build output below in its full glory (please ignore the peculiar directory structure):
