@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-20
+Still working on ##254.
+
 ## 2018-11-13
 I did more testing related to issue ##552 and went through the code. The part I was not sure about seems right, after I understood the generated code better.
 
