@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-20
+Fixed the bug mentioned on 2018-11-18. Did a PR.
+
 ## 2018-11-19
 Changed the pulldown for "Show element" menu of the CRUD interface into a set of radio buttons with class names and the number of objects of each corresponding class. The classes that can be instantiated are in bold font. But I decide not to do a PR until I fix the bug mentioned on 2018-11-18.
 
