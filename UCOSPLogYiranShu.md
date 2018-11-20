@@ -4,7 +4,7 @@ Please record entries in reverse chronological order
 
 # Log Entries
 ## 2018-11-19
-Changed the pulldown for "Show element" menu of the CRUD interface into a set of radio buttons with class names and the number of objects of corresponding classes. The classes that can be instantiated are in bold font. But I decide not to do a PR until I fix the bug mentioned on 2018-11-18.
+Changed the pulldown for "Show element" menu of the CRUD interface into a set of radio buttons with class names and the number of objects of each corresponding class. The classes that can be instantiated are in bold font. But I decide not to do a PR until I fix the bug mentioned on 2018-11-18.
 
 ## 2018-11-18
 Tim gave me a robust workaround to solve the problem. The CRUD interface works if I start the built-in php server in the umple directory instead of umpleonline directory. I tested the CRUD interface and find a bug. Here are steps to reproduce:
