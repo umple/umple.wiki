@@ -3,6 +3,49 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-23
+Turns out the issue below has to do with explicitly setting the language generated to java.
+
+Now it seems like the firstbuild is working:
+```
+dev@sky-laptop:/var/zenas/tmp/test/umple-bak-2$ java -jar dist/gradle/libs/umplegradle.jar -h
+For more detailed information go to http://manual.umple.org
+Usage: java -jar umple.jar [options] <umple_file>
+Example: java -jar umple.jar airline.ump
+Option             Description
+------             -----------
+-c, --compile      Indicate to the entry class to
+                     compile, or with argument - to
+                     compile all outputfiles
+-g, --generate     Specify the output language: Alloy,Cpp,
+                     Ecore,GvClassDiagram,
+                     GvClassTraitDiagram,
+                     GvEntityRelationshipDiagram,
+                     GvStateDiagram,Java,Json,NuSMV,
+                     NuSMVOptimizer,Papyrus,Php,RTCpp,
+                     Ruby,Scxml,SimpleCpp,SimpleMetrics,
+                     Simulate,Sql,StructureDiagram,Test,
+                     TextUml,USE,Uigu2,Umlet,Umple,
+                     UmpleSelf,Violet,Xmi,Xtext,Yuml
+--help             Display the help message
+-i, --import       Indicate to read in XMI model and
+                     generate ump files
+--override         If a output language <lang> is
+                     specified using option -g, output
+                     will only generate language <lang>
+-p, --performance  Indicate time taken to parse and
+                     generate code
+--path             If a output language is specified
+                     using option -g, output source code
+                     will be placed to path
+-s, --suboption    Indicate to generate files with
+                     suboptions
+-v, --version      Print out the current Umple version
+                     number
+```
+
+TODO: I run shell commands to access the jar in favour of the plugin for the current change, but this clearly won't work on Windows systems. However, from the errors received below it's clear that the path and language generation options are currently unstable -- so it seems that there are deeper issues with allowing flexibility (of course a trivial fix is to remove inclusion of default arguments to language and path to find the root of the problems, but this "fix" would be temporary as well and I argue that we defer it until it works correctly on unix systems).
+
 ## 2018-11-20
 Pushed changes to branch issue_751. Restructured the path specifications, but now running into some other issues:
 ```
