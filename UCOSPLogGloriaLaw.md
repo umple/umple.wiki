@@ -4,6 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## 2018-11-24
+
+Today, I corrected the test cases for #1132 and started working on issue #59 now. Issue 59 is the make multiplicity editable issue. I hope to finish by this week but if I can't finish on time, I will continue working on it after my finals on December 12 as Tim suggested.
+
 ## 2018-11-23
 
 I have now finished up issue #1132 but I am stuck on fixing the deleteTransitionAction test case. When I am finished fixing it, I will work on editing the multiplicity.
