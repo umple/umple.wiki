@@ -18,7 +18,9 @@ Update, added file path rationalize case:
 5131 tests completed, 34 failed, 826 skipped
 ```
 
-Also added what hopefully is a fix to get things running on travis CI.
+Remaining failures seemed to be related to examples, so I'll look into that.
+
+Also added what hopefully is a fix to get things running on travis CI, though it's only running assemble for now (which does something akin to a quick build).
 
 ## 2018-11-23
 Turns out the issue below has to do with explicitly setting the language generated to java.
