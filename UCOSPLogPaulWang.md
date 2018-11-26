@@ -3,6 +3,18 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-25
+Getting closer! There seems to be some malformed Java in the example tests for cruise.umplificator which I assume isn't being run at the moment. An example of this is the [following](https://github.com/umple/umple/blob/1977fe51e951116cd112e2a5503fb0224b0a0613/cruise.umplificator/test/cruise/umplificator/examples/MicrowaveOven2/Microwave.java#L496)
+
+Still a large number of tests failing, but the jar (with correct versioning) is being compiled and can be used to compile subsequent umple files.
+
+TODO: fix these
+```
+5131 tests completed, 2891 failed, 826 skipped
+```
+
+Also added what hopefully is a fix to get things running on travis CI.
+
 ## 2018-11-23
 Turns out the issue below has to do with explicitly setting the language generated to java.
 
