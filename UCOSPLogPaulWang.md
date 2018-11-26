@@ -13,6 +13,11 @@ TODO: fix these
 5131 tests completed, 2891 failed, 826 skipped
 ```
 
+Update, added file path rationalize case:
+```
+5131 tests completed, 34 failed, 826 skipped
+```
+
 Also added what hopefully is a fix to get things running on travis CI.
 
 ## 2018-11-23
