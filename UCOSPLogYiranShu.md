@@ -3,6 +3,22 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-25
+Make the buttons in CRUD display a message saying which javacript will be run. Fix a bug that leads to wrong attribute names. Steps to reproduce the bug:
+```
+1. Click "2DShapes" in EXAMPLES menu.
+2. Click "CRUD User Interface" in GENERATE menu.
+3. Click "Generate Code".
+4. Click "EllipticalShape".
+5. Create an object.
+6. Look at the "Existing Instances of this Class" form. The name of the "center" attribute does not appear.
+The form looks like this:
+
+Object ID   String Representation
+0           semiMajorAxis: x axis
+            : (0, 0)
+```
+
 ## 2018-11-20
 Fixed the bug mentioned on 2018-11-18. Did a PR.
 
