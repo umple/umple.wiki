@@ -3,6 +3,11 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 Please record entries in reverse chronological order
 
 # Log Entries
+## 2018-11-28
+I've been able to reduce the number of failing tests down to 5, though there's some really strange magic happening that's causing the unit tests to break every now and then (which is only discoverable after a full build). Another oddity is that the first run of the unit tests is failing to find the classpath, while subsequent ones work -- these have been a great source of headache thus far.
+
+Target for this merge: get junit tests passing and add example tests.
+
 ## 2018-11-25
 Getting closer! There seems to be some malformed Java in the example tests for cruise.umplificator which I assume isn't being run at the moment. An example of this is the [following](https://github.com/umple/umple/blob/1977fe51e951116cd112e2a5503fb0224b0a0613/cruise.umplificator/test/cruise/umplificator/examples/MicrowaveOven2/Microwave.java#L496)
 
