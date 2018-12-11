@@ -1,11 +1,28 @@
 Each UCOSP participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
 
 Please record entries in reverse chronological order
+# Log Entries
 ## 2018-12-11
 
 Fix for ##254 breaks current attribute test. I am still working on resolving it.
 
-# Log Entries
+```
+class X2
+{
+  const Integer MAX = 100;
+  const Integer MIN = -99;
+  const HELLO = "Hello";
+```
+is parsed as 
+```
+class X2 {
+    const Integer = 100 ; 
+    const Integer = -99 ; 
+    const String = "Hello" ; 
+    immutable String = null ; 
+}
+````
+
 ## 2018-11-20
 Still working on ##254.
 
