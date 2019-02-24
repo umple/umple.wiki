@@ -89,6 +89,8 @@ Run the following in the 'build' directory in the trunk
 
   * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 2 and 6 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet). If the build takes excessive time, see the Troubleshooting section below.
 
+If this fails trying to load "junit" what may be actually missing is ant-junit.jar. Probably only an issue not building under eclipse.
+
 On Windows replace 'local' above with 'wlocal', so
 
   * `ant -Dmyenv=wlocal`
