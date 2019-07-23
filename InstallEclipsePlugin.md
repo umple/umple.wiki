@@ -89,7 +89,7 @@ If you want to contribute changes to Umple you would now want to look at page [D
 
 If you have problems, consult the [Umple user manual](http://manual.umple.org) and [other pages in this wiki](http://wiki.umple.org). You should also consult the [list of issues](http://bugs.umple.org) to see if you have encountered a known problem. If all else fails, send a message to the [Umple Help mailing list](http://groups.google.com/group/umple-help).
 
-##Manual Installation
+## Manual Installation
 ### Step 2 (Alternative) Manually installing the needed components for Umple
 PREREQUISITE: latest Eclipse with Modeling tools running, as described above.
 
