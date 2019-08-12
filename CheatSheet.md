@@ -163,7 +163,7 @@ When the PR is finally merged, it will build on Travis and AppVeyor, and additio
 
 Local **UmpleOnline web server** path (on Mac OS) [SettingUpLocalUmpleOnlineWebServer](SettingUpLocalUmpleOnlineWebServer) `/etc/apache2`
 
-Moving jars to local UmpleOnline after a build so you can manually test:
+Moving jars to local UmpleOnline after a build so you can manually test (UmpleSync.jar and Umple.jar are both needed by UmpleOnline):
 
 ```
 ant -DshouldPackageUmpleOnline=true -f build.umple.xml packageUmpleonline
