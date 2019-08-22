@@ -118,7 +118,7 @@ git add WHATEVER
 
 You can repeatedly do the above as needed.
 
-#### Step 5. Switch to a newly created branch that is a camelCase word describing your change
+#### Step 5. Switch to a newly created branch that is describing your change
 
 ```
 git checkout -b NEWBRANCH
