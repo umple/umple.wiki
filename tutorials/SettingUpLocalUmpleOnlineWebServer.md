@@ -34,6 +34,8 @@ The following instructions assume you are using Apache; and are most relevant to
 
 Ensure that the parent directories of umpleonline have execute permission for the user under which the web server runs, such as apache2.
 
+For MacOS versions starting with Catalina (10.15), it is very important that the directory that you install your Umple distribution is not a subdirectory of Documents. This is because Catalina requires special permission to modify files within this hierarchy, and the web server does not have this permission.
+
 umpleonline/ump needs to have write permissions for the web user
 
 ## Step 1: Locate your Apache httpd.conf file (or apache2.conf)
@@ -46,7 +48,7 @@ On Mac/Linux:
 
 If you find httpd.conf here, then you will edit this file directly. If you instead find apache2.conf, then the edits below are to be put in new files you create in certain directories.
 
-For Mac users, when you install a new version of the operating system (e.g. Sierra) the previous httpd.conf is put in http.conf~previous  If the edits you do below are clobbered, simply restore from this file and restart (step 6).
+For Mac users, when you install a new version of the operating system (e.g. Sierra) the previous httpd.conf is put in http.conf~previous or in a moved files directory on your desktip.  If the edits you do below are clobbered, simply restore from this file and restart (step 6). We suggest before making any changes you back up the original version (e.g. call it httpd.conf~asOfxxx where xxx is the date of operating system version)
 
 
 ## Step 2a: Add a virtual host
@@ -108,21 +110,21 @@ Where "name" is the name you wish to give.  For myself I just give the computer 
 
 **Important** When you are done this step, create a backup of your changes, for example httpd.conf.modforumple. If you don't do this, you may find that the https.conf file becomes overwritten during an operating system update.
 
-## Step 2c. Enabling php if you have apache2.conf
+## Step 2c. Enabling php if you have apache2.conf (not if you have httpd.conf)
 
 Run
 
 ```
-a2enmod php5
+a2enmod php7
 ```
 
 if that doesn't work run
 
 ```
-sudo apt-get install libapache2-mod-php5
+sudo apt-get install libapache2-mod-php7
 ```
 
-This should update or create a file in the conf.d directory called php5.conf. The contents may look like the following:
+This should update or create a file in the conf.d directory called php5.conf. The contents may look like the following: (or do the same for php7)
 
 ```
 <IfModule mod_php5.c>
@@ -168,14 +170,9 @@ The ump directory is where umpleonline stores files it is working on. You need t
 On MAC OS X:
 
 ```
-  sudo apachectl restart  
+  sudo /usr/sbin/apachectl restart  
 ```
 
-And of High Sierra, make sure that the php load line says
-
-```
-LoadModule php7_module libexec/apache2/libphp7.so
-```
 
 You may also need to ensure that httpd is started whenever you reboot: (the requirement for this is new in Yosemite)
 
