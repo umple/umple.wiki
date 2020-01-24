@@ -1,0 +1,7 @@
+Each Capstone student is asked to log all the steps they take as they make progress through their project. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
+
+Please record entries in reverse chronological order
+
+# Log Entries
+
+## 2020-01-24
