@@ -1,19 +1,13 @@
-# Reference page for UCOSP and Facebook Open Academy students
+# Reference page for Capstone, UCOSP and Facebook Open Academy students
 
-This page is for various notes regarding UCOSP or Facebook Open Academy students and their contribution to Umple. [UCOSP](http://ucosp.ca/) brings groups of students to participate in 4th year Capstone projects every semester. Some of them work on Umple. Work is mostly done remotely, although there is a code sprint at the start of every semester where the students physically get together.
+This page is for various notes regarding Capstone students working on Umple, including those in the UCOSP or Facebook Open Academy programs. [UCOSP](http://ucosp.ca/) brings groups of students to participate in 4th year Capstone projects every semester. Some of them work on Umple. Work is mostly done remotely, although there is a code sprint at the start of every semester where the students physically get together.
 
-UCOSP students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
+Capstone students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### This Semester's group: September-December 2018
+### Current capstone students (2020)
 
-  * [UCOSPLogGloriaLaw](UCOSPLogGloriaLaw) Gloria Law, Simon Fraser
-       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Aglorialaw)
-  * [UCOSPLogYiranShu](UCOSPLogYiranShu) Yiran Shu, Simon Fraser
-       [Issues](https://github.com/umple/umple/issues?q=assignee%3AYiranShu)
-  * [UCOSPLogEvgeniyaVashkevich](UCOSPLogEvgeniyaVashkevich) Evgeniya Vashkevich, Laurier
-       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Avash-evg)
-  * [UCOSPLogPaulWang](UCOSPLogPaulWang) Paul Wang, UBC
-       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Apwang347)
+  * [CapstoneLogHaowenShi](UCOSPLogHaowenShi) Haowen Ski, University of Ottawa
+
 
 ### Resources for UCOSP Students
 
@@ -35,6 +29,18 @@ UCOSP students can work this semester on any issue approved by the team, however
     + [issue 757 Clean up all tests marked @Ignore](https://github.com/umple/umple/issues/757)
   
 ## Logs from former groups of students
+
+### September-December 2018
+
+  * [UCOSPLogGloriaLaw](UCOSPLogGloriaLaw) Gloria Law, Simon Fraser
+       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Aglorialaw)
+  * [UCOSPLogYiranShu](UCOSPLogYiranShu) Yiran Shu, Simon Fraser
+       [Issues](https://github.com/umple/umple/issues?q=assignee%3AYiranShu)
+  * [UCOSPLogEvgeniyaVashkevich](UCOSPLogEvgeniyaVashkevich) Evgeniya Vashkevich, Laurier
+       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Avash-evg)
+  * [UCOSPLogPaulWang](UCOSPLogPaulWang) Paul Wang, UBC
+       [Issues](https://github.com/umple/umple/issues?utf8=✓&q=assignee%3Apwang347)
+
 
 ### Jan-April 2018 Code Sprint in Ottawa
 
