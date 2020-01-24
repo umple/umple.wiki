@@ -6,7 +6,7 @@ Capstone students are asked to log all their accomplishments, difficulties and o
 
 ### Current capstone students (2020)
 
-  * [CapstoneLogHaowenShi](UCOSPLogHaowenShi) Haowen Ski, University of Ottawa
+  * [CapstoneLogHaowenShi](CapstoneLogHaowenShi) Haowen Ski, University of Ottawa
 
 
 ### Resources for UCOSP Students
