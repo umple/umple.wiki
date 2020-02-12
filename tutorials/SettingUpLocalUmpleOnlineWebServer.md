@@ -186,20 +186,26 @@ On Linux (Ubuntu):
    sudo service apache2 restart
 ```
 
-## Step 6: Go to the URL you have created on your machine
+## Step 6a Install Graphviz
 
 ```
-   http://cruise.local
+   brew install graphviz
 ```
 
 Note:  You can also simply enter "cruise.local" and it will work with most browsers.
 
-## Step 7 (repeated after every local build as needed): Give UmpleOnline access to your changes
+## Step 6b (repeated after every local build as needed): Give UmpleOnline access to your changes
 
 When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline. The following copies them to the right place.
 
 ```
    ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
+```
+
+## Step 7: Go to the URL you have created on your machine
+
+```
+   http://cruise.local/umple.php
 ```
 
 ## Step 8 (optional): Enable UIGU code generation for umpleonline
