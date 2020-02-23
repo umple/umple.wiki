@@ -7,21 +7,36 @@ Please record entries in reverse chronological order
 ## Issue 1517
 
 First task I work on is fixing issue #1517 - Adjustments to the UmpleOnline main page.
+
 There are five subtasks.
+
 1. Change the 'Toggle Tabs' so
+
 a. it is left of the 'Generate Java': change the code order of the 'Toggle Tabs' behind of 'Generate Java'
+
 b. It just says 'Tabs':
+
 <span style="font-size: 30%; white-space:nowrap;">
+
 <a class="button2" href="javascript:Page.toggleTabs()" title="Toggle tab visibility">Tabs</a>&nbsp;
+
 </span>
+
 c. It is slightly darker when the tabs are active' and lighter when they are not (same as the A, M and other buttons.
+
 2. Change 'Create Bookmarkable URL' to 'Save as URL'
+
 <a class="button2" id="topBookmarkable" href="javascript:Page.createBookmark()" title="Create a URL for this model that will allow you to come back and edit again. The URL will persist for a year after its last edit.">Save as URL</a>
+
 3. Change 'Run in Docker for speed, or download' to simply 'Download'. Also take out 'from models' on the first line. This will save some space for the next item
+
 <a class="button2" href="http://dl.umple.org" target="dlpage" title="Go to the page that gives instructions on how to download Umple for use in Docker, or Eclipse or on the command line">Download</a>&nbsp;
+
 5. At the bottom, where it says '99999 visits since October 2018 | 9999000 commands run since July 2019'
 change so it lists thousands, millions instead of giving the full number, in the following format '240 K visits since October 2018 | 1.44 million commands run since July 2019'
+
 if ($count>=1000 && $count<1000000) {
+
 		$count_new=number_format((float)$count/1000, 2, '.', '');
 		echo "$count_new" ;
 		echo " K visits since October 2018" ;
