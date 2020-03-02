@@ -186,17 +186,23 @@ On Linux (Ubuntu):
    sudo service apache2 restart
 ```
 
-## Step 6a Install Graphviz
+Note:  You can also simply enter "cruise.local" and it will work with most browsers. 
+
+## Step 6a Install Graphviz.  
 
 ```
    brew install graphviz
 ```
 
-Note:  You can also simply enter "cruise.local" and it will work with most browsers.
+## Step 6b Install yuicommpressor (which is needed by step 6c below). The following shows how to do it on a Mac. 
 
-## Step 6b (repeated after every local build as needed): Give UmpleOnline access to your changes
+```
+  brew install yuicompressor 
+```
 
-When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline. The following copies them to the right place.
+## Step 6c (repeated after every local build as needed): Give UmpleOnline access to your changes
+
+When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using yuicompressor. The following does this.
 
 ```
    ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
