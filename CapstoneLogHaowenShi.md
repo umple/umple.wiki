@@ -4,6 +4,61 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+## March 2nd - March 6th
+
+Stuck in issue #1517 1-c: It is slightly darker when the tabs are active' and lighter when they are not (same as the A, M and other buttons.
+
+**Problem 1:**
+
+When do js changes in the umple_page.js and umple_action.js file, there is no update in the allumple-min.js file.
+
+**Solutions:**
+
+a. Install Graphviz.
+
+```
+brew install graphviz
+```
+
+b. Install yuicommpressor (which is needed by step c below). The following shows how to do it on a Mac.
+
+```
+brew install yuicompressor 
+```
+
+c. (repeated after every local build as needed): Give UmpleOnline access to your changes.
+
+
+When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using yuicompressor. The following does this.
+
+```
+ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
+```
+
+**Problem 2:**
+
+
+'Tabs' button is different from 'T''D''A''M' buttons(mechanism). It needs to rework as a separate button.
+Still looking for method for that.
+
+```
+<span style="font-size: 30%; white-space:nowrap;">
+<a class="button2" href="javascript:Page.toggleTabs()" title="Toggle tab visibility">Tabs</a>&nbsp;
+</span>
+```
+
+The mechanism is that:
+
+When click the button, Page.toggleTabs() method is called (umple_page.js) and toggles tab visibility.
+
+```
+Page.toggleTabs = function()
+{
+  TabControl.isHidden()? TabControl.showTabs() : TabControl.hideTabs();
+  Layout.layoutHandler.adjustAfterWindowResize();
+}
+```
+
 ## February 2020
 
 First task I work on is fixing issue #1517 - Adjustments to the UmpleOnline main page.
