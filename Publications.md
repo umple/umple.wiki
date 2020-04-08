@@ -390,6 +390,8 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 # PhD and Master's Theses
 
+ 15 [Sultan Eid Almaghthawi](https://ruor.uottawa.ca/handle/10393/40344): (PhD in Computer Science, April 2020) Model-Driven Testing in Umple
+
  14 [Amid Zakariapour](https://ruor.uottawa.ca/handle/10393/37143): (Masters in Computer Science, January 2018) Model-Driven Development of Distributed Systems in Umple
 
  13 [Mahmoud Orabi](https://ruor.uottawa.ca/handle/10393/36452): (PhD in Computer Science, July 2017) Facilitating the Representation of Composite Structure, Active objects, Code Generation, and Software Component Descriptions in the Umple Model-Oriented Programming Language
