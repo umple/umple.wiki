@@ -66,6 +66,7 @@ If you have httpd.conf then search for 'Virtual hosts' in the file, and add it t
 ```
 # Virtual hosts
 # Modification for Umple
+# Note: YOURPATH is the absolute path to the umple directory. It must be the absolute directory (not containing a tilde '~')
 
 <VirtualHost cruise.local:80>
    DocumentRoot "YOURPATH/umpleonline"
@@ -115,13 +116,13 @@ Where "name" is the name you wish to give.  For myself I just give the computer 
 Run
 
 ```
-a2enmod php7
+a2enmod php7.*
 ```
 
 if that doesn't work run
 
 ```
-sudo apt-get install libapache2-mod-php7
+sudo apt-get install libapache2-mod-php7.*
 ```
 
 This should update or create a file in the conf.d directory called php5.conf. The contents may look like the following: (or do the same for php7)
@@ -149,10 +150,10 @@ This should update or create a file in the conf.d directory called php5.conf. Th
 
 ## Step 4: Make sure Apache can read your files
 
-You will need to ensure that apache can read **each** of the directories in YOURPATH, as well as the umpleonline and scripts directory. In other words, starting with YOURPATH/umpleonline/scripts, execute the following, then cd .. and repeat until you are at your home directory
+You will need to ensure that apache can read **each** of the directories in YOURPATH, as well as the umpleonline and scripts directory. In other words, starting with YOURPATH/umpleonline/scripts, execute the following, then repeat until your home directory
 
 ```
-   chmod a+rx DIRECTORY
+   chmod -R a+rx DIRECTORY
 ```
 
 ## Step 5: Make sure the 'ump' directory can be written
@@ -160,7 +161,7 @@ You will need to ensure that apache can read **each** of the directories in YOUR
 The ump directory is where umpleonline stores files it is working on. You need to make sure it is writable:
 
 ```
-  chmod a+w YOURPATH/umpleonline/ump
+  chmod -R a+w YOURPATH/umpleonline/ump
 ```
 
 
