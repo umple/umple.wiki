@@ -7,8 +7,8 @@ The instructions on this page assume that you have cloned Umple from github and 
 # Using PHP's Built In Web Server
 
 ```
-cd UMPLE_PATH/
-php -S umpleonline/localhost:8001
+cd UMPLE_PATH/umpleonline
+php -S localhost:8001
 ```
 
 This will start up a server running on port 8001 with an output similar to
@@ -16,11 +16,11 @@ This will start up a server running on port 8001 with an output similar to
 ```
 PHP 5.5.14 Development Server started at Wed Jan 28 10:46:48 2015
 Listening on http://localhost:8001
-Document root is /Users/andrewforward/tp/project/uottawa/umple
+Document root is /Users/andrewforward/tp/project/uottawa/umple/umpleonline
 Press Ctrl-C to quit.
 ```
 
-Execute 'Step 7' below after every build in order to ensure that the latest jars you have built are used by your UmpleOnline.
+Execute 'Step 6c' below after every build in order to ensure that the latest jars you have built are used by your UmpleOnline.
 
 You can now visit "http://localhost:8001/umpleonline/umple.php" to have full access to umpleonline.
 
