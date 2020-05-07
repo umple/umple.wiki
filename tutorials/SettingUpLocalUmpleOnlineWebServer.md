@@ -7,7 +7,7 @@ The instructions on this page assume that you have cloned Umple from github and 
 # Using PHP's Built In Web Server
 
 ```
-cd UMPLE_PATH/umpleonline
+cd UMPLE_PATH
 php -S localhost:8001
 ```
 
@@ -16,7 +16,7 @@ This will start up a server running on port 8001 with an output similar to
 ```
 PHP 5.5.14 Development Server started at Wed Jan 28 10:46:48 2015
 Listening on http://localhost:8001
-Document root is /Users/andrewforward/tp/project/uottawa/umple/umpleonline
+Document root is /Users/andrewforward/tp/project/uottawa/umple
 Press Ctrl-C to quit.
 ```
 
