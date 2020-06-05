@@ -93,6 +93,12 @@ If you have httpd.conf do the following. If you have apache2.conf skip to step 2
 LoadModule php7_module libexec/apache2/libphp7.so
 ```
 
+On the Mac you will need to change it to use the php installed by brew, since at least in Catelina, the php installed by MacOS does not contain the zip extension to php. The following May vary as versions of PhP are updated.
+
+```
+LoadModule php7_module /usr/local/Cellar/php/7.3.10/lib/httpd/modules/libphp7.so
+```
+
 The above gives the path for php5\_module on Mac OS. On other operating systems, the path will be different. The key is to make sure it is not commented out.
 
 Note:  You may receive a warning:
