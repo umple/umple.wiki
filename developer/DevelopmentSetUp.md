@@ -50,9 +50,13 @@ You have several options to obtain Java, php, ant and Ruby. Homebrew, below, can
     brew cask install java
     ```  
 
+Note: You can also install Java directly from Oracle. It is suggested that you install the latest version of Java, which gets updated every couple of months.
+
 ### Linux
 
 For Ubuntu-based distributions:
+
+For Java, look for the latest version of the jdk (rather than oracle-java8-installer as shown below)
 
 1. Run: 
     ```bash
@@ -61,14 +65,14 @@ For Ubuntu-based distributions:
     sudo apt-get update
     sudo apt-get install ant git php oracle-java8-installer
     sudo apt-get install rvm
-   ``` 
-2. Refer to https://github.com/rvm/ubuntu_rvm to finishing installing Ruby
+    sudo apt-get install ruby
 
-Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby, Umple is known to work on --version=2.0.0 and --version=2.2.3. For Php, Umple is known to work on --version=5.5.26 and --version=5.5.34 --version=5.6.17
+   ``` 
+Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby, Umple is known to work on --version=2.0.0 up to at least 2.7 . For Php, Umple is known to work on --version=5.5.26 up to at least 7,4
 
 ## Step 2b: Set up your Umple git repository
 
-  Option 1: Command line download: Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository
+  Option 1: Command line download: Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository. Make sure there is no space in the pathname. A suggestion is to issue the following command directly in your home directory, which would create a new directory called 'umple' there. You could also put it somewhere else and create a symbolic link in your home directory called 'umple' that points to the other place.
 ```
 git clone https://github.com/umple/umple.git
 ```
@@ -83,11 +87,11 @@ git clone https://github.com/umple/umple.git
 
 Run the following in the 'build' directory in the trunk
 
-  * Run: `ant -Dmyenv=local bootstrap`, this installs Ivy and Ant contrib. This is only required once ever (however, it is idempotent and causes no problems with more invocations)
+  * Run: `ant -Dmyenv=local bootstrap`, this installs Ivy and Ant contrib. This is only required once ever (however, it is idempotent and causes no problems with more invocations). This should take a minute.
 
-  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself, which is obtained from the most recent successful push to git and built by http://cc.umple.org, and stored at http://dl.umple.org . You only need to do this the first time you compile, and then to grab the latest release.
+  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself, which is obtained from the most recent successful push to git and built by http://cc.umple.org, and stored at http://dl.umple.org . You only need to do this the first time you compile, and then to grab the latest release. This should take about 1.5 minutes on a fast machine.
 
-  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 2 and 6 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet). If the build takes excessive time, see the Troubleshooting section below.
+  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 6 and 10 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet). If the build takes excessive time, see the Troubleshooting section below.
 
 If this fails trying to load "junit" what may be actually missing is ant-junit.jar. Probably only an issue not building under eclipse.
 
@@ -99,17 +103,19 @@ On Windows replace 'local' above with 'wlocal', so
 
 Note for Eclipse users: once you have followed the instructions below to get Umple setup for development in Eclipse, you can (optionally) configure Ant as an External Tool in Eclipse. Doing so allows you to trigger a full build from inside Eclipse, without opening a terminal and typing in commands. See [this page](https://github.com/umple/umple/wiki/Performing-a-Full-Build-of-Umple-In-Eclipse-Using-Ant) for how to set this up.
 
-## Step 2d: Setting up local UmpleOnline (Optional)
+## Step 2d: Setting up local UmpleOnline (Not needed for those just working on the compiler, but still useful)
 
-You may want to [set up a local version of Umple Online](SettingUpLocalUmpleOnlineWebServer) so you can test your changes to UmpleOnline, and also test your compiler changes manually]
+You will likely want to [set up a local version of Umple Online](SettingUpLocalUmpleOnlineWebServer) so you can test your changes to UmpleOnline, and also test your compiler changes manually]
 
 ## Step 2e: Getting going with development
+
+You might want to add the 'dev-tools' directory to your path, to give you access to certain wu
 
 Before digging into an issue, to would be best to at least skim the information about Umple [Architecture](Architecture) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView)
 
 Also remember to read and understand the [process to follow to contribute to Umple](ContributionProcessToUmple)
 
-Once you have got your environment set up, you can create create pull requests to change Umple..
+Once you have got your environment set up, you can create create pull requests to change Umple.
 
 If you want to do development using command line tools, you are now done. But if you want to use Eclipse, then continue).
 
