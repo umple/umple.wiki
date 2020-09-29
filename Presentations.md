@@ -6,7 +6,7 @@ For additional information about Umple, please consult the [user manual](http://
 
 We recommend teaching Umple using [UmpleOnline](http://try.umple.org). Many of the presentations have embedded links to UmpleOnline, or to manual pages (which in turn have links to UmpleOnline). We also recommend teaching about software engineering in general by exploring Umple's own development as a case study.
 
-  * [Half day tutorial at Models 2020, October 2020.](https://cruise.umple.org/presentations/umpleModels2020Tutorial.html/)
+  * [Half day tutorial at Models 2020, October 2020.](https://cruise.umple.org/presentations/umpleModels2020Tutorial)
 
   * [Full day tutorial about Umple, presented to industrial practitioners in February, 2018: Practical Model-Based Programming: When Agile and Modeling Meet.](http://www.site.uottawa.ca/~tcl/presentations/AgileAndModelingMeetWithUmple.pptx) Extensively covers all key features of Umple, but with an introduction in the beginning to MDD and agility. Also covers case studies, including Umple itself. Presentation time: 7 hours, including considerable discussion time.
 
