@@ -9,7 +9,7 @@ The following file is compiled to produce Umple itself. It includes or 'uses' th
 This will compile not only the code for the main compiler, but also for various other parts of the Umple
 technology such as the documenter (for generating the user manual). Compiling this using Umple will generate Java (placed in cruise.umple.src-gen-java), which is then compiled to produce various jar files such as umple.jar, vml.jar and umplsync.jar. Note that it is not recommended to directly compile Master.ump; it is best to do a full build instead by going to the build directory and running ant -Dmyenv=local
 
-For a class diagram of all the Umple classes see: http://cruise.eecs.uottawa.ca/umple/umple-compiler-classDiagram.shtml
+For a class diagram of all the Umple classes see: http://cruise.umple.org/umple/umple-compiler-classDiagram.shtml
 
 ### API of the generated Java files
 
