@@ -36,7 +36,7 @@ This will run through simple steps for installing the prerequisites for developm
   2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\` (the `65` may be different)
 
 
-### Mac OSX
+### Mac OSX (not tested on Apple Silicon machines yet)
 
 You have several options to obtain Java, php, ant and Ruby. Homebrew, below, can install them all and is probably the simplest approach. Before following the instructions below, see what you already have installed. Java can be installed directly by downloading the latest jdk from Oracle. Php is already installed with the latest MacOS so you do not normally need to install it separately.
 
