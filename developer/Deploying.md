@@ -1,34 +1,29 @@
 # Deploying
 
-Deploying simply means ensuring that changes that have been committed and built are available for use.
+Deploying simply means ensuring that changes that have been committed and built are available for use on umple.org.
 
-Deploying is **not** the same as releasing. Releasing is means creating a checkpoint version of Umple and increasing the version number.  [Details on releasing are documented separately.](Releasing.md) Deploying is one of the steps of releasing.
+Deploying is **not** the same as releasing. Releasing is means creating a checkpoint version of Umple and increasing the version number.  [Details on releasing are documented separately.](Releasing.md) Deploying is one of the steps of releasing, but deploying should be done regularly after prs are merged.
 
 ## UmpleOnline
 
-The only thing that needs to be manually deployed are files in the main live version of UmpleOnline at try.umple.org. This is to protect against accidentally taking down or making sudden changes to UmpleOnline at times when hundreds of people may be using it. We call deploying script and example changes on live umpleonline 'promoting'. The test version of Umpleonline at try.umple.org/test is automatically deployed, as are Docker versions for every branch push and PR (see http://docker.umple.org). 
+This process changed completely in fall 2020 when the master live UmpleOnline server was moved to be hosted by compute Canada. The following needs to be automated again, as it once was.
 
-You first commit and do a PR for the changed files after testing on your own local UmpleOnline. Alternatively you can push to a non-master branch and then test by examining the Docker image that is built by Travis. If all is OK, the PR can be merged. After about 10 minutes, you should see the changes on try.umple.org/test
+To deploy now, after a successful build in Travis and Appveyor of a merge to master.
 
-If alli s OK, on the server you run the script below. If you don't have access, ask the project leader to do this.
+0. Verify that the server is not being very heavily used. It would be best to wait for a time when relatively fewer users are working live on the system.
 
-```
-  promoteuol real
-```
+1. Log in to the server and go to directory ~/testumple/build and run bumple.
 
-This tells you the files that need to be deployed to the test Umpleonline at http://cruise.eecs.uottawa.ca/umpleonline
+2. After it completes, verify that the following is working: https://cruise.umple.org/test/umpleonline/ and that https://try.umple.org is also still working correctly with the old version.
 
-If correct then you run
+3. go to the directory ~/umple/build and run bumple
 
-```
-  promoteuol real go
-```
+4. After it completes verify that https://try.umple.org is working
 
-Note: The above won't add new directories, If the commit adds new directories you need to add them manually first, and also add them to the promoteuol script which is in the bin directory on the cruise server.
+6. Check various pages in https://manual.umple.org and https://cruise.umple.org
 
-## Deploying the User Manual
+7. Verify the docker image that was build at http://docker.umple.org
 
-The user manual is generated based on a set of simple text documents that allow you to provide a description of the language component, the basic syntax of the feature, and example umple code.  This is then passed through a generator (umpledocs.jar) to create our HTML user manual. The 'mumple' script in dev-tools will do this for you.
 
 
 ### Editing the User Manual
@@ -89,7 +84,7 @@ ant -Dmyenv=local -f build.umple.xml packageDocs
 
 ### Deploy to Server
 
-When you are satisfied with the look, commit your code and make a pull request. The server now deploys the user manual automatically when any PR is merged.
+When you are satisfied with the look, commit your code and make a pull request. 
 
 The manual is found at [http://manual.umple.org](http://manual.umple.org)
 
