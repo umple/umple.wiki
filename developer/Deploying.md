@@ -14,11 +14,13 @@ To deploy now, after a successful build in Travis and Appveyor of a merge to mas
 
 1. Log in to the server and go to directory ~/testumple/build and run bumple.
 
-2. After it completes, verify that the following is working: https://cruise.umple.org/test/umpleonline/ and that https://try.umple.org is also still working correctly with the old version.
+2. After it completes, verify that the following is working: https://cruise.umple.org/test/umpleonline/ (also accessible as http://test.umple.org) and that https://try.umple.org is also still working correctly with the old version.
 
-3. go to the directory ~/umple/build and run bumple
+3. Verify the test manual at http://testmanual.umple.org and also verify the test cruise directory and test umple home page
 
-4. After it completes verify that https://try.umple.org is working
+4. go to the directory ~/umple/build and run bumple
+
+5. After it completes verify that https://try.umple.org is working
 
 6. Check various pages in https://manual.umple.org and https://cruise.umple.org
 
