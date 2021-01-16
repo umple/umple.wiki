@@ -1,4 +1,6 @@
-# This page is to record progress (every few days) by the Uottawa Software Engineering Capstone group working September-December 2021.
+# SEG4910-11 Capstone Group 2021
+
+This page is to record progress (every few days) by the Uottawa Software Engineering Capstone group working September-December 2021.
 
 Group members
 
