@@ -4,14 +4,14 @@ This page is for various notes regarding Capstone students working on Umple, inc
 
 Capstone students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### Current capstone students (2020)
+### Current capstone group (2021)
 
-  * [CapstoneLogHaowenShi](CapstoneLogHaowenShi) Haowen Ski, University of Ottawa
+  * [University of Ottawa Software Engineering Capstone Group 2021](UOttawaCapstoneGroup2021) Estelle Bouopda Meba, Sidiki Keita, Vincent Madore Charron, Jeremy Fang
 
 
-### Resources for UCOSP Students
+### Resources for UCOSP and other Capstone Students
 
-  * All UCOSP students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](Home), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
+  * All Capstone students should read the [Umple user manual](http://manual.umple.org) and also [key wiki pages](Home), particularly [PhilosophyAndVision](PhilosophyAndVision), [BestUmpleUsePractices](BestUmpleUsePractices), [DevelopmentSetUp](DevelopmentSetUp),  [Architecture](Architecture), [ContributionProcessToUmple](ContributionProcessToUmple) and learn how to create pull requests on the [Tutorials](Tutorials) page.
 
   * Your development environment must have: Ant, PhP 5, Java 8-10, Ruby, Eclipse up to date version. Minimum OS configuration in general a version of Mac, Linux or Windows from the last two years. Unix flavors (i.e. Mac or Linux) are suggested over Windows, since development of Umple on Unix-like platforms tends to be easier.
 
@@ -19,16 +19,21 @@ Capstone students are asked to log all their accomplishments, difficulties and o
 
   * The page of tasks suggested for Ucosp students is at: [Issues tagged ucosp](https://github.com/umple/Umple/issues?q=is%3Aopen+is%3Aissue+label%3Aucosp). When tasks are actually being worked on by a particular student, they will be assigned to that student.
 
-  * A full list of larger issues suitable for UCOSP can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
+  * A full list of larger issues suitable for Capstone projects can also be found by looking at the [Issues tagged ProjectUG](https://github.com/umple/Umple/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3AType-ProjectUG+)
 
 The page [UCOSPIssues](UCOSPIssues) expands on the above.
 
-UCOSP students can work this semester on any issue approved by the team, however the list of issues found in the milestone set up for each semester is suggested.
+Capstone students can work this semester on any issue approved by the team, however the list of issues found in the milestone set up for each semester is suggested.
 
 * Other possible issues
     + [issue 757 Clean up all tests marked @Ignore](https://github.com/umple/umple/issues/757)
   
 ## Logs from former groups of students
+
+
+### January 2020
+
+  * [CapstoneLogHaowenShi](CapstoneLogHaowenShi) Haowen Ski, University of Ottawa
 
 ### September-December 2018
 
