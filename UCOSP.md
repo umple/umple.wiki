@@ -6,7 +6,7 @@ Capstone students are asked to log all their accomplishments, difficulties and o
 
 ### Current capstone group (2021)
 
-  * [University of Ottawa Software Engineering Capstone Group 2021](UOttawaCapstoneGroup2021) Estelle Bouopda Meba, Sidiki Keita, Vincent Madore Charron, Jeremy Fang
+  * [University of Ottawa Software Engineering Capstone Group 2021](UOttawaCapstoneGroup2021) Estelle Bouopda Meba, Sidiki Keita, Vincent Madore Charron
 
 
 ### Resources for UCOSP and other Capstone Students
