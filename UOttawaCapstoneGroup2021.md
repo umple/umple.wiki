@@ -11,5 +11,8 @@ Group members
 
 Focus issue [#1384](https://github.com/umple/umple/issues/1384) Generating Python from Umple
 
+## Week 2: January 18-24
+
+
 ## Week 1: January 11-17
 
