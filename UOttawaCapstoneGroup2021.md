@@ -7,7 +7,6 @@ Group members
 * [Estelle Bouopda Meba](https://github.com/Stacie0805)
 * [Sidiki Keita](https://github.com/sidikik55)
 * [Vincent Madore Charron](https://github.com/VincentMadoreC)
-* [Jeremy Fang](https://github.com/Jeremy-Fang)
 
 Focus issue [#1384](https://github.com/umple/umple/issues/1384) Generating Python from Umple
 
