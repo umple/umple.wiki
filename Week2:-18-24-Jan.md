@@ -1,1 +1,0 @@
-Sidiki Keita : learn txl, start setup environment, 
