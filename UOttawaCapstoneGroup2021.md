@@ -15,14 +15,27 @@ Issues to help the group getup to speed:
 *  [#1633](https://github.com/umple/umple/issues/1633) Suggest to users that they use graphviz rather than editable class diagrams when a certain complexity reached
 *  [#1401](https://github.com/umple/umple/issues/1401) Generate natural language descriptions of associations, etc.
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
+
+## Week 6: February 15-21
+- Estelle: work on the issue #1401; create a new branch since the last one was not working and I made some changes but got some problems with the build of umple online
+- Vincent: 
+- Sidiki:
+
+## Week 5: February 08-14
+- Estelle: review the issue #1401 but got an error with the build of the project
+- Vincent: 
+- Sidiki:
+
 ## Week 4: February 01-07
 - Estelle: study the code and view the issue #1401
 - Vincent: 
 - Sidiki: study code, start issue #1659
+
 ## Week 3: January 25-31
 - Estelle: get assigned the issue #1401
 - Vincent:
 - Sidiki: end setup evironment, start learn using travis, AppVeyor, I assign me issue #1659
+
 ## Week 2: January 18-24
 - Estelle set up her environment
 - Vincent push the changes that have been made
