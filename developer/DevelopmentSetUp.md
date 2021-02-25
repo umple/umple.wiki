@@ -56,7 +56,7 @@ Note: You can also install Java directly from Oracle. It is suggested that you i
 
 For Ubuntu-based distributions:
 
-For Java, look for the latest version of the jdk (rather than oracle-java8-installer as shown below)
+For Java, the jdk is going to be downloaded as you download the ant tool.
 
 1. Run: 
     ```bash
