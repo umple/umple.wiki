@@ -16,15 +16,20 @@ Issues to help the group getup to speed:
 *  [#1401](https://github.com/umple/umple/issues/1401) Generate natural language descriptions of associations, etc.
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
 
+## Week 7: February 22-28
+- Estelle:
+- Vincent: 
+- Sidiki: working on issue #1659, 
+
 ## Week 6: February 15-21
 - Estelle: work on the issue #1401; create a new branch since the last one was not working and I made some changes but got some problems with the build of umple online
 - Vincent: 
-- Sidiki:
+- Sidiki: working on issue #1659, review code issue #1384
 
 ## Week 5: February 08-14
 - Estelle: review the issue #1401 but got an error with the build of the project
 - Vincent: 
-- Sidiki:
+- Sidiki: working on issue #1659
 
 ## Week 4: February 01-07
 - Estelle: study the code and view the issue #1401
