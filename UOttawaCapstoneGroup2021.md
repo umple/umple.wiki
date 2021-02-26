@@ -19,7 +19,7 @@ Issues to help the group getup to speed:
 ## Week 7: February 22-28
 - Estelle:
 - Vincent: Actually pushed the fix to the issue with the sockets.
-- Sidiki: working on issue #1659, 
+- Sidiki: working on issue #1659, study of the UmpleModel class in order to find the language which is called to put a condition in UmpleConsoleMain
 
 ## Week 6: February 15-21
 - Estelle: work on the issue #1401; create a new branch since the last one was not working and I made some changes but got some problems with the build of umple online
