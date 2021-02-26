@@ -18,7 +18,7 @@ Issues to help the group getup to speed:
 
 ## Week 7: February 22-28
 - Estelle:
-- Vincent: 
+- Vincent: Actually push the fix to the issue with the sockets.
 - Sidiki: working on issue #1659, 
 
 ## Week 6: February 15-21
@@ -28,17 +28,17 @@ Issues to help the group getup to speed:
 
 ## Week 5: February 08-14
 - Estelle: review the issue #1401 but got an error with the build of the project
-- Vincent: 
+- Vincent: Fixed an issue with sockets when opening a local copy of umpleOnline in Windows. Worked more on issue #1633.
 - Sidiki: working on issue #1659
 
 ## Week 4: February 01-07
 - Estelle: study the code and view the issue #1401
-- Vincent: 
+- Vincent: Started to work on issue #1633, which would suggest using GraphViz when the diagram gets too big. Figured how to compile and launch my own local copy of umpleOnline.
 - Sidiki: study code, start issue #1659
 
 ## Week 3: January 25-31
 - Estelle: get assigned the issue #1401
-- Vincent:
+- Vincent: Picked up issue #1633 and started looking at the code to have a better understanding.
 - Sidiki: end setup evironment, start learn using travis, AppVeyor, I assign me issue #1659
 
 ## Week 2: January 18-24
