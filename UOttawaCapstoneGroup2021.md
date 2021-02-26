@@ -18,7 +18,7 @@ Issues to help the group getup to speed:
 
 ## Week 7: February 22-28
 - Estelle:
-- Vincent: Actually push the fix to the issue with the sockets.
+- Vincent: Actually pushed the fix to the issue with the sockets.
 - Sidiki: working on issue #1659, 
 
 ## Week 6: February 15-21
