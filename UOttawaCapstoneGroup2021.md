@@ -11,9 +11,9 @@ Group members
 Focus issue [#1384](https://github.com/umple/umple/issues/1384) Generating Python from Umple
 
 Issues to help the group getup to speed:
-*  [#1659](https://github.com/umple/umple/issues/1659) Command line umple compiler explains how to run java when other languages generated
-*  [#1633](https://github.com/umple/umple/issues/1633) Suggest to users that they use graphviz rather than editable class diagrams when a certain complexity reached
-*  [#1401](https://github.com/umple/umple/issues/1401) Generate natural language descriptions of associations, etc.
+*  [#1659](https://github.com/umple/umple/issues/1659) Sidiki: Command line umple compiler explains how to run java when other languages generated
+*  [#1633](https://github.com/umple/umple/issues/1633) Vincent: Suggest to users that they use graphviz rather than editable class diagrams when a certain complexity reached
+*  [#1401](https://github.com/umple/umple/issues/1401) Estelle: Generate natural language descriptions of associations, etc.
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
 
 ## Week 7: February 22-28
