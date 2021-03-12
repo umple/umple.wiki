@@ -16,8 +16,17 @@ Issues to help the group getup to speed:
 *  [#1401](https://github.com/umple/umple/issues/1401) Estelle: Generate natural language descriptions of associations, etc.
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
 
+## Week 9: February 08-14
+- Estelle: pushed the changes on my branch. I test the changes on the umpleonline and i am trying to get dot command work on my computer
+- Sidiki:
+
+## Week 8: March 01-07
+- Estelle: Made some changes on the issue and try to build the graphviz diagram and class diagram
+- Vincent: 
+- Sidiki:
+
 ## Week 7: February 22-28
-- Estelle:
+- Estelle: got the changes made by Vincent and then resolve my build issue but got issue with setting the diagram class
 - Vincent: Actually pushed the fix to the issue with the sockets.
 - Sidiki: working on issue #1659, study of the UmpleModel class in order to find the language which is called to put a condition in UmpleConsoleMain
 
