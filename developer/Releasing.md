@@ -99,6 +99,8 @@ doing it when we move to be an Eclipse project.
 
   * Merge the pr
 
+  * In the umple directory on the server go git pull 
+
   * Run bumple in the server to make the new version live
 
   * Do pumple on the server to make Umpleonline use the new version.
