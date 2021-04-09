@@ -32,7 +32,7 @@ doing it when we move to be an Eclipse project.
 
   * Look at is:pr is:merged sort:updated-desc 
 
-## 2. Update Umple with all needed features promised for the release
+## 3. Update Umple with all needed features promised for the release
 
   * Complete development on planned features, test the features, close the issues
 
@@ -40,11 +40,11 @@ doing it when we move to be an Eclipse project.
 
   * Try to clean out any compiler warning messages.
 
-## 3. When about to do the release tell people on umple-dev to hold commits for a few hours
+## 4. When about to do the release tell people on umple-dev to hold merges for a few hours
 
   * This will ensure consistent state while doing the release
 
-## 4. Update the version number and rebuild with the new version number
+## 5. Update the version number and rebuild with the new version number
 
   * Update and the file umpleversion.txt (git add umpleversion.txt) in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
 
@@ -88,7 +88,7 @@ doing it when we move to be an Eclipse project.
 
   * git commit -a -m 'Umple release 1.30.2' (with the correct version number)
 
-  * git push --set-upstream origin1.30.2 (with the correct version number)
+  * git push --set-upstream origin 1.30.2 (with the correct version number)
 
   * do pull request, using release notes as the description, and merge it to finalize.
 
@@ -96,7 +96,7 @@ doing it when we move to be an Eclipse project.
 
   * Wait for builds to work to make sure all is OK, and test built version.
 
-## 5. Upload the newly built files to Github for the release
+## 6. Upload the newly built files to Github for the release
 
   * Write some release notes for the Github release (follow the format in previous releases
 
@@ -104,11 +104,11 @@ doing it when we move to be an Eclipse project.
 
   * copy the just-built files umple.jar to Github with the new release number in their filenames. Consider doing this for the validator and umplificator.
 
-## 5. Build the Eclipse plugin update site
+## 7. Build the Eclipse plugin update site
 
   * [Follow the directions on this separate Wiki page](BuildingEclipsePlugin)
 
-## 6. Ensure scripts on Umpleonline and manual pages are updated. 
+## 8. Ensure scripts on Umpleonline and manual pages are updated. 
 
   * The UmpleOnline UI can be deployed at any time: [Instructions are here](DeployingNewVersionOfUmpleOnline). But make sure recent changes have been deployed when a release occurs. Note that this is done using the promoteuol script in the bin directory on ralph
 
