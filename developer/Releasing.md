@@ -24,7 +24,15 @@ doing it when we move to be an Eclipse project.
 
 ## 1. Announce intent to do a release in the near future
 
-## 2. Prepare release notes (you can work on this while waiting for builds)
+## 2. Update Umple with all needed features promised for the release
+
+  * Complete development on planned features, test the features, close the issues
+
+  * Update the compiler, if possible to use the new features.
+
+  * Try to clean out any compiler warning messages.
+
+## 3. Prepare release notes (you can work on this while waiting for builds)
 
   * look at http://releases.umple.org for format
 
@@ -32,13 +40,6 @@ doing it when we move to be an Eclipse project.
 
   * Look at is:pr is:merged sort:updated-desc 
 
-## 3. Update Umple with all needed features promised for the release
-
-  * Complete development on planned features, test the features, close the issues
-
-  * Update the compiler, if possible to use the new features.
-
-  * Try to clean out any compiler warning messages.
 
 ## 4. When about to do the release tell people on umple-dev to hold merges for a few hours
 
@@ -84,7 +85,7 @@ doing it when we move to be an Eclipse project.
 
   * On the server (as mentioned above) make sure there is a jar in dist that has exactly the name of the release, and also the same jar in dist/libs
 
-  * Create a branch git checkout -b UmpleRelease 1.30.2 (with the correct version number)
+  * Create a branch git checkout -b 1.30.2 (with the correct version number)
 
   * git commit -a -m 'Umple release 1.30.2' (with the correct version number)
 
@@ -92,13 +93,19 @@ doing it when we move to be an Eclipse project.
 
   * do pull request, using release notes as the description, and merge it to finalize.
 
-  * put the newly built jars in the server in dist and dist/libs
+  * create files with the correct name in the server in dist and dist/libs ready for the next step
 
-  * Wait for builds to work to make sure all is OK, and test built version.
+  * Wait for builds on appveyor and travis to work to make sure all is OK, and test built version in Docker
+
+  * Merge the pr
+
+  * Run bumple in the server to make the new version live
+
+  * Do pumple on the server to make Umpleonline use the new version.
+
+  * Make sure the new version appears in dist/libs on the server
 
 ## 6. Upload the newly built files to Github for the release
-
-  * Write some release notes for the Github release (follow the format in previous releases
 
   * In github create a new release with the tag v.x.x.x based on the actual release number
 
