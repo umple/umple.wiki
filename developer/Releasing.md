@@ -24,6 +24,14 @@ doing it when we move to be an Eclipse project.
 
 ## 1. Announce intent to do a release in the near future
 
+## 2. Prepare release notes (you can work on this while waiting for builds)
+
+  * look at http://releases.umple.org for format
+
+  * look at bugs.umple.org and filter on is:issue is:closed sort:updated-desc 
+
+  * Look at is:pr is:merged sort:updated-desc 
+
 ## 2. Update Umple with all needed features promised for the release
 
   * Complete development on planned features, test the features, close the issues
@@ -38,9 +46,17 @@ doing it when we move to be an Eclipse project.
 
 ## 4. Update the version number and rebuild with the new version number
 
-  * Update and stage for commit the file umpleversion.txt (git add umpleversion.txt) in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
+  * Update and the file umpleversion.txt (git add umpleversion.txt) in the build directory. This contains the root of the planned release number (not including the 4th component - the commit number - which we don't know yet).
 
-  * Do a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built. If this fails saying it can't find a jar with the new release number, then copy the most recent one in dist and give it the name it is looking for starting with the new release code ... this is only temporary) For example `cp ../dist/umple-1.27.1.3860.40605acef.jar ../dist/umple-1.28.0.4073.939459210.jar`
+  * Start a release build using ant -Dmyenv=release . This will ensure that the release number is incorporated into the products built. 
+
+  * This will fail with Java returning 1.
+
+  * Do ls -lt ../dist/umple-*.jar | head -2
+
+  * Copy the most recent one in dist and give it the name it is looking for starting with the new release code ... this is only temporary) For example `cp ../dist/umple-1.27.1.3860.40605acef.jar ../dist/umple-1.28.0.4073.939459210.jar` where the new jar name comes from the error message
+
+  * Repeat the release build ... it should work this time
 
   * Note for the above step if on windows, temporarily change the rake command in the to rake.bat (as in wlocal)
 
@@ -48,7 +64,7 @@ doing it when we move to be an Eclipse project.
 
   * Problems can occur at this stage if people have not been careful about committing code. The most common errors relate to code that should say @UMPLE\_VERSION@ instead being committed with an actual version number. When the release number changes this can trigger test case failures that will need to be resolved. See [DealingWithUMPLE_VERSION](DealingWithUMPLE_VERSION) for how to deal with any issues. You may need to manually fix the version in UmpleVersion.ump
 
-  * When satisfied with the release, update the version number in umpleversion.last.txt and stage for commit (git add ...)
+  * When satisfied with the release, update the version number in umpleversion.last.txt Use the version number returned by the --version option from the new Umple compiler.
 
   * In the dist directory, do 'cp umple-RELEASE.jar libs' (where RELEASE is the new name) this is needed so the next build will work. This needs to be done on the releaser's local machine and also on the cruise.umple.uottawa.ca server.
 
@@ -68,7 +84,13 @@ doing it when we move to be an Eclipse project.
 
   * On the server (as mentioned above) make sure there is a jar in dist that has exactly the name of the release, and also the same jar in dist/libs
 
-  * do pull request and merge it to finalize.
+  * Create a branch git checkout -b UmpleRelease 1.30.2 (with the correct version number)
+
+  * git commit -a -m 'Umple release 1.30.2' (with the correct version number)
+
+  * git push --set-upstream origin1.30.2 (with the correct version number)
+
+  * do pull request, using release notes as the description, and merge it to finalize.
 
   * put the newly built jars in the server in dist and dist/libs
 
