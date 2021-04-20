@@ -50,7 +50,7 @@ On Mac/Linux:
 
 If you find httpd.conf here, then you will edit this file directly. If you instead find apache2.conf, then the edits below are to be put in new files you create in certain directories.
 
-For Mac users, when you install a new version of the operating system (e.g. Sierra) the previous httpd.conf is put in http.conf~previous or in a moved files directory on your desktip.  If the edits you do below are clobbered, simply restore from this file and restart (step 6). We suggest before making any changes you back up the original version (e.g. call it httpd.conf~asOfxxx where xxx is the date of operating system version)
+For Mac users, when you install a new version of the operating system the previous httpd.conf (including one you may have edited with the instructions below) is removed and put in the Relocated Items directory on your desktip.  If the edits you do below are clobbered, simply restore from this file and restart (step 6). We suggest before making any changes you back up the original version (e.g. call it httpd.conf~asOfxxx where xxx is the date of operating system version)
 
 
 ## Step 2a: Add a virtual host
