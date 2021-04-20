@@ -4,7 +4,9 @@ This page tells you how to create a local UmpleOnline web server.  There are two
 
 The instructions on this page assume that you have cloned Umple from github and have done a full build. Follow the [development setup instructions first, before setting up a local UmpleOnline](DevelopmentSetUp).
 
-# Using PHP's Built In Web Server
+# Using PHP's Built In Web Server (Suitable for occasional testing)
+
+Use the following if you only want to use UmpleOnline locally from time to time, otherwise see the next section.
 
 ```
 cd UMPLE_PATH
@@ -26,7 +28,7 @@ You can now visit "http://localhost:8001/umpleonline/umple.php" to have full acc
 
 Only PHP versions 5.4 and up come with a built-in web server. If your PHP version doesn't support -S, consider upgrading, or follow the instructions below.
 
-# Using Apache Web Server
+# Using Apache Web Server (Suitable for those actively developing UmpleOnline)
 
 The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
 
