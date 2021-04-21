@@ -61,13 +61,14 @@ For Java, the jdk is going to be downloaded as you download the ant tool.
 1. Run: 
     ```bash
     sudo apt-get update
+    sudo apt install openjdk-11-jdk
     sudo apt-get install ant git php 
     sudo apt-get install rvm
     sudo apt-get install ruby
     sudo apt-get install csh
 
    ``` 
-Note: The above will install the latest versions of jdk, ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby, Umple is known to work on --version=2.0.0 up to at least 2.7 . For Php, Umple is known to work on --version=5.5.26 up to at least 7,4. For jdk, Umple is known to work on --version=8. The shell "csh" is useful when you want to use the commands in dev-tools. For example, while you are in dev-tools, we can enter "csh bumple".    
+Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby, Umple is known to work on --version=2.0.0 up to at least 2.7 . For Php, Umple is known to work on --version=5.5.26 up to at least 7,4. For jdk, Umple is known to work on --version=8. The shell "csh" is useful when you want to use the commands in dev-tools. For example, while you are in dev-tools, we can enter "csh bumple".    
 
 ## Step 2b: Set up your Umple git repository
 
