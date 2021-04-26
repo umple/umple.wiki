@@ -7,11 +7,7 @@ See also the [user manual](http://manual.umple.org), and the [presentations](Pre
 
 # Refereed Papers
 
-See also https://uniweb.uottawa.ca/#!uottawa/themes/3626/publications for Dr. Lethbridge's publications about Umple. The following is a subset, with a few additional items. We have provided links to ACM, IEEE and other digital libraries. The most recent papers sometimes have several months delay before they appear in digital libries. For access to these, email Dr. Lethbridge timothy.lethbridge@uottawa.ca and he will send a pdf.
-
-See also the CiteULike page for Umple: http://www.citeulike.org/groupfunc/18117/home
-
-See also the Mendeley page for Umple: http://www.mendeley.com/groups/3493941/umple/
+See also https://uniweb.uottawa.ca/#!uottawa/themes/3626/publications for Dr. Lethbridge's publications about Umple. The following is a subset, with a few additional items. We have provided DOI links and/or links to ACM, IEEE and other digital libraries. The most recent papers sometimes have several months delay before they appear in digital libries. For access to any paper for which you cannot find a pdf, email Dr. Lethbridge timothy.lethbridge@uottawa.ca and he will send a pdf.
 
 * **Lethbridge, TC., Forward, A., Badreddin, O., Brestovansky, D., Garzon, M., Aljamaan, H., Eid, S., Husseini Orabi, A., Husseini Orabi, M., Abdelzad, V., Adesina, O., Alghamdi, A., Algablan, A., Zakariapour, A. (2021) Umple: Model-Driven Development for Open Source and Education, Science of Computer Programming, Elsevier**
 
