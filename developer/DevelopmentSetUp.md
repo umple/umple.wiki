@@ -111,7 +111,7 @@ You will likely want to [set up a local version of Umple Online](SettingUpLocalU
 
 You might want to add the 'dev-tools' directory to your path, to give you access to certain wu
 
-Before digging into an issue, to would be best to at least skim the information about Umple [Architecture](Architecture) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView)
+Before digging into an issue, it would be best to at least skim the information about Umple [Architecture](Architecture) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView)
 
 Also remember to read and understand the [process to follow to contribute to Umple](ContributionProcessToUmple)
 
