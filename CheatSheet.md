@@ -2,6 +2,7 @@ The purpose of this page is to list common commands that you may need to issue r
 
 **ALL ANT TASKS SHOULD BE RUN FROM `build/`the dev-tools scripts will do this for you**
 **ALL GRADLE TASKS SHOULD BE RUN FROM THE MAIN DIRECTORY**
+ When working on WINDOWS, replace `./gradlew` with `gradlew.bat`
 
 ## Re-generate files that are saved from build to build
 
@@ -9,8 +10,8 @@ Some files, such as the compiler itself and a few other dependencies are saved f
 
 ```
 ant -f build.umple.xml first-build
-Gradle: ./gradlew firstbuild
 ```
+Gradle: ```./gradlew firstbuild```
 
 ## Quick Compiles
 
