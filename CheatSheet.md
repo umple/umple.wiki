@@ -1,6 +1,7 @@
 The purpose of this page is to list common commands that you may need to issue regularly, but forget. When adding to this page, also make a reference to a document where these may be discussed in more details. **Linux/Mac scripts for some of these can be found in the dev-tools directory.** We suggest that Linux and Mac users create symbolic links to these to facilitate their work. These scripts will do extra checks, such as ensuring you notice any test failures.
 
 **ALL ANT TASKS SHOULD BE RUN FROM `build/`the dev-tools scripts will do this for you**
+**ALL GRADLE TASKS SHOULD BE RUN FROM THE MAIN DIRECTORY**
 
 ## Re-generate files that are saved from build to build
 
@@ -8,6 +9,7 @@ Some files, such as the compiler itself and a few other dependencies are saved f
 
 ```
 ant -f build.umple.xml first-build
+Gradle: ./gradlew firstbuild
 ```
 
 ## Quick Compiles
