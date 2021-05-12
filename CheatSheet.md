@@ -50,6 +50,7 @@ Use the following to run a **full build**. This is dev-test script [bumple](http
 ant -Dmyenv=local
 ```
 Gradle: ```./gradlew fullbuild```
+
 If you have poor Internet connection (or are offline, or find one of the dependencies is offline) you can build without attempting to connect by using:
 
 ```
