@@ -42,6 +42,7 @@ Use the following to do a **quick run testing all the examples in the user manua
 ```
 ant -Dmyenv=local -f build.exampletests.xml allUserManualAndExampleTests
 ```
+Gradle: `./gradlew allUserManualAndExampleTests`
 
 
 Use the following to run a **full build**. This is dev-test script [bumple](https://github.com/umple/umple/blob/master/dev-tools/bumple)
