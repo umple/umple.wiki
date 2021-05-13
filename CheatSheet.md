@@ -72,7 +72,7 @@ Use the following to **package the User Manual** after making changes [See the w
 cd build/
 ant -f build.umple.xml packageDocs
 ```
-
+Gradle: `./gradlew packageDocs`
 To update your local copy of umpleonline , run the following. This is dev-tools script [pumple](https://github.com/umple/umple/blob/master/dev-tools/pumple)
 
 ```
