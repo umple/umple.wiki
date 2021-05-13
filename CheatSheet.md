@@ -21,6 +21,8 @@ Use the following to do a **quick full compile of your code without testing** (n
 ant -Dmyenv=local -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars
 ```
 
+Gradle: `./gradlew quickbuild`
+
 You can use packageMainJar above (or [qbumple](https://github.com/umple/umple/blob/master/dev-tools/qbumple)) if you only want the command line jar built
 
 Use the following to do a **quick run of the unit tests** (although not the testbed tests, see below). This is dev-test script [tumple](https://github.com/umple/umple/blob/master/dev-tools/tumple)
