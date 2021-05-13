@@ -2,7 +2,7 @@ The purpose of this page is to list common commands that you may need to issue r
 
 **ALL ANT TASKS SHOULD BE RUN FROM `build/`the dev-tools scripts will do this for you**
  
-When working on WINDOWS, replace `./gradlew` with `gradlew.bat`
+Gradle : When working on WINDOWS, replace `./gradlew` with `gradlew.bat`
 
 ## Re-generate files that are saved from build to build
 
