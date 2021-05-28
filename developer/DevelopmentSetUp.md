@@ -54,7 +54,7 @@ Note: You can also install Java directly from Oracle. It is suggested that you i
 
 ** Apple Silicon machines (mac M1)
 
-You need to install php and ruby using Homebrew. However, Some JDKs may generate errors when doing full build due to "core dumps". Azul open JDK is working fine and can be downloaded from https://www.azul.com/downloads. We test Umple using Azul openJdk version "16.0.1" (date 2021-04-20). 
+You need to install php and ruby using Homebrew. However, Some JDKs may generate errors when doing full build due to "core dumps". Azul open JDK is working fine and can be downloaded from https://www.azul.com/downloads. We tested Umple using Azul openJdk version "16.0.1" (date 2021-04-20). 
 
 ### Linux
 
