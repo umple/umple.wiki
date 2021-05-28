@@ -81,7 +81,7 @@ To update your local copy of umpleonline , run the following. This is dev-tools 
 ```
 ant -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile packageMainJar packageUmpleonline
 ```
-Gradle: `./gradlew updateUmpleOnline`
+Gradle: `./gradlew updateUmpleonline`
 
 ## Run Tests for a Particular class
 
