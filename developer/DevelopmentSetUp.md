@@ -56,7 +56,7 @@ Note: You can also install Java directly from Oracle. It is suggested that you i
 
 You need to install php and ruby using Homebrew. However, Some JDKs may generate errors when doing full build due to "core dumps". Azul open JDK is working fine and can be downloaded from https://www.azul.com/downloads. We tested Umple using Azul openJdk version "16.0.1" (date 2021-04-20). 
 
-Alternatively, a docker image, which is based on arm64 Ubuntu 20, can be pulled from here [here](https://hub.docker.com/repository/docker/gublan24/umple_on_ubuntu_20).
+Alternatively, you can use the docker image, which is based on arm64 Ubuntu 20. It can be pulled from [here](https://hub.docker.com/repository/docker/gublan24/umple_on_ubuntu_20). The docker image is very fast (it takes around 5 min). 
 
 ### Linux
 
