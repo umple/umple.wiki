@@ -181,6 +181,8 @@ Moving jars to local UmpleOnline after a build so you can manually test (UmpleSy
 ant -DshouldPackageUmpleOnline=true -f build.umple.xml packageUmpleonline
 ```
 
+Gradle: ```./gradlew deployUmpleonline```
+
 Important: Don't commit these files, they should be ignored, but still, don't even try to do it. 
 
 ## Restoring files or a directory you have deleted. Make sure you really want to do this.
