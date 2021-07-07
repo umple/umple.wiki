@@ -31,7 +31,7 @@ Use the following to do a **quick run of the unit tests** (although not the test
 ant -f build.umple.xml template.test
 ```
 
-Gradle: ```./gradlew templateTest ```
+Gradle: ```./gradlew test ```
 
 Use the following to do a **quick run of the testbed tests** that use the compiler to compile umple examples to java, ruby and PhP and then actually run the PhP.
 
@@ -92,7 +92,7 @@ To just run a test class without compiling first (e.g. you have compiled, and no
 ant -DshowJunitOutput=true -Djunit=UseGeneratorTest -Dmyenv=local -f build.umple.xml template.test
 ```
 
-Gradle: ```./gradlew -Pjunit=UseGeneratortest templateTest```
+Gradle: ```./gradlew -Pjunit=UseGeneratortest test```
 
 To compile the system and then run a single test class
 
@@ -100,7 +100,7 @@ To compile the system and then run a single test class
 ant -Dmyenv=local -DshowJunitOutput=true -Djunit=UseGeneratorTest -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars template.test
 ```
 
-Gradle: ```./gradlew -Pjunit=UseGeneratortest quickbuild templateTest```
+Gradle: ```./gradlew -Pjunit=UseGeneratortest quickbuild test```
 
 To run a single test class without compiling (e.g. if you want to modify a test and see if all is OK) and see places that have the word FAILED and nearby lines
 
