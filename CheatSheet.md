@@ -39,7 +39,7 @@ Use the following to do a **quick run of the testbed tests** that use the compil
 ant -f build.testbed.xml -Dmyenv=local
 ```
 
-Gradle: ```./gradlew testall```
+Gradle: ```./gradlew testbedTests```
 
 Use the following to do a **quick run testing all the examples in the user manual and umpleonline**
 
