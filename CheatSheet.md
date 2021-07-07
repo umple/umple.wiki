@@ -89,8 +89,10 @@ Gradle: `./gradlew packageUmpleonline`
 
 To just run a test class without compiling first (e.g. you have compiled, and now want to run a single test)
 ```
-ant -DshowJunitOutput=true -Djunit=USEGeneratorTest -Dmyenv=local -f build.umple.xml template.test
+ant -DshowJunitOutput=true -Djunit=UseGeneratorTest -Dmyenv=local -f build.umple.xml template.test
 ```
+
+Gradle: ```./gradlew -Pjunit=UseGeneratortest templateTest```
 
 To compile the system and then run a single test class
 
