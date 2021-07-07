@@ -31,7 +31,7 @@ Use the following to do a **quick run of the unit tests** (although not the test
 ant -f build.umple.xml template.test
 ```
 
-Gradle: ```./gradlew test ```
+Gradle: ```./gradlew templateTest ```
 
 Use the following to do a **quick run of the testbed tests** that use the compiler to compile umple examples to java, ruby and PhP and then actually run the PhP.
 
