@@ -97,7 +97,7 @@ Gradle: ```./gradlew -Pjunit=UseGeneratortest templateTest```
 To compile the system and then run a single test class
 
 ```
-ant -Dmyenv=local -DshowJunitOutput=true -Djunit=USEGeneratorTest -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars template.test
+ant -Dmyenv=local -DshowJunitOutput=true -Djunit=UseGeneratorTest -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars template.test
 ```
 
 Gradle: ```./gradlew -Pjunit=UseGeneratortest quickbuild templateTest```
