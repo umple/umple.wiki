@@ -16,8 +16,32 @@ Issues to help the group getup to speed:
 *  [#1401](https://github.com/umple/umple/issues/1401) Estelle: Generate natural language descriptions of associations, etc.
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
 
+## Week 16: September 20-26
+- Estelle: Not much changes on issue 1401 but take a look on the issue 1867
+- Sidiki: 
+
+## Week 15: September 13-19
+- Estelle: Trying to fix the bugs on the issue 1401 where there is false before the role name
+- Sidiki:
+
+## Week 14: September 06-12
+- Estelle: Meet with professor Timothy to get new instructions about the changes of the bugs and how we are going to work this term
+- Sidiki: 
+
+## Week 13: April 05-11
+- Estelle: Finish the code about the display of the natural language and push the changes to get the return from professor Timothy
+- Sidiki: 
+
+## Week 12: March 19-04 April
+- Estelle: Make some changes on GeneratorGvClassDiagram and create some functions to get the expected language
+- Sidiki:
+
+## Week 11: March 22-28
+- Estelle: Have a meeting with prof Timothy to get some answers about the code and the expected output
+- Sidiki: 
+
 ## Week 10: March 15-21
-- Estelle: 
+- Estelle: Make some changes on the natural language generated with the diagram class to meet the requirements before the end of the term.
 - Sidiki: fixed issue #1659 with prof Timothy Lethbridge, and push modifications on github, create a PR.
 
 ## Week 9: March 08-14
