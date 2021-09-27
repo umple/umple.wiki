@@ -15,6 +15,7 @@ Issues to help the group getup to speed:
 *  [#1633](https://github.com/umple/umple/issues/1633) Vincent: Suggest to users that they use graphviz rather than editable class diagrams when a certain complexity reached
 *  [#1401](https://github.com/umple/umple/issues/1401) Estelle: Generate natural language descriptions of associations, etc.
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
+*  [#1867](https://github.com/umple/umple/issues/1867) Add natural language description in GV State Machines
 
 ## Week 16: September 20-26
 - Estelle: Not much changes on issue 1401 but take a look on the issue 1867
