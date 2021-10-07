@@ -17,21 +17,25 @@ Issues to help the group getup to speed:
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
 *  [#1867](https://github.com/umple/umple/issues/1867) Add natural language description in GV State Machines
 
+## Week 18: October 04-10
+- Estelle: 
+- Sidiki: 
+
 ## Week 17: September 27-03 October
 - Estelle: Make some changes on the umple.build to make the first build work and trying to understand the code on Generator_CodeGvStateMachine
-- Sidiki: 
+- Sidiki: Discussion avec Estelle et Travaille sur problème [#1867]
 
 ## Week 16: September 20-26
 - Estelle: Not much changes on issue 1401 but take a look on the issue 1867
-- Sidiki: 
+- Sidiki: compréhension du problème mais pas de changement apporté
 
 ## Week 15: September 13-19
 - Estelle: Trying to fix the bugs on the issue 1401 where there is false before the role name
-- Sidiki:
+- Sidiki: Attribution du problème [#1401], lecture et compréhension du problème.
 
 ## Week 14: September 06-12
 - Estelle: Meet with professor Timothy to get new instructions about the changes of the bugs and how we are going to work this term
-- Sidiki: 
+- Sidiki: Prise de contact 
 
 ## Week 13: April 05-11
 - Estelle: Finish the code about the display of the natural language and push the changes to get the return from professor Timothy
