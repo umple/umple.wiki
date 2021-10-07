@@ -19,7 +19,7 @@ Issues to help the group getup to speed:
 
 ## Week 18: October 04-10
 - Estelle: 
-- Sidiki: 
+- Sidiki: Plan de travail: je travaillerai selon l'ordre de ces issues #1861, #1862, #1864, #1848. Pour l'instant je travaille sur les 2 premiers issues que je me suis assigné.
 
 ## Week 17: September 27-03 October
 - Estelle: Make some changes on the umple.build to make the first build work and trying to understand the code on Generator_CodeGvStateMachine
