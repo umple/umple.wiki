@@ -23,7 +23,7 @@ Issues to help the group getup to speed:
 
 ## Week 17: September 27-03 October
 - Estelle: Make some changes on the umple.build to make the first build work and trying to understand the code on Generator_CodeGvStateMachine
-- Sidiki: Discussion avec Estelle et Travaille sur problème *  [#1867]
+- Sidiki: Discussion avec Estelle et Travaille sur problème #1867
 
 ## Week 16: September 20-26
 - Estelle: Not much changes on issue 1401 but take a look on the issue 1867
