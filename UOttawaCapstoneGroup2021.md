@@ -16,6 +16,7 @@ Issues to help the group getup to speed:
 *  [#1401](https://github.com/umple/umple/issues/1401) Estelle: Generate natural language descriptions of associations, etc.
 *  [#1662](https://github.com/umple/umple/issues/1662) Duplicate directed associations fail with E019 when the role name is set to the default name at the target side
 *  [#1867](https://github.com/umple/umple/issues/1867) Add natural language description in GV State Machines
+*  [#1861] (https://github.com/umple/umple/issues/1861) [#1862] (https://github.com/umple/umple/issues/1862) [#1864] (https://github.com/umple/umple/issues/1864) [#1848] (https://github.com/umple/umple/issues/1848) Sidiki pour la session d'automne
 
 ## Week 18: October 04-10
 - Estelle: 
