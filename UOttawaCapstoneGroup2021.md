@@ -18,6 +18,11 @@ Issues to help the group getup to speed:
 *  [#1867](https://github.com/umple/umple/issues/1867) Add natural language description in GV State Machines
 *  [#1861](https://github.com/umple/umple/issues/1861) [#1862](https://github.com/umple/umple/issues/1862) [#1864](https://github.com/umple/umple/issues/1864) [#1848](https://github.com/umple/umple/issues/1848) issues de Sidiki pour la session d'automne
 
+## Week 19: October 11-17
+- Sidiki: Recherche de class a modifier pour les issues [#1861](https://github.com/umple/umple/issues/1861) et [#1862](https://github.com/umple/umple/issues/1862) , modification de la class pour issue [#1861](https://github.com/umple/umple/issues/1861).
+La semaine prochaine sera la resolution des 2 premiers issues.
+- Estelle: 
+
 ## Week 18: October 04-10
 - Estelle: 
 - Sidiki: Plan de travail: je travaillerai selon l'ordre de ces issues #1861, #1862, #1864, #1848. Pour l'instant je travaille sur les 2 premiers issues que je me suis assigné.
