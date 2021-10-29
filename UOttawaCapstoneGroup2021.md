@@ -20,19 +20,19 @@ Issues to help the group getup to speed:
 
 ## Week 21: October 25-31
 - Sidiki: La resolution de l'issue [#1862](https://github.com/umple/umple/issues/1862) sera terminé cette semaine et je commencerai l'ussue [#1864](https://github.com/umple/umple/issues/1864).
-- Estelle: 
+- Estelle: Working on the class but need to change some parameter because I got the wrong output
 
 ## Week 20: October 18-24
 - Sidiki: L'issue [#1861](https://github.com/umple/umple/issues/1861) a été résolue et l'issue [#1862](https://github.com/umple/umple/issues/1862) est en cours de resolution.
-- Estelle: 
+- Estelle: Still working on the new function and used the javadocs of umple for help(but did not focus on that because of exams)
 
 ## Week 19: October 11-17
 - Sidiki: Recherche de class a modifier pour les issues [#1861](https://github.com/umple/umple/issues/1861) et [#1862](https://github.com/umple/umple/issues/1862) , modification de la class pour issue [#1861](https://github.com/umple/umple/issues/1861).
 La semaine prochaine sera la resolution des 2 premiers issues.
-- Estelle: 
+- Estelle: Got a meeting with the professor and decided to implement a new function to get the previous state
 
 ## Week 18: October 04-10
-- Estelle: 
+- Estelle: Reviewing the GenerationStateMachine to get a better understanding for the implementation
 - Sidiki: Plan de travail: je travaillerai selon l'ordre de ces issues #1861, #1862, #1864, #1848. Pour l'instant je travaille sur les 2 premiers issues que je me suis assigné.
 
 ## Week 17: September 27-03 October
