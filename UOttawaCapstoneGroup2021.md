@@ -18,6 +18,10 @@ Issues to help the group getup to speed:
 *  [#1867](https://github.com/umple/umple/issues/1867) Estelle: Add natural language description in GV State Machines
 *  [#1861](https://github.com/umple/umple/issues/1861) [#1862](https://github.com/umple/umple/issues/1862) [#1864](https://github.com/umple/umple/issues/1864) [#1848](https://github.com/umple/umple/issues/1848) issues de Sidiki pour la session d'automne
 
+## Week 22: November 01-07
+- Sidiki: Je travaille sur les issues [#1864](https://github.com/umple/umple/issues/1864) et [#1848](https://github.com/umple/umple/issues/1848). Je montrerai un commit de l'issue [#1862](https://github.com/umple/umple/issues/1862) cette semaine.
+- Estelle:
+
 ## Week 21: October 25-31
 - Sidiki: La resolution de l'issue [#1862](https://github.com/umple/umple/issues/1862) sera terminé cette semaine et je commencerai l'ussue [#1864](https://github.com/umple/umple/issues/1864).
 - Estelle: Working on the class but need to change some parameter because I got the wrong output
