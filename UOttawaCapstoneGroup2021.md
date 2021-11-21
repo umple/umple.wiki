@@ -18,9 +18,14 @@ Issues to help the group getup to speed:
 *  [#1867](https://github.com/umple/umple/issues/1867) Estelle: Add natural language description in GV State Machines
 *  [#1861](https://github.com/umple/umple/issues/1861) [#1862](https://github.com/umple/umple/issues/1862) [#1864](https://github.com/umple/umple/issues/1864) [#1848](https://github.com/umple/umple/issues/1848) issues de Sidiki pour la session d'automne
 
+
+## Week 23 and 24: November 08-21
+- Sidiki: -J'ai fait la resolution complete de l'issue [#1862](https://github.com/umple/umple/issues/1862) son pull request est [#1902](https://github.com/umple/umple/pull/1902). 
+          -Pour l'issue [#1864](https://github.com/umple/umple/issues/1864), je suis en progres, j'ai ajouté du code pour enlever les caractères de sauts de ligne (\n) pour avoir un JSon conforme a l'ancienne version. Son pull request est [#1903](https://github.com/umple/umple/pull/1903)
+          -Pour l'issue [#1848](https://github.com/umple/umple/issues/1848), je suis dans la recherche pour trouver quelle(s) fichier(s) a modifier pour resoudre le probleme.
+
 ## Week 22: November 01-07
 - Sidiki: Je travaille sur les issues [#1864](https://github.com/umple/umple/issues/1864) et [#1848](https://github.com/umple/umple/issues/1848). Je montrerai un commit de l'issue [#1862](https://github.com/umple/umple/issues/1862) cette semaine.
-- Estelle:
 
 ## Week 21: October 25-31
 - Sidiki: La resolution de l'issue [#1862](https://github.com/umple/umple/issues/1862) sera terminé cette semaine et je commencerai l'ussue [#1864](https://github.com/umple/umple/issues/1864).
