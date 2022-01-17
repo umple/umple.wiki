@@ -14,7 +14,7 @@ Before starting, you need to ensure that on your machine (Windows, Mac or Linux)
 
 This will run through simple steps for installing the prerequisites for development:
 
-1. Install Oracle JDK8 [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. Instal JDK11 or later [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
   
 1. Install [Chocolatey](https://chocolatey.org/)
 1. Run the following scripts in an **Administrative** PowerShell (each should be run individually):
