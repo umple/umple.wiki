@@ -22,6 +22,7 @@ This Wiki serves a short description of the tasks we have done and are working o
 ### Week 3
 * Started work on starter issues.
 * Set up this wiki
+* Meeting to discuss our next steps
 
 ### Week 2
 * Meeting with Timothy Lethbridge to get introduced to Umple and Umple online
