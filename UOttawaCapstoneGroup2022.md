@@ -8,6 +8,9 @@ This Wiki serves a short description of the tasks we have done and are working o
 * Samuel Labonté #300073155
 * Yanic Mainville #300060226
 
+## Meetings
+You can find our Meetings and meeting notes [here](https://github.com/umple/umple/wiki/UOttawaCapstoneGroup2022Meetings).
+
 ## Issues 
 * [Umple Issue 1907 (Starter issue)](https://github.com/umple/umple/issues/1907) In progress
 * [Umple Issue 1662 (Starter issue)](https://github.com/umple/umple/issues/1662) In progress
