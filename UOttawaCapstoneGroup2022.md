@@ -1,6 +1,6 @@
 # SEG 4910/4911 Capstone Group 4 2022
 
-This Wiki serves a short description of the tasks we have done and are working on and our weekly progress (including meetings). 
+This is the main Wiki for any information related to the Python code generator project. You can find our members, a link to our meetings and meeting notes, general architecture information and a weekly overview. 
 
 ## Group Members
 * Thierry Laprade #300067788
@@ -10,6 +10,9 @@ This Wiki serves a short description of the tasks we have done and are working o
 
 ## Meetings
 You can find our Meetings and meeting notes [here](https://github.com/umple/umple/wiki/UOttawaCapstoneGroup2022Meetings).
+
+## Architecture
+This has not been fully determined yet, but the plan is to use the TXL programming language. TXL allows us to interpret grammar and create replacement patters. Find out more [here](https://www.txl.ca/txl-index.html).
 
 ## Issues 
 * [Umple Issue 1907 (Starter issue)](https://github.com/umple/umple/issues/1907) In progress
@@ -21,6 +24,14 @@ You can find our Meetings and meeting notes [here](https://github.com/umple/umpl
 * Start conception on the main issue
 
 ## Weekly Overview
+
+### Week 5
+* Finalize starter issues (PR requests)
+* Meeting with Timothy to discuss option and determine which ones would be best
+
+### Week 4
+* Continued work on starter issues
+* Explored recommended technologies
 
 ### Week 3
 * Started work on starter issues.
