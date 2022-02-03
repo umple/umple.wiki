@@ -13,3 +13,10 @@
 
 Results : 
 Need to further discuss options with the professor to determine which option is best suited for this project
+
+## Template 
+### Meeting_Date - Meeting_Length : Meeting_Title
+* topics
+
+Results :
+* results
