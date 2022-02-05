@@ -7,6 +7,21 @@
 * Yanic Mainville #300060226
 
 ## Meetings
+### 2022-02-04 - 1h : General discussion before really starting the big project
+* TXL vs. ump generator
+* TXL existing files
+* Testing
+* Issue tracking (Github Project?)
+* Requirements (start with Class generator?)
+
+Results :
+* There are 2 option for translation. The first is generating java code and using a modified TXL java to python converter. The second option is generating the python code directly from umple code. This would require us to convert the template files using TXL.
+* Testing is to be done in a similar fashion to the java and php testing
+* Issue tracking will be done through a Github project in order to have all of the relevant issues in one place. This would also allow us to have a better overview of what needs to be done and what has been completed so far
+* The current plan for our first MVP is to support classes, attributes, association and methods 
+
+***
+
 ### 2022-02-01 General discussions for next steps
 * Discussed each of the starter issues and how we fixed them (or potential fixes)
 * Discussed pros and cons of implementation alternatives (TXL vs. PythonGenerator)
@@ -20,3 +35,5 @@ Need to further discuss options with the professor to determine which option is 
 
 Results :
 * results
+
+***
