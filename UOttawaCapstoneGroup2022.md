@@ -15,12 +15,13 @@ You can find our Meetings and meeting notes [here](https://github.com/umple/umpl
 This has not been fully determined yet, but the plan is to use the TXL programming language. TXL allows us to interpret grammar and create replacement patters. Find out more [here](https://www.txl.ca/txl-index.html).
 
 ## Issues 
+Project board can be found here (TODO)
 * [Umple Issue 1907 (Starter issue)](https://github.com/umple/umple/issues/1907) In progress
 * [Umple Issue 1662 (Starter issue)](https://github.com/umple/umple/issues/1662) In progress
 * [Umple Issue 1384 (Main project)](https://github.com/umple/umple/issues/1384) Idle
 
 ## Short term Goals
-* Solve starter issues
+* Finish and push starter issues
 * Start conception on the main issue
 
 ## Weekly Overview
