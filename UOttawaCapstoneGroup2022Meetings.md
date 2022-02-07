@@ -7,6 +7,18 @@
 * Yanic Mainville #300060226
 
 ## Meetings
+### 2022-02-07 - 30 min : Starting dev on main task
+* Github Project beta issue
+* Decide on java2python or ump2python
+* Weekly plan
+
+Results :
+* Will talk to prof about the beta project issues
+* We will start with the ump2python plan first
+* Start learning TXL and maybe have a first 
+
+***
+
 ### 2022-02-04 - 1h : General discussion before really starting the big project
 * TXL vs. ump generator
 * TXL existing files
