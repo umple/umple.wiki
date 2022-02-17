@@ -14,7 +14,7 @@ For a class diagram of all the Umple classes see: http://cruise.umple.org/umple/
 ### API of the generated Java files
 
 Umple code compiled from the Umple not only generates java files but also calls many of the generated methods. As a result, a complete javadoc of all public methods within the Umple compiler is at
-http://umple.org/umple-compiler-javadoc/. Ideally every Umple class and method would have a comment, and hence this javadoc would have a comment too.
+https://cruise.umple.org/umple/umple-compiler-javadoc/. Ideally every Umple class and method would have a comment, and hence this javadoc would have a comment too.
 
 ### Main programs
 There are two important 'main' methods for the command-line version of the compiler, both found in [cruise.umple/src/Main_Code.ump](https://github.com/umple/umple/blob/master/cruise.umple/src/Main_Code.ump)
@@ -64,7 +64,7 @@ Key methods in these files in class UmpleModel are:
 + `generate()`
 
 ### Code generation
-Core code generation for Java takes place in [cruise.umple/src/Generator_CodeJava.ump](https://github.com/umple/umple/blob/master/cruise.umple/src/Generator_CodeJava.ump)
+Core code generation for Java takes place in [cruise.umple/src/generators/Generator_CodeJava.ump](https://github.com/umple/umple/blob/master/cruise.umple/src/generators/Generator_CodeJava.ump)
 
 Key methods are:
 + `private void prepare(UmpleClass aClass)`
