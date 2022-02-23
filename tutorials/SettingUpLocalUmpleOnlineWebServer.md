@@ -6,10 +6,6 @@ The instructions on this page assume that you have cloned Umple from github and 
 
 # 2. Prerequisite: Make sure Php is installed and available to the web server
 
-There are several options for this
-
-## 2b. Install Php fully
-
 On a mac use
 
 ```
@@ -19,6 +15,7 @@ brew install php
 In Linux use apt or similar.
 
 In Windows use Chocolaty (choco)
+
 
 # 3 Run a web server
 
