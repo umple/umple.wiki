@@ -12,6 +12,7 @@
 * Created a draft plan
 * updated meeting notes
 * updated main team wiki
+* Assigned tasks to the members regarding the new approach
 
 Results :
 * https://github.com/umple/umple/wiki/UOttawaCapstoneGroup2022-UmpleToPythonApproach
@@ -31,6 +32,12 @@ Results :
 * Discussion on converting the UmpleToJava templates to UmpleToPython templates.
 Results :
 * focused on the template conversion approach 
+
+***
+
+### 2022-02-11 - 1 hour : Team meeting to draft a plan for the new approach
+* Knowledge transfer 
+* Planned tasks for every member
 
 ***
 
