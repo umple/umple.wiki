@@ -7,6 +7,33 @@
 * Yanic Mainville #300060226
 
 ## Meetings
+
+### 2022-02-28 - 1 hour : Team meeting to draft a plan for the new approach
+* Created a draft plan
+* updated meeting notes
+* updated main team wiki
+
+Results :
+* https://github.com/umple/umple/wiki/UOttawaCapstoneGroup2022-UmpleToPythonApproach
+
+***
+
+### 2022-02-28 - 1 hour : Discussion on converting umple templates using TXL
+* Discussion on the feasibility of translating umple templates using TXL
+
+Results :
+* Changed our approach to Umple to Java to Python
+
+***
+
+### 2022-02-22 - 1 hour : Discussion on 2 approches with the professor
+* Discussion on the Umple to Python directly with TXL
+* Discussion on converting the UmpleToJava templates to UmpleToPython templates.
+Results :
+* focused on the template conversion approach 
+
+***
+
 ### 2022-02-07 - 30 min : Starting dev on main task
 * Github Project beta issue
 * Decide on java2python or ump2python
