@@ -19,7 +19,7 @@ In order to check the Umple generated Papyrus project, Please follow this Wiki p
 
 From 2.1 to 2.x is the general process of building the Umple project in your local coding environment, if you follow the development setup strictly, you can skip them.
 
-### 2.1 First, cd to your local Umple repository. 
+### 2.1 cd to your local Umple repository. 
 If you don't have an Umple repository on your machine, you can clone one from [Umple Github repository](https://github.com/umple/umple)
 
 <img width="617" alt="image" src="https://user-images.githubusercontent.com/30584659/165874454-71009781-6b6c-4019-b38e-293550e955e4.png">
@@ -28,7 +28,7 @@ Now you are in the Umple repo and you can check it by using the `ls` command.
 
 <img width="1596" alt="Screen Shot 2022-04-28 at 10 10 40 PM" src="https://user-images.githubusercontent.com/30584659/165875309-eaace32b-713a-47e2-93e5-52bc0d2a9586.png">
 
-### 2.2 Second, cd into the build folder and run the bootstrap command.
+### 2.2 cd into the build folder and run the bootstrap command.
 
 ## 3. Use Umple Plugin to generate the Papyrus project.
 
