@@ -1,0 +1,1 @@
+In this Wiki, we will talk about how to install Papyrus plugin into your Eclipse IDE
