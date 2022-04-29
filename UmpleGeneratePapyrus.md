@@ -16,7 +16,7 @@ In order to validate the Umple generated Papyrus project, Please follow this [Wi
 
 ## 2. Use Command Line Tools to generate the Papyrus project.
 
-From 2.1 to 2.4 is the general process of building the Umple project in your local coding environment, if you follow the development setup strictly, you can skip them.
+From 2.1 to 2.3 is the general process of building the Umple project in your local coding environment, if you follow the development setup strictly, you can skip them.
 
 ### 2.1 `cd` to your local Umple repository. 
 If you don't have an Umple repository on your machine, you can clone one from [Umple Github repository](https://github.com/umple/umple)
