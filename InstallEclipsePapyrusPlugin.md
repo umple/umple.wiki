@@ -49,9 +49,26 @@ if you are not installing Eclipse IDE into your local environment correctly, ple
 
 ## 3. Testing the Eclipse Papyrus plugin (option)
 
+### 3.1 Create a new Papyrus project inside Eclipse IDE
+
 * Close the welcome page. And use the Package explorer to create a new Papyrus project. A dialog will appear in the centre of your workspace, scroll down a little bit and you will find an option called "Papyrus Project" under "Papyrus" folder. And press "Next" button a the bottom of the dialog.
   <img width="1920" alt="Screen Shot 2022-05-01 at 11 06 50 PM" src="https://user-images.githubusercontent.com/30584659/166179636-0d23022e-1e2e-4fe1-b5c7-4ceab992aac6.png">
 
-* 
+* Then, A new Papyrus project initlize setting dialog will show on the screen. You can keep the default settings and click next at this step.
+  <img width="1914" alt="Screen Shot 2022-05-01 at 11 42 41 PM" src="https://user-images.githubusercontent.com/30584659/166334555-ad620bc7-23aa-4e38-bb23-167112b17e43.png">
+
+* Finally, you can input a project name for this new Papyrus project and press the "Finish" button.
+  <img width="1917" alt="Screen Shot 2022-05-01 at 11 45 23 PM" src="https://user-images.githubusercontent.com/30584659/166334763-41bd3831-217d-4e7d-b385-b4de2948917d.png">
+
+* A new Papyrus project will show in the Package Explorer on the left side. It has four files.
+  1. The Umple file
+  2. The Papyrus data model file
+  3. The data model notation file
+  4. The project UML file
+  <img width="1920" alt="Screen Shot 2022-05-02 at 6 06 26 PM" src="https://user-images.githubusercontent.com/30584659/166335259-80f73c37-2f20-42d4-b221-1b22529c37a1.png">
+
+
+### 3.2 Modify the newly created Papyrus project.
+
 
 
