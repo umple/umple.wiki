@@ -32,24 +32,34 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
    <img width="1611" alt="Screen Shot 2022-05-04 at 8 49 16 PM" src="https://user-images.githubusercontent.com/30584659/166849302-7d32b2aa-b45d-4258-a0f1-5315fa1ace2e.png">
 
 
-### 2.3. Apply the first build and a full build.
+### 2.3. Apply the first build and a full build (may take a while depending on your machine).
 * After bootstrap the Umple project at your local machine, you can apply the first time build or if you did it before, then a full build would be the next step.
+
    
 * For first time build the command is `ant -Dmyenv=local -f build.umple.xml first-build`
     <img width="1611" alt="Screen Shot 2022-05-04 at 8 54 40 PM" src="https://user-images.githubusercontent.com/30584659/166849617-77667c73-9a88-4d6e-b1c9-e6041847a0d0.png">
 * For a full build, the command is `ant -Dmyenv=local`
     <img width="1611" alt="Screen Shot 2022-05-04 at 8 58 36 PM" src="https://user-images.githubusercontent.com/30584659/166849891-ce5dce0f-56d5-4813-a76f-23bb8d8d9ab7.png">
+    <img width="1611" alt="Screen Shot 2022-05-04 at 9 16 44 PM" src="https://user-images.githubusercontent.com/30584659/166851049-b4b7c7b7-7d8b-4ebe-97ef-5630352645cf.png">
 
 ### 2.4 Copy the built Umple jar file to an empty workspace with the `cp` command.
 * Then, after the full build is finished, you can find an Umple jar file has been generated inside the `dist` folder at the root.
+  <img width="1611" alt="Screen Shot 2022-05-04 at 9 19 34 PM" src="https://user-images.githubusercontent.com/30584659/166851462-97b747d1-ef2f-436f-9328-9d5df468e8c2.png">
 
-* Copy it to a workspace with `cp` command.
-
+* Copy it to a workspace with the `cp` command. And use `cd` command to jump into the workspace.
+  <img width="1611" alt="Screen Shot 2022-05-04 at 9 26 01 PM" src="https://user-images.githubusercontent.com/30584659/166851614-83763e00-0b75-4262-958a-3b78df7884fb.png">
 
 ### 2.5 Create an Umple file with `vi` in the command line.
+* Inside the workspace, now, it only has the Umple jar file. You can create an Umple model by using `vi testing.ump`.
+  <img width="1611" alt="Screen Shot 2022-05-04 at 9 29 59 PM" src="https://user-images.githubusercontent.com/30584659/166851890-fb98eab1-8e4c-43b7-8811-374259240a68.png">
+* And you can insert some umple class into this testing Umple file. Save the file and quit the vi editing mode.
+  <img width="1611" alt="Screen Shot 2022-05-04 at 9 29 14 PM" src="https://user-images.githubusercontent.com/30584659/166851834-e58a5093-ee29-4679-bce4-edb7d8d72dd2.png">
 
 ### 2.6 Use Command-line tools to generate a Papyrus project.
-* Trigger the generated Umple jar file to call the phrase inside Umple to read the input Umple model and generate a Papyrus project based on the input.
+* Trigger the generated Umple jar file to call the parse inside Umple to read/analyse the input Umple file and generate the associated Papyrus project.
+  <img width="1611" alt="Screen Shot 2022-05-04 at 9 36 12 PM" src="https://user-images.githubusercontent.com/30584659/166852269-1422d40b-3f4d-451d-8ba7-0a5c1e882417.png">
+* The generated Papyrus project will share the same name with the input Umple file. And there will have three files inside the generated folder.
+  <img width="1611" alt="Screen Shot 2022-05-04 at 9 38 11 PM" src="https://user-images.githubusercontent.com/30584659/166852352-bbbf4d7f-ea63-4113-9c44-f7d09003cea0.png">
 
 
 ## 3. Use Umple Plugin to generate the Papyrus project.
