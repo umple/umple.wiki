@@ -79,16 +79,33 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
 In this chapter, we will use the Eclipse Umple plugin to generate a Papyrus project from the Umple model input.
 
 ### 3.1 Open your Eclipse IDE with an empty workspace.
-* You can use the default workspace created by Eclipse or you can create your own workspace if you like.
+* You can use the default workspace created by Eclipse or you can create your own workspace if you like. 
+
 
 ### 3.2 Create an empty project.
-* Use the Package Explorer at the left bar to create a new project. (You can also use the `File` tab at the top bar and `New -> Project...`)
+* Use the Package Explorer at the left bar to create a new project. (You can also use the `File` tab at the top bar and `New -> Project...`) 
+  <img width="1988" alt="Screen Shot 2022-05-04 at 9 55 41 PM" src="https://user-images.githubusercontent.com/30584659/166853566-f728a698-a8e9-4091-a787-cea3c8153da3.png">
+
+* Create a name for the project.Then, press `Finish` at the bottom.
+  <img width="1988" alt="Screen Shot 2022-05-04 at 9 57 14 PM" src="https://user-images.githubusercontent.com/30584659/166853719-5196b4d1-ec70-44bd-a5a1-39c97e0f5a25.png">
 
 ### 3.3 Create an Umple file.
-* Inside the newly created project, you can create an Umple file by right-clicking on the file tree. And choose to create an Umple file.
+* Inside the newly created project, you can create an Umple file by right-clicking on the file tree. And choose to create a new file.
+  <img width="1920" alt="Screen Shot 2022-05-04 at 10 00 11 PM" src="https://user-images.githubusercontent.com/30584659/166853863-05dd4056-2cdb-4cdf-92f9-908d0a312a42.png">
+
+* Create the Umple file by input a new and set the postfix to be `.ump`.
+ <img width="2032" alt="Screen Shot 2022-05-04 at 10 01 37 PM" src="https://user-images.githubusercontent.com/30584659/166853934-9107e9c8-bcf0-4374-9e18-d571ac5385b3.png">
+
+* Add some umple class into the new created Umple file and save it.
+  <img width="2032" alt="Screen Shot 2022-05-04 at 10 03 00 PM" src="https://user-images.githubusercontent.com/30584659/166854002-51904b29-e60c-42b6-bd7b-406d299d5c46.png">
+
 
 ### 3.4 Use Umple Plugin to generate a Papyrus project.
-* Click the `Umple` tab at the top bar and 
+* Click the `Umple` tab at the top bar and choose `Others -> General Papyrus Project`
+  <img width="1920" alt="Screen Shot 2022-05-04 at 10 03 55 PM" src="https://user-images.githubusercontent.com/30584659/166854068-e7b45a12-d269-402d-ae4c-c6ae0f22713b.png">
+
+* Check the Package Explorer on the left side and you will find the generated Papyrus project.
+  <img width="2032" alt="Screen Shot 2022-05-04 at 10 06 50 PM" src="https://user-images.githubusercontent.com/30584659/166854269-be004fa4-c53c-4865-aa96-1dbf90957913.png">
 
 
 
