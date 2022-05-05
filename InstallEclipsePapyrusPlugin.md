@@ -70,5 +70,10 @@ if you are not installing Eclipse IDE into your local environment correctly, ple
 
 ### 3.2 Modify the newly created Papyrus project.
 
+* Open the Umple file inside the Papyrus project and add an example Umple class into it.
+
+* XXX
+
+* XXX
 
 
