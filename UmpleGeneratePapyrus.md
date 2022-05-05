@@ -61,6 +61,19 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
 * The generated Papyrus project will share the same name with the input Umple file. And there will have three files inside the generated folder.
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 38 11 PM" src="https://user-images.githubusercontent.com/30584659/166852352-bbbf4d7f-ea63-4113-9c44-f7d09003cea0.png">
 
+### 2.7 Use Eclipse Papyrus the check the Umple generated Papyrus project. (Optional)
+* To achieve this step, you will need to install the Eclipse Papyrus plugin to your Eclipse IDE, if you have some problem with the installation of this plugin, please check this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin).
+
+* Open your Eclipse and Import the Papyrus project. Choosing `General -> Existing Projects into Workspace`.
+  <img width="1373" alt="Screen Shot 2022-05-04 at 9 45 23 PM" src="https://user-images.githubusercontent.com/30584659/166852879-efedfef7-aa68-48e1-a3b1-cc57b32651d5.png">
+
+* Select the Papyrus with the `Browse...` button in the dialog. Press `Finish` button on the buttom.
+  <img width="1373" alt="Screen Shot 2022-05-04 at 9 47 20 PM" src="https://user-images.githubusercontent.com/30584659/166853042-1be9d1bf-f52f-47d6-9abf-38794870aa26.png">
+
+
+* Open the `model.di` file with `Papyrus Editor Core`. Then, the diagram will show on your screen. 
+  <img width="1373" alt="Screen Shot 2022-05-04 at 9 49 27 PM" src="https://user-images.githubusercontent.com/30584659/166853141-f23a9324-2c63-4824-bdba-266b2b7f9887.png">
+
 
 ## 3. Use Umple Plugin to generate the Papyrus project.
 In this chapter, we will use the Eclipse Umple plugin to generate a Papyrus project from the Umple model input.
