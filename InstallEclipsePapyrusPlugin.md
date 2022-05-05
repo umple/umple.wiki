@@ -61,11 +61,11 @@ if you are not installing Eclipse IDE into your local environment correctly, ple
   <img width="1917" alt="Screen Shot 2022-05-01 at 11 45 23 PM" src="https://user-images.githubusercontent.com/30584659/166334763-41bd3831-217d-4e7d-b385-b4de2948917d.png">
 
 * A new Papyrus project will show in the Package Explorer on the left side. It has four files.
-  1. The Umple file
-  2. The Papyrus data model file
-  3. The data model notation file
-  4. The project UML file
-  <img width="1920" alt="Screen Shot 2022-05-02 at 6 06 26 PM" src="https://user-images.githubusercontent.com/30584659/166335259-80f73c37-2f20-42d4-b221-1b22529c37a1.png">
+  1. The Papyrus data model file - Canvas.
+  2. The data model notation file - Where to draw each element defined in UML file.
+  3. The Papyrus UML file - Each element defined in Papyrus project.
+  <img width="2032" alt="Screen Shot 2022-05-04 at 11 00 35 PM" src="https://user-images.githubusercontent.com/30584659/166857789-c4f7b3b5-3e92-41f2-9996-e1a283c848c7.png">
+
 
 
 ### 3.2 Modify the newly created Papyrus project.
