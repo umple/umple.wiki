@@ -6,11 +6,11 @@ We have two ways to use Umple to generate the Papyrus project.
 2. Use [Umple Eclipse IDE plugin](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus#2-use-command-line-tools-to-generate-the-papyrus-project) to generate the Papyrus project
 
 ## 1. Environment set up
-Start by setting up your environment. You can refer to this [development setup page](https://github.com/umple/umple/wiki/DevelopmentSetUp): https://github.com/umple/umple/wiki/DevelopmentSetUp
+Start by setting up your environment. You can refer to this [development setup page](https://github.com/umple/umple/wiki/DevelopmentSetUp)
 
 If you prefer using Command-line tools to generate the Papyrus project, then you need to go with the development set-up to [Step 2c](https://github.com/umple/umple/wiki/DevelopmentSetUp#step-2c-do-a-series-of-command-line-builds-as-follows).
 
-If you wanna use the Umple plugin inside Eclipse IDE to invoke the Papyrus generation program, please go with the setup process until [Step 3e](https://github.com/umple/umple/wiki/DevelopmentSetUp#step-3e-building-and-testing-in-eclipse). (Please make sure you have installed the **Umple Plugin** properly before going to Step 3a, if not, please refer to this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePlugin)) to install the plugin to your Eclipse IDE.
+If you wanna use the Umple plugin inside Eclipse IDE to invoke the Papyrus generation program, please go with the setup process until [Step 3e](https://github.com/umple/umple/wiki/DevelopmentSetUp#step-3e-building-and-testing-in-eclipse). (Please make sure you have installed the **Umple Plugin** properly before going to section 3 of this page, if not, please refer to this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePlugin)) to install the plugin to your Eclipse IDE.
 
 To validate the Umple generated Papyrus project, Please follow this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin) to install Eclipse Papyrus Plugin to your Eclipse IDE. 
 
