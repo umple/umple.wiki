@@ -8,11 +8,11 @@ We have two ways to use Umple to generate the Papyrus project.
 ## 1. Environment set up
 Start by setting up your environment. You can refer to this page: https://github.com/umple/umple/wiki/DevelopmentSetUp
 
-If you prefer using Command-line tools to generate the Papyrus project, then you need to go with the development set-up all the way to [Step 2c](https://github.com/umple/umple/wiki/DevelopmentSetUp#step-2c-do-a-series-of-command-line-builds-as-follows).
+If you prefer using Command-line tools to generate the Papyrus project, then you need to go with the development set-up to [Step 2c](https://github.com/umple/umple/wiki/DevelopmentSetUp#step-2c-do-a-series-of-command-line-builds-as-follows).
 
 If you wanna use the Umple plugin inside Eclipse IDE to invoke the Papyrus generation program, please go with the setup process until [Step 3e](https://github.com/umple/umple/wiki/DevelopmentSetUp#step-3e-building-and-testing-in-eclipse). (Please make sure you have installed the **Umple Plugin** properly before going to Step 3a, if not, please refer to this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePlugin)) to install the plugin to your Eclipse IDE.
 
-In order to validate the Umple generated Papyrus project, Please follow this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin) to install Eclipse Papyrus Plugin to your Eclipse IDE. 
+To validate the Umple generated Papyrus project, Please follow this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin) to install Eclipse Papyrus Plugin to your Eclipse IDE. 
 
 ## 2. Use Command Line Tools to generate the Papyrus project.
 
@@ -46,7 +46,7 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
 * Then, after the full build is finished, you can find an Umple jar file has been generated inside the `dist` folder at the root.
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 19 34 PM" src="https://user-images.githubusercontent.com/30584659/166851462-97b747d1-ef2f-436f-9328-9d5df468e8c2.png">
 
-* Copy it to a workspace with the `cp` command. And use `cd` command to jump into the workspace.
+* Copy it to a workspace with the `cp` command. And use the `cd` command to jump into the workspace.
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 26 01 PM" src="https://user-images.githubusercontent.com/30584659/166851614-83763e00-0b75-4262-958a-3b78df7884fb.png">
 
 ### 2.5 Create an Umple file with `vi` in the command line.
@@ -67,7 +67,7 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
 * Open your Eclipse and Import the Papyrus project. Choosing `General -> Existing Projects into Workspace`.
   <img width="1373" alt="Screen Shot 2022-05-04 at 9 45 23 PM" src="https://user-images.githubusercontent.com/30584659/166852879-efedfef7-aa68-48e1-a3b1-cc57b32651d5.png">
 
-* Select the Papyrus with the `Browse...` button in the dialog. Press `Finish` button on the buttom.
+* Select the Papyrus with the `Browse...` button in the dialog. Press the` Finish` button at the bottom of the dialog.
   <img width="1373" alt="Screen Shot 2022-05-04 at 9 47 20 PM" src="https://user-images.githubusercontent.com/30584659/166853042-1be9d1bf-f52f-47d6-9abf-38794870aa26.png">
 
 
@@ -79,7 +79,7 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
 In this chapter, we will use the Eclipse Umple plugin to generate a Papyrus project from the Umple model input.
 
 ### 3.1 Open your Eclipse IDE with an empty workspace.
-* You can use the default workspace created by Eclipse or you can create your own workspace if you like. 
+* You can use the default workspace created by Eclipse or you can create your workspace if you like. 
 
 
 ### 3.2 Create an empty project.
