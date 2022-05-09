@@ -1,16 +1,18 @@
 # How to install Papyrus plugin inside Eclipse IDE
 
-##Prerequisites
-Eclipse IDE
-if you are not installing Eclipse IDE into your local environment correctly, please reference the [setting up](https://github.com/umple/umple/wiki/DevelopmentSetUp) page before going through this Wiki page.
+## Prerequisites
+
+* Eclipse IDE
+ 
+  if you are not installing Eclipse IDE into your local environment correctly, please reference the [setting up](https://github.com/umple/umple/wiki/DevelopmentSetUp) page before going through this Wiki page.
 
 ## 1. Download the Papyrus plugin from the remote repository
-* You can download the Eclipse Papyrus plugin from this website: https://www.eclipse.org/papyrus/downloads/
+* You can download the Eclipse Papyrus plugin from this [website](https://www.eclipse.org/papyrus/downloads/)
   <img width="1430" alt="Screen Shot 2022-05-01 at 5 12 45 PM" src="https://user-images.githubusercontent.com/30584659/166164831-24ea0af1-fd30-4831-88b7-c177bd7f8803.png">
-* Choose the latest version, and download it to your local machine.
+* Choose the latest version, and download it to your computer.
   <img width="1300" alt="Screen Shot 2022-05-01 at 5 13 44 PM" src="https://user-images.githubusercontent.com/30584659/166164864-95af26d8-e90c-4ab5-9306-da9d0d19ca93.png">
 
-* The downloaded Papyrus plugin will be in a compressed format and you don't need to unzip it. Just leave it there and we will import it into Eclipse IDE in the following steps.
+* The downloaded Papyrus plugin will be in compressed format and you don't need to unzip it. Just leave it there and we will import it into Eclipse IDE in the following steps.
 
 
 ## 2. Open your Eclipse IDE and Import Papyrus plugin
@@ -25,24 +27,24 @@ if you are not installing Eclipse IDE into your local environment correctly, ple
 
   <img width="1161" alt="Screen Shot 2022-05-01 at 10 40 03 PM" src="https://user-images.githubusercontent.com/30584659/166178160-0999a20b-ea86-49a9-ba6f-fca0b9391562.png">
 
-* Press the "Add..." button shown in the red box on the above screenshot. It will open a child dialog which will allow you to set up the new software repository. Here in the small dialog, you need to input a name and an address for your new software which will be installed in Eclipse IDE. And then, press "Archive" button to pick up the Papyrus plugin file downloaded in step 1.
+* Press the "Add..." button shown in the red box on the above screenshot. It will open a child dialog which will allow you to set up the new software repository. Here in the small dialog, you need to input a name and an address for your new software which will be installed in Eclipse IDE. And then, press the "Archive" button to pick up the Papyrus plugin file downloaded in step 1.
   <img width="1162" alt="Screen Shot 2022-05-01 at 10 42 54 PM" src="https://user-images.githubusercontent.com/30584659/166178312-3efd0833-7229-47bc-b51b-c7d58bf8f0bb.png">
 
-* Input the new software name with "Papyrus plugin" or anything you like, and make sure the right file path of Papyrus plugin file (which is a "zip" file). And then press "Add". It will close the small dialog.
+* Input the new software name with "Papyrus plugin" or anything you like, and make sure the right file path of the Papyrus plugin file (which is the "zip" file). And then press "Add". It will close the small dialog.
   <img width="1162" alt="Screen Shot 2022-05-01 at 10 47 06 PM" src="https://user-images.githubusercontent.com/30584659/166178515-9956f515-ab24-4560-9879-1101015ac265.png">
 
-* After picking up the Papyrus plugin from the file system and initial the repository in the last step. The IDE will automatic parse the file package you offered and populate the "new software installation" dialog with the target software information. For Papyrus plugin, please make sure you choose all the module options shown in the table. And press "Next >" button.
+* After picking up the Papyrus plugin from the file system and initialling the repository in the last step. The IDE will automatically process the file package you offered and populate the "new software installation" dialog with the target software information. For Papyrus plugin, please make sure you choose all the module options shown in the table. And press "Next >" button.
   <img width="1163" alt="Screen Shot 2022-05-01 at 10 51 05 PM" src="https://user-images.githubusercontent.com/30584659/166178800-a1458db8-f083-47cc-bc6d-4c3f5ba982db.png">
 
-* Then, an installation confirm dialog will appear and shown all the modules you choose to install into Eclispe IDE. Press "Finish" if every  module of Papyrus plugin has been choosed.
+* Then, an installation confirm dialog will appear and show all the modules you choose to install into Eclipse IDE. Press "Finish" if every  module of Papyrus plugin has been chosen.
   <img width="1161" alt="Screen Shot 2022-05-01 at 10 55 42 PM" src="https://user-images.githubusercontent.com/30584659/166178970-bcb77475-4ba3-40b0-8aef-9bba9c3b9b19.png">
 
-* The installation process may take a few minutes or so. Then, Eclispe IDE will need to be restarted to apply software updates. Please Save your working space and restart the IDE to finish the installation process.
+* The installation process may take a few minutes or so. Then, Eclipse IDE will need to be restarted to apply software updates. Please Save your working space and restart the IDE to finish the installation process.
 
   <img width="664" alt="Screen Shot 2022-05-01 at 10 57 33 PM" src="https://user-images.githubusercontent.com/30584659/166179064-184a3e30-d1db-4cef-b0a5-4f8f3063dadf.png">
 
 
-* After restart the Eclispe IDE, the welcome page will have a new option which is "New Papyrus Project". 
+* After restarting the Eclipse IDE, the welcome page will have a new option which is "New Papyrus Project". 
   <img width="1920" alt="Screen Shot 2022-05-01 at 10 59 47 PM" src="https://user-images.githubusercontent.com/30584659/166179259-de6e2fe1-f4b5-4e9b-98a2-9be17d51351d.png">
 
 * At this step, the Papyrus plugin has been installed into Eclipse IDE successfully. And we will test it in the next chapter.
@@ -51,10 +53,10 @@ if you are not installing Eclipse IDE into your local environment correctly, ple
 
 ### 3.1 Create a new Papyrus project inside Eclipse IDE
 
-* Close the welcome page. And use the Package explorer to create a new Papyrus project. A dialog will appear in the centre of your workspace, scroll down a little bit and you will find an option called "Papyrus Project" under "Papyrus" folder. And press "Next" button a the bottom of the dialog.
+* Close the welcome page. And use the Package explorer to create a new Papyrus project. A dialog will appear in the centre of your workspace, scroll down a little bit and you will find an option called "Papyrus Project" under the "Papyrus" folder. And press the "Next" button a the bottom of the dialog.
   <img width="1920" alt="Screen Shot 2022-05-01 at 11 06 50 PM" src="https://user-images.githubusercontent.com/30584659/166179636-0d23022e-1e2e-4fe1-b5c7-4ceab992aac6.png">
 
-* Then, A new Papyrus project initlize setting dialog will show on the screen. You can keep the default settings and click next at this step.
+* Then, A new Papyrus project initial setting dialog will show on the screen. You can keep the default settings and click next at this step.
   <img width="1914" alt="Screen Shot 2022-05-01 at 11 42 41 PM" src="https://user-images.githubusercontent.com/30584659/166334555-ad620bc7-23aa-4e38-bb23-167112b17e43.png">
 
 * Finally, you can input a project name for this new Papyrus project and press the "Finish" button.
@@ -62,18 +64,8 @@ if you are not installing Eclipse IDE into your local environment correctly, ple
 
 * A new Papyrus project will show in the Package Explorer on the left side. It has four files.
   1. The Papyrus data model file - Canvas.
-  2. The data model notation file - Where to draw each element defined in UML file.
-  3. The Papyrus UML file - Each element defined in Papyrus project.
+  2. The data model notation file - Where to draw each element defined in the UML file.
+  3. The Papyrus UML file - Each element is defined in the Papyrus project.
   <img width="2032" alt="Screen Shot 2022-05-04 at 11 00 35 PM" src="https://user-images.githubusercontent.com/30584659/166857789-c4f7b3b5-3e92-41f2-9996-e1a283c848c7.png">
-
-
-
-### 3.2 Modify the newly created Papyrus project.
-
-* Open the Umple file inside the Papyrus project and add an example Umple class into it.
-
-* XXX
-
-* XXX
 
 
