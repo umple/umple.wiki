@@ -30,13 +30,13 @@
 * Press the "Add..." button shown in the red box on the above screenshot. It will open a child dialog which will allow you to set up the new software repository. Here in the small dialog, you need to input a name and an address for your new software which will be installed in Eclipse IDE. And then, press the "Archive" button to pick up the Papyrus plugin file downloaded in step 1.
   <img width="1162" alt="Screen Shot 2022-05-01 at 10 42 54 PM" src="https://user-images.githubusercontent.com/30584659/166178312-3efd0833-7229-47bc-b51b-c7d58bf8f0bb.png">
 
-* Input the new software name with "Papyrus plugin" or anything you like, and make sure the right file path of the Papyrus plugin file (which is the "zip" file). And then press "Add". It will close the small dialog.
+* Input the new software name with the "Papyrus plugin" or anything you like, and make sure the right file path of the Papyrus plugin file (which is the "zip" file). And then press "Add". It will close the small dialog.
   <img width="1162" alt="Screen Shot 2022-05-01 at 10 47 06 PM" src="https://user-images.githubusercontent.com/30584659/166178515-9956f515-ab24-4560-9879-1101015ac265.png">
 
-* After picking up the Papyrus plugin from the file system and initialling the repository in the last step. The IDE will automatically process the file package you offered and populate the "new software installation" dialog with the target software information. For Papyrus plugin, please make sure you choose all the module options shown in the table. And press "Next >" button.
+* After picking up the Papyrus plugin from the file system and initialling the repository in the last step. The IDE will automatically process the file package you offered and populate the "new software installation" dialog with the target software information. For the Papyrus plugin, please make sure you choose all the module options shown in the table. And press the "Next >" button.
   <img width="1163" alt="Screen Shot 2022-05-01 at 10 51 05 PM" src="https://user-images.githubusercontent.com/30584659/166178800-a1458db8-f083-47cc-bc6d-4c3f5ba982db.png">
 
-* Then, an installation confirm dialog will appear and show all the modules you choose to install into Eclipse IDE. Press "Finish" if every  module of Papyrus plugin has been chosen.
+* Then, an installation confirm dialog will appear and show all the modules you choose to install into Eclipse IDE. Press "Finish" if every module of the Papyrus plugin has been chosen.
   <img width="1161" alt="Screen Shot 2022-05-01 at 10 55 42 PM" src="https://user-images.githubusercontent.com/30584659/166178970-bcb77475-4ba3-40b0-8aef-9bba9c3b9b19.png">
 
 * The installation process may take a few minutes or so. Then, Eclipse IDE will need to be restarted to apply software updates. Please Save your working space and restart the IDE to finish the installation process.
