@@ -62,7 +62,7 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 38 11 PM" src="https://user-images.githubusercontent.com/30584659/166852352-bbbf4d7f-ea63-4113-9c44-f7d09003cea0.png">
 
 ### 2.7 Use Eclipse Papyrus the check the Umple generated Papyrus project. (Optional)
-* To achieve this step, you will need to install the Eclipse Papyrus plugin to your Eclipse IDE, if you have some problem with the installation of this plugin, please check this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin).
+* Before going down, you should make sure you have already installed the Eclipse Papyrus plugin to your Eclipse IDE, if you have problems with the installation of this plugin, please check this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin).
 
 * Open your Eclipse and Import the Papyrus project. Choosing `General -> Existing Projects into Workspace`.
   <img width="1373" alt="Screen Shot 2022-05-04 at 9 45 23 PM" src="https://user-images.githubusercontent.com/30584659/166852879-efedfef7-aa68-48e1-a3b1-cc57b32651d5.png">
@@ -76,7 +76,7 @@ From 2.1 to 2.3 is the general process of building the Umple project in your loc
 
 
 ## 3. Use Umple Plugin to generate the Papyrus project.
-In this chapter, we will use the Eclipse Umple plugin to generate a Papyrus project from the Umple model input.
+In this section, we will use the Eclipse Umple plugin to generate a Papyrus project from the Umple input model.
 
 ### 3.1 Open your Eclipse IDE with an empty workspace.
 * You can use the default workspace created by Eclipse or you can create your workspace if you like. 
@@ -86,17 +86,17 @@ In this chapter, we will use the Eclipse Umple plugin to generate a Papyrus proj
 * Use the Package Explorer at the left bar to create a new project. (You can also use the `File` tab at the top bar and `New -> Project...`) 
   <img width="1988" alt="Screen Shot 2022-05-04 at 9 55 41 PM" src="https://user-images.githubusercontent.com/30584659/166853566-f728a698-a8e9-4091-a787-cea3c8153da3.png">
 
-* Create a name for the project.Then, press `Finish` at the bottom.
+* Input a name for the project.Then, press `Finish` button at the bottom.
   <img width="1988" alt="Screen Shot 2022-05-04 at 9 57 14 PM" src="https://user-images.githubusercontent.com/30584659/166853719-5196b4d1-ec70-44bd-a5a1-39c97e0f5a25.png">
 
 ### 3.3 Create an Umple file.
 * Inside the newly created project, you can create an Umple file by right-clicking on the file tree. And choose to create a new file.
   <img width="1920" alt="Screen Shot 2022-05-04 at 10 00 11 PM" src="https://user-images.githubusercontent.com/30584659/166853863-05dd4056-2cdb-4cdf-92f9-908d0a312a42.png">
 
-* Create the Umple file by input a new and set the postfix to be `.ump`.
+* Create the Umple file by inputting the new file name and setting the postfix of the file to be `.ump`.
  <img width="2032" alt="Screen Shot 2022-05-04 at 10 01 37 PM" src="https://user-images.githubusercontent.com/30584659/166853934-9107e9c8-bcf0-4374-9e18-d571ac5385b3.png">
 
-* Add some umple class into the new created Umple file and save it.
+* Add umple classes into the new created Umple file and save the changes
   <img width="2032" alt="Screen Shot 2022-05-04 at 10 03 00 PM" src="https://user-images.githubusercontent.com/30584659/166854002-51904b29-e60c-42b6-bd7b-406d299d5c46.png">
 
 
