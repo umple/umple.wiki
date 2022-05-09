@@ -10,7 +10,7 @@ Start by setting up your environment. You can refer to this [page](https://githu
 
 If you didn't install the Eclipse Papyrus plugin, you can refer to this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin)
 
-## 2. Use Command Line Tools to generate the Umple file from Papyrus project.
+## 2. Use Command Line Tools to generate the Umple file from the Papyrus project.
 From 2.1 to 2.3 is the general initial process of the Umple project, if you follow the development setup strictly, you can skip them.
 ### 2.1 `cd` to your local Umple repository. 
 * If you don't have an Umple repository on your machine, you can clone one from [Umple Github repository](https://github.com/umple/umple)
@@ -42,9 +42,9 @@ From 2.1 to 2.3 is the general initial process of the Umple project, if you foll
 * Copy it to a workspace with the `cp` command. And use `cd` command to jump into the workspace.
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 26 01 PM" src="https://user-images.githubusercontent.com/30584659/166851614-83763e00-0b75-4262-958a-3b78df7884fb.png">
 
-* The next step is create a testing Papyrus project. 
+* The next step is to create a testing Papyrus project. 
 
-  Option 1. You can follow this wiki from [step 2.5](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#25-create-an-umple-file-with-vi-in-the-command-line) to [step 2.6](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#26-use-command-line-tools-to-generate-a-papyrus-project) to create a new Papyrus project with command line tools.
+  Option 1. You can follow this wiki from [step 2.5](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#25-create-an-umple-file-with-vi-in-the-command-line) to [step 2.6](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#26-use-command-line-tools-to-generate-a-papyrus-project) to create a new Papyrus project with command-line tools.
  
   Option 2. Download a template Papyrus project from Umple Online.
   <img width="2032" alt="Screen Shot 2022-05-05 at 11 00 24 PM" src="https://user-images.githubusercontent.com/30584659/167059810-1362e635-5f59-43e0-a053-d4435bfe497d.png">
@@ -53,25 +53,25 @@ From 2.1 to 2.3 is the general initial process of the Umple project, if you foll
 * Copy the testing Papyrus project to your workspace. (Unzip it if your download the project from Umple Online)
   <img width="1611" alt="Screen Shot 2022-05-05 at 11 05 48 PM" src="https://user-images.githubusercontent.com/30584659/167060287-edda0405-ece8-44d0-be3d-c27eb56261d8.png">
 
-* Run the `java -jar umple.jar -i model/model.uml` to import the Papyrus project UML file to Umple compiler and it will generate the target Umple file in the Papyrus project path. You can use `cat` command to view it in your command line and your will find it is exactly the same with your Umple input file. 
+* Run the `java -jar umple.jar -i model/model.uml` to import the Papyrus project UML file to the Umple compiler and it will generate the target Umple file in the Papyrus project folder. You can use the `cat` command to view it in your command line and you will find it is the same as your Umple input file. 
   <img width="1611" alt="Screen Shot 2022-05-05 at 11 12 42 PM" src="https://user-images.githubusercontent.com/30584659/167060909-d7be20e1-3c1c-4b33-ab23-fb2a6dc08c15.png">
 
 
 
-## 3. Use Umple Plugin in Eclipse to generate the Umple file from Papyrus project.
+## 3. Use Umple Plugin in Eclipse to generate the Umple file from the Papyrus project.
 
 * Creating the testing Papyrus project with the following two options.
 
-  Option 1. You can follow this wiki from [step 2.5](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#25-create-an-umple-file-with-vi-in-the-command-line) to [step 2.6](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#26-use-command-line-tools-to-generate-a-papyrus-project)
+  Option 1. You can follow this wiki from [step 2.5](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#25-create-an-umple-file-with-vi-in-the-command-line) to [step 2.6](https://github.com/umple/umple/wiki/UmpleGeneratePapyrus/_edit#26-use-command-line-tools-to-generate-a-papyrus-project) to create a Papyrus project in command-line tools.
  
   Option 2. Download a template Papyrus project from Umple Online.
   <img width="2032" alt="Screen Shot 2022-05-05 at 11 00 24 PM" src="https://user-images.githubusercontent.com/30584659/167059810-1362e635-5f59-43e0-a053-d4435bfe497d.png">
 
-* Import the created Papyrus project into Eclipse IDE. (You will need to install Umple plugin first, if you don't, please refer to this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePlugin) page.
+* Import the created Papyrus project into Eclipse IDE. (You will need to install the Umple plugin first, if you don't, please refer to this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePlugin) page.
   <img width="1988" alt="Screen Shot 2022-05-05 at 11 19 31 PM" src="https://user-images.githubusercontent.com/30584659/167061832-af631dca-3959-4191-abc3-93ed1bbee50e.png">
   <img width="1988" alt="Screen Shot 2022-05-05 at 11 23 48 PM" src="https://user-images.githubusercontent.com/30584659/167061939-1569098e-9694-46ec-85dd-e199284c9e45.png">
 
-* Check the imported Papyrus project and click Umple plugin at the top bar, choose `Others -> Papyrus to Umple` to generate Umple file from Papyrus UML file.
+* Check the imported Papyrus project and click the Umple plugin at the top bar, choose `Others -> Papyrus to Umple` to generate the Umple file from the Papyrus UML file.
   <img width="1920" alt="Screen Shot 2022-05-05 at 11 25 42 PM" src="https://user-images.githubusercontent.com/30584659/167062316-3bf12f16-c806-4d8a-bbd8-bf3fe2532290.png">
   <img width="2032" alt="Screen Shot 2022-05-05 at 11 44 07 PM" src="https://user-images.githubusercontent.com/30584659/167063503-8b604826-12a9-4acf-ad04-617f4e343286.png">
 
