@@ -1,5 +1,7 @@
 # How to generate Umple with Papyrus.
 
+This is one of several pages relating to using Umple and Papyrus together. See also [Generating Papyrus from Umple](UmpleGeneratePapyrus)
+
 We have two ways to use generate the Umple model with the Papyrus project.
 
 1. Use [Umple Command Line Tools](https://github.com/umple/umple/wiki/GenerateUmpleWithPapyrus/_edit#2-use-command-line-tools-to-generate-the-umple-file-from-papyrus-project) to generate the Umple file
