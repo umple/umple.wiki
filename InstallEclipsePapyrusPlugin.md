@@ -1,9 +1,10 @@
 # How to install Papyrus plugin to Eclipse IDE
-
+This is one of several pages relating to using Umple and Papyrus together. See also [Generating Papyrus with Umple](#GeneratePapyrusWithUmple) and [Generating Umple with Papyrus](#GenerateUmpleWithPapyrus).
 ## Background
 
 The official Papypus website is [Here](https://www.eclipse.org/papyrus/). But, there is inadequate documentation for the installation process. So, This page is for those who want to use Papyrus plugin in their Eclipse IDE.
 
+Here is also an [user guidance](https://help.eclipse.org/2021-03/index.jsp?nav=%2F73_0) offered by Eclipse.
 
 ## Prerequisites
 
