@@ -4,7 +4,7 @@ This is one of several pages relating to using Umple and Papyrus together. See a
 
 We have two ways to use generate the Umple model with the Papyrus project.
 
-1. Use [Umple Command Line Tools]() to generate the Umple file
+1. Use [Umple Command Line Tools](#2-use-command-line-tools-to-generate-the-umple-file-from-the-papyrus-project) to generate the Umple file
 2. Use [Umple Eclipse IDE plugin]() to generate the Umple file
 
 ## 1. Environment set up
