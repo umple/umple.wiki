@@ -27,7 +27,7 @@ We have two ways to use generate the Umple model with the Papyrus project.
 
 ## 2. Use Umple Plugin in Eclipse to generate the Umple file from the Papyrus project.
 
-### 2.1 Obtain the testing Papyrus project. (Same with [here](#22-obtain-the-testing-papyrus-project))
+### 2.1 Obtain the testing Papyrus project. (Same with [here](#12-obtain-the-testing-papyrus-project))
 
 ### 2.2 Import the created Papyrus project into Eclipse IDE. (You will need to install the Umple plugin first, if you don't, please refer to [install Eclipse Plugin to Eclipse IDE](InstallEclipsePlugin) page.
   <img width="1988" alt="Screen Shot 2022-05-05 at 11 19 31 PM" src="https://user-images.githubusercontent.com/30584659/167061832-af631dca-3959-4191-abc3-93ed1bbee50e.png">
