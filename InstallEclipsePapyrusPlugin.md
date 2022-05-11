@@ -6,6 +6,8 @@ The official Papypus website is [Here](https://www.eclipse.org/papyrus/). But, t
 
 Here is also an [user guidance](https://help.eclipse.org/2021-03/index.jsp?nav=%2F73_0) offered by Eclipse.
 
+This Wiki is for installing the Papyrus plugin into your Eclipse IDE. But if you like to use the Papyrus integrated Eclipse IDE version, you can also download it from the [Download page ](https://www.eclipse.org/papyrus/download.html)of the Papyrus website.
+
 ## Prerequisites
 
 * Eclipse IDE
