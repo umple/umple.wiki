@@ -23,7 +23,7 @@ Here is an example of how to create a testing Umple model within your command li
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 38 11 PM" src="https://user-images.githubusercontent.com/30584659/166852352-bbbf4d7f-ea63-4113-9c44-f7d09003cea0.png">
 
 
-### 1.4 Go to [Step 3](#) to import the generated Papyrus project to Eclipse IDE and check it
+### 1.4 Go to [Step 3](#3-use-eclipse-papyrus-the-load-the-umple-generated-papyrus-project) to import the generated Papyrus project to Eclipse IDE and check/modify it if you like
 
 
 ## 2. Use Umple Plugin to generate the Papyrus project.
