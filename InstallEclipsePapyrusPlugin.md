@@ -1,10 +1,15 @@
 # How to install Papyrus plugin inside Eclipse IDE
 
+## Background
+
+The official Papypus website is [Here](https://www.eclipse.org/papyrus/). But, there is inadequate documentation for the installation process. So, This page is for those who want to use Papyrus plugin in their Eclipse IDE.
+
+
 ## Prerequisites
 
 * Eclipse IDE
  
-  if you are not installing Eclipse IDE into your local environment correctly, please reference the [setting up](https://github.com/umple/umple/wiki/DevelopmentSetUp) page before going through this Wiki page.
+  if you are not installing Eclipse IDE on your computer, please reference the [setting up](https://github.com/umple/umple/wiki/DevelopmentSetUp) page before going through this one.
 
 ## 1. Download the Papyrus plugin from the remote repository
 * You can download the Eclipse Papyrus plugin from this [website](https://www.eclipse.org/papyrus/downloads/)
