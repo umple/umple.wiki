@@ -1,6 +1,6 @@
 # How to generate Umple with Papyrus.
 
-This is one of several pages relating to using Umple and Papyrus together. See also [Generating Papyrus from Umple](UmpleGeneratePapyrus)
+This is one of several pages relating to using Umple and Papyrus together. See also [Generating Papyrus from Umple](GeneratePapyrusWithUmple)
 
 We have two ways to use generate the Umple model with the Papyrus project.
 
