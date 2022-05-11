@@ -12,7 +12,7 @@ We have two ways to use Umple to generate the Papyrus project.
 ### 1.2 Obtain an Umple model of your choice.
 
 Here is an example of how to create a testing Umple model within your command line.
-* Inside the workspace, now, it only has the Umple jar file. You can create an Umple model by using `vi testing.ump` or any other tools you like. Here we use `vi` to demo the process.
+* Inside the workspace, Create an Umple model with any tool you like. Here we use `vi` to demo the process.
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 29 59 PM" src="https://user-images.githubusercontent.com/30584659/166851890-fb98eab1-8e4c-43b7-8811-374259240a68.png">
 * Then, you can insert some umple classes into this testing Umple file and save the file.
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 29 14 PM" src="https://user-images.githubusercontent.com/30584659/166851834-e58a5093-ee29-4679-bce4-edb7d8d72dd2.png">
