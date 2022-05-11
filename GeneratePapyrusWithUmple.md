@@ -24,7 +24,7 @@ Here is an example of how to create a testing Umple model within your command li
 * The generated Papyrus project will share the same name with the input Umple file. And there will have three files inside the generated folder.
   <img width="1611" alt="Screen Shot 2022-05-04 at 9 38 11 PM" src="https://user-images.githubusercontent.com/30584659/166852352-bbbf4d7f-ea63-4113-9c44-f7d09003cea0.png">
 
-### 1.4 Use Eclipse Papyrus the load the Umple generated Papyrus project. (Optional)
+### 1.4 Use Eclipse Papyrus the load the Umple generated Papyrus project.
 * Before going down, you should make sure you have already installed the Eclipse Papyrus plugin to your Eclipse IDE, if you have problems with the installation of this plugin, please check this [Wiki](https://github.com/umple/umple/wiki/InstallEclipsePapyrusPlugin).
 
 * Open your Eclipse and Import the Papyrus project. Choosing `General -> Existing Projects into Workspace`.
