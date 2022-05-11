@@ -1,4 +1,4 @@
-# How to install Papyrus plugin inside Eclipse IDE
+# How to install Papyrus plugin to Eclipse IDE
 
 ## Background
 
