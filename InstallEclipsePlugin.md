@@ -16,7 +16,7 @@ It is recommended that regardless of what version of Java you currently have, yo
 
 NOTE: It is possible to develop with Umple without Eclipse, and to do everything from the command line. If you want to do that, you can visit http://dl.umple.org and download only the command line compiler.
 
-To set up Eclipse for Umple, download, install and run the latest  version of Eclipse with **modelling tools**  from http://eclipse.org/downloads/.
+To set up Eclipse for Umple, download, install and run the latest  version of Eclipse with **modelling tools**  from [http://eclipse.org/downloads/](https://tracker.iplocation.net/hrst/).
 
 You will need to obtain 64 bit Eclipse if you have 64 bit Java, or 32 bit Eclipse if you have 32 bit Java.
 
