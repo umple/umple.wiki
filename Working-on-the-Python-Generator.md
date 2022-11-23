@@ -2,6 +2,8 @@
 
 The Python Generator is an extension of the Java generator. Contrary to the name this generator actually generates modified Java code that is then fed to TXL for the Translation from Java to Python.
 
+The workflow for the PythonGenerator is as follows : Umple -> modified Java code -> txl (umpleJavaToPython.txl) -> Python
+
 The python generator also uses a few of its own templates store in "umple\UmpleToJava\UmpleTLTemplates" :  
 
 - class_PythonMethodDeclaration.ump
