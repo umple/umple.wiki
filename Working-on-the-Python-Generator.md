@@ -1,17 +1,16 @@
 # Working on the Python Generator
 
+The Python Generator is an extension of the Java generator. Contrary to the name this generator actually generates modified Java code that is then fed to TXL for the Translation from Java to Python.
+
 ## Updating the TXL in Umple.
 
-Due to the requirement of the umple.jar file to work in a command line environment and limitation with file generation through a jar, the contents of the TXL files have to be manually written as strings inside of the code. A python program has been written to automate this task to a point.
+If you are updating the TXL for the Python generator, follow theses steps :
 
 1. Go to "umple\UmpleToPython\txl"
 1. Replace all modified TXL files here
-1. Run the "txlFileContentShortner.py" file
-1. Copy the output (if done in IDLE, you will see a box with "Squeezed text (___ lines)." You can simply right click and copy the text without opening the text)
 1. Now, go to "umple\cruise.umple\src\generators"
 1. Open "Generator_CodePython.ump" 
-1. In the "generateTxlFiles()" method, there is a String 2D array called filesData. Replace this array with the text copied from the python file
-1. At the top of the generator there is a constant called "TXL_VERSION". Increment this value
-1. You can now build Umple and the new TXL files will be generated
-
-Note : You may also want to update all the files in  "umple\umpleonline\scripts\txl" (along with the version number update to "TXL-Version.txt") in order to avoid unecessary writes to the UmpleOnline servers.
+1. At the top of the generator there is a constant called "UMPLE_TXL_VERSION". Increment this value.
+1. You can now build Umple. The build will automatically compile the TXL code and add it to the JAR file.
+1. After running the build, go to "umple\umpleonline\scripts\txl".
+1. Replace the .ctxl file with the new one created by the build in "umple\UmpleToPython\txl" and also make sure that you increment the version in the "TXL-Version.txt" so that it matches the one in the PythonGenerator.
