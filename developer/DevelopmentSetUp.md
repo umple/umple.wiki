@@ -1,33 +1,49 @@
 # Introduction
 
 The instructions below describe how to set up your environment if you want to contribute
-changes to the Umple project. Many people work on Umple using Eclipse, others use command line tools and plain text editors. You will need to use the command line for some steps.
+changes to the Umple project. Many people work on Umple using VSCode, others use command line tools and plain text editors; some use Eclipse. You will need to use the command line for some steps.
 
 This page discusses the technical setup. You will also need to [understand the processes and best practices required to contribute properly to Umple](ContributionProcessToUmple)
 
 
 ## Step 1: Set up and install prerequisites needed for building Umple
 
-Before starting, you need to ensure that on your machine (Windows, Mac or Linux) you have Java 8, Apache Ant, Ruby and Php7 Installed (php5 also works). If you have a choice, we suggest using Mac or Linux as your platform as most developers find working with Umple using Unix commands easier than working with Windows. Optionally you might want to install Eclipse. 
+You need to ensure that on your machine (Windows, Mac or Linux) you have the following installed:
 
-### Windows Installation:
+ * Java 11 or later (all users need this even if they are just using Umple, and not developing it)
+ * Apache Ant (needed for building by default, although we are moving towards Gradle)
+ * Ruby (needed for tests of Umple-generated Ruby to pass)
+ * Python 3 (needed for tests of that language to pass)
+ * Php 7 (needed for UmpleOnline and also for tests of that language)
+ * TXL (currently requires special instructions, see below). Used to generate Python and for Python tests to pass.
+
+The following are not immediately needed, but would be needed for certain tasks
+ * Docker (for execution features; not essential initially)
+ * Gradle
+
+If you have a choice, we suggest using Mac or Linux (Ubuntu recommended) as your platform as most developers find working with Umple using Unix commands easier than working with Windows.  
+
+### Windows Installation tips:
 
 This will run through simple steps for installing the prerequisites for development:
 
-1. Instal JDK11 or later [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. Install [Chocolatey](https://chocolatey.org/) if you do not have it.
+
+1. Install JDK11 or later if not already installed. This can be Oracle jdk or openjdk using choco
   
-1. Install [Chocolatey](https://chocolatey.org/)
 1. Run the following scripts in an **Administrative** PowerShell (each should be run individually):
 
     ```powershell
     choco install ant git
     choco install ruby 
     choco install php 
+    choco install python 
     ``` 
 
     Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby Umple is known to work on --version=2.0.0 and --version=2.2.3 For Php Umple is known to work on --version=5.5.26 and --version=5.5.34 --version=5.6.17
  
     You will be asked to "accept running of scripts," agree.
+
 1. Adjust your environment variables (chocolatey may have done some of these for you already):
   1. Add the following to your `PATH` variable: 
     * `C:\Ruby22\bin` or `C:\tools\ruby\ruby23\bin` if you're using Ruby 2.3
@@ -35,28 +51,28 @@ This will run through simple steps for installing the prerequisites for developm
     * `C:\ProgramData\chocolatey\lib\ant`
   2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\` (the `65` may be different)
 
+1. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)]
 
-### Mac OSX 
+### Mac OSX tips
 
-You have several options to obtain Java, php, ant and Ruby. Homebrew, below, can install them all and is probably the simplest approach. Before following the instructions below, see what you already have installed. Java can be installed directly by downloading the latest jdk from Oracle. Php is already installed with the latest MacOS so you do not normally need to install it separately.
+You have several options to obtain the needed languages listed earlier. Homebrew, below, can install most of them and is probably the simplest approach. Before following the instructions below, see what you already have installed.
+
+Java can be installed directly by downloading the latest jdk from Oracle. Php was once installed with the latest MacOS but is no longer.
 
 1. Install [Homebrew](http://brew.sh/)
+
 2. Run: 
 
     ```bash
     brew tap caskroom/cask
     brew update 
-    brew install php ant ruby
+    brew install php ant ruby python3
     brew cask install java
     ```  
 
 Note: You can also install Java directly from Oracle. It is suggested that you install the latest version of Java, which gets updated every couple of months.
 
-** Apple Silicon machines (mac M1)
-
-You need to install php and ruby using Homebrew. However, Some JDKs may generate errors when doing full build due to "core dumps". Azul open JDK is working fine and can be downloaded from https://www.azul.com/downloads. We tested Umple using Azul openJdk version "16.0.1" (date 2021-04-20). 
-
-Alternatively, you can use the docker image, which is based on arm64 Ubuntu 20. It can be pulled from [here](https://hub.docker.com/repository/docker/gublan24/umple_on_ubuntu_20). The docker image is very fast (it takes around 5 min). 
+3. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
 
 ### Linux
 
@@ -76,9 +92,13 @@ For Java, the jdk is going to be downloaded as you download the ant tool.
    ``` 
 Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby, Umple is known to work on --version=2.0.0 up to at least 2.7 . For Php, Umple is known to work on --version=5.5.26 up to at least 7,4. For jdk, Umple is known to work on --version=8. The shell "csh" is useful when you want to use the commands in dev-tools. For example, while you are in dev-tools, we can enter "csh bumple".    
 
+
+3. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
+
+
 ## Step 2b: Set up your Umple git repository
 
-  Option 1: Command line download: Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository. Make sure there is no space in the pathname. A suggestion is to issue the following command directly in your home directory, which would create a new directory called 'umple' there. You could also put it somewhere else and create a symbolic link in your home directory called 'umple' that points to the other place.
+  Option 1: Command line download: Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository.  Make sure there is no space in the pathname. We suggest you issue the following command directly in your home directory, which would create a new directory called 'umple' there. You could install it elsewhere and make a symbolic link in your home directory called umple  to point to the installation location.
 ```
 git clone https://github.com/umple/umple.git
 ```
@@ -115,7 +135,7 @@ You will likely want to [set up a local version of Umple Online](SettingUpLocalU
 
 ## Step 2e: Getting going with development
 
-You might want to add the 'dev-tools' directory to your path, to give you access to certain wu
+You might want to add the 'dev-tools' directory to your path, to give you access to certain commands.
 
 Before digging into an issue, it would be best to at least skim the information about Umple [Architecture](Architecture) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView)
 
