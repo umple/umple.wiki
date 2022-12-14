@@ -8,6 +8,10 @@
 
 ## Meetings
 
+### 4911 : 
+
+Meetings were not tracked as we were back in person with a lot of similar classes. So a lot of the discussion around the application happened before/after these classes. Meetings with the client were also mostly held after class time and we replaced a lot of "official meetings" with more Teams communication.
+
 ### 2022-02-28 - 1 hour : Team meeting to draft a plan for the new approach
 * Created a draft plan
 * updated meeting notes
