@@ -121,6 +121,8 @@ Run the following in the 'build' directory in the trunk
 
 If this fails trying to load "junit" what may be actually missing is ant-junit.jar. Probably only an issue not building under eclipse.
 
+If you intend to set up a local version of Umple Online: run `ant -DshoulPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline` -- This will copy the required jars into your local version of Umple Online.
+
 On Windows replace 'local' above with 'wlocal', so
 
   * `ant -Dmyenv=wlocal`
@@ -128,6 +130,8 @@ On Windows replace 'local' above with 'wlocal', so
   * See the instructions at the end entitled 'Command Line building of Umple using Ant' for more command line options, if you plan to regularly using the command line.
 
 Note for Eclipse users: once you have followed the instructions below to get Umple setup for development in Eclipse, you can (optionally) configure Ant as an External Tool in Eclipse. Doing so allows you to trigger a full build from inside Eclipse, without opening a terminal and typing in commands. See [this page](https://github.com/umple/umple/wiki/Performing-a-Full-Build-of-Umple-In-Eclipse-Using-Ant) for how to set this up.
+
+Note for Windows users: If you recieve an error relating to a missing file named "rake.cmd", please install Ruby --version 2.6 or 2.7 and update your PATH variable to point to the new version.
 
 ## Step 2d: Setting up local UmpleOnline (Not needed for those just working on the compiler, but still useful)
 
