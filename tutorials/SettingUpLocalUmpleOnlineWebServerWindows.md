@@ -1,4 +1,4 @@
-This page tells you how to create a local UmpleOnline web server on a Windows machine. For Mac/Linux directions, refer instead to [this page](SettingUpLocalUmpleOnlineWebServer.md).
+This page tells you how to create a local UmpleOnline web server on a Windows machine. For Mac/Linux directions, refer instead to [this page](SettingUpLocalUmpleOnlineWebServer).
 
 The following instructions assume you are using Apache.
 
