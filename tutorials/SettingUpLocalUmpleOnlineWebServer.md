@@ -1,3 +1,5 @@
+The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
+
 This page tells you how to create a local UmpleOnline web server.  There are two approaches to setting things up.  The longer process configures apache on your machine and runs through a /etc/hosts mapping so that you can run off of port 80 (the default for websites).  The easier approach thanks to newer versions of PHP is to simply use their built-in server as shown below
 
 # 1. Prerequisite: Doing a full build of Umple on your machine
