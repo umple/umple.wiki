@@ -121,7 +121,7 @@ Run the following in the 'build' directory in the trunk
 
 If this fails trying to load "junit" what may be actually missing is ant-junit.jar. Probably only an issue not building under eclipse.
 
-If you intend to set up a local version of Umple Online: run `ant -DshoulPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline` -- This will copy the required jars into your local version of Umple Online.
+If you intend to set up a local version of Umple Online: run `ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline` -- This will copy the required jars into your local version of Umple Online.
 
 On Windows replace 'local' above with 'wlocal', so
 
