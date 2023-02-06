@@ -8,12 +8,12 @@ This page discusses the technical setup. You will also need to [understand the p
 
 ## Step 1: Set up and install prerequisites needed for building Umple
 
-You need to ensure that on your machine (Windows, Mac or Linux) you have the following installed:
+You need to ensure that on your machine (Windows, Mac or Linux) you have the following installed. Make sure you look at the tips below for each operating system if you need to install these.
 
  * Java 11 or later (all users need this even if they are just using Umple, and not developing it)
  * Apache Ant (needed for building by default, although we are moving towards Gradle)
  * Ruby (needed for tests of Umple-generated Ruby to pass)
- * Python 3 (needed for tests of that language to pass)
+ * Python 3 (needed for tests of that language to pass; must be installed as command python not python3)
  * Php 7 (needed for UmpleOnline and also for tests of that language)
  * TXL (currently requires special instructions, see below). Used to generate Python and for Python tests to pass.
 
@@ -59,9 +59,9 @@ You have several options to obtain the needed languages listed earlier. Homebrew
 
 Java can be installed directly by downloading the latest jdk from Oracle. Php was once installed with the latest MacOS but is no longer.
 
-1. Install [Homebrew](http://brew.sh/)
+1. Install [Homebrew](http://brew.sh/) following the instructi9ns on the Homebrew page if not already done. Note that if you are transitioning from an Intel to an Apple Silicon Mac, you may need to redo the installation as the executables are put in a different directory
 
-2. Run: 
+2. Run the following: (the tap cask statements may not be needed) 
 
     ```bash
     brew tap caskroom/cask
@@ -70,9 +70,16 @@ Java can be installed directly by downloading the latest jdk from Oracle. Php wa
     brew cask install java
     ```  
 
-Note: You can also install Java directly from Oracle. It is suggested that you install the latest version of Java, which gets updated every couple of months.
+Note: You can also install Java directly from Oracle or openjdk. It is suggested that you install version 17 of Java. Umple has some problems with version 18 and up, and won't work before version 11.
 
-3. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
+3. Check to see whether the above installs a command called python. Most likely it instead installs a command called python3, and that running the python command does not yet work. If som do the following: in your bin directory create an executable script that has the lines below to simply result in the python command executing puthon3; then add Users/your-homedir/bin to your path in .zshrc and .bashrc as needed. 
+
+   ```
+   #!/bin/bash
+   python3 $@
+   ```
+
+4. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
 
 ### Linux
 
