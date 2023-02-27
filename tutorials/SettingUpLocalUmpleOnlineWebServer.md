@@ -2,13 +2,13 @@ The following instructions assume you are using Apache; and are most relevant to
 
 This page tells you how to create a local UmpleOnline web server.  There are two approaches to setting things up.  The longer process configures apache on your machine and runs through a /etc/hosts mapping so that you can run off of port 80 (the default for websites).  The easier approach thanks to newer versions of PHP is to simply use their built-in server as shown below
 
-# 1. Prerequisite: Doing a full build of Umple on your machine
+# Step 1. Prerequisite: Doing a full build of Umple on your machine
 
 The instructions on this page assume that you have cloned Umple from GitHub and have done a full build. Follow the [development setup instructions first, before setting up a local UmpleOnline](DevelopmentSetUp).
 
-# 2. Prerequisite: Make sure Php is installed and available to the webserver
+# Step 2. Prerequisite: Make sure Php is installed and available to the webserver
 
-On a mac use
+If php is not installed then, on a mac use
 
 ```
 brew install php
@@ -19,13 +19,13 @@ In Linux use apt or similar.
 In Windows use Chocolaty (choco)
 
 
-# 3 Run a web server
+# Step 3 Run a web server using either method 3a or 3b
 
 There are two alternatives here 3a, and 3b
 
-## 3a. Using PHP's Built In Web Server (Suitable for occasional testing)
+## Step 3a. Using PHP's Built In Web Server (Suitable for testing; you will need to run this every time you restart your machine, in a dedicated terminal)
 
-Use the following if you only want to use UmpleOnline locally from time to time, otherwise see the next section.
+Use the following if only want to use UmpleOnline locally from time to time, otherwise see step 3b. You may want to test with this step first before trying step 3b because 3b can be more tricky.
 
 ```
 cd UMPLE_PATH
@@ -41,24 +41,36 @@ Document root is /Users/andrewforward/tp/project/uottawa/umple
 Press Ctrl-C to quit.
 ```
 
-Execute 'Step 6c' below after every build in order to ensure that the latest jars you have built are used by your UmpleOnline.
+Execute the ant command to packageUmpleonline as in 'Step 6' below after every build in order to ensure that the latest jars you have built are used by your UmpleOnline.
 
 You can now visit "http://localhost:8001/umpleonline/umple.php" to have full access to umpleonline.
+
+If you encounter a warning of a deprecation in Php that fills the page with text about the deprecation, then find out the file php uses to initiate itself using:
+
+```
+php -r "phpinfo();" | grep php.ini
+```
+
+Then edit the php.ini file and turn off deprecations by setting the error_reporting line (perhaps at or near line 484 to)
+
+```
+error_reporting = E_ALL & ~E_DEPRECATED
+```
 
 If you encounter an error related to UmpleCodeExecution, refer the page below:
 https://github.com/umple/umple/tree/master/UmpleCodeExecution
 
-If php cannot load environment variables correctly, you may need to setup environment variables for Java in umple/umpleonline/scripts/compiler_config.php manually.
+If php cannot load environment variables correctly, you may need to set up environment variables for Java in umple/umpleonline/scripts/compiler_config.php manually.
 
 Only PHP versions 5.4 and up come with a built-in web server. If your PHP version doesn't support -S, consider upgrading, or follow the instructions below.
 
-## 3b Run Apache Web Server (Suitable for those actively developing UmpleOnline)
+## 3b Run Apache Web Server (Alternative to step 3a that is more complex but is suitable for those actively developing UmpleOnline)
 
 The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
 
 For the Mac see [https://wpbeaches.com/installing-configuring-apache-on-macos-using-homebrew/] for many useful tips
 
-### Step 0: Ensuring permissions are set
+### Step 3b.0: Ensuring permissions are set
 
 Ensure that the parent directories of umpleonline have execute permission for the user under which the web server runs, such as apache2.
 
@@ -66,7 +78,7 @@ For MacOS versions starting with Catalina (10.15), it is very important that the
 
 umpleonline/ump needs to have write permissions for the web user
 
-### Step 1: Locate your Apache httpd.conf file (or apache2.conf)
+### Step 3b.1: Locate your Apache httpd.conf file (or apache2.conf)
 
 On Mac/Linux:
 
@@ -79,7 +91,7 @@ If you find httpd.conf here, then you will edit this file directly. If you inste
 For Mac users, when you install a new version of the operating system the previous httpd.conf (including one you may have edited with the instructions below) is removed and put in the Relocated Items directory on your desktip.  If the edits you do below are clobbered, simply restore from this file and restart (step 6). We suggest before making any changes you back up the original version (e.g. call it httpd.conf~asOfxxx where xxx is the date of operating system version)
 
 
-### Step 2a: Add a virtual host
+### Step 3b.2a: Add a virtual host
 
 You will need to be a superuser. E.g. you have an https.conf file the following is an example of the command you might use. You could also use nano, or vi, or some other editor instead of pico.
 
@@ -111,7 +123,7 @@ If you have httpd.conf then search for 'Virtual hosts' in the file, and add it t
 </Directory>
 ```
 
-### Step 2b: Enable php for httpd.conf
+### Step 3b.2b: Enable php for httpd.conf
 
 If you have httpd.conf do the following. If you have apache2.conf skip to step 2c
 
@@ -145,7 +157,7 @@ Where "name" is the name you wish to give.  For myself I just give the computer 
 
 **Important** When you are done this step, create a backup of your changes, for example httpd.conf.modforumple. If you don't do this, you may find that the https.conf file becomes overwritten during an operating system update.
 
-### Step 2c. Enabling php if you have apache2.conf (not if you have httpd.conf)
+### Step 3b.2c. Enabling php if you have apache2.conf (not if you have httpd.conf)
 
 Run
 
@@ -176,13 +188,13 @@ This should update or create a file in the conf.d directory called php5.conf. Th
 ```
 
 
-### Step 3: On Unix/Mac/Linux Add a line to your /etc/hosts
+### Step 3b.3: On Unix/Mac/Linux Add a line to your /etc/hosts
 
 ```
 127.0.0.1       cruise.local
 ```
 
-### Step 4: Make sure Apache can read your files
+### Step 3b.4: Make sure Apache can read your files
 
 You will need to ensure that apache can read **each** of the directories in YOURPATH, as well as the umpleonline and scripts directory. In other words, starting with YOURPATH/umpleonline/scripts, execute the following, then repeat until your home directory
 
@@ -190,7 +202,7 @@ You will need to ensure that apache can read **each** of the directories in YOUR
    chmod -R a+rx DIRECTORY
 ```
 
-### Step 5: Make sure the 'ump' directory can be written
+### Step 3b.5: Make sure the 'ump' directory can be written
 
 The ump directory is where umpleonline stores files it is working on. You need to make sure it is writable:
 
@@ -200,7 +212,7 @@ The ump directory is where umpleonline stores files it is working on. You need t
 
 
 
-### Step 6: You may need to restart your web server
+### Step 3b.6: You may need to restart your web server
 
 On MAC OS X:
 
@@ -223,19 +235,28 @@ On Linux (Ubuntu):
 
 Note:  You can also simply enter "cruise.local" and it will work with most browsers. 
 
-# 4 Install Graphviz.  
+### Step 3b.7: Troubleshooting
 
+If you get php deprecation messages, see the instructions for dealing with this in step 3a
+
+If you get a message stating that you can't connect, then there are numerous little things that might be wrong. The most likely cause is not quite following the instructions above exactly! Go through, checking each detail. If you still can't make it work, try using the step 3a instructions for now, while you seek help.
+
+
+# Step 4 Install Graphviz (if not done earlier).  
+
+Use apt or choco or brew, e.g.
 ```
    brew install graphviz
 ```
 
-# 5 Install yuicommpressor (which is needed by step 6c below). The following shows how to do it on a Mac. 
+# Step 5 Install yuicommpressor (which is needed by step 6c below). The following shows how to do it on a Mac. 
 
+Use apt or choco or brew, e.g.
 ```
   brew install yuicompressor 
 ```
 
-# 6 (repeated after every local build as needed): Give UmpleOnline access to your changes
+# Step 6 (repeated after every local build as needed): Give UmpleOnline access to your changes
 
 When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using yuicompressor. The following does this.
 
@@ -243,7 +264,7 @@ When you modify UmpleOnline or the compiler, you will need to ensure that Jars a
    ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
 ```
 
-# 7: Go to the URL you have created on your machine
+# Step 7: Go to the URL you have created on your machine
 
 such as:
 
@@ -251,7 +272,7 @@ such as:
    http://cruise.local/umple.php
 ```
 
-# 8 (optional): Enable UIGU code generation for umpleonline
+# Step 8 (optional / not needed for currently functional features): Enable UIGU code generation for umpleonline
 
 (skip unless working on UIGU as it is a non-active feature)
 
