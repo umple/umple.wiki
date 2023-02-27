@@ -17,6 +17,7 @@
 * [Contribution Process](ContributionProcessToUmple)
 * [Architecture](Architecture)
 * [Cheat sheet](CheatSheet)
+* [Umpleonline manual tests](UmpleOnlineManualTests)
 * [Planned development](ProjectPortfolio)
 * [DraftManualPages](DraftManualPages)
 
