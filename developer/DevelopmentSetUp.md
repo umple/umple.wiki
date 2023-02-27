@@ -49,7 +49,7 @@ This will run through simple steps for installing the prerequisites for developm
     * `C:\Ruby22\bin` or `C:\tools\ruby\ruby23\bin` if you're using Ruby 2.3
     * `C:\tools\php`
     * `C:\ProgramData\chocolatey\lib\ant`
-  2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\` (the `65` may be different)
+  2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\` (the version number will be different, e.g. 11.something)
 
 1. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)]
 
@@ -361,15 +361,15 @@ or to build all jar files, including the ones used in UmpleOnline
 ant -Dmyenv=local -f build.umple.xml umpleSelf compile packageJars
 ```
 
-If the above fails, check that JAVA\_HOME is set to your JDK1.8 folder.
+If the above fails, check that JAVA\_HOME is set to your JDK11 folder.
 
 ```
 echo $JAVA_HOME
 ```
 
-To set it, figure out where your JDK1.8 folder is
+To set it, figure out where your JDK11 folder is
 ```
- /usr/libexec/java_home -v 1.8
+ /usr/libexec/java_home -v 11
 ```
 
 Set this in your ~/.bashrc (if you are using bash, otherwise the correct rc file for your shell), restart your terminal, and try a quick build again
@@ -425,7 +425,7 @@ ant -Dmyenv=local -Donline=false
 
 Also try disconnecting from the network if it gets stuck doing template.test and/orbefore issuing the above command. There seems to be a problem on some wifi networks where DNS queries done in every test take excessive time.
 
-### Upgrading to Java 1.8 on Mac OSX
+### Upgrading to Java 11 or higher on Mac OSX
 
 Check your Java version
 
@@ -433,7 +433,7 @@ Check your Java version
   java -version
 ```
 
-If you don't have at least 1.8 then please upgrade by downloading the JDK from the Oracle site
+If you don't have at least 11 and up to 17 then please upgrade by downloading the JDK from the Oracle site or using brew to get openjdk v11 to 17
 
 
 ### Obtaining Ant on Windows machines
