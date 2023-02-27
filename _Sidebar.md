@@ -14,6 +14,7 @@
 ## Developers
 
 * [Developer Setup](DevelopmentSetUp)
+* [UmpleOnline Setup](SettingUpLocalUmpleOnlineWebServer)
 * [Contribution Process](ContributionProcessToUmple)
 * [Architecture](Architecture)
 * [Cheat sheet](CheatSheet)
