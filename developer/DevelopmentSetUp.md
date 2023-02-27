@@ -140,9 +140,9 @@ Note for Eclipse users: once you have followed the instructions below to get Ump
 
 Note for Windows users: If you recieve an error relating to a missing file named "rake.cmd", please install Ruby --version 2.6 or 2.7 and update your PATH variable to point to the new version.
 
-## Step 2d: Setting up local UmpleOnline (Not needed for those just working on the compiler, but still useful)
+## Step 2d: Setting up local UmpleOnline (Not needed for those just working on the compiler, but still highly recommended)
 
-You will likely want to [set up a local version of Umple Online](SettingUpLocalUmpleOnlineWebServer) so you can test your changes to UmpleOnline, and also test your compiler changes manually]
+[Click here for instructions for seting up a local version of Umple Online](SettingUpLocalUmpleOnlineWebServer) so you can test your changes to UmpleOnline, and also test your compiler changes more easily with many examples]
 
 ## Step 2e: Getting going with development
 
