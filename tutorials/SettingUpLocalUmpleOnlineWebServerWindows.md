@@ -1,20 +1,22 @@
-This page tells you how to create a local UmpleOnline web server on a Windows machine. For Mac/Linux directions, refer instead to [this page](SettingUpLocalUmpleOnlineWebServer).
+This page is for Windows users developing Umple. It explains how to create a local UmpleOnline web server on a Windows machine in Apache as an alternative to [step 3b in the UmpleOnline setup instructions](SettingUpLocalUmpleOnlineWebServer).
+
+You will still need to follow the [other UmpleOnline instructions](SettingUpLocalUmpleOnlineWebServer).
 
 The following instructions assume you are using Apache.
 
-## Prerequisite: Doing a full build of Umple on your machine
+## Prerequisite: Following [steps 1 and 2 in the UmpleOnline setup instructions](SettingUpLocalUmpleOnlineWebServer).
 
-The instructions on this page assume that you have cloned Umple from github and have done a full build. Follow the [development setup instructions first, before setting up a local UmpleOnline](DevelopmentSetUp).
+The instructions on this page assume that you have cloned Umple from github, have done a full build and have installed relevant software as per [the general UmpleOnline setup instructions](SettingUpLocalUmpleOnlineWebServer).
 
-## Step 1: Locate your Apache httpd.conf file
+## Step A: Locate your Apache httpd.conf file
 
-On Windows 7:
+Locate the following file (it may change as Windows or Apache changes)
 
 ```
   cd /apachedirectory/conf
 ```
 
-## Step 2: Edit the httpd.conf file to add a virtual host
+## Step B: Edit the httpd.conf file to add a virtual host
 
 You will need to change the permission settings for the file.
 
@@ -88,11 +90,12 @@ Add the following: (making sure that you specify your path where it says 'path/t
 </VirtualHost>
 ```
 
-## Step 3. Restart Apache
+## Step C. Restart Apache
 
 Restart Apache and in your browser, go to http://127.0.0.1/umple.php
 
 If all you see if the source code, make sure that PHP is installed.
+
 
 ## Troubleshooting
 
