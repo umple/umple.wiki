@@ -1,6 +1,9 @@
-The following instructions assume you are are most relevant to Mac/Linux. If you are running Windows, refer also to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
+# Setting up a local installation of UmpleOnline
 
 This page tells you how to create a local UmpleOnline web server.  There are two approaches to setting things up.  The longer process (step 3b) configures Apache on your machine and runs through a /etc/hosts mapping so that you can run off of port 80 (the default for websites), where your web server will always be running, even after rebooting.  The easier approach (step 3a) is to simply use the PHP built-in web server.
+
+The following instructions are easiest if you are running MacOS or Linux. If you are running Windows, refer also to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
+
 
 # Step 1. Prerequisite: Doing a full build of Umple on your machine
 
@@ -140,7 +143,9 @@ Only PHP versions 5.4 and up come with a built-in web server. If your PHP versio
 
 Don't do this if you have done step 3a successfully and are content with starting a web server using PHP any time you need to.
 
-The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
+If you are using Windows, follow the instructions on [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
+
+The following instructions assume you are using Apache; and are relevant to Mac/Linux. 
 
 For the Mac see [https://wpbeaches.com/installing-configuring-apache-on-macos-using-homebrew/] for many useful tips
 
