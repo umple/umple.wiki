@@ -1,12 +1,16 @@
-The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
+The following instructions assume you are are most relevant to Mac/Linux. If you are running Windows, refer also to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
 
-This page tells you how to create a local UmpleOnline web server.  There are two approaches to setting things up.  The longer process configures apache on your machine and runs through a /etc/hosts mapping so that you can run off of port 80 (the default for websites).  The easier approach thanks to newer versions of PHP is to simply use their built-in server as shown below
+This page tells you how to create a local UmpleOnline web server.  There are two approaches to setting things up.  The longer process (step 3b) configures Apache on your machine and runs through a /etc/hosts mapping so that you can run off of port 80 (the default for websites), where your web server will always be running, even after rebooting.  The easier approach (step 3a) is to simply use the PHP built-in web server.
 
 # Step 1. Prerequisite: Doing a full build of Umple on your machine
 
 The instructions on this page assume that you have cloned Umple from GitHub and have done a full build. Follow the [development setup instructions first, before setting up a local UmpleOnline](DevelopmentSetUp).
 
-# Step 2. Prerequisite: Make sure Php is installed and available to the webserver
+# Step 2. Prerequisite setup
+
+## Step 2a PHP
+
+Make sure Php is installed and available to the webserver; you should have already achieve this when you did a full build
 
 If php is not installed then, on a mac use
 
@@ -16,12 +20,77 @@ brew install php
 
 In Linux use apt or similar.
 
-In Windows use Chocolaty (choco)
+In Windows use Chocolatey (choco)
+
+
+## Step 2b: Check other installations that should have been present when building
+
+Verify you have Java (version 11 to 17), Ruby, Python 3, and TXL installed.
+
+
+## Step 2c: Install Graphviz (if not done earlier).  
+
+This installs the dot program which is part of graphviz and is needed for generating diagrams in UmpleOnline
+
+Use apt or choco or brew, e.g.
+```
+   brew install graphviz
+```
+
+## Step 2d Install yuicommpressor (which is needed by step 2e below). 
+
+Use apt or choco or brew, e.g.
+```
+  brew install yuicompressor 
+```
+
+## Step 2e (repeated after every local build as needed): Give UmpleOnline access to your changes
+
+When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using yuicompressor. The following does this.
+
+```
+   ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
+```
+
+Note that the pumple script in dev-tools will do the above as well as the step 2f3. On mac and linux it is suggested that you add the dev-tools directory to your path,
+
+
+## Step 2f Umple Execution using Docker
+
+This step is new as of 2022.
+
+### Step 2f1 Install Docker
+
+Download and install Docker. Docker is available using tools like apt, brew etc.  A good approach on the Mac platform), is to locate Docker Desktop on the web and install it. Note that Docker takes considerable resources and time to install.
+
+### Step 2f2 Setting up a configuration for Umple Execution.
+
+Go to the UmpleCodeExecution directory in your umple installation/repo.
+
+Copy the file config.cfg.template to file config.cfg
+
+If you are only making one installation of UmpleOnline, you may not need to edit config.cfg much. However you should as a minumum change the first line where it says umplePath= to contain the full directory pointing to where you are storing data (the ump directory under your umpleonline directory). On Windows you will have to ensure a suitable temporary directory is indicated, rather than the default /tmp.
+
+### Step 2f3 running the configuration for UmpleExecution.
+
+On Linux and Mac run 
+
+```
+./setup.sh
+```
+
+On Windows you will have to run the Docker commands internal to that script (a cmd file should be written but has not yet)
+
+This will set up the relevant Docker containers and start the Umple Execution environment. 
+
+This command has to be run any time any of the code inside the UmpleExecution environment changes, or if Docker is restarted.
+
+Hint: In the dev-tools directory there is a script called startexecdocker that can help with the above process on Linux and Mac if you put it in your path. The pumple script does both this step and step 2e
 
 
 # Step 3 Run a web server using either method 3a or 3b
 
-There are two alternatives here 3a, and 3b
+There are two alternatives here 3a (simple but needs restarting), and 3b (more complex but permanent)
 
 ## Step 3a. Using PHP's Built In Web Server (Suitable for testing; you will need to run this every time you restart your machine, in a dedicated terminal)
 
@@ -41,9 +110,9 @@ Document root is /Users/andrewforward/tp/project/uottawa/umple
 Press Ctrl-C to quit.
 ```
 
-Execute the ant command to packageUmpleonline as in 'Step 6' below after every build in order to ensure that the latest jars you have built are used by your UmpleOnline.
+Execute the ant command to packageUmpleonline as in 'Step 2e' above after every build in order to ensure that the latest jars you have built are used by your UmpleOnline.
 
-You can now visit "http://localhost:8001/umpleonline/umple.php" to have full access to umpleonline.
+Jump to step 4 below, which tells you to visit "http://localhost:8001/umpleonline/umple.php" to have full access to umpleonline.
 
 If you encounter a warning of a deprecation in Php that fills the page with text about the deprecation, then find out the file php uses to initiate itself using:
 
@@ -57,14 +126,19 @@ Then edit the php.ini file and turn off deprecations by setting the error_report
 error_reporting = E_ALL & ~E_DEPRECATED
 ```
 
-If you encounter an error related to UmpleCodeExecution, refer the page below:
+If you encounter an error related to the port not being available, try another port such as 8002 when starting the web server and also in the URL for UmpleOnline.
+
+If you encounter an error related to UmpleCodeExecution, refer the ReadMe in the page below:
 https://github.com/umple/umple/tree/master/UmpleCodeExecution
 
 If php cannot load environment variables correctly, you may need to set up environment variables for Java in umple/umpleonline/scripts/compiler_config.php manually.
 
 Only PHP versions 5.4 and up come with a built-in web server. If your PHP version doesn't support -S, consider upgrading, or follow the instructions below.
 
+
 ## 3b Run Apache Web Server (Alternative to step 3a that is more complex but is suitable for those actively developing UmpleOnline)
+
+Don't do this if you have done step 3a successfully and are content with starting a web server using PHP any time you need to.
 
 The following instructions assume you are using Apache; and are most relevant to Mac/Linux. If you are running Windows, refer to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
 
@@ -242,37 +316,30 @@ If you get php deprecation messages, see the instructions for dealing with this 
 If you get a message stating that you can't connect, then there are numerous little things that might be wrong. The most likely cause is not quite following the instructions above exactly! Go through, checking each detail. If you still can't make it work, try using the step 3a instructions for now, while you seek help.
 
 
-# Step 4 Install Graphviz (if not done earlier).  
 
-Use apt or choco or brew, e.g.
-```
-   brew install graphviz
-```
+# Step 4: Go to the URL you have created on your machine
 
-# Step 5 Install yuicommpressor (which is needed by step 6c below). The following shows how to do it on a Mac. 
-
-Use apt or choco or brew, e.g.
-```
-  brew install yuicompressor 
-```
-
-# Step 6 (repeated after every local build as needed): Give UmpleOnline access to your changes
-
-When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using yuicompressor. The following does this.
+If using the PHP web serber, this would likely be
 
 ```
-   ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
+   http://localhost:8001/umpleonline/umple.php
 ```
 
-# Step 7: Go to the URL you have created on your machine
+(if you started the PHP web server in a subdirectory such as umpleonline, then  it might be:
 
-such as:
+```
+   http://localhost:8001/umple.php
+```
+
+
+If using Apache the URL would likely be:
 
 ```
    http://cruise.local/umple.php
 ```
 
-# Step 8 (optional / not needed for currently functional features): Enable UIGU code generation for umpleonline
+
+# Step 5 (optional / not needed for currently functional features): Enable UIGU code generation for umpleonline
 
 (skip unless working on UIGU as it is a non-active feature)
 
