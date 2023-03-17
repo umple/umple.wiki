@@ -27,3 +27,4 @@ Commands for generating Java and Python files in umple/dist folder:
 TXL commands: 
 
     txl ./dist/Test.java ./UmpleToPython/txl/umpleJavaToPython.txl
+## Diagrams
