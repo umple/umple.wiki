@@ -7,6 +7,11 @@
 ## January 27 
 - How to generate java and python files from ump files 
 - created examples for testing ump files 
+<br/>
+Notes:
+- java -jar ./umple.jar -h
+- java -jar ./umple.jar umplefile.ump
+- java -jar ./umple.jar umplefile.ump -g python
 ## January 30 
 - Looked over TXL tutorials and documentation 
 ## February 6 
