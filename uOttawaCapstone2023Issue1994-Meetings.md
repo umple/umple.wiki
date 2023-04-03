@@ -1,4 +1,5 @@
 # Meetings
+We have weekly meetings every monday to discuss our progress and help each other.
 ## January 9 
 - Met up with team to decide on Capstone Project 
 ## January 15 
