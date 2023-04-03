@@ -11,6 +11,12 @@ Notes:
 - java -jar ./umple.jar -h
 - java -jar ./umple.jar umplefile.ump
 - java -jar ./umple.jar umplefile.ump -g python
+- Quick compile: `ant -Dmyenv=local -f build.umple.xml codegen umpleParser rtcpp umpleSelf compile packageJars`  
+4 steps to translating a java file
+1. generate java
+2. designing equivilent python code
+3. writing tranlation in txl
+4. creating a test for changes
 ## January 30 
 - Looked over TXL tutorials and documentation 
 ## February 6 
