@@ -3,7 +3,7 @@
 - Met up with team to decide on Capstone Project 
 ## January 15 
 - Organize sprint times and meeting times 
-worked on setting up umple 
+- worked on setting up umple 
 ## January 27 
 - How to generate java and python files from ump files 
 - created examples for testing ump files 
