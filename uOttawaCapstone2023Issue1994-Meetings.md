@@ -31,7 +31,11 @@ ToDO :
 7. comments
 
 ## February 27 
-- Have all our tasks in our respective branches and updated each other on our implementation 
+- Have all our tasks in our respective branches and updated each other on our implementation
+Naming convention for branches:
+issue1994 - Main (for our main branch)
+issue1994 - (insert feature to implement here)
+i.e. issue 1994 - concurrency
 ## March 6 
 - Decided we were going to put more focus on some tasks (such as nested classes and timing/active keyword) 
 ## March 27 
