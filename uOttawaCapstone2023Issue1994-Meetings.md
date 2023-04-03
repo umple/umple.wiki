@@ -20,7 +20,16 @@ Notes:
 ## January 30 
 - Looked over TXL tutorials and documentation 
 ## February 6 
-- Split up the different tasks and created a github projects board 
+- Split up the different tasks and created a github projects board  
+ToDO :
+1. concurrency
+2. timing (after keyword)
+3. extends thread and threading
+4. keyword synchronized
+5. nested classes
+6. timer task ?
+7. comments
+
 ## February 27 
 - Have all our tasks in our respective branches and updated each other on our implementation 
 ## March 6 
