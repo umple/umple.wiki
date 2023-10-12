@@ -42,4 +42,10 @@ Naming convention for branches:
 ## March 27 
 - Looked in testing and asked the prof/previous group about testing 
 ## April 4 
-- started working on presentation 
+- started working on presentation
+## September 9 
+- refreshed each other on the project from last term and started working on the issues in the pull request
+## September 24
+- went over progress for each note in pull request, note B and F done, A and F may need further discussion, C and D are still working on
+## December 10
+- Have testing for time.sleep() and discussed more testing.
