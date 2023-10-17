@@ -1,60 +1,59 @@
-Good pages to start seeking information
+Good pages to start seeking information.
 
-  * http://www.umple.org Main Umple page
-  * http://dl.umple.org  Download instructions to obtain official releases or continuous integration releases
+Some are subdomains, others are suffixes (typed after umple.org ). we have to get rid of most subdomains soon due to the need for all to have certificates, so the ones marked (Obs) will either go away or will have to be converted to suffixes.
 
-  * http://manual.umple.org User manual introductory page
-  * http://classes.umple.org User manual page on class definition in Umple
-  * http://attributes.umple.org User manual page on attributes
-  * http://asociations.umple.org User manual page on associations
-  * http://statemachines.umple.org User manual page on state machines
-  * http://motl.umple.org User manual page on tracing and the MOTL sublanguage
-  * http://grammar.umple.org User manual page with the complete grammar
-  * http://api.umple.org Api quick reference user manual page
-  * http://adopt.umple.org User manual page about how to convince potential adopters
-  * http://privacy.umple.org Privacy and risks statement
+  * https://www.umple.org Main Umple page
+  * https://umple.org/dl  Download instructions to obtain official releases or continuous integration releases
 
-  * http://blog.umple.org Sub-pages of Dr. Lethbridge's blog relating to Umple
-  * http://list.umple.org Umple main announcements mailing list
+  * https://manual.umple.org User manual introductory page
+  * https://classes.umple.org User manual page on class definition in Umple (obs)
+  * https://attributes.umple.org User manual page on attributes  (obs)
+  * https://asociations.umple.org User manual page on associations (obs)
+  * https://statemachines.umple.org User manual page on state machines (obs)
+  * https://motl.umple.org User manual page on tracing and the MOTL sublanguage (obs)
+  * https://umple.org/grammar User manual page with the complete grammar
+  * https://api.umple.org Api quick reference user manual page  (obs)
+  * https://adopt.umple.org User manual page about how to convince potential adopters  (obs)
+  * https://umple.org/privacy Privacy and risks statement
+
+  * https://umple.org/blog Sub-pages of Dr. Lethbridge's blog relating to Umple
+  * https://list.umple.org Umple main announcements mailing list  (obs)
 
 Umple Online, a tool to edit code or diagrams, and generate code from UML
 
-  * http://try.umple.org Umple Online web app (also http://go.umple.org)
+  * https://try.umple.org Umple Online web app (also http://go.umple.org)
     * You can append [arguments to access specific examples and saved pages](http://cruise.site.uottawa.ca/umple/UsingUmpleOnline.html)
 
 Quick links in the wiki
 
-  * http://wiki.umple.org Github Wiki page for Umple.
-  * http://examples.umple.org Wiki page containing examples.
-  * http://philosophy.umple.org Philosophy of Umple
-  * http://install.umple.org Installing Eclipse so you can get going developing using Umple
-  * http://devsetup.umple.org For contributors, development setup
-  * http://portfolio.umple.org For contributors, current and planned development
-  * http://deploy.umple.org For contributors, deploying Umple
-  * http://cheatsheet.umple.org For contributors, cheat sheet of useful commands and paths
+  * https://umple.org/wiki Github Wiki page for Umple.
+  * https://umple.org/examples page containing examples.
+  * https://umple.org/philosophy Philosophy of Umple
+  * https://install.umple.org Installing Eclipse so you can get going developing using Umple  (obs)
+  * https://devsetup.umple.org For contributors, development setup  (obs)
+  * https://portfolio.umple.org For contributors, current and planned development  (obs)
+  * https://deploy.umple.org For contributors, deploying Umple  (obs)
+  * https://umple.org/cheatsheet For contributors, cheat sheet of useful commands and paths
 
 Key pages at the Github hosting site
 
-  * http://code.umple.org Github main page for Umple (trunk is a synonym)
+  * https://umple.org/code Github main page for Umple (trunk is a synonym)
 
 Quick links to pages in the issues subsystem
 
-  * http://bugs.umple.org Github issue tracking for Umple (synonym issues, also includes requirements)
-  * http://projects.umple.org Subset of issues, suitable for student projects
-  * http://research.umple.org Subset of issues, suitable for research
-  * http://changed.umple.org Recent changes. Issues closed in the last 180 days.
+  * https://umple.org/bugs Github issue tracking for Umple (synonym issues, also includes requirements)
+  * https://projects.umple.org Subset of issues, suitable for student projects  (obs)
+  * https://research.umple.org Subset of issues, suitable for research  (obs)
+  * https://umple.org/changed Recent changes. Issues closed recently
 
 Pages allowing contributors to check the status of the build
 
-  * http://cc.umple.org Build server, listing the latest build
-  * http://qa.umple.org Most recent test results from the build
+  * https://jenkins.umple.org Build server, listing the latest build from prs and branches on github
+  * https://umple.org/cc Build server Appveyor, listing the latest builds from prs and branches on github
+  * https://umple.org/qa Most recent test results from the deployed build
 
 Pages to help understand the architecture
-  * http://metamodel.umple.org Class diagram of the Umple compiler itself, generated by Umple
-  * http://architecture.umple.org Overall architecture
-  * http://tracingdesign.umple.org Tracing (MOTL -Model Oriented Tracing Language)
-  * http://fsmdesign.umple.org State machines
-
-These are maintained as 'hovers' by our domain provider, [Tocows.com](https://www.hover.com/manage/hovers)
+  * https://umple.org/metamodel Class diagram of the Umple compiler itself, generated by Umple
+  * https://umple.org/architecture Overall architecture
 
 If you use them, then if we ever move to a different servers, you should be able to access the same information. Also, once you type them once in your browser, your browser will quickly be able to recall these pages as you type the first few letters.
