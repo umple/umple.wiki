@@ -13,15 +13,15 @@ The following links will help you get started.
 
   * Read the Umple [Philosophy and Vision](PhilosophyAndVision)
 
-  * Browse the Umple [User manual](http://manual.umple.org/)
+  * Browse the Umple [User manual](https://manual.umple.org/)
 
   * Look at a wide variety of Umple [Examples](Examples)
 
   * Understand the [best practices](BestUmpleUsePractices) for modeling or programming in Umple
 
-  * View the Umple [home page](http://cruise.site.uottawa.ca/umple/)
+  * View the Umple [home page](https://umple.org)
 
-  * To Download Umple: [visit the downloads page](http://dl.umple.org)
+  * To Download Umple: [visit the downloads page](https://umple.org/dl)
 
   * Try writing and compiling some Umple code on the command line.
 
@@ -32,7 +32,7 @@ The following links will help you get started.
 
 # For Educators and Researchers
 
-  * Look at [UmpleOnline](http://cruise.site.uottawa.ca/umpleonline/) and the [Umple home page](http://cruise.site.uottawa.ca/umple/)
+  * Look at [UmpleOnline](https://try.umple.org) and the [Umple home page](http://cruise.site.uottawa.ca/umple/)
 
   * [Read our publications and theses about Umple](Publications)
 
@@ -46,7 +46,7 @@ The following links will help you get started.
 
   * Bookmark the [Cheat Sheet](CheatSheet)
 
-  * Check the [Umple Subdomains](WebSubdomainsUmpleOrg)
+  * Check the [Umple Web Shortcuts and Subdomains](WebSubdomainsUmpleOrg)
 
   * See the complete set of wiki pages aimed at contributors by looking at the sidebar on the right.
 
