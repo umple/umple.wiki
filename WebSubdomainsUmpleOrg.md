@@ -1,23 +1,29 @@
-Good pages to start seeking information.
+Shortcut URLs to good pages to start seeking information about Umple.
 
-Some are subdomains, others are suffixes (typed after umple.org ). we have to get rid of most subdomains soon due to the need for all to have certificates, so the ones marked (Obs) will either go away or will have to be converted to suffixes.
+Some are subdomains, most are suffixes (typed after umple.org ).
 
   * https://www.umple.org Main Umple page
   * https://umple.org/dl  Download instructions to obtain official releases or continuous integration releases
 
   * https://manual.umple.org User manual introductory page (also https://umple.org/manual )
+
   * https://umple.org/classes User manual page on class definition in Umple
   * https://umple.org/attributes User manual page on attributes  
   * https://umple.org/associations User manual page on associations
   * https://umple.org/statemachines User manual page on state machines
-  * https://motl.umple.org User manual page on tracing and the MOTL sublanguage (obs)
+  * https://umple.org/motl User manual page on tracing and the Model Oriented Tracing Language (MOTL) sublanguage
+  * https://umple.org/templates User manual page on text generation templates and the UmpleTL sublanguage
+  * https://umple.org/traits User manual page on traits in Umple (reusable elements of classes)
+  * https://umple.org/mixsets User manual page on mixsets in Umple (tagged code for conditional compilation, features and product lines)
+
   * https://umple.org/grammar User manual page with the complete grammar
-  * https://api.umple.org Api quick reference user manual page  (obs)
-  * https://adopt.umple.org User manual page about how to convince potential adopters  (obs)
+  * https://umple.org/api Api quick reference user manual page
+
+  * https://umple.org/adopt User manual page about how to convince potential adopters
   * https://umple.org/privacy Privacy and risks statement
 
   * https://umple.org/blog Sub-pages of Dr. Lethbridge's blog relating to Umple
-  * https://list.umple.org Umple main announcements mailing list  (obs)
+  * https://umple.org/list Umple main announcements mailing list
 
 Umple Online, a tool to edit code or diagrams, and generate code from UML
 
@@ -29,10 +35,7 @@ Quick links in the wiki
   * https://umple.org/wiki Github Wiki page for Umple.
   * https://umple.org/examples page containing examples.
   * https://umple.org/philosophy Philosophy of Umple
-  * https://install.umple.org Installing Eclipse so you can get going developing using Umple  (obs)
-  * https://devsetup.umple.org For contributors, development setup  (obs)
-  * https://portfolio.umple.org For contributors, current and planned development  (obs)
-  * https://deploy.umple.org For contributors, deploying Umple  (obs)
+  * https://umple.org/devsetup For contributors, development setup
   * https://umple.org/cheatsheet For contributors, cheat sheet of useful commands and paths
 
 Key pages at the Github hosting site
@@ -42,8 +45,8 @@ Key pages at the Github hosting site
 Quick links to pages in the issues subsystem
 
   * https://umple.org/bugs Github issue tracking for Umple (synonym issues, also includes requirements)
-  * https://projects.umple.org Subset of issues, suitable for student projects  (obs)
-  * https://research.umple.org Subset of issues, suitable for research  (obs)
+  * https://umple.org/projects Subset of issues, suitable for student projects
+  * https://umple.org/research Subset of issues, suitable for research at the graduate level
   * https://umple.org/changed Recent changes. Issues closed recently
 
 Pages allowing contributors to check the status of the build
