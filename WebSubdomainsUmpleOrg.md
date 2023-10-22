@@ -2,11 +2,13 @@ Shortcut URLs to good pages to start seeking information about Umple.
 
 Some are subdomains, most are suffixes (typed after umple.org ).
 
+Key Umple top level pages
   * https://www.umple.org Main Umple page
   * https://umple.org/dl  Download instructions to obtain official releases or continuous integration releases
 
   * https://manual.umple.org User manual introductory page (also https://umple.org/manual )
 
+Quick links to Umple Manual pages on the major features of Umple
   * https://umple.org/classes User manual page on class definition in Umple
   * https://umple.org/attributes User manual page on attributes  
   * https://umple.org/associations User manual page on associations
@@ -16,12 +18,16 @@ Some are subdomains, most are suffixes (typed after umple.org ).
   * https://umple.org/traits User manual page on traits in Umple (reusable elements of classes)
   * https://umple.org/mixsets User manual page on mixsets in Umple (tagged code for conditional compilation, features and product lines)
 
+Quick links to Umple Manual pages on writing code with Umple
   * https://umple.org/grammar User manual page with the complete grammar
   * https://umple.org/api Api quick reference user manual page
 
+Quick links to pages about Umple relating to its use in a social context
   * https://umple.org/adopt User manual page about how to convince potential adopters
   * https://umple.org/privacy Privacy and risks statement
 
+Quick links to Umple social media and news pages
+  * https://umple.org/facebook Link to the Umple Facebook page where news is announced
   * https://umple.org/blog Sub-pages of Dr. Lethbridge's blog relating to Umple
   * https://umple.org/list Umple main announcements mailing list
 
