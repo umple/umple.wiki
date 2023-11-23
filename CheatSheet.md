@@ -66,9 +66,9 @@ If you find that the build 'hangs' during template.test because it is trying to 
 
 See [DevelopmentSetUp](DevelopmentSetUp)
 
-The following is the path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html`
+The following is the path to the test results on your *local* machine [BuildingYourProject](BuildingYourProject): `dist/qa/cruise.umple/index.html` You should access this through a local web serber
 
-Test results on the cc server after a PR merge are here: http://qa.umple.org
+Test results on the umple server after deploying into production are here: https://umple.org/qa
 
 Use the following to **package the User Manual** after making changes [See the wiki page on this](Deploying). This is dev-tools script [mumple](https://github.com/umple/umple/blob/master/dev-tools/mumple)
 
@@ -173,7 +173,7 @@ Ask others to review your code. Fix as recommended by them.
 
 Finally have someone merge your PR.
 
-When the PR is finally merged, it will build on Travis and AppVeyor, and additionally on cc.umple.org. The latter is important since it publishes the result on UmpleOnline and makes a new umple.jar available for future builds by everybody.
+When the PR is finally merged, it will build on Jenkins and AppVeyor. Once it is deployed on the main https://try.umple.org server (a manual step taken after merging), a new umple.jar is then available for future builds by everybody at https://umple.org/dl .
 
 ## Working with your local UmpleOnline Web Server
 
