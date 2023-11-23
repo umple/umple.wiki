@@ -2,10 +2,10 @@
 
 Below you will find detailed technical material about Umple.
 
-See also the [user manual](http://manual.umple.org), and the [presentations](Presentations) page for further information.
+See also the [user manual](https://manual.umple.org), and the [presentations](Presentations) page for further information.
 
 
-# Refereed Papers
+# Subset of Refereed Papers
 
 See also https://uniweb.uottawa.ca/#!uottawa/themes/3626/publications for Dr. Lethbridge's publications about Umple. The following is a subset, with a few additional items. We have provided DOI links and/or links to ACM, IEEE and other digital libraries. The most recent papers sometimes have several months delay before they appear in digital libries. For access to any paper for which you cannot find a pdf, email Dr. Lethbridge timothy.lethbridge@uottawa.ca and he will send a pdf.
 
@@ -58,7 +58,7 @@ See also https://uniweb.uottawa.ca/#!uottawa/themes/3626/publications for Dr. Le
 
 > We demonstrate the use of the textual modeling language called Um- ple on a software modeling challenge problem that requires participants to create an executable model of a robotic rover that must follow another rover at a safe distance. We used a wide variety of features of Umple in the solution, including class models, state machines, aspects, and mixsets (feature models). We imple- mented two separate solutions to the problem. Our first solution, in which pulses of full power of varying lengths alternate with direction changes, performs sig- nificantly better than our second solution in which power and direction are blended together and varied in amplitude. Overall Umple proved very versatile at exploring various dimensions of this problem.
 
-> http://ceur-ws.org/Vol-2245/mdetools_paper_9.pdf 
+> https://ceur-ws.org/Vol-2245/mdetools_paper_9.pdf 
 
 
 
@@ -142,7 +142,7 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 > #### Abstract
 
-> Component-based development enforces separation of concern to improve reusability and maintainability. In this paper, we show how we extended Umple (http://try.umple.org) to support component-based development. The development of components, ports, and connectors is enabled using easy-to-comprehend keywords. Development is supported in both textual and visual representations. The design pattern followed in our implementation is the active object pattern. We show a comparison between Umple and other modelling tools. We show that Umple has a set of component features comparable to commercial modelling tools, but is the most complete, particularly with regard to code generation, among the open source tools.
+> Component-based development enforces separation of concern to improve reusability and maintainability. In this paper, we show how we extended Umple (https://try.umple.org) to support component-based development. The development of components, ports, and connectors is enabled using easy-to-comprehend keywords. Development is supported in both textual and visual representations. The design pattern followed in our implementation is the active object pattern. We show a comparison between Umple and other modelling tools. We show that Umple has a set of component features comparable to commercial modelling tools, but is the most complete, particularly with regard to code generation, among the open source tools.
 
 > https://www.researchgate.net/publication/299578861_Umple_as_a_component-based_language_for_the_development_of_real-time_and_embedded_applications
 
@@ -152,7 +152,7 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 > Traits, as sets of behaviors, can provide a good mechanism for reusability. However, they are limited in important ways and are not present in widely used program- ming and modeling languages and hence are not readily available for use by mainstream developers. In this paper, we add UML associations and other modeling concepts to traits and apply them to Java and C++ through model-driven development. We also extend traits with required interfaces so dependencies at the semantics level become part of their usage, rather than simple syntactic capture. All this is accom- plished in Umple, a textual modeling language based upon UML that allows adding programming constructs to the model. We applied the work to two case studies. The results show that we can promote traits to the modeling level along with the improvement in flexibility and reusability.
 
-> http://dx.doi.org/10.1007/s10270-015-0505-x
+> https://dx.doi.org/10.1007/s10270-015-0505-x
 
   * **C102. Aljamaan, H. Lethbridge T.C., Garzon, M. (2015) “UmpleRun: a Dynamic Analysis Tool for Textually Modeled State Machines using Umple”, EXE 2015, CEUR, to appear**
 
@@ -160,7 +160,7 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 > In this paper, we present a tool named UmpleRun that allows modelers to run the textually specified state machines under analysis with an execution scenario to validate the model's dynamic behavior. In addition, trace specification will output execution traces that contain model construct links. This will permit analysis of behavior at the model level.
 
-> http://ceur-ws.org/Vol-1560/paper3.pdf
+> https://ceur-ws.org/Vol-1560/paper3.pdf
 
 
   * **C101. Aljamaan, H., Lethbridge T.C. (2015) “MOTL: a Textual Language for Trace Specification of State Machines and Associations”, Cascon 2015, ACM**
@@ -180,7 +180,7 @@ Contributions — A systematic approach to encode state machines with and-cross 
 > https://www.researchgate.net/publication/275523088_Umple_A_Framework_for_Model_Driven_Development_of_Object-Oriented_Systems
 
 
-  * **C96, Abdelzad, V., Aljamaan, H., Adesina, O., Garzon, M., Lethbridge, T., (2014) “A Model-Driven Solution for Financial Data Representation Expressed in FIXML”, Proc, Transformation Tool Contest 2014, York, UK, CEUR http://ceur-ws.org/Vol-1305/paper15.pdf**
+  * **C96, Abdelzad, V., Aljamaan, H., Adesina, O., Garzon, M., Lethbridge, T., (2014) “A Model-Driven Solution for Financial Data Representation Expressed in FIXML”, Proc, Transformation Tool Contest 2014, York, UK, CEUR https://ceur-ws.org/Vol-1305/paper15.pdf**
 
 > #### Abstract
 
@@ -193,9 +193,9 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 > #### Abstract
 
-> We demonstrate the Umple technology, which allows software de- velopers to blend abstract models, including class-, state- and composite struc- ture diagrams textually into their Java, C++ or PhP code. Umple is targeted at developers who prefer textual programming but also want additional abstractions in order to simplify their software and improve its quality. Umple devel- opment has involved over 60 people, mostly at Canadian and US universities, and is used to develop itself. Several systems have been umplified – converted into Umple – thus raising their abstraction and reducing code volume. The accompanying video can be found at http://youtu.be/xD-zTpB_zyQ
+> We demonstrate the Umple technology, which allows software de- velopers to blend abstract models, including class-, state- and composite struc- ture diagrams textually into their Java, C++ or PhP code. Umple is targeted at developers who prefer textual programming but also want additional abstractions in order to simplify their software and improve its quality. Umple devel- opment has involved over 60 people, mostly at Canadian and US universities, and is used to develop itself. Several systems have been umplified – converted into Umple – thus raising their abstraction and reducing code volume. The accompanying video can be found at https://youtu.be/xD-zTpB_zyQ
 
-> http://ceur-ws.org/Vol-1255/paper6.pdf
+> https://ceur-ws.org/Vol-1255/paper6.pdf
 
 
   * **C93. Garzon, M., Lethbridge, T.C., Aljamaan, H., and Badreddin, O. (2014) “Reverse Engineering of Object-Oriented Code into Umple using an Incremental and Rule-Based Approach”, Cascon 2014, ACM, 91-105**
@@ -212,43 +212,43 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 > Umple is a model-oriented programming technology designed to teach modeling while at the same time being practical for industrial application. In this paper we discuss six principles we followed in order to ensure Umple can be effective as a learning resource: being highly usable, facilitating incremental learning, providing an experience of positive reinforcement in learners, convincing learners about the value of the material, broadening learning opportunities, and being inexpensive.
 
-> http://www.site.uottawa.ca/~tcl/papers/TeachingModelingUsingUmplePrinciples-Lethbridge-CSEET2014.pdf
+> https://www.site.uottawa.ca/~tcl/papers/TeachingModelingUsingUmplePrinciples-Lethbridge-CSEET2014.pdf
 
-  * **C90 [Badreddin, O.](http://www.OmarBadreddin.com), Lethbridge, T.C., Forward, A. (2014), “Investigation and Evaluation of UML Action Languages”, MODELSWARD 2014, Portugal**
+  * **C90 [Badreddin, O.](https://www.OmarBadreddin.com), Lethbridge, T.C., Forward, A. (2014), “Investigation and Evaluation of UML Action Languages”, MODELSWARD 2014, Portugal**
 
 > #### Abstract
 
 > We analyze the current direction of UML Action Language development and provide a classification of the proposed action language structure and statements. We also present a functioning implementation of an action language and discuss our platform for experimenting with Action Language based systems. We propose a novel approach that adopts a bottom-up technique to defining an action language. This approach embeds the action language into a textual environment that includes the UML modeling elements. Unlike current action languages that typically address class diagrams only, our proposal includes class and state machine modeling abstractions as part of the action language. We tackle the problem of modeling-in-text not by introducing yet another programming language, but instead by providing an increased level of abstraction to existing high level programming languages. Both, a textual representation of the model and its visual view represent the same underlying model but from different vantage points.
 
-> http://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-InvestigationEvaluationUMLActionLanguages-BadreddinLethbridgeForward.pdf
+> https://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-InvestigationEvaluationUMLActionLanguages-BadreddinLethbridgeForward.pdf
 
 
 
-  * **C89. [Badreddin, O.](http://www.OmarBadreddin.com), Lethbridge, T.C. and Forward, A. (2014), “A Novel Approach to Versioning and Merging Model and Code Uniformly”, MODELSWARD 2014, Portugal.**
+  * **C89. [Badreddin, O.](https://www.OmarBadreddin.com), Lethbridge, T.C. and Forward, A. (2014), “A Novel Approach to Versioning and Merging Model and Code Uniformly”, MODELSWARD 2014, Portugal.**
 
 > #### Abstract
 
 > Model Driven Architecture (MDA) advocates the use of models, rather than code, as the main development artifact. Yet model versioning and merging tools still lag in capabilities, ease of use and adoption relative to source code versioning and merging tools. This forces many teams to avoid model-based collaboration and concurrent model modifications. In this paper, we highlight the main challenges behind the relatively small adoption of model merging approaches. We present a novel model-based programming technology that addresses many of those challenges. The approach treats code and models uniformly, effectively enabling modelers to version and merge models using existing text-based technologies.
 
-> http://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-NovelApproachVersioningMergingModelCodeUniformly-BadreddinLethbridgeForward.pdf
+> https://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-NovelApproachVersioningMergingModelCodeUniformly-BadreddinLethbridgeForward.pdf
 
 
-  * **C88. [Badreddin, O.](http://www.OmarBadreddin.com), Lethbridge, T.C., Forward, A., Elasaar, M. Aljamaan, H, Garzon, M. (2014), “Enhanced Code Generation from UML Composite State Machines”, MODELSWARD 2013, Portugal.**
+  * **C88. [Badreddin, O.](https://www.OmarBadreddin.com), Lethbridge, T.C., Forward, A., Elasaar, M. Aljamaan, H, Garzon, M. (2014), “Enhanced Code Generation from UML Composite State Machines”, MODELSWARD 2013, Portugal.**
 
 > #### Abstract
 
 > UML modelling tools provide poor support for composite state machine code generation. Generated code is typically complex and large, especially for composite state machines. Existing approaches either do not handle this case at all or handle it by flattening the composite state machine into a simple one with a combi- natorial explosion of states, and excessive generated code. This paper presents a new approach that trans- forms a composite state machine into an equivalent set of simple state machines before code generation. This avoids the combinatorial explosion and leads to more concise and scalable generated code. We imple- ment our approach in Umple. We report on a case study, comparing our approach to others in terms of code size and scalability.
 
-> http://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-EnhancedCodeGenerationUMLCompositeStateMachines-BadreddinEtAl.pdf
+> https://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-EnhancedCodeGenerationUMLCompositeStateMachines-BadreddinEtAl.pdf
 
 
-  * **C87. [Badreddin, O.](http://www.OmarBadreddin.com), Forward, A., and Lethbridge, T.C. (2014), “A Test-Driven Approach for Developing Software Languages”, MODELSWARD 2014, Portugal**
+  * **C87. [Badreddin, O.](https://www.OmarBadreddin.com), Forward, A., and Lethbridge, T.C. (2014), “A Test-Driven Approach for Developing Software Languages”, MODELSWARD 2014, Portugal**
 
 > #### Abstract
 
 > Test-Driven Development (TDD) is the practice of attempting to use the software you intend to write, before you write it. The premise is straightforward, but the specifics of applying it in different domains can be complex. In this paper, we provide aTDD approach for language development. The essence is to apply TDD at each of four levels of language processing, hence we call our approach Multi-Level TDD, or MLTDD. MLTDD can be applied to programming languages, preprocessors, domain specific languages, and transformation engines. MLTDD was used to build Umple, a model-oriented programming language available for Java, Ruby, and PHP. We present two case studies where this approach was implemented to develop two other domain specific languages.
 
-> http://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-TestDrivenApproachSoftwareLanguages-BadreddinForwardLethbridge.pdf
+> https://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-TestDrivenApproachSoftwareLanguages-BadreddinForwardLethbridge.pdf
 
   * **C86. Aljamaan, H., Lethbridge, T.C., [Badreddin, O.](http://www.OmarBadreddin.com), Guest, G., and Forward, A. (2014), “Specifying Trace Directives for UML Attributes and State Machines”, MODELSWARD 2014, Portugal.**
 
@@ -256,17 +256,17 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 > Developers using model driven development (MDD) to develop systems lack the ability to specify traces that operate at the model level. This results in specification of traces at the generated code level. In this paper, we are proposing trace directives that operate at the model level to specify the tracing of UML attributes and state machines. Trace directives are implemented as part of the Umple textual modeling language, thus these directives can be expressed in a textual form. Trace code will be injected into system source code that corresponds to trace directives specified at the model level.
 
-> http://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-SpecifyingTraceDirectivesforUMLAttributesandStateMachines-AljamaanEtAl.pdf
+> https://www.site.uottawa.ca/~tcl/papers/Modelsward2014/Modelsward2014-SpecifyingTraceDirectivesforUMLAttributesandStateMachines-AljamaanEtAl.pdf
 
 
 
   * **C85. Lethbridge, T.C. (2013) “Key Properties for Comparing Modeling Languages and Tools: Usability, Completeness and Scalability”, Comparing Modeling Approaches 2013, Miami, FL, CEUR**
 
-> http://ceur-ws.org/Vol-1076/paper3.pdf
+> https://ceur-ws.org/Vol-1076/paper3.pdf
 
   * **C84. Mussbacher, G. Alam, O., Alhaj, M., Ali, S., Amalio, N., Barn, B., Braek, R., Clark, T., Combarnale, B., Cysneiros, L., Fatima, U., France, R., Georg, G., Horkoff, J., Kienzle, J., Leite, J., Lethbridge, T.C., Luckley, M., Moreira, A., Mutz, F., Oliveira, A., Petriu, D., Schöttle, M., Troup, L and Werneck, V. (2013) “Assessing composition in modeling approaches”, CMA, ACM,**
 
-> http://dx.doi.org/10.1145/2459031.2459032
+> https://dx.doi.org/10.1145/2459031.2459032
 
 
 
@@ -277,7 +277,7 @@ Contributions — A systematic approach to encode state machines with and-cross 
 
 > UML classes involve three key elements: attributes, associations, and methods. Current object-oriented languages, like Java, do not provide a distinction between attributes and associations. Tools that generate code from associations currently provide little support for the rich semantics available to modellers such as enforcing multiplicity constraints or maintaining referential integrity. In this paper, we introduce a syntax for describing associations using a model-oriented language called Umple. We show source code from existing code-generation tools and highlight how the issues above are not adequately addressed. We outline code generation patterns currently available in Umple that resolve these difficulties and address the issues of multiplicity constraints and referential integrity.
 
-> http://dx.doi.org/10.1007/978-3-319-00948-3_3
+> https://dx.doi.org/10.1007/978-3-319-00948-3_3
 
 
 
@@ -289,7 +289,7 @@ Contributions — A systematic approach to encode state machines with and-cross 
 > Implementing UML attributes directly in an object-oriented language may not appear to be complex since these languages already define member variables. The distinction arises when considering the differences between modelling a class and implementing it in the underlying programming language. Member variables can represent not only attributes, but also association ends and internal data including counters, caching, or sharing of local data. There is also a need when modeling to specify attribute characteristics such as being unique, immutable, or subject to lazy instantiation. In this paper we present an analysis of the modeling characteristics of attributes from first principles and investigate how attributes are handled in several open-source systems. We also look at how code is generated by various UML tools. We present our own Umple language along with its code generation patterns for attributes, using Java as the target language.
 
 
-> http://dx.doi.org/10.1007/978-3-319-00948-3_9
+> https://dx.doi.org/10.1007/978-3-319-00948-3_9
 
 
 
