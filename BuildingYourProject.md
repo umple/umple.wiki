@@ -1,3 +1,3 @@
 # Building Your Project
 
-This page is obsolete. See [Cheatsheet]
+This page is obsolete. See [[Cheatsheet]]
