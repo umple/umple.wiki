@@ -8,7 +8,7 @@ See also a [sequential list of steps to follow](Development-Style) when contribu
 
 And read the [user manual](http://manual.umple.org) and learn about the [Architecture](Architecture) of Umple before attempting to contribute.
 
-You will want to read the [instructions for downloading the command line and Eclipse versions of Umple](http://dl.umple.org), as well as reading [instructions to get set up to develop.](DevelopmentSetUp)
+You will want to read the [instructions for downloading the command line and Eclipse versions of Umple](https://umple.org/dl), as well as reading [instructions to get set up to develop.](DevelopmentSetUp)
 
 
 # Best Practices
@@ -26,13 +26,13 @@ You will want to read the [instructions for downloading the command line and Ecl
 
 **E5. Document your code.** in particular, use proper comment blocks at the beginning of each file, informative comments where necessary in the body, and Readme.txt files in directories.
 
-**E6. Update the [user manual](http://cruise.site.uottawa.ca/umple/GettingStarted.html) and the [architecture document](Architecture) as you make changes**
+**E6. Update the [user manual](https://manual.umple.org) and the [architecture document](Architecture) as you make changes**
 
 **E7. Add appropriate entries to this Wiki as you need to record important knowledge.** Make sure you properly categorize the wiki entries to keep the wiki organized.
 
 **E8. Use the [umple-dev mailing list](https://groups.google.com/forum/#!forum/umple-dev) for discussion of all changes.**
 
-**E9. Use proper [issue tracking](http://bugs.umple.org).** This includes categorizing all issues properly, closing them out when done, and opening issues or assigning them to yourself before making any changes.
+**E9. Use proper [issue tracking](https://umple.org/bugs).** This includes categorizing all issues properly, closing them out when done, and opening issues or assigning them to yourself before making any changes.
 
 **E10. Seek code reviews of pull requests, and review the work of others.**
 
