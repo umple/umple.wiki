@@ -1,7 +1,7 @@
 # Introduction
 Here you will find information to guide you in installing the Umple Eclipse Plug-in, in order to develop systems using Umple.
 
-Eclipse is not the only way to use Umple. You can also use [Umple Online](http://try.umple.org) or a plain text editor and a [command-line version of Umple](http://cruise.site.uottawa.ca/umpleonline/download_eclipse_umple_plugin.html). However using the Eclipse editor will enable you to make fewer errors (because you will have syntax assist) and to compile large, complex Umple systems. The Eclipse-based Umple Editor does not yet, however have a graphical UML editor for Umple; for that capability, you will have to use  [Umple Online](http://try.umple.org)
+Eclipse is not the only way to use Umple. You can also use [Umple Online](https://try.umple.org) or a plain text editor and a [command-line version of Umple](https:/umple.org/dl). However using the Eclipse editor will enable you to make fewer errors (because you will have syntax assist) and to compile large, complex Umple systems. The Eclipse-based Umple Editor does not yet, however have a graphical UML editor for Umple; for that capability, you will have to use  [Umple Online](https://try.umple.org)
 
 
 ## Step 0: Prerequisite: Java
@@ -14,7 +14,7 @@ It is recommended that regardless of what version of Java you currently have, yo
 
 ## Step 1: Downloading and running correct version of Eclipse
 
-NOTE: It is possible to develop with Umple without Eclipse, and to do everything from the command line. If you want to do that, you can visit http://dl.umple.org and download only the command line compiler.
+NOTE: It is possible to develop with Umple without Eclipse, and to do everything from the command line. If you want to do that, you can visit https://umple.org/dl and download only the command line compiler.
 
 To set up Eclipse for Umple, download, install and run the latest  version of Eclipse with **modelling tools**  from [http://eclipse.org/downloads/](https://tracker.iplocation.net/hrst/).
 
@@ -72,7 +72,7 @@ This option to install Umple allows you to _automatically_ get Umple updates int
 
   * Now, in the contextual menu of the new project select 'Import...'
 
-  * Pick a source of Umple files from the dialog that appears. For example, if you want to pick them from the file system, use 'General' and 'File System' then browse to a directory and pick the directory. If you do not have any Umple files yet created, you can make one and call it Test.ump, and put the code "class X{}" inside it. There are many examples of Umple at http://examples.umple.org
+  * Pick a source of Umple files from the dialog that appears. For example, if you want to pick them from the file system, use 'General' and 'File System' then browse to a directory and pick the directory. If you do not have any Umple files yet created, you can make one and call it Test.ump, and put the code "class X{}" inside it. There are many examples of Umple at https://umple.org/examples
 
   * To edit Umple files, select a file and double-click, or choose Open With / Umple Editor. If you see a prompt 'Do you want to add the Xtext nature to the project' then indicate 'yes'.
 
@@ -87,7 +87,7 @@ If you want to contribute changes to Umple you would now want to look at page [D
 
 ## Problems?
 
-If you have problems, consult the [Umple user manual](http://manual.umple.org) and [other pages in this wiki](http://wiki.umple.org). You should also consult the [list of issues](http://bugs.umple.org) to see if you have encountered a known problem. If all else fails, send a message to the [Umple Help mailing list](http://groups.google.com/group/umple-help).
+If you have problems, consult the [Umple user manual](https://manual.umple.org) and [other pages in this wiki](https://umple.org/wiki). You should also consult the [list of issues](https://umple.org/bugs) to see if you have encountered a known problem. If all else fails, send a message to the [Umple Help mailing list](http://groups.google.com/group/umple-help).
 
 ## Manual Installation
 ### Step 2 (Alternative) Manually installing the needed components for Umple
