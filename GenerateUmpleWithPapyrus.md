@@ -9,7 +9,7 @@ We have two ways to use generate the Umple model with the Papyrus project.
 
 ## 1. Use Command Line Tools to generate the Umple file from the Papyrus project.
 
-### 1.1 Download the `umple.jar` file from https://dl.umple.org or use homebrew to install an Umple compiler if you are using Mac or Linux
+### 1.1 Download the `umple.jar` file from https://umple.org/dl or use homebrew to install an Umple compiler if you are using Mac or Linux
 
 ### 1.2 Obtain the testing Papyrus project.
 
