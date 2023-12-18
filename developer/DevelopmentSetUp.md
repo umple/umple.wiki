@@ -10,7 +10,7 @@ This page discusses the technical setup. You will also need to [understand the p
 
 You need to ensure that on your machine (Windows, Mac or Linux) you have the following installed. Make sure you look at the tips below for each operating system if you need to install these.
 
- * Java 11 or later (all users need this even if they are just using Umple, and not developing it)
+ * Java 11 or later (all users need this even if they are just using Umple, and not developing it). Java 17 LTS is recommended. Java 19 and onwards may cause problems, so avoid for now.
  * Apache Ant (needed for building by default, although we are moving towards Gradle)
  * Ruby (needed for tests of Umple-generated Ruby to pass)
  * Python 3 (needed for tests of that language to pass; must be installed as command python not python3)
@@ -29,7 +29,11 @@ This will run through simple steps for installing the prerequisites for developm
 
 1. Install [Chocolatey](https://chocolatey.org/) if you do not have it.
 
-1. Install JDK11 or later if not already installed. This can be Oracle jdk or openjdk using choco
+1. Install JDK11 or later if not already installed (JDK 17 recommended). This can be Oracle jdk or openjdk using choco such as
+
+   ```powershell
+   choco install oracle17jdk
+   ```
   
 1. Run the following scripts in an **Administrative** PowerShell (each should be run individually):
 
@@ -40,9 +44,14 @@ This will run through simple steps for installing the prerequisites for developm
     choco install python 
     ``` 
 
+    You may need to run the refreshenv command to ensure your current shell has the latest path after doing installations.
+
     Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby Umple is known to work on --version=2.0.0 and --version=2.2.3 For Php Umple is known to work on --version=5.5.26 and --version=5.5.34 --version=5.6.17
- 
+
     You will be asked to "accept running of scripts," agree.
+
+    If you later run into problems with php deprecation messages, then edit the php.ini file installed by the above. You can find out where it is on Mac/Linux using php -r "phpinfo();" | grep php.ini . Edit theline near 484 that sets error_reporting, so it has error_reporting = E_ALL & ~E_DEPRECATED
+ 
 
 1. Adjust your environment variables (chocolatey may have done some of these for you already):
   1. Add the following to your `PATH` variable: 
@@ -118,17 +127,19 @@ git clone https://github.com/umple/umple.git
 
 ## Step 2c. Do a series of command-line builds as follows:
 
-Run the following in the 'build' directory in the trunk
+If you put dev-tools (Mac/Linux) or dev-tools-windows (Windows) in your path, then you will have certain shortcut commands available; these are mentioned in the stps below. See the Readme files of those directories for more information.
+
+Run the following in the 'build' directory
 
   * Run: `ant -Dmyenv=local bootstrap`, this installs Ivy and Ant contrib. This is only required once ever (however, it is idempotent and causes no problems with more invocations). This should take a minute.
 
-  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- this gets the Umple compiler used to compile Umple itself, which is obtained from the most recent successful push to git and built by http://cc.umple.org, and stored at http://dl.umple.org . You only need to do this the first time you compile, and then to grab the latest release. This should take about 1.5 minutes on a fast machine.
+  * Run `ant -Dmyenv=local -f build.umple.xml first-build` -- shortcut command: fbumple -- this gets the Umple compiler used to compile Umple itself, which is obtained from the most recent successful push to git and built by http://cc.umple.org, and stored at http://dl.umple.org . You only need to do this the first time you compile, and then to grab the latest release. This should take about 1.5 minutes on a fast machine.
 
-  * Run `ant -Dmyenv=local` -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 6 and 10 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet). If the build takes excessive time, see the Troubleshooting section below.
+  * Run `ant -Dmyenv=local` -- shortcut command: bumple -- This is called a 'full build' and uses the compiler you most previously downloaded. From now on, you normally just do this when you want to compile and test fully. This will take between 6 and 10 minutes depending on the power of your machine (and could take longer as the number of tests in Umple increases). It is also possible to do simpler compiles. See the [CheatSheet](cheatSheet). If the build takes excessive time, see the Troubleshooting section below.
 
 If this fails trying to load "junit" what may be actually missing is ant-junit.jar. Probably only an issue not building under eclipse.
 
-If you intend to set up a local version of Umple Online: run `ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline` -- This will copy the required jars into your local version of Umple Online.
+If you intend to set up a local version of Umple Online: run `ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline` -- shortcut commend: pumple -- This will copy the required jars into your local version of Umple Online.
 
 On Windows replace 'local' above with 'wlocal', so
 
@@ -146,7 +157,7 @@ Note for Windows users: If you recieve an error relating to a missing file named
 
 ## Step 2e: Getting going with development
 
-You might want to add the 'dev-tools' directory to your path, to give you access to certain commands.
+As mentioned above,  might want to add the 'dev-tools' or 'dev-tools-windows' directory to your path, to give you access to certain commands.
 
 Before digging into an issue, it would be best to at least skim the information about Umple [Architecture](Architecture) and particularly [UmpleArchitectureTestingView](UmpleArchitectureTestingView)
 
@@ -156,9 +167,9 @@ Once you have got your environment set up, you can create create pull requests t
 
 If you want to do development using command line tools, you are now done. But if you want to use Eclipse, then continue).
 
-## Step 3: Setting up Eclipse (Optional)
+## Step 3: Setting up Eclipse (Optional ... only for those seriously using Eclipse)
 
-Ignore this section if you don't want to use Eclipse initially.
+Ignore this section if you don't want to use Eclipse initially. Note that Umple can also be used on VS-Code.
 
 ## Step 3a. Set up to run Umple in Eclipse
 
