@@ -9,7 +9,7 @@ Put the .ump file in the /dist folder in umple directory. In the dist folder, ru
 In my dist folder, I would run the command `java -jar ./umple-1.32.1.6535.66c005ced.jar Test.ump`.
 3. Generate Python file from Umple file: look through the Python code that has been generated. If Python code has not been generated, it means that there is an error with generating the Python file. (Note: just because a Python file is created, does not mean it is correct. You should always test the Python code).  
 To generate the python file of the umple file, run `java -jar ./umple-1.32.1.6535.66c005ced.jar Test.ump -g python`. It is exactly the same as the command for generating Java but you are adding "-g python" to the end.
-4. Create a python equivalent of the Java file: Write a Python equivalent of a Java file generated from Umple that has the correct features to be generated so that you know what you need to change for the Python generated file.
+4. Create a Python equivalent of the Java file: Write a Python equivalent of a Java file generated from Umple that has the correct features to be generated so that you know what you need to change for the Python generated file.
 
 ## Commands
 
@@ -28,3 +28,5 @@ TXL commands:
 ## TXL
 TXL is the programming language used for translating Java to Python. Visit the TXL homepage: [https://www.txl.ca/](https://www.txl.ca/) for documentation, tutorials, and downloads. The umple\UmpleToPython\txl directory is where all the TXL grammar and rules used for translating Java to Python in Umple. In this folder, you have the umpleJavaToPython.ctxl file (ctxl file) which is updated everytime you do a full build or a quick build in umple.
 **IMPORTANT:** To have the updated TXL, copy the ctxl file from umple\UmpleToPython\txl and replace the ctxl file in umple\dist\txl (if you are generating Python in dist) and umple\umpleonline\scripts\txl (if you are generating Python in umpleonline)
+## Python Generator
+View [https://github.com/umple/umple/wiki/Working-on-the-Python-Generator](https://github.com/umple/umple/wiki/Working-on-the-Python-Generator). The Python generator is built on top of the Java generator, some additional files are made for modifying Python generation without affecting the Java generation. umple\UmpleToJava\UmpleTLTemplates\PythonDoActivities modifies the Python generation for active block and do activities.
