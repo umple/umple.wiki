@@ -11,6 +11,7 @@ In my dist folder, I would run the command `java -jar ./umple-1.32.1.6535.66c005
 To generate the python file of the umple file, run `java -jar ./umple-1.32.1.6535.66c005ced.jar Test.ump -g python`. It is exactly the same as the command for generating Java but you are adding "-g python" to the end.
 4. Create a Python equivalent of the Java file: Write a Python equivalent of a Java file generated from Umple that has the correct features to be generated so that you know what you need to change for the Python generated file.
 
+You can also set-up a local version of umple online and generate Python from there.
 ## Commands
 
 Commands for generating Java and Python files in umple/dist folder:
