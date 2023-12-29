@@ -30,3 +30,5 @@ TXL is the programming language used for translating Java to Python. Visit the T
 **IMPORTANT:** To have the updated TXL, copy the ctxl file from umple\UmpleToPython\txl and replace the ctxl file in umple\dist\txl (if you are generating Python in dist) and umple\umpleonline\scripts\txl (if you are generating Python in umpleonline)
 ## Python Generator
 View [https://github.com/umple/umple/wiki/Working-on-the-Python-Generator](https://github.com/umple/umple/wiki/Working-on-the-Python-Generator). The Python generator is built on top of the Java generator, some additional files are made for modifying Python generation without affecting the Java generation. umple\UmpleToJava\UmpleTLTemplates\PythonDoActivities modifies the Python generation for active block and do activities.
+## Implementation Tests
+Implementation tests are created for generating Python in umple\cruise.umple\test\cruise\umple\implementation\py and umple\cruise.umple\test\cruise\umple\statemachine\implementation\py (statemachine tests). Here you can have the test suites for Python generation.
