@@ -1,7 +1,7 @@
 # T43 Python Concurrency and Timing from Umple Documentation
 ## Steps for generating Python from Umple
 The approach for any of the features we are working on in the Umple Python generator.
-Based on the current features we have set up and working at Umple. We follow the following steps to develop and test TXL:
+Based on the current features we have set up and working at Umple. We follow the following steps to develop and test Python generation:
 1. Create Umple file: Create an Umple file with the features that you want to translate into Python.  
 Create an .ump file. You can find umple examples on [https://cruise.umple.org/umpleonline/](https://cruise.umple.org/umpleonline/) and [https://cruise.umple.org/umple/GettingStarted.html](https://cruise.umple.org/umple/GettingStarted.html). You can also use umple files that are used for implementation tests at umple\cruise.umple\test\cruise\umple\implementation.
 2. Generate Java file from Umple file: look through the Java code that has been generated from the Umple file.  
