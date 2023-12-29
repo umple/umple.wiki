@@ -42,4 +42,4 @@ Some of the features that still need to be worked on in the state machine are:
 
 The synchronized keyword has some incomplete use-cases that are preventing it from being deployed (see [issue #2071](https://github.com/umple/umple/issues/2071)).
 
-- If possible, rework the <TXL UGM> tag (wrapper allows for Python code to not be translated by TXL) in Java.Grm so that it doesn't have to wrap around the whole code block in a method. This would make working on the Python generation for state machines much easier.
+- If possible, rework the "TXL UGM" tag (wrapper allows for Python code to not be translated by TXL) in Java.Grm so that it doesn't have to wrap around the whole code block in a method. This would make working on the Python generation for state machines much easier.
