@@ -10,7 +10,7 @@
 
 ## Team members and their roles
 
-Patrik: SCRUM Master, Developer
+Patrik: Meeting Leader, Developer
 <br/>
 Hajira: QA, Developer
 <br/>
@@ -31,22 +31,25 @@ Utibe: Architect, Developer
 
 ## Expected/anticipated architecture
 
-- Testing: JUnit testing
+- Testing: Implementation tests
 - Languages/Tools/Frameworks: TXL
-- Architecture: Similar to UmpleToJava Structure, still need to study more*
-- IDEs: Eclipse or VSCode
+- Architecture: Similar to UmpleToJava structure except with TXL. PythonGenerator to generate the code, TXL to translate Java to Python.
+- IDEs: VSCode
 
 ## Anticipated risks
 
-- Introducing new dependencies or tool versions that are not compatible with the current repository
+- Introducing new dependencies or tool versions that are not compatible with the current repository.
+- Many edge cases that are not anticipated for because the Java code is not converted over perfectly.
 
 ## Legal and social issues
 
-- Pending..
+- No legal or social issues.
 
 ## Initial plans for first release, tool setup, etc
 
-- Most members have completed installing the software tools and the repository, just struggling to get Umple up and running so far.
+- Most members set-up umple and do backend testing in the dist directory.
+- Hajira has umple online set up on her Mac laptop.
+- Implementation test results are viewed in dist/qa. 
 
 ## Logistics
 - Sprint Lengths: 2 Weeks
