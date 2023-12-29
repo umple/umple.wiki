@@ -49,3 +49,15 @@ Naming convention for branches:
 - went over progress for each note in pull request, note B and F done, A and F may need further discussion, C and D are still working on
 ## October 10
 - Have testing for time.sleep() and discussed more testing.
+## November
+- Modified Python generator to allow for Python keyword on methods
+- Added imports for Thread and time
+- created seperate files for python do activities
+## December (before presentation)
+- finished up do activities and active block
+- finished up implementation tests
+- prepared umple files for final demo
+## December (after presentation)
+- finished up synchronized (except for some use cases)
+- debugged python comments and updated the implementation tests with comments
+- updated and cleaned up documentation
