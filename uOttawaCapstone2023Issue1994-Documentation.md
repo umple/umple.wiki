@@ -7,7 +7,7 @@ Create an .ump file. You can find umple examples on [https://cruise.umple.org/um
 2. Generate Java file from Umple file: look through the Java code that has been generated from the Umple file.  
 Put the .ump file in the /dist folder in umple directory. In the dist folder, run the command `java -jar ./umple.jar umplefile.ump` where "umple.jar" is the umple jar file generated when you build umple and "umple.ump" is the name of the Umple file you want to generate the java of.
 In my dist folder, I would run the command `java -jar ./umple-1.32.1.6535.66c005ced.jar Test.ump`.
-3. Generate Python file from Umple file: look through the Python code that has been generated. If Python code has not been generated, it means that there is an error with generating the Python file. (Note: just because some Java code is translated, does not mean it is correct).  
+3. Generate Python file from Umple file: look through the Python code that has been generated. If Python code has not been generated, it means that there is an error with generating the Python file. (Note: just because a Python file is created, does not mean it is correct you should test the Python code).  
 To generate the python file of the umple file, run `java -jar ./umple-1.32.1.6535.66c005ced.jar Test.ump -g python`. It is exactly the same as the command for generating Java but you are adding "-g python" to the end.
 4. Create a python equivalent of the Java file: Write a Python equivalent of a Java file generated from Umple that has the correct features to be generated so that you know what you need to change for the Python generated file.
 
