@@ -1,5 +1,5 @@
 # T43 Python Concurrency and Timing from Umple Documentation
-## Steps for developing TXL translations
+## Steps for generating Python from Umple
 The approach for any of the features we are working on in the Umple Python generator.
 Based on the current features we have set up and working at Umple. We follow the following steps to develop and test TXL:
 1. Create Umple file: Create an Umple file with the features that you want to translate into Python.  
