@@ -31,4 +31,12 @@ TXL is the programming language used for translating Java to Python. Visit the T
 ## Python Generator
 View [https://github.com/umple/umple/wiki/Working-on-the-Python-Generator](https://github.com/umple/umple/wiki/Working-on-the-Python-Generator). The Python generator is built on top of the Java generator, some additional files are made for modifying Python generation without affecting the Java generation. umple\UmpleToJava\UmpleTLTemplates\PythonDoActivities modifies the Python generation for active block and do activities.
 ## Implementation Tests
-Implementation tests are unit tests created for Python generation in umple\cruise.umple\test\cruise\umple\implementation\py and umple\cruise.umple\test\cruise\umple\statemachine\implementation\py (statemachine tests). Here you can have the test suites for Python generation. If you make any changes to the backend, you can run a quick build then run the tumple command (`ant -f build.umple.xml template.test`). You can see the result of the implementation tests in umple\dist\qa\cruise.umple.
+Implementation tests are unit tests created for Python generation in umple\cruise.umple\test\cruise\umple\implementation\py and umple\cruise.umple\test\cruise\umple\statemachine\implementation\py (statemachine tests). Here you can have the test suites for Python generation. If you make any changes to the backend, you can run a quick build then run the tumple command (`ant -f build.umple.xml template.test`). You can see the results of the implementation tests in umple\dist\qa\cruise.umple.
+## Next Steps
+As of December 2023, there are a lot of ignored tests in the PythonStateMachineTest test suite (located in umple\cruise.umple\test\cruise\umple\statemachine\implementation\py).
+Some of the features that still need to be worked on in the state machine are:
+- entry and exit actions
+- auto transition
+- queued sm (synchronized)
+- pooled keyword
+The synchronized keyword has some incomplete use-cases that are preventing it from being deployed (see [issue #2071](https://github.com/umple/umple/issues/2071)).
