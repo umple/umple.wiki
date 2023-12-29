@@ -25,4 +25,6 @@ Commands for generating Java and Python files in umple/dist folder:
 TXL commands: 
 
     txl ./dist/Test.java ./UmpleToPython/txl/umpleJavaToPython.txl
-## Diagrams
+## TXL
+TXL is the programming language used for translating Java to Python. Visit the TXL homepage: [https://www.txl.ca/](https://www.txl.ca/) for documentation, tutorials, and downloads. The umple\UmpleToPython\txl directory is where all the TXL grammar and rules used for translating Java to Python in Umple. In this folder, you have the umpleJavaToPython.ctxl file (ctxl file) which is updated everytime you do a full build or a quick build in umple.
+**IMPORTANT:** To have the updated TXL, copy the ctxl file from umple\UmpleToPython\txl and replace the ctxl file in umple\dist\txl (if you are generating Python in dist) and umple\umpleonline\scripts\txl (if you are generating Python in umpleonline)
