@@ -49,6 +49,9 @@ Naming convention for branches:
 - went over progress for each note in pull request, note B and F done, A and F may need further discussion, C and D are still working on
 ## October 10
 - Have testing for time.sleep() and discussed more testing.
+## October 22 - 28
+- Figured out issues with our generating Python code process
+- Figure out how to set up our implementation tests for statemachines
 ## November
 - Modified Python generator to allow for Python keyword on methods
 - Added imports for Thread and time
