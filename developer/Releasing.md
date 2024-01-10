@@ -117,12 +117,13 @@ Releases of Umple must be discussed and agreed to by project leaders. Generally 
 
 At the following: (follow the links from http://code.umple.org
 
-  * The Umple mailing lists (umple and umple-dev on Google groups, plus the cruise list). Inform developers that they ought to run a first-build.
+  * The Umple mailing lists (umple and umple-dev on Google groups, plus the cruise list). Inform developers that they ought to run a first-build.  umple@googlegroups.com and umple-dev@googlegroups.com
   * Umple's wikipedia page (change the release number and link to the github release to point to the new release)
-  * Facebook main Umple page (Tim Lethbridge has access to the page, and can grant others access)
+  * Facebook main Umple page (Tim Lethbridge has access to the page, and can grant others access). https://www.facebook.com/umple.org
+  * X/Twitter https://twitter.com/UmpleOrg
   * OpenHub - formerly Ohloh https://www.openhub.net/p/Umple
   * The Free Software Foundation. https://directory.fsf.org/wiki/Umple#tab=Overview
-  * The wikipedia page of UML modeling tools
+  * The wikipedia page of UML modeling tools https://en.wikipedia.org/wiki/List_of_Unified_Modeling_Language_tools and https://en.wikipedia.org/wiki/Comparison_of_code_generation_tools
 
 The following are no longer updated
   * Freecode
