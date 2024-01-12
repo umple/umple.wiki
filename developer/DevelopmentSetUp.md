@@ -8,7 +8,7 @@ This page discusses the technical setup. You will also need to [understand the p
 
 ## Step 1: Set up and install prerequisites needed for building Umple
 
-You need to ensure that on your machine (Windows, Mac or Linux) you have the following installed. Make sure you look at the tips below for each operating system if you need to install these.
+You need to ensure that on your machine (Windows, Mac or Linux) you have the following installed. Make sure you look at the tips below for each operating system if you need to install these. (Do install these yet ... read on and install following the instructions for your platform further down).
 
  * Java 11 or later (all users need this even if they are just using Umple, and not developing it). Java 17 LTS is recommended. Java 19 and onwards may cause problems, so avoid for now.
  * Apache Ant (needed for building by default, although we are moving towards Gradle)
