@@ -14,4 +14,4 @@ Failed in setting up local UmpleOnline service on Windows after reading and goin
 
 ### January 12, 2024
 
-Got assigned issue "Synchronized" keyword translation from Java to Python is incomplete #2071", started searching on fields related to synchronization function in Python, separately tested and validated feasible solution to solve the problem in test file.
+Got assigned issue ["Synchronized" keyword translation from Java to Python is incomplete #2071](https://github.com/umple/umple/issues/2071), started searching on fields related to synchronization function in Python, separately tested and validated feasible solution to solve the problem in test file.
