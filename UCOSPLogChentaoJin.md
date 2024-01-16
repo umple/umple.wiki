@@ -1,0 +1,17 @@
+Each UCOSP participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
+
+Please record entries in reverse chronological order
+
+# Log Entries
+
+## Date
+
+### January 15, 2024
+
+Failed in setting up local UmpleOnline service on Windows after reading and going through setup instructions 3 times, had a problem running setup.sh file to run docker containers, have asked for TA who also works on Windows.
+![image](https://github.com/umple/umple/assets/90648021/82e40312-ea8b-4863-b800-d7c016bf173d)
+
+
+### January 12, 2024
+
+Got assigned issue "Synchronized" keyword translation from Java to Python is incomplete #2071", started searching on fields related to synchronization function in Python, separately tested and validated feasible solution to solve the problem in test file.
