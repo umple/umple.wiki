@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### January 26, 2024
+Succeed in launching local PHP umple online server, assigned myself [ocument diagram options in UmpleOnline and Gv generation #1885](https://github.com/umple/umple/issues/1885)
+
 ### January 15, 2024
 
 Failed in setting up local UmpleOnline service on Windows after reading and going through setup instructions 3 times, had a problem running setup.sh file to run docker containers, have asked TA who also works on Windows for help. I will validate other configurations with TA to troubleshoot the reason for failing to launch the service.
