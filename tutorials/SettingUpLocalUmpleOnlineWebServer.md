@@ -293,7 +293,13 @@ The ump directory is where umpleonline stores files it is working on. You need t
 
 ### Step 3b.6: You may need to restart your web server
 
-On MAC OS X:
+On MAC OS X if using homebrews apache
+
+```
+  brew services restart httpd 
+```
+
+Or else
 
 ```
   sudo /usr/sbin/apachectl restart  
