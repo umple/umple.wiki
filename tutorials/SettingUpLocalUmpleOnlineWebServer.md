@@ -1,5 +1,7 @@
 # Setting up a local installation of UmpleOnline
 
+Make sure you have completed the steps for [[DevelopmentSetUp]] before moving on to setting up UmpleOnline.
+
 This page tells you how to create a local UmpleOnline web server.  There are two approaches to setting things up.  The longer process (step 3b) configures Apache on your machine and runs through a /etc/hosts mapping so that you can run off of port 80 (the default for websites), where your web server will always be running, even after rebooting.  The easier approach (step 3a) is to simply use the PHP built-in web server.
 
 The following instructions are easiest if you are running MacOS or Linux. If you are running Windows, refer also to [this page](https://github.com/umple/umple/wiki/SettingUpLocalUmpleOnlineWebServerWindows).
@@ -40,11 +42,17 @@ Use apt or choco or brew, e.g.
    brew install graphviz
 ```
 
-## Step 2d Install yuicommpressor (which is needed by step 2e below). 
+## Step 2d1 Install yuicommpressor (which is needed by step 2e below). 
 
 Use apt or choco or brew, e.g.
 ```
   brew install yuicompressor 
+```
+
+## Step 2d2 Install typescript (tsc) if not installed already on your computer. This is used in the UmpleCollaborationServer subsystem. 
+
+```
+  npm install typescript --save-dev
 ```
 
 ## Step 2e (repeated after every local build as needed): Give UmpleOnline access to your changes
