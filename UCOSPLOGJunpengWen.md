@@ -4,5 +4,10 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### January 26, 2024
+
+### January 19, 2024
+At the second CSI4900 Umple project meeting, I discussed the difficulties encountered while setting up the development environment. Professor Lethbridge provided essential guidance, helping to resolve these setup challenges. This support was instrumental in enabling me to move forward with the project. Additionally, in this meeting, Yongquan Long and I decided to focus our efforts on the C++ component of Umple, a choice that aligns with our skills and interests. 
+
 ### January 12, 2024
 At our first CSI4900 Umple project meeting, we were introduced to Umple's key aspects. We learned how it integrates model-driven development with programming, allowing UML elements to be embedded directly in code. We also explored Umple's syntax, model-to-code generation, and UmpleOnline as its primary development environment, understanding its role in simplifying and enhancing software development. This session laid the foundational understanding of Umple for our project work.
