@@ -1,0 +1,13 @@
+Each UCOSP participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
+
+***
+# Log Entries
+
+## January 26, 2024
+The work was centred on enhancing the C++ "Hello World" example in our Umple project (issue #1797), with a focus on showcasing Umple's capabilities in this language. I also embarked on learning CMake, recognizing its importance for the development and testing phases of our C++ code in Umple.
+
+## January 19, 2024
+In our project meeting, under the guidance of Professor Lethbridge, my teammate Junpeng and I have decided to dive deeper into the C++ aspects of Umple, which play to our strengths and interests. During this time, I also engaged in a thorough analysis of Umple's architecture, uncovering new perspectives and trying to understand from a C++ viewpoint.
+
+## January 12, 2024
+Our inaugural CSI4900 Umple project meeting introduced me to the fundamental components of Umple. I learned about its unique approach of integrating model-driven development with traditional programming, which involves incorporating UML elements directly into code. My exploration went beyond the basics, delving into Umple's syntax and its model-to-code transformation capabilities, with a keen interest in UmpleOnline, its primary development platform. We discussed the initial challenges in setting up our development environment.
