@@ -6,6 +6,13 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### February 4, 2024
+Debugged Java execution code for Windows development environment. Pushed to new branches and initialized a merge request.
+Create a new issue [Develop Python execution #2093](https://github.com/umple/umple/issues/2093)
+
+### February 2, 2024
+Mofidied Java execution code, and wrote auto script to make it available on the Windows development environment. Pushed to new branches and initialized a merge request.
+
 ### January 26, 2024
 Succeed in launching local PHP umple online server, assigned myself [ocument diagram options in UmpleOnline and Gv generation #1885](https://github.com/umple/umple/issues/1885)
 
