@@ -1,6 +1,14 @@
 # Introduction
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
+## Issue Resolved - #2081 Part 1
+**2024-02-02**
+
+Previously, UmpleOnline's Graphviz diagrams supported user interactions primarily through right-click context menus. While functional, this interaction model did not fully align with common user interface practices, potentially limiting user engagement and efficiency.
+
+To address this, we introduced double-click event handling for both class and state diagram elements. This enhancement allows users to access the same context menus available via right-click with a more intuitive double-click action. The implementation involved adding dblclick event listeners to diagram elements, configured to trigger the same actions as their contextmenu counterparts.
+
+The addition of double-click functionality streamlines diagram interactions, offering an alternative that may be more aligned with users' expectations from other applications and environments. It represents a step forward in making UmpleOnline's diagramming tools more accessible and user-friendly.
 
 ## Issue Resolved - #1906
 ### 2024-01-25
