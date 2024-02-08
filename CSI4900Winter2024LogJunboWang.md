@@ -4,6 +4,13 @@ Each CSI 4900 participant is asked to log all the steps they take as they make p
 ## February 2 - 8, 2024
 Explored more on the "Node.js HTTP Pipelining Denial of Service" vulnerability. I found that it is caused by the HTTP server in Node.js 0.10.x before 0.10.21 and 0.8.x before 0.8.26 allows remote attackers to cause a denial of service (memory and CPU consumption) by sending a large number of pipelined requests without reading the response. The common solution is update the Node.js version.
 
+![thumbnail_Screenshot 2024-01-25 124406](https://github.com/umple/umple/assets/113720531/4025d70b-0aa7-43e7-8066-ab4a5078cc2b)
+
+In addition, I have a meeting with group member Yongquan Long and Junpeng Wen, and I agreed to give them assistance on the C++ generator feature. I have set up the code relate to C++ generator on my machine and start to test on it.
+
+I'm also planning to pick some issues in the Umple repository to work with. Some options:\
+"Improvements to UmpleOnline E and G mode buttons and switching #1955"\
+"Yuml Class Diagram in UmpleOnline sticks as the first one generated in the session #1895" 
 ## January 30 - February 2, 2024
 Unfortunately, I had a bad flu during these days, so there are not much work done. And I have to be absent from the group meeting on February 2.
 
