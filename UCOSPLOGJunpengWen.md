@@ -4,6 +4,12 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### February 7, 2024
+This week, we focused on resolving the issue of redundant main functions. We embarked on developing a solution that entailed removing unnecessary main functions while preserving the appropriate ones. This task demanded thoroughly examining and modifying the Umple template used for generating C++ code. We also dedicated efforts to updating and incorporating essential libraries to complement these changes. This was done to improve the efficiency and clarity of our codebase. The primary goal of these endeavours was to enhance the reliability and effectiveness of our Umple code generator, especially when applied to various C++ examples.
+
+### February 3, 2024
+Our exploration into Umple's code generation process intensified, especially regarding the criteria for generating the main function. This was pivotal in pinpointing the root cause of the duplicate main functions in our project's output, as highlighted in issue #1797 ("Hello World" example). In a productive session with Ahmed Husseini Orabi, and with his expert guidance, we meticulously dissected the generated C++ code. Our focus was to discern the specific factors triggering these redundant main functions. This required a deep dive into Umple's logic for main function creation, differentiating between essential and extraneous instances.
+
 ### January 26, 2024
 I focused on fixing the "Hello World" example in C++ for our Umple project (issue #1797), aiming to ensure its functionality as a reliable example of Umple's C++ capabilities. This involves reviewing, diagnosing, and resolving the example's issues. Additionally, learning CMake is integral to our work for building and testing Umple's C++ code
 
