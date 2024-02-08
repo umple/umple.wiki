@@ -11,3 +11,9 @@ In our project meeting, under the guidance of Professor Lethbridge, my teammate 
 
 ## January 12, 2024
 Our inaugural CSI4900 Umple project meeting introduced me to the fundamental components of Umple. I learned about its unique approach of integrating model-driven development with traditional programming, which involves incorporating UML elements directly into code. My exploration went beyond the basics, delving into Umple's syntax and its model-to-code transformation capabilities, with a keen interest in UmpleOnline, its primary development platform. We discussed the initial challenges in setting up our development environment.
+
+##February 3, 2024
+We delved deeper into the mechanisms of Umple's code generation, particularly focusing on the conditions under which the main function is generated, which led to the discovery of redundant main functions in our project's output in issue #1797("Hello World" example). We had a meeting with Ahmed Husseini Orabi, and under the help form Dr Orabi after a thorough examination of the generated C++ code, We identified the specific triggers causing these redundancies. This involved analyzing the conditions under which Umple decides to generate a main function and distinguishing between necessary and superfluous instances. 
+
+##February 7, 2024
+This week, to address the problem, We try to implement a solution that involves removing the extraneous main functions and ensuring that only the correct main function is generated. This required a detailed review of the Umple template responsible for C++ code generation and making the necessary adjustments to its logic. Additionally, We try to update and include the required libraries to support the changes, enhancing the overall efficiency and cleanliness of our codebase. Our efforts were geared towards ensuring the robustness of our Umple code generator, particularly in its application to different C++ examples.
