@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### February 12, 2024
+Modified compiler.php for Python execution, the new implement was not accepted, will undo some changes and implement in another way which professor specified.
+
 ### February 9, 2024
 Developed Python execution on nodejs server and docker container, python and java code can be executed based on correct request. Working on python code generation.
 
