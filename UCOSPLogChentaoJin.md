@@ -5,6 +5,8 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+### February 12, 2024
+Modified Main_Code.ump, compiler.php, and codeExecution server for Python execution, the python execution is working after rebuilding the jar file.
 
 ### February 12, 2024
 Modified compiler.php for Python execution, the new implement was not accepted, will undo some changes and implement in another way which professor specified.
