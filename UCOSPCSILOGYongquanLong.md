@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 ***
 # Log Entries
 
+## February 16, 2024
+This week, we have successfully implemented the "Hello World" example in C++. On Tuesday, we engaged in a productive meeting with Ahmed Husseini Orabi. During our discussion, Ahmed provided us with valuable guidance and support as we transitioned into the next phase of our project. Our objective now is to adapt more Java examples from Umple online into C++ code, and additionally, we'll be diligent in rectifying any syntax errors in the source code.
+
 ## February 7, 2024
 This week, to address the problem, We try to implement a solution that involves removing the extraneous main functions and ensuring that only the correct main function is generated. This required a detailed review of the Umple template responsible for C++ code generation and making the necessary adjustments to its logic. Additionally, We try to update and include the required libraries to support the changes, enhancing the overall efficiency and cleanliness of our codebase. Our efforts were geared towards ensuring the robustness of our Umple code generator, particularly in its application to different C++ examples.
 
