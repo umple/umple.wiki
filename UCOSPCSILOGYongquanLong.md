@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 ***
 # Log Entries
 
+## February 25, 2024
+Our team continued working on resolving the issues identified in the code. Building upon our previous efforts of modifying compiled time errors and adding the main method, we encountered problems with the example generator in the association Umple code. And today during our meeting with Dr. Ahmed Husseini Orabi, he provided us with a valuable approach based on the Nebula plugin to identify breakpoints in the code. We will now integrate this strategy into our debugging process to address the association Umple code issues effectively.
+
+## February 20, 2024
+Throughout the week, our focus remained on translating Umple examples into C++ code. However, we encountered runtime errors in several examples during this process. As a result, our primary goal shifted to identifying and resolving these errors through rigorous debugging and thorough code analysis. In tackling these challenges, we sought guidance from Ahmed, and he suggested we to use Eclipse to modified the run-time process.
+
 ## February 16, 2024
 This week, we have successfully implemented the "Hello World" example in C++. On Tuesday, we engaged in a productive meeting with Ahmed Husseini Orabi. During our discussion, Ahmed provided us with valuable guidance and support as we transitioned into the next phase of our project. Our objective now is to adapt more Java examples from Umple online into C++ code, and additionally, we'll be diligent in rectifying any syntax errors in the source code.
 
