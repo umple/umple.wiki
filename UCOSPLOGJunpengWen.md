@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### February 20, 2024
-we continued to translate Umple examples into C++ code. During this process, we encountered runtime errors in the examples. Our main objective shifted to identifying and resolving these errors through rigorous debugging and thorough analysis of the code. Additionally, we consulted with Ahmed for guidance in troubleshooting some of these challenges. 
+We continued to translate Umple examples into C++ code. During this process, we encountered runtime errors in the examples. Our main objective shifted to identifying and resolving these errors through rigorous debugging and thorough analysis of the code. Additionally, we consulted with Ahmed for guidance in troubleshooting some of these challenges. 
 
 ### February 16, 2024
 This week following our successful implementation of the "Hello World" example in C++, we had a meeting with Ahmed Husseini Orabi(the previous developer for realtime C++) on Tuesday. During the meeting, Ahmed provided guidance and support for our next project phase, which involves converting Java examples from Umple online to C++ code.
