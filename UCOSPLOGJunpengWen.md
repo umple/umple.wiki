@@ -4,11 +4,14 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### February 25, 2024
+our team focused on addressing the runtime issues in our C++ code conversions from Umple. We previously modified compile-time errors and added the main method. However, we faced challenges with the association Umple code in the example generator. In our Sunday meeting with Dr. Ahmed, he suggested using the Nebula plugin to locate breakpoints in our code. This new approach will enhance our debugging efforts, helping us effectively tackle the association Umple code challenges.
+
 ### February 20, 2024
-We continued to translate Umple examples into C++ code. During this process, we encountered runtime errors in the examples. Our main objective shifted to identifying and resolving these errors through rigorous debugging and thorough analysis of the code. Additionally, we consulted with Ahmed for guidance in troubleshooting some of these challenges. 
+Our work involved continuing the conversion of Umple examples into C++. This phase was marked by encountering runtime errors in the examples. Seeking advice from Dr.Ahmed, we were guided to use Eclipse to modify the run-time process. Our focus shifted to a detailed debugging process and comprehensive analysis of the code to identify and resolve these runtime errors.
 
 ### February 16, 2024
-This week following our successful implementation of the "Hello World" example in C++, we had a meeting with Ahmed Husseini Orabi(the previous developer for realtime C++) on Tuesday. During the meeting, Ahmed provided guidance and support for our next project phase, which involves converting Java examples from Umple online to C++ code.
+This week following our successful implementation of the "Hello World" example in C++, we had a meeting with Dr.Ahmed Husseini Orabi(the previous developer for realtime C++) on Tuesday. During the meeting, Dr.Ahmed provided guidance and support for our next project phase, which involves converting Java examples from Umple online to C++ code.
 
 ### February 7, 2024
 This week, we focused on resolving the issue of redundant main functions. We embarked on developing a solution that entailed removing unnecessary main functions while preserving the appropriate ones. This task demanded thoroughly examining and modifying the Umple template used for generating C++ code. We also dedicated efforts to updating and incorporating essential libraries to complement these changes. This was done to improve the efficiency and clarity of our codebase. The primary goal of these endeavours was to enhance the reliability and effectiveness of our Umple code generator, especially when applied to various C++ examples.
