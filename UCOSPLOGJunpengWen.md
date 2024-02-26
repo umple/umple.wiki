@@ -5,7 +5,7 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ### February 25, 2024
-our team focused on addressing the runtime issues in our C++ code conversions from Umple. We previously modified compile-time errors and added the main method. However, we faced challenges with the association Umple code in the example generator. In our Sunday meeting with Dr. Ahmed, he suggested using the Nebula plugin to locate breakpoints in our code. This new approach will enhance our debugging efforts, helping us effectively tackle the association Umple code challenges.
+Our team focused on addressing the runtime issues in our C++ code conversions from Umple. We previously modified compile-time errors and added the main method. However, we faced challenges with the association Umple code in the example generator. In our Sunday meeting with Dr. Ahmed, he suggested using the Nebula plugin to locate breakpoints in our code. This new approach will enhance our debugging efforts, helping us effectively tackle the association Umple code challenges.
 
 ### February 20, 2024
 Our work involved continuing the conversion of Umple examples into C++. This phase was marked by encountering runtime errors in the examples. Seeking advice from Dr.Ahmed, we were guided to use Eclipse to modify the run-time process. Our focus shifted to a detailed debugging process and comprehensive analysis of the code to identify and resolve these runtime errors.
