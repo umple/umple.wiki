@@ -1,6 +1,13 @@
 # Introduction
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
+### Issue Resolved - #2081 Part 2
+2024-02-16
+
+ Originally, attribute modifications were limited to operations available through the attribute context menus, which did not account for all user interaction patterns observed in modern UI/UX practices.
+
+To enhance this, I have implemented functionality that allows users to modify attribute types directly from the diagram interface. This was achieved by extending the existing double-click event handling to include attribute elements within class diagrams. Now, when an attribute is clicked, g a dropdown menu allow users select operation for the attribute.
+
 ## Issue Resolved - #2081 Part 1
 **2024-02-02**
 
