@@ -1,6 +1,25 @@
 Each CSI 4900 participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
 
 # Log Entries
+## March 1, 2024
+My report on the security issues is very close to finish, I just need to add a little more details...
+
+## February 28 - 29, 2024
+I figured out to use npm to analyse the dependencies for me, which end with the following result.
+
+![2024-02-29 182123](https://github.com/umple/umple/assets/113720531/21a228ca-ab72-4c77-9404-0127772324ef)
+
+Fortunately, it showed me a way to remove the vm2 package completely, by updating several packages that are dependent to it. After doing that, I rebuild the project successfully, and the functionalities are running normally. This should fix the security alerts #28 and #29 - vm2 Sandbox Escape vulnerability. So I opened a pull request #2104 to commit this.
+
+## February 19 - 23, 2024
+This is the reading week, I got time to explore further on the security alerts that I got before. After looking through the alert’s description, I found that all these alerts are cause by the vulnerability in the particular version of the corresponding packages. It seems that they can be fixed easily by upgrade the package version, but it is more complicated than that. In fact, all these alerts have a specific reason that cannot be upgraded, I talk about these reasons in detail in my report.
+
+In order to solve this problem, I tried to look through the package-lock.json to figure out the dependencies by myself, but then I realize that this is difficult, the dependencies are just too complicated. So the progress is kind stuck here.
+
+
+## February 9 - 16, 2024
+This week is really busy for me due to 4 consecutive midterms and few assignments to do. So I didn't get time to make progress on the project.
+
 ## February 2 - 8, 2024
 Explored more on the "Node.js HTTP Pipelining Denial of Service" vulnerability. I found that it is caused by the HTTP server in Node.js 0.10.x before 0.10.21 and 0.8.x before 0.8.26 allows remote attackers to cause a denial of service (memory and CPU consumption) by sending a large number of pipelined requests without reading the response. The common solution is update the Node.js version.
 
@@ -10,7 +29,8 @@ In addition, I have a meeting with group member Yongquan Long and Junpeng Wen, a
 
 I'm also planning to pick some issues in the Umple repository to work with. Some options:\
 "Improvements to UmpleOnline E and G mode buttons and switching #1955"\
-"Yuml Class Diagram in UmpleOnline sticks as the first one generated in the session #1895" 
+"Yuml Class Diagram in UmpleOnline sticks as the first one generated in the session #1895"
+
 ## January 30 - February 2, 2024
 Unfortunately, I had a bad flu during these days, so there are not much work done. And I have to be absent from the group meeting on February 2.
 
