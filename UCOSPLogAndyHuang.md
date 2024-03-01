@@ -1,6 +1,13 @@
 # Introduction
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
+### Issue Resolved - #2081 Part 3
+### 2024-02-29
+
+Following recent updates to UmpleOnline's Graphviz diagrams enhancing class and state interactions, I have further improved usability by focusing on transitions within state diagrams. Previously, modifying transitions can not be done using diagram.
+
+this update introduces a context menu for transitions, accessible with a simple click. This menu allows users to quickly change the event name, destination state, or delete the transition directly within the diagram. 
+
 ### Issue Resolved - #2081 Part 2
 2024-02-16
 
