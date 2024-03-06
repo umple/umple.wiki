@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### March 4, 2024
+Our team received instructions from Professor Lethbridge for last week's meeting to update the "Hello World" examples. This task required us to rename the HelloWorldExamples1py.ump file to HelloWorldExamples1pyAndCpp.ump and ensure the 0102HelloWorld.txt file correctly referenced this newly named file. Additionally, Professor Lethbridge directed us to update the Eclipse Umple Plugin. Following our discussion with Dr. Ahmed Husseini Orabi, we encountered challenges related to Gradle. We communicated these issues to the Professor, who clarified that our problems were not with Gradle, as it was functioning correctly in other environments. 
+
 ### February 25, 2024
 Our team focused on addressing the runtime issues in our C++ code conversions from Umple. We previously modified compile-time errors and added the main method. However, we faced challenges with the association Umple code in the example generator. In our Sunday meeting with Dr. Ahmed, he suggested using the Nebula plugin to locate breakpoints in our code. This new approach will enhance our debugging efforts, helping us effectively tackle the association Umple code challenges.
 
