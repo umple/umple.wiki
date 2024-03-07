@@ -3,7 +3,7 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 ***
 # Log Entries
 
-## March 1, 2024
+## March 3, 2024
 In our last meeting, Professor Lethbridge assigned us the task of updating the "Hello World" examples and making updates to the Eclipse Umple Plugin. After consulting with Dr. Ahmed Husseini Orabi, we faced some issues related to Gradle configuration. Upon discussing these challenges with Professor Lethbridge, it was clarified that the difficulties we experienced were not due to Gradle itself, which was confirmed to be operating correctly in other setups. Still working on executing the Master. ump file within the RTCpp.
 
 ## February 25, 2024
