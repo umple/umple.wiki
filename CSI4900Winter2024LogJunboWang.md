@@ -1,8 +1,19 @@
 Each CSI 4900 participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
 
 # Log Entries
+## March 10 - 11, 2024
+I am working on the Ecore issue now...
+
+## March 7, 2024
+I have finished my report on the security issues that I solved, it contains the full steps and details of my work. In addition, there still is one security alert left, which is "node-static and @nubosoftware/node-static vulnerable to Directory Traversal #16". I left this because I failed to find a possible solution for it. The package node-static does not have any newer version that fix its vulnerability, and it is also not possible to remove this package from the project.
+
+## March 4 - 5, 2024
+To solve the security alerts #25 and #26, I followed the similar process as before. However, it seems that there is no safe way to upgrade the package this time, the solution requires the upgrade on the major version of a package, which may cause some potential problems. In order to make sure it is safe to upgrade, I did a full test on the functionalities of the system. In the end, I conclude that there is no problems to upgrade this package, so I opened a pull request #2108 to commit this.
+
+![2024-02-29 193309](https://github.com/umple/umple/assets/113720531/5911c16d-eaa7-4f31-9c74-2dd018dab7c6)
+
 ## March 1, 2024
-My report on the security issues is very close to finish, I just need to add a little more details...
+In the group meeting, I was assigned a new issue, which is "Enums Not Generated Correctly in Ecore #2101". And I will start to work on this after wrap up my security issues.
 
 ## February 28 - 29, 2024
 I figured out to use npm to analyse the dependencies for me, which end with the following result.
