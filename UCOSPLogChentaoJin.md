@@ -5,14 +5,16 @@ Please record entries in reverse chronological order
 # Log Entries
 
 ## Date
+
+### March 8, 2024
+Modified main umple code to write system process information to log file and inspected the process of compiling java umple code.
+
 ### March 1, 2024
 Push the solution for the "generated python execution result remains error", working on new feature which points the user to the correct line of the input .ump file when a compilation error or and execution error occurs.
 
-## Date
 ### February 24, 2024
 Debugged the "generated python execution result remains error" by modifying the Main_Code.ump, the bug was solved, but still inspecting related problems and finding a more scalable solution.
 
-## Date
 ### February 18, 2024
 Modified Main_Code.ump, compiler.php, and codeExecution server for Python execution, the python execution is working after rebuilding the jar file.
 
