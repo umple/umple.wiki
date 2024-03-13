@@ -1,6 +1,21 @@
 # Introduction
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
+### In Progress: Association Editing Enhancements in UmpleOnline
+### 2024-03-12
+Im currently working on a  update for association within class diagrams. This upcoming feature aims to make editing associations as intuitive as adjusting classes and transitions. With the new functionality, users will be able to:Alter Multiplicities,Edit Role Names,Delete Associations
+
+### Enhancements to Transition Editing in UmpleOnline
+### 2024-03-09
+I expanded the interactive capabilities of state diagrams with a new context menu for transitions. 
+
+The menu introduces the following functionalities:
+
+Change Event Name: Streamlines the process of renaming transition events.
+Change or Add Guard: Facilitates the editing or addition of guards, with the option to remove them entirely by clearing the input.
+Change or Add Transition Action: Allows users to modify or add actions associated with transitions, providing the flexibility to remove actions by leaving the input blank.
+Change Destination State: Enables easy redirection of transitions to different states.
+
 ### Issue Resolved - #2081 Part 3
 ### 2024-02-29
 
