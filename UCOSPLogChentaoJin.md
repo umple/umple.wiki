@@ -6,6 +6,9 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### March 15, 2024
+Successfully compile Python umple code and generate error msg to log file
+
 ### March 8, 2024
 Modified main umple code to write system process information to log file and inspected the process of compiling java umple code.
 
