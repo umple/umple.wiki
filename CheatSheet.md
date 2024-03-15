@@ -78,11 +78,14 @@ ant -f build.umple.xml packageDocs
 ```
 Gradle: `./gradlew packageDocs`
 
-To update your local copy of umpleonline , run the following. This is dev-tools script [pumple](https://github.com/umple/umple/blob/master/dev-tools/pumple)
+To update the umplesync.jar file in your local copy of umpleonline that is used to compile code, run the following. This is the main code executed by the dev-tools script [pumple](https://github.com/umple/umple/blob/master/dev-tools/pumple)
 
 ```
 ant -DshouldPackageUmpleOnline=true -f build.umple.xml umpleSelf compile packageMainJar packageUmpleonline
 ```
+
+If on a Mac or Linux, it is highly recommended that you run the pumple script rather than the ant command because in addition to updating umpleync.jar, pumple also also quits any existing umplesync.jar that is running ... if the existing one is not quit, then UmpleOnline will continue to send compilation requests to the in-memory JVM running the OLD umplesync.jar.
+
 Gradle: `./gradlew packageUmpleonline`
 
 ## Run Tests for a Particular class
