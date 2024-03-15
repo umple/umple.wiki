@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### March 11, 2024
+Professor Timothy Lethbridge guided the updating of the Eclipse Umple Plugin, suggesting the need for an independent branch to redo the process. As for the "Hello World" examples, we have completed the necessary corrections and are currently awaiting updates to the Python examples before proceeding. Additionally, we are focusing on addressing bugs in the C++ code generator.
+
 ### March 4, 2024
 Our team received instructions from Professor Lethbridge for last week's meeting to update the "Hello World" examples. This task required us to rename the HelloWorldExamples1py.ump file to HelloWorldExamples1pyAndCpp.ump and ensure the 0102HelloWorld.txt file correctly referenced this newly named file. Additionally, Professor Lethbridge directed us to update the Eclipse Umple Plugin. Following our discussion with Dr. Ahmed Husseini Orabi, we encountered challenges related to Gradle. We communicated these issues to the Professor, who clarified that our problems were not with Gradle, as it was functioning correctly in other environments. 
 
