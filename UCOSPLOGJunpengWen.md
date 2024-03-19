@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### March 19, 2024
+We've aligned the code's index with the current codebase and are conducting tests on the updated "Hello World" examples locally, with plans to submit a pull request. In the meantime, we're actively addressing bugs in the C++ code generator while awaiting further directions from Dr. Ahmed Husseini Orabi.
+
 ### March 11, 2024
 Professor Timothy Lethbridge guided the updating of the Eclipse Umple Plugin, suggesting the need for an independent branch to redo the process. As for the "Hello World" examples, we have completed the necessary corrections and are currently awaiting updates to the Python examples before proceeding. Additionally, we are focusing on addressing bugs in the C++ code generator.
 
