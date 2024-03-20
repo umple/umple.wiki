@@ -1,8 +1,14 @@
 Each CSI 4900 participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
 
 # Log Entries
-## March 10 - 11, 2024
-I am working on the Ecore issue now...
+## March 18 - 19, 2024
+I returned to the work on the Ecore issue. I made some changes on the original code to match the expected output, and this time UmpleOnline give me the correct output. I thought the issue is easy to solve since I already have the correct format of the output, and the full build is also successful. But soon I realized that it is not that simple, my code also need to pass the huge amount of test cases on the server to be prove as vaild. So I need to consider every possibilities to make sure the code is working, and I need a little more time to work on it.
+
+## March 15, 2024
+During the group meeting, I asked Prof. Lethbridge for help. He instructed me to go through the build process and tried to find the problem. After tried many possibilities, we figured out that I just need to run the scripts instead of manually enter the command on the console, which can ensure that my server is up to date. The problem is so tiny that I could never find it out by myself.
+
+## March 10 - 13, 2024
+I was working on the issue #2101 Enums Not Generated Correctly in Ecore, I successfully setup UmpleOnline in my own machine so I can test my code easily. I spent time on analyse the code structure and tried to make some simple changes in order to understand the code better. However, I found that when I modified the code, the change was not reflected on the UmpleOnline, therefore I cannot verify my changes correct or not. I have made multiple attempt to figure out what was wrong, including rebuild the server in another way, setup the whole project from the beginning, but the problem still exists.
 
 ## March 7, 2024
 I have finished my report on the security issues that I solved, it contains the full steps and details of my work. In addition, there still is one security alert left, which is "node-static and @nubosoftware/node-static vulnerable to Directory Traversal #16". I left this because I failed to find a possible solution for it. The package node-static does not have any newer version that fix its vulnerability, and it is also not possible to remove this package from the project.
@@ -26,7 +32,6 @@ Fortunately, it showed me a way to remove the vm2 package completely, by updatin
 This is the reading week, I got time to explore further on the security alerts that I got before. After looking through the alert’s description, I found that all these alerts are cause by the vulnerability in the particular version of the corresponding packages. It seems that they can be fixed easily by upgrade the package version, but it is more complicated than that. In fact, all these alerts have a specific reason that cannot be upgraded, I talk about these reasons in detail in my report.
 
 In order to solve this problem, I tried to look through the package-lock.json to figure out the dependencies by myself, but then I realize that this is difficult, the dependencies are just too complicated. So the progress is kind stuck here.
-
 
 ## February 9 - 16, 2024
 This week is really busy for me due to 4 consecutive midterms and few assignments to do. So I didn't get time to make progress on the project.
