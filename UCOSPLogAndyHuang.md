@@ -1,9 +1,16 @@
 # Introduction
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
-### In Progress: Association Editing Enhancements in UmpleOnline
-### 2024-03-12
-Im currently working on a  update for association within class diagrams. This upcoming feature aims to make editing associations as intuitive as adjusting classes and transitions. With the new functionality, users will be able to:Alter Multiplicities,Edit Role Names,Delete Associations
+### Enhancements to Association Management in UmpleOnline
+### 2024-03-19
+I've finished working on context menu for association elements within class diagrams. This update significantly improves the way associations are managed and edited directly from the diagrams.
+
+This context menu offers a suite of options for comprehensive association editing:
+
+Change Multiplicity: Users can now adjust the multiplicity at either end of an association directly from the diagram.
+Change or Add Role Name: Offers the flexibility to modify existing role names or add new ones, enhancing the semantic clarity of associations.
+Delete Association: simplifying diagram maintenance.
+
 
 ### Enhancements to Transition Editing in UmpleOnline
 ### 2024-03-09
