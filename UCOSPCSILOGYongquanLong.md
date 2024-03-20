@@ -3,6 +3,12 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 ***
 # Log Entries
 
+## March 19, 2024
+We adjusted the code's index to align with the existing codebase, and we're testing the updated "Hello World" examples on a local machine and plan to PR it. For the C++ code generator, we continue to fix bugs and still await further instructions from Dr.Ahmed Husseini Orabi.
+
+## March 11, 2024
+Under Professor Lethbridge's advice, we initiated a new branch for a thorough update of the Eclipse Umple Plugin. We've updated our "Hello World" examples and are waiting for the update of the Python generator so we can better proceed. Additionally, we're fixing bugs in the C++ code generator.
+
 ## March 3, 2024
 In our last meeting, Professor Lethbridge assigned us the task of updating the "Hello World" examples and making updates to the Eclipse Umple Plugin. After consulting with Dr. Ahmed Husseini Orabi, we faced some issues related to Gradle configuration. Upon discussing these challenges with Professor Lethbridge, it was clarified that the difficulties we experienced were not due to Gradle itself, which was confirmed to be operating correctly in other setups. Still working on executing the Master. ump file within the RTCpp.
 
