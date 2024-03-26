@@ -4,6 +4,9 @@ Please record entries in reverse chronological order
 
 # Log Entries
 
+### March 25, 2024
+We successfully submitted a pull request that Professor reviewed and subsequently merged. In the following meetings over the weekend and on Monday with Dr. Ahmed, we utilized IntelliJ under his guidance to debug the generator, specifically focusing on the C++ components. Our next steps involve tackling fixes for the association class to enhance our grasp of the C++ code generator and streamline the debugging process.
+
 ### March 19, 2024
 We've aligned the code's index with the current codebase and are conducting tests on the updated "Hello World" examples locally, with plans to submit a pull request. In the meantime, we're actively addressing bugs in the C++ code generator while awaiting further directions from Dr. Ahmed Husseini Orabi.
 
