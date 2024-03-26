@@ -3,6 +3,9 @@ Each UCOSP participant is asked to log all the steps they take as they make prog
 ***
 # Log Entries
 
+## March 25, 2024
+We submitted our pull request, which Professor Timothy Lethbridge reviewed and merged into the branch. Following that, we met with Dr. Ahmed over the weekend and today. With his assistance, we debugged the generator using IntelliJ, identified parts related to Cpp, and plan to next address fixes for the association class. This aimed at deepening our understanding of the C++ code generator and facilitating the debugging process for it.
+
 ## March 19, 2024
 We adjusted the code's index to align with the existing codebase, and we're testing the updated "Hello World" examples on a local machine and plan to PR it. For the C++ code generator, we continue to fix bugs and still await further instructions from Dr.Ahmed Husseini Orabi.
 
