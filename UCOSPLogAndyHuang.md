@@ -1,6 +1,10 @@
 # Introduction
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
+### Testing and debugging 
+### 2024-03-22
+notice some error for class diagram attribute menu, and transition menu, in the process of fixing them.
+
 ### Enhancements to Association Management in UmpleOnline
 ### 2024-03-19
 I've finished working on context menu for association elements within class diagrams. This update significantly improves the way associations are managed and edited directly from the diagrams.
