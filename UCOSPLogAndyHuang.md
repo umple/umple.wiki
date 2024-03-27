@@ -2,7 +2,7 @@
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
 ### Testing and debugging 
-### 2024-03-22
+### 2024-03-24
 notice some error for class diagram attribute menu, and transition menu, in the process of fixing them.
 
 ### Enhancements to Association Management in UmpleOnline
