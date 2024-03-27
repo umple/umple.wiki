@@ -1,6 +1,12 @@
 Each CSI 4900 participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
 
 # Log Entries
+## March 25 - 26, 2024
+I made new changes to the ecore generator, for now, the generator should be able to identify the "enum" keyword, however, it only works for one type of syntax. I have also add the new test case for this syntax, and make the commit to the PR #2116. I need to further polish the code to make it work for other scenarios.
+
+## March 22, 2024
+During the group meeting, I asked Prof. Lethbridge for further clarification of Ecore issue. We discovered that the two syntaxes in Umple for enums are not synonyms. The one that doesn't have the keyword 'enum' declares both the enum type and an attribute of that type. The one that does have the keyword enum just delcares the type. I will need to add new test cases for the case where the enum keyword is present.
+
 ## March 18 - 19, 2024
 I returned to the work on the Ecore issue. I made some changes on the original code to match the expected output, and this time UmpleOnline give me the correct output. I thought the issue is easy to solve since I already have the correct format of the output, and the full build is also successful. But soon I realized that it is not that simple, my code also need to pass the huge amount of test cases on the server to be prove as vaild. So I need to consider every possibilities to make sure the code is working, and I need a little more time to work on it.
 
