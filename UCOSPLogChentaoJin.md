@@ -7,6 +7,9 @@ Please record entries in reverse chronological order
 ## Date
 
 ### March 22, 2024
+Push the branch to test server for testing
+
+### March 22, 2024
 Installed dependencies on Linux virtual machine to test
 
 ### March 15, 2024
