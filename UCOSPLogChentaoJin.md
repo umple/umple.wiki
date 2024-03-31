@@ -7,7 +7,7 @@ Please record entries in reverse chronological order
 ## Date
 
 ### March 22, 2024
-Push the branch to test server for testing
+Push the branch to test server for testing, written python compilation error to file in Linux
 
 ### March 22, 2024
 Installed dependencies on Linux virtual machine to test
