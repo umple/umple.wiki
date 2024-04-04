@@ -1,6 +1,9 @@
 Each CSI 4900 participant is asked to log all the steps they take as they make progress through the semester. This includes difficulties they faced (getting set up, understanding how to model in Umple, using UmpleOnline, code that is difficult to figure out, and development tools that are hard to figure out, or don't seem to work properly). The more log entries added the more we can better get a grip on the usability issues with Umple, and the more we can help future new contributors come up to speed.
 
 # Log Entries
+## April 1, 2024
+During the meeting with Prof. Lethbridge, we found that my generated output didn't exactly match what Prof. wanted. I have to make further modification to the code. However, I'm afraid that I don't have much time to work on it this week, since multiple tasks to do from the other courses. I will try to get this done next week.
+
 ## March 25 - 26, 2024
 I made new changes to the ecore generator, for now, the generator should be able to identify the "enum" keyword, however, it only works for one type of syntax. I have also add the new test case for this syntax, and make the commit to the PR #2116. I need to further polish the code to make it work for other scenarios.
 
