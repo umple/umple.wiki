@@ -6,7 +6,10 @@ Please record entries in reverse chronological order
 
 ## Date
 
-### March 22, 2024
+### April 5, 2024
+Debugged umple.jar file for Python compilation, will keep debugging the Python compile error on server
+
+### March 29, 2024
 Push the branch to test server for testing, written python compilation error to file in Linux
 
 ### March 22, 2024
