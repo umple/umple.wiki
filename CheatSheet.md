@@ -90,6 +90,12 @@ Gradle: `./gradlew packageUmpleonline`
 
 ## Run Tests for a Particular class
 
+If you have not compiled your tests, either run a full build (if you have changed the compiler too), or run the following to compile just your tests. Do this every time you change a test.
+
+```
+ant -Dmyenv=local -f build.umple.xml compile
+```
+
 To just run a test class without compiling first (e.g. you have compiled, and now want to run a single test)
 ```
 ant -DshowJunitOutput=true -Djunit=UseGeneratorTest -Dmyenv=local -f build.umple.xml template.test
