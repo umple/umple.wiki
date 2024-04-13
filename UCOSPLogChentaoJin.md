@@ -6,17 +6,20 @@ Please record entries in reverse chronological order
 
 ## Date
 
+### April 12, 2024
+Solved Python compilation failure on server, added line transformation for Python file compilation error message.
+
 ### April 5, 2024
-Debugged umple.jar file for Python compilation, will keep debugging the Python compile error on server
+Debugged umple.jar file for Python compilation, and will keep debugging the Python compile error on the server.
 
 ### March 29, 2024
-Push the branch to test server for testing, written python compilation error to file in Linux
+Push the branch to the test server for testing, written python compilation error to file in Linux
 
 ### March 22, 2024
-Installed dependencies on Linux virtual machine to test
+Installed dependencies on a Linux virtual machine to test
 
 ### March 15, 2024
-Successfully compile Python umple code and generate error msg to log file
+Successfully compiled Python umple code and generated error msg to log file
 
 ### March 8, 2024
 Modified main umple code to write system process information to log file and inspected the process of compiling java umple code.
