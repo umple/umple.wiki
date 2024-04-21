@@ -1,6 +1,31 @@
 # Introduction
 I am Andy Huang, an undergraduate student at the University of Ottawa. This wiki page documents my progress and contributions to the Umple project during my CSI4900 project course.
 
+### Enhanced Keyboard and Input Handling in UmpleOnline
+### 2024-04-13
+* **Direct Application of Changes with Enter Key**: Users can now apply changes immediately by pressing the Enter key. This shortcut reduces the need for additional mouse clicks, speeding up the editing process within diagrams.
+* **Improved Visibility of Feedback Messages**: I have implemented contextual feedback messages which now appear in red next to the related input field. This enhancement helps users quickly identify and understand any issues or confirmations related to their actions.
+* **Escape Key Functionality for Operation Cancellation**: Added the ability to use the Escape key to cancel ongoing operations. This feature provides a straightforward method for users to revert changes if they change their mind mid-operation, aligning with common UI patterns.
+* **Enhanced Input Validation**: Invalid inputs are now explicitly rejected, and error messages are displayed immediately. This validation process helps prevent errors earlier and informs users about the nature of their input mistakes, ensuring a smoother experience.
+* **Fix for AgentsCommunicating Transition Issue**: Resolved a bug where transitions in the AgentsCommunicating scenario triggered incorrect behaviors. The fix ensures that transitions now correctly reflect the intended state changes, enhancing the reliability of the model simulation.
+* **Handling Complex Transitions**: For state diagrams involving complex transitions with multiple arrows, I have added a display message that alerts users when multiple transitions are selected. This feature helps in managing intricate state changes more effectively.
+
+### Modify test case
+### 2024-04-10
+
+* **Code Readability Improvements**: I have modify code to enhance readability and maintainability by remove empty line and add comments.
+*  **Test Case Modifications**: To align with the latest updates and functionalities, I have revised existing test cases, now it can passed the test when create pull request.
+
+### Further Enhancements to Diagram Interaction in UmpleOnline
+### 2024-04-02
+
+* **Message for  Association Classes**:  I have implemented a message that appears when a user tries to add a role name to one end of an association without a corresponding role name at the other end. The message, "To add a role name at this end, there must be a role name at the other end first," ensures users maintain necessary relationships clearly and correctly.
+* **Post-Edit Selection Highlighting**: I've added functionality to automatically select and highlight diagram elements such as transitions and associations after they are edited. This feature helps users visually track changes they have made by immediately drawing attention to the modified element. 
+
+### Testing and debugging 
+### 2024-03-28
+fix a JavaScript error that cause build failed. 
+
 ### Testing and debugging 
 ### 2024-03-24
 notice some error for class diagram attribute menu, and transition menu, in the process of fixing them.
