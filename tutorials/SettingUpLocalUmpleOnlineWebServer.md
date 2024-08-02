@@ -391,18 +391,18 @@ Continue at step 3.
 
 # Login credential saving error when trying to connect to a service on docker
 
-If you have this error when trying to log in to docker on macOS
+If you have this error when trying to log in to docker on macOS.
 
 ```
 Error saving credentials: error storing credentials - err: exit status 1, out: `Post "http://ipc/registry/credstore-updated": dial unix /var/root/Library/Containers/com.docker.docker/Data/backend.sock: connect: no such file or directory
 ```
-First, Open the docker configuration file located on:
+First, Open the docker configuration file located on.
 
 ```
 ~/.docker/config.json
 ```
 
-Second, you might want to change the "credsStore" value from desktop to osxkeychain
+Second, you might want to change the "credsStore" value from desktop to osxkeychain.
 
 ```
 {
@@ -415,7 +415,7 @@ Second, you might want to change the "credsStore" value from desktop to osxkeych
 }
 ```
 
-Third, log in with docker CLI using docker login:
+Third, log in with docker CLI using docker login.
 
 ```
 $ docker login
