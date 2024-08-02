@@ -389,6 +389,43 @@ Then verify that the lines below are present in apache2.conf and are not comment
 
 Continue at step 3.
 
+# Login credential saving error when trying to connect to a service on docker
+
+If you have this error when trying to log in to docker on macOS
+
+```
+Error saving credentials: error storing credentials - err: exit status 1, out: `Post "http://ipc/registry/credstore-updated": dial unix /var/root/Library/Containers/com.docker.docker/Data/backend.sock: connect: no such file or directory
+```
+First, Open the docker configuration file located on:
+
+```
+~/.docker/config.json
+```
+
+Second, you might want to change the "credsStore" value from desktop to osxkeychain
+
+```
+{
+    "auths": {
+        "https://index.docker.io/v1/": {}
+    },
+    "credsStore": "osxkeychain",
+    "experimental": "enabled",
+    "stackOrchestrator": "swarm"
+}
+```
+
+third, log in with docker CLI using docker login:
+
+```
+$ docker login
+Login with your Docker ID to push and pull images from Docker Hub. If you don't have a Docker ID, head over to https://hub.docker.com to create one.
+Username: username
+Password:
+Login Succeeded
+```
+
+
 # More help
 
 A good tutorial on setting up a local web server on Mac OS is here:
