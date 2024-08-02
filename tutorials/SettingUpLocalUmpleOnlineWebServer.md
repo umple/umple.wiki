@@ -396,7 +396,7 @@ If you have this error when trying to log in to docker on macOS.
 ```
 Error saving credentials: error storing credentials - err: exit status 1, out: `Post "http://ipc/registry/credstore-updated": dial unix /var/root/Library/Containers/com.docker.docker/Data/backend.sock: connect: no such file or directory
 ```
-First, Open the docker configuration file located on.
+First, open the docker configuration file located on.
 
 ```
 ~/.docker/config.json
