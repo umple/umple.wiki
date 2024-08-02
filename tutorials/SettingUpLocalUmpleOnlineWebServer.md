@@ -415,7 +415,7 @@ Second, you might want to change the "credsStore" value from desktop to osxkeych
 }
 ```
 
-third, log in with docker CLI using docker login:
+Third, log in with docker CLI using docker login:
 
 ```
 $ docker login
@@ -424,6 +424,7 @@ Username: username
 Password:
 Login Succeeded
 ```
+
 
 
 # More help
