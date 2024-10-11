@@ -92,6 +92,8 @@ Releases of Umple must be discussed and agreed to by project leaders. Generally 
 
   * Merge the pr
 
+  * First test the new release on the test server https://umple.org/test ... to do this on the server go to testumple, do git pull, then git checkout master, then bumplet, then pumplet
+
   * In the umple directory on the server go git pull 
 
   * Run bumple, pumple and dumple in the server to make the new version live
