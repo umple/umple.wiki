@@ -11,7 +11,11 @@
 * [Tutorials](Tutorials)
 * [Installing Eclipse plugin](InstallEclipsePlugin)
 
-## Developers
+## For developers using Umple to develop other software
+
+[Use the Umple user manual](https://manual.umple.org)
+
+## For Developers of Umple itself
 
 * [Developer Setup](DevelopmentSetUp)
 * [UmpleOnline Setup](SettingUpLocalUmpleOnlineWebServer)
