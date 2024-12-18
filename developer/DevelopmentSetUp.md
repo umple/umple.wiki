@@ -15,6 +15,7 @@ The instructions below will guide you to ensure that on your machine (Windows, M
  * Ruby (needed for tests of Umple-generated Ruby to pass)
  * Python 3 (needed for tests of Python to pass; must be installed as command python not python3)
  * Php 7 or 8 (needed for UmpleOnline and also for tests of Php)
+ * gcc and cmake (needed for the tests of C++ to pass)
  * TXL (currently requires special instructions, see below). Used to generate Python and for Python tests to pass.
 
 The following are not immediately needed, but would be needed for certain tasks
@@ -24,7 +25,7 @@ The following are not immediately needed, but would be needed for certain tasks
 
 If you have a choice, we suggest using Mac or Linux (Ubuntu recommended) as your platform as most developers find working with Umple using Unix commands easier than working with Windows.  
 
-### Windows Installation tips:
+### Windows Installation tips (Skip if working on Mac or Linux):
 
 This will run through simple steps for installing the prerequisites for development:
 
@@ -76,7 +77,7 @@ Java can be installed directly by downloading the latest jdk from Oracle. Php wa
     ```bash
     brew tap caskroom/cask
     brew update 
-    brew install php ant ruby python3
+    brew install php ant ruby python3 gcc cmake
     brew cask install java
     ```  
 
@@ -90,6 +91,8 @@ Note: You can also install Java directly from Oracle or openjdk. It is suggested
    ```
 
 4. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
+
+We have a cached version of TXL locked away for safety, so you can't access txl, then ask and we will get you the cached version.
 
 ### Linux
 
@@ -115,6 +118,8 @@ Note: The above will install the latest versions of ruby and php. It is possible
 
 ## Step 2b: Set up your Umple git repository
 
+  We suggest that on Mac or Linux this simply be a directory called 'umple' under your home directory, so do the git clone from your home directory. Or you could put it somewhere else and put a symlink in your home directory that points to the other location.
+
   Option 1: Command line download: Create a directory where you want the Umple code to reside, cd to that directory and check out the Umple code from the Github repository.  Make sure there is no space in the pathname. We suggest you issue the following command directly in your home directory, which would create a new directory called 'umple' there. You could install it elsewhere and make a symbolic link in your home directory called umple  to point to the installation location.
 ```
 git clone https://github.com/umple/umple.git
@@ -128,7 +133,7 @@ git clone https://github.com/umple/umple.git
 
 ## Step 2c. Do a series of command-line builds as follows:
 
-If you put dev-tools (Mac/Linux) or dev-tools-windows (Windows) in your path, then you will have certain shortcut commands available; these are mentioned in the stps below. See the Readme files of those directories for more information.
+If you put dev-tools (Mac/Linux) or dev-tools-windows (Windows) in your path, then you will have certain shortcut commands available; these are mentioned in the stps below (fbumple for a first build, bumple for a full build running all the tests, qfbumple to just recompile after editing, pumple to install the system for runtime use including setting up Docker images). See the Readme files of those directories for more information.
 
 Run the following in the 'build' directory
 
@@ -140,7 +145,7 @@ Run the following in the 'build' directory
 
 If this fails trying to load "junit" what may be actually missing is ant-junit.jar. Probably only an issue not building under eclipse.
 
-If you intend to set up a local version of Umple Online: run `ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline` -- shortcut commend: pumple -- This will copy the required jars into your local version of Umple Online.
+If you intend to set up a local version of Umple Online: run `ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline` -- shortcut commend: pumple -- This will copy the required jars into your local version of Umple Online and also set up some Docker images.
 
 On Windows replace 'local' above with 'wlocal', so
 
