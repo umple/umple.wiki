@@ -4,10 +4,10 @@ This page is for various notes regarding Capstone students working on Umple, inc
 
 Capstone students are asked to log all their accomplishments, difficulties and other experiences with Umple in their own wiki pages listed below. Treat these as your own personal mini-blog pages. Add the **most recent entries at the top**. Other students will learn from your experiences, and other Umple team members will be able to see what you have been doing. To see the logs of previous students, click on the links at the end of this page. You can learn a lot from reading those logs.
 
-### Current capstone group (2021)
+  
 
-  * [University of Ottawa Software Engineering Capstone Group 2021](UOttawaCapstoneGroup2021) Estelle Bouopda Meba, Sidiki Keita, Vincent Madore Charron
-
+### Current Capstone group (2025)
+  * [University of Ottawa Software Engineering Capstone Group 2025](UOttawaCapstoneGroup2025) Benjamin Sayyeau, Henry Radar, Jacques O'Gallagher-Roy
 
 ### Resources for UCOSP and other Capstone Students
 
@@ -30,6 +30,8 @@ Capstone students can work this semester on any issue approved by the team, howe
   
 ## Logs from former groups of students
 
+### September-December 2021
+* [University of Ottawa Software Engineering Capstone Group 2021](UOttawaCapstoneGroup2021) Estelle Bouopda Meba, Sidiki Keita, Vincent Madore Charron
 
 ### January 2020
 
