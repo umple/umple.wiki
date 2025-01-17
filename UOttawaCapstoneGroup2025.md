@@ -7,7 +7,9 @@ Group Members:
 * Henry Radar             ([GitHub](https://github.com/HenryRadar)) (hrada013@uottawa.ca)
 * Jacques O'Gallagher-Roy ([GitHub](https://github.com/jacquesjack)) (jogal014@uottawa.ca)
 
-Overall goal: Developing ways to help software developers more easily create and understand large complex models and integrate such models into their work.
+Goals: Developing ways to help software developers more easily create and understand large complex models and integrate such models into their work. We will be working on some of the tasks listed [here](https://github.com/umple/umple/issues). 
+<br>Some of the higher priority tasks include polishing the UX/UI for code editing, generating random traversals for state machines, and allowing users to easily generate dummy data for their models.
+
 
 Customer/Client: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
