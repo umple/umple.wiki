@@ -15,8 +15,11 @@ Customer/Client: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/
 
 ***
 
+## Week 2: January 20 - 26
+* 
+
 ## Week 1: January 13 - 19
-* All members set up their environment
+* All members began setting up their environment
 * First meeting with Professor Lethbridge
 * Created this page
 
