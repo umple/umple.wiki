@@ -8,8 +8,15 @@ Group Members:
 * Jacques O'Gallagher-Roy ([GitHub](https://github.com/jacquesjack)) (jogal014@uottawa.ca)
 
 Goals: Developing ways to help software developers more easily create and understand large complex models and integrate such models into their work. We will be working on some of the tasks listed [here](https://github.com/umple/umple/issues). 
-<br>Some of the higher priority tasks include polishing the UX/UI for code editing, generating random traversals for state machines, and allowing users to easily generate dummy data for their models.
+<br>Some of the higher priority tasks include polishing the UX/UI for code editing, generating random instances of class diagrams, and allowing users to easily generate dummy data for their models.
 
+Architecture: Since this project is building on top of Umple and is not a new project, the architecture will be the same as that of Umple. The goal is for us to understand the architecture used in Umple (through working on smaller tasks at the beginning of the term) after which we can add/work with larger/complex features.
+
+Anticipated Risks (engineering challenges, etc.): Since Umple has an existing user base and projects that rely on it, we need to be careful when making changes that may negatively affect those users and projects. Another challenge with this project is that it's a large open source project which means that many features that were created by developers who will not be available to explain the code. This means we will likely need to spend a lot more time understanding the codebase.
+
+Legal and Social Issues: There shouldn't be any major legal/social issues since this project has already existed for a long time and the scope of our goals doesn't include anything that would be likely to cause any either. 
+
+Initial Plans for First Release, Tool Setup, etc: Our initial plans are to set up our work environments and to get used to working with the codebase through working on small tasks and bugfixes.
 
 Customer/Client: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
