@@ -83,11 +83,9 @@ Java can be installed directly by downloading the latest jdk from Oracle. Php wa
 
 Note: You can also install Java directly from Oracle or openjdk. It is suggested that you install version 17 of Java. Umple has some problems with version 18 and up, and won't work before version 11.
 
-Note 2: If you run into issues with the C++ tests using gcc it may be due to apple aliasing clang as gcc. You can test if this is the case on your device by running `gcc --version`. If it displays "Apple clang version x" instead of "gcc", you need to create a symlink to the gcc version you installed using homebrew by running the following command (you might need to change the directory based on your homebrew location and/or replace gcc-14 with your installed gcc version):
+Note 2: If you run into issues with the C++ tests using gcc it may be due to apple aliasing clang as gcc. You can test if this is the case on your device by running `gcc --version`. If it displays "Apple clang version x" instead of "gcc", you need to create a symlink to the gcc version you installed using homebrew by running the following command (you might need to change the directory based on your homebrew location and/or replace gcc-14 with your installed gcc version).
 
-    ```
     ln -s /opt/homebrew/bin/gcc-14 /opt/homebrew/bin/gcc
-    ```
 
 3. Check to see whether the above installs a command called python. Most likely it instead installs a command called python3, and that running the python command does not yet work. If som do the following: in your bin directory create an executable script that has the lines below to simply result in the python command executing python3; then add Users/your-homedir/bin to your path in .zshrc and .bashrc as needed. 
 
