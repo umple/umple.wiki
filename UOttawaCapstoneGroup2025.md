@@ -23,18 +23,20 @@ Group Members:
 **Customer/Client**: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
 ***
+## Week 4: February 5 - February 11
+
 
 ## Week 3: January 29 - February 4
-* Ben: Discovered Issue #2210 .
+* Ben: Discovered Issue [#2210](https://github.com/umple/umple/issues/2210).
 * Ben: Solution to Issue [#1662](https://github.com/umple/umple/issues/1662) was changed; Began forming new solution.
 * Jacques/Henry: Resolving development environment issues.
 
-## Week 2: January 22 - 28
+## Week 2: January 22 - January 28
 * Team began investigating list of issues: [#2200](https://github.com/umple/umple/issues/2200), [#2165](https://github.com/umple/umple/issues/2165), [#1848](https://github.com/umple/umple/issues/1848), [#2194](https://github.com/umple/umple/issues/2194), [#1662](https://github.com/umple/umple/issues/1662), [#2130](https://github.com/umple/umple/issues/2130), [#1344](https://github.com/umple/umple/issues/1344), [#1221](https://github.com/umple/umple/issues/1221), [#540](https://github.com/umple/umple/issues/540), [#863](https://github.com/umple/umple/issues/963), [#2026](https://github.com/umple/umple/issues/2026)
 * Ben: Began investigating Issue [#1662](https://github.com/umple/umple/issues/1662). Encountered roadblock to discuss at the next meeting.
 * Jacques/Henry: Began investigating Issue [#2194](https://github.com/umple/umple/issues/2194). Encountered roadblock with development environment.
 
-## Week 1: January 15 - 21
+## Week 1: January 15 - January 21
 * All members began setting up their environment
 * Ben: Began working on Issue [#903](https://github.com/umple/umple/issues/903). Cancelled to ensure backwards compatibility.
 * First meeting with Professor Lethbridge
