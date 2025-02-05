@@ -118,6 +118,7 @@ Note: The above will install the latest versions of ruby and php. It is possible
 
 
 3. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
+   For macOS, allow read/write access from settings > Privacy & Security > Application > Allow TXL.
 
 
 ## Step 2b: Set up your Umple git repository
