@@ -25,7 +25,7 @@ Group Members:
 ***
 
 ## Week 3: January 29 - February 4
-* Ben: Discovered Issue [#2210](https://github.com/umple/umple/issues/1662).
+* Ben: Discovered Issue #2210 .
 * Ben: Solution to Issue [#1662](https://github.com/umple/umple/issues/1662) was changed; Began forming new solution.
 * Jacques/Henry: Resolving development environment issues.
 
