@@ -28,6 +28,8 @@ Group Members:
 * Ben: Created pull request for Issue [#1662](https://github.com/umple/umple/issues/1662)
 * Ben: Began working on Issue [#2210](https://github.com/umple/umple/issues/2210)
 * Jacques: Began working on Issue [#1656](https://github.com/umple/umple/issues/1656)
+* Henry: Added wiki instructions for gcc issue on MacOS
+* Henry: Began working on Issue [#1221](https://github.com/umple/umple/issues/1221)
 
 ## Week 3: January 29 - February 4
 * Ben: Discovered Issue [#2210](https://github.com/umple/umple/issues/2210).
