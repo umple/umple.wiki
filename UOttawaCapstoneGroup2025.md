@@ -23,6 +23,9 @@ Group Members:
 **Customer/Client**: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
 ***
+## Week 5: February 12 - February 18 (Reading Week)
+* Ben: Began working on Issue [#2212](https://github.com/umple/umple/issues/2212). Many code templates need to be repaired.
+
 ## Week 4: February 5 - February 11
 * Ben: Discovered Issue [#2212](https://github.com/umple/umple/issues/2212).
 * Ben: Created pull request for Issue [#1662](https://github.com/umple/umple/issues/1662)
