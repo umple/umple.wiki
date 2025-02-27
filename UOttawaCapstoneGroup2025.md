@@ -23,7 +23,9 @@ Group Members:
 **Customer/Client**: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
 ***
-## Week 6: February 19 - February 26
+## Week 7: February 26 - March 4
+
+## Week 6: February 19 - February 25
 * Ben: Discovered Issue [#2217](https://github.com/umple/umple/issues/2217).
 
 ## Week 5: February 12 - February 18 (Reading Week)
