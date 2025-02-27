@@ -28,11 +28,13 @@ Group Members:
 ## Week 6: February 19 - February 25
 * Jacques: Continue working on Issue [#1656](https://github.com/umple/umple/issues/1656).
 * Jacques Discovered Issue [#2214](https://github.com/umple/umple/issues/2214).
+* Henry: Continued working on Issue [#1221](https://github.com/umple/umple/issues/1221)
 * Ben: Discovered Issue [#2217](https://github.com/umple/umple/issues/2217).
 
 ## Week 5: February 12 - February 18 (Reading Week)
 * Jacques: Continue working on Issue [#1656](https://github.com/umple/umple/issues/1656).
 * Jacques Discovered Issue [#2214](https://github.com/umple/umple/issues/2214).
+* Henry: Continued working on Issue [#1221](https://github.com/umple/umple/issues/1221)
 * Ben: Began working on Issue [#2212](https://github.com/umple/umple/issues/2212). Many code templates need to be repaired.
 
 ## Week 4: February 5 - February 11
