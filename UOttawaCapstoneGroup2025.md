@@ -24,6 +24,8 @@ Group Members:
 
 ***
 ## Week 7: February 26 - March 4
+* Jacques & Henry: Started working on Issue [#1344](https://github.com/umple/umple/issues/1344).
+* Jacques & Henry: Discovered Issue [#2218](https://github.com/umple/umple/issues/2218).
 * Ben: Issue [#2212](https://github.com/umple/umple/issues/2212) requires much more work to fully resolve; and for little benefit. Following our discussion at the previous team meeting, I think it's best to move on to something else for the time being. I have created a branch with my fixes so far, which can be used as solution examples for when this issue is picked back up (if ever). I have begun looking into Issue [#2217](https://github.com/umple/umple/issues/2217) now.
 
 ## Week 6: February 19 - February 25
