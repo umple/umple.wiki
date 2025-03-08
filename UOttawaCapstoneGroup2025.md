@@ -23,6 +23,9 @@ Group Members:
 **Customer/Client**: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
 ***
+## Week 8: March 5 - March 11
+* Ben: Discovered and began working on Issue [#2220](https://github.com/umple/umple/issues/2220).
+
 ## Week 7: February 26 - March 4
 * Jacques & Henry: Started working on Issue [#1344](https://github.com/umple/umple/issues/1344).
 * Jacques & Henry: Discovered Issue [#2218](https://github.com/umple/umple/issues/2218).
