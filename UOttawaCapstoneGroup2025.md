@@ -24,6 +24,9 @@ Group Members:
 
 ***
 
+## Week 9: March 19 - March 25
+* Ben: Resolved Issue [#2221](https://github.com/umple/umple/issues/2221) with a quick fix. Going back to work on CodeMirror improvements.
+
 ## Week 9: March 12 - March 18
 * Henry & Jacques: Testing distributable feature for issue, found problems with generated code when using distributable [#1344](https://github.com/umple/umple/issues/1344).
 * Ben: Began investigating CodeMirror improvements.
