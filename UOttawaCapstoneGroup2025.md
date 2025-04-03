@@ -23,6 +23,15 @@ Group Members:
 **Customer/Client**: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
 ***
+
+### Term 1 Summary
+
+**Goals achieved during the first semester**: A major goal of the first term was gaining familiarity with the Umple system through bug fixes - this can be considered achieved. As for the overarching project proposal goals; the "polishing the UX/UI for code editing" goal received contributions. There is still work to be done on this goal.
+
+**Plan for Second semester**: The second term will ideally be where the bulk of the work on "features" takes place. "Polishing the UX/UI" has already received some work through bug fixing. The features "generating random instances of class diagrams" and "generate dummy data" will be the focus of the second semester. The general plan is to develop these additional features while simultaneously providing continuous improvements to the UX/UI. Not only providing improvements to older systems; but also creating room to effectively display the new features.
+
+**Summary of issues and contributions**: listed week-by-week below.
+
 ## Week 11: April 3 - April 6
 * Ben: Discovered cause of Issue [#2180](https://github.com/umple/umple/issues/2180). Developing a fix was put on hold.
 
