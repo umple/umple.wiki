@@ -23,8 +23,13 @@ Group Members:
 **Customer/Client**: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
 ***
+## Week 11: April 3 - April 6
+* Ben: Discovered cause of Issue [#2180](https://github.com/umple/umple/issues/2180). Developing a fix was put on hold.
+
 ## Week 10: March 26 - April 2
 * Henry: Finished updating distributable documentation, fixed import issue, and tested the feature. Created pull request for issue 1344: [#2227](https://github.com/umple/umple/pull/2227)
+* Ben: Repaired codemirror6 code colouring - no associated issue on github. 
+* Ben: Began working on Issue [#2180](https://github.com/umple/umple/issues/2180)
 
 ## Week 9: March 19 - March 25
 * Ben: Resolved Issue [#2221](https://github.com/umple/umple/issues/2221) with a quick fix. Going back to work on CodeMirror improvements.
