@@ -23,9 +23,12 @@ Group Members:
 **Customer/Client**: Professor Lethbridge ([UniWeb](https://uniweb.uottawa.ca/embed/profile/members/119?lang=en))
 
 ***
+## Week 10: March 26 - April 2
+* Henry: Finished updating distributable documentation, fixed import issue, and tested the feature. Created pull request for issue 1344: [#2227](https://github.com/umple/umple/pull/2227)
 
 ## Week 9: March 19 - March 25
 * Ben: Resolved Issue [#2221](https://github.com/umple/umple/issues/2221) with a quick fix. Going back to work on CodeMirror improvements.
+* Henry: Continued trouble shooting distributable [#1344](https://github.com/umple/umple/issues/1344)
 
 ## Week 9: March 12 - March 18
 * Henry & Jacques: Testing distributable feature for issue, found problems with generated code when using distributable [#1344](https://github.com/umple/umple/issues/1344).
