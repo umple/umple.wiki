@@ -36,7 +36,7 @@ Group Members:
 * Ben: Discovered cause of Issue [#2180](https://github.com/umple/umple/issues/2180). Developing a fix was put on hold.
 
 ## Week 10: March 26 - April 2
-* Jacques & Henry Created Issue [2226](https://github.com/umple/umple/issues/2226)
+* Jacques & Henry Created Issue [2226](https://github.com/umple/umple/issues/#2226)
 * Henry: Finished updating distributable documentation, fixed import issue, and tested the feature. Created pull request for issue 1344: [#2227](https://github.com/umple/umple/pull/2227)
 * Ben: Repaired codemirror6 code colouring - no associated issue on github. 
 * Ben: Began working on Issue [#2180](https://github.com/umple/umple/issues/2180)
