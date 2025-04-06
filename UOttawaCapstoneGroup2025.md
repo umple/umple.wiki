@@ -34,6 +34,7 @@ Group Members:
 
 ## Week 11: April 3 - April 6
 * Ben: Discovered cause of Issue [#2180](https://github.com/umple/umple/issues/2180). Developing a fix was put on hold.
+* Henry: Documented issue with distributable web services [#2229](https://github.com/umple/umple/issues/2229). Developing a fix is on hold.
 
 ## Week 10: March 26 - April 2
 * Jacques & Henry Created Issue [#2226](https://github.com/umple/umple/issues/#2226)
