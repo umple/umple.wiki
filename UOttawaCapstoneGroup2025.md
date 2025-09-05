@@ -33,7 +33,7 @@ Group Members:
 **Summary of issues and contributions**: listed week-by-week below.
 
 ## Week 12 (Term 2): September 5 - September 11
-* Ben: Began working on a solution to Issue [#510](https://github.com/umple/umple/issues/510). During a meeting, it was suggested to generate the dummy data as JSON objects; which can then be exported to different formats.
+* Ben: Began working on the feature listed in Issue [#510](https://github.com/umple/umple/issues/510). During a meeting, it was suggested to generate the dummy data as JSON objects; which can then be exported to different formats.
 
 ## Week 11: April 3 - April 6
 * Ben: Discovered cause of Issue [#2180](https://github.com/umple/umple/issues/2180). Developing a fix was put on hold.
