@@ -32,12 +32,16 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
+## Week 13 (Term 2): September 19 - September 25
+* Ben: Completed Issue [#2233](https://github.com/umple/umple/issues/2233) (including unit tests).
+* Ben: Began working on Issue [#2243](https://github.com/umple/umple/issues/2243). This is a large issue requiring many fixes to the unit tests.
+
 ## Week 13 (Term 2): September 12 - September 18
 * Ben: Found solution to Issue [#2233](https://github.com/umple/umple/issues/2233). Creating new unit test.
 * Jacques and Henry: Fixed special case relating to issue [#2234](https://github.com/umple/umple/issues/2234). Issue is resolved but tests remain to be fixed.
 
 ## Week 12 (Term 2): September 5 - September 11
-* Ben: Began working on the feature listed in Issue [#510](https://github.com/umple/umple/issues/510). During a meeting, it was suggested to generate the dummy data as JSON objects; which can then be exported to different formats.
+* Ben: Brought up Issue [#510](https://github.com/umple/umple/issues/510). During a meeting, it was suggested to generate the dummy data as JSON objects; which can then be exported to different formats.
 * Ben: Resolved Issue [#2231](https://github.com/umple/umple/issues/2231).
 * Henry & Jacques: Found solution to Issue [#2234](https://github.com/umple/umple/issues/2234). Still needs fixing for some special cases.
 
