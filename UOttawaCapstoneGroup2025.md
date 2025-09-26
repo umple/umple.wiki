@@ -36,6 +36,7 @@ Group Members:
 * Jacques: Discovered and Investigated Issue [#2249](https://github.com/umple/umple/issues/2249).
 * Ben: Completed Issue [#2233](https://github.com/umple/umple/issues/2233) (including unit tests).
 * Ben: Began working on Issue [#2243](https://github.com/umple/umple/issues/2243). This is a large issue requiring many fixes to the unit tests.
+# Henry: Investigated errors found in linting from [#2242](https://github.com/umple/umple/issues/2242). Found some python issues related to those tests.
 
 ## Week 13 (Term 2): September 12 - September 18
 * Ben: Found solution to Issue [#2233](https://github.com/umple/umple/issues/2233). Creating new unit test.
