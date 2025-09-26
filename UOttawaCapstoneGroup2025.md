@@ -33,6 +33,7 @@ Group Members:
 **Summary of issues and contributions**: listed week-by-week below.
 
 ## Week 13 (Term 2): September 19 - September 25
+* Jacques: Discovered Issue [#2249](https://github.com/umple/umple/issues/2249). Worked on issue but not fixed.
 * Ben: Completed Issue [#2233](https://github.com/umple/umple/issues/2233) (including unit tests).
 * Ben: Began working on Issue [#2243](https://github.com/umple/umple/issues/2243). This is a large issue requiring many fixes to the unit tests.
 
