@@ -33,7 +33,8 @@ Group Members:
 **Summary of issues and contributions**: listed week-by-week below.
 
 ## Week 14 (Term 2): September 26 - October 2
-* Ben: Continued working on Issue [#2243](https://github.com/umple/umple/issues/2243). 
+* Ben: Continued working on Issue [#2243](https://github.com/umple/umple/issues/2243).
+* Henry: Fixed Java specific methods for [#2242](https://github.com/umple/umple/issues/2242). Investigated and recorded other issues related to python generation.
 
 ## Week 13 (Term 2): September 19 - September 25
 * Jacques: Discovered and Investigated Issue [#2249](https://github.com/umple/umple/issues/2249).
