@@ -34,6 +34,7 @@ Group Members:
 
 ## Week 15 (Term 2): October 3 - October 9
 * Jacques and Henry: Fixed issue [#2249](https://github.com/umple/umple/issues/2249). Need to fix tests before making a pr.
+* Ben: Completed Issue [#2243](https://github.com/umple/umple/issues/2243).
 
 ## Week 14 (Term 2): September 26 - October 2
 * Jacques Continued working on issue [#2249](https://github.com/umple/umple/issues/2249).
