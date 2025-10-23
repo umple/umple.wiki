@@ -32,6 +32,10 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
+## Week 16 & 17 (Term 2): October 10 - October 23
+* Ben: Began investigating Issue [#510](https://github.com/umple/umple/issues/510).
+
+
 ## Week 15 (Term 2): October 3 - October 9
 * Jacques and Henry: Fixed issue [#2249](https://github.com/umple/umple/issues/2249). Need to fix tests before making a pr.
 * Ben: Completed Issue [#2243](https://github.com/umple/umple/issues/2243).
