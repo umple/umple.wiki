@@ -32,6 +32,9 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
+## Week 15 (Term 2): October 24 - October 30
+* Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). Submitted the first commit to a new branch on October 31st.
+
 ## Week 16 & 17 (Term 2): October 10 - October 23
 * Jacques: Fixed the tests and made a test related to the issue [#2249](https://github.com/umple/umple/issues/2249).
 * Ben: Began investigating Issue [#510](https://github.com/umple/umple/issues/510).
