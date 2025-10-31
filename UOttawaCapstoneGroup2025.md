@@ -33,6 +33,7 @@ Group Members:
 **Summary of issues and contributions**: listed week-by-week below.
 
 ## Week 16 & 17 (Term 2): October 10 - October 23
+* Jacques: Fixed the tests related to the issue and made a pr [#2249](https://github.com/umple/umple/issues/2249).
 * Ben: Began investigating Issue [#510](https://github.com/umple/umple/issues/510).
 * Henry: Logged issues [#2258](https://github.com/umple/umple/issues/2258) and [#2259](https://github.com/umple/umple/issues/2259).
 * Henry: Continued working on issue [#2242](https://github.com/umple/umple/issues/2242). Need to update some test files to match new generated code.
