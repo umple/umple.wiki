@@ -32,13 +32,17 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
-## Week 19 (Term 2): October 31 - October 6
+## Week 19 (Term 2): October 31 - Nov 6
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
   * Encountered roadblock with the "system of linear equations" method. The solution required Linear Programming among other things, so it was abandoned including all of the work/code. Commit e39b4c3 was the last commit that was a part of this method.
   * After the massive setback, switched to a graph method (modelling the system as a graph problem). I have reached farther than I had with the original method.
+* Henry and Jacques: Joined in working on #510. Set up the new button and ajax call for umple online to connect with the new generator.
+  * Investigated and determined the next steps towards implementing the graphviz generation using the model and the return values from Ben's work.
 
 ## Week 18 (Term 2): October 24 - October 30
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). Submitted the first commit to a new branch on October 31st.
+* Henry: Finished fixing part of Issue [#2242](https://github.com/umple/umple/issues/2242). There are still remaining related issues to be fixed for all of the python files to pass the linter (which were also logged).
+* Henry: Logged Issue [#2263](https://github.com/umple/umple/issues/2263)
 
 ## Week 16 & 17 (Term 2): October 10 - October 23
 * Jacques: Fixed the tests and made a test related to the issue [#2249](https://github.com/umple/umple/issues/2249).
