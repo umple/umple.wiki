@@ -32,6 +32,15 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
+## Week 21 (Term 2): Nov 7 - Nov 13
+* Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
+  * Fixed interface bug; now interfaces will not crash the generator.
+
+## Week 20 (Term 2): Nov 7 - Nov 13
+* Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
+  * Completed the association generation feature; now association links will be created between generated instances.
+  * Completed the initial class randomness feature; added the option to randomly generate the initial number of instances in the diagram. (These values are effectively minimums for the number of instances)
+
 ## Week 19 (Term 2): October 31 - Nov 6
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
   * Encountered roadblock with the "system of linear equations" method. The solution required Linear Programming among other things, so it was abandoned including all of the work/code. Commit e39b4c3 was the last commit that was a part of this method.
