@@ -55,6 +55,7 @@ Group Members:
   * Investigated and determined the next steps towards implementing the graphviz generation using the model and the return values from Ben's work.
 
 ## Week 18 (Term 2): October 24 - October 30
+* Jacques : began preliminary work on Issue [#510](https://github.com/umple/umple/issues/510).
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). Submitted the first commit to a new branch on October 31st.
 * Henry: Finished fixing part of Issue [#2242](https://github.com/umple/umple/issues/2242). There are still remaining related issues to be fixed for all of the python files to pass the linter (which were also logged).
 * Henry: Logged Issue [#2263](https://github.com/umple/umple/issues/2263)
