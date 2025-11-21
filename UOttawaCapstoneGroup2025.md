@@ -40,12 +40,21 @@ Group Members:
   * Fixed * multiplicity bug, it is now correctly handled.
   * Created random link generation - set this as the default.
   * Added basic traits, but template traits still crash the generator
+* Henry and Jacques: Continued working on #510.
+  * Implemented tooltips and rolenames on associations
+  * Added random attribute names to instance generation
+  * Updated gv generation code to account for inheritance and polymorphism
+  * Updated gv generation to work with new objects passed by Ben's changes
 
 ## Week 20 (Term 2): Nov 7 - Nov 13
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
   * Completed the association generation feature; now association links will be created between generated instances.
   * You can now choose between generating minimum or maximum link generation for an association.
   * Completed the initial class randomness feature; added the option to randomly generate the initial number of instances in the diagram. (These values are effectively minimums for the number of instances)
+* Henry and Jacques: Continued working on #510.
+  * Implemented GV generation of instance diagrams.
+  * Classes and associations will be made in a gv file based on Ben's portion of the code
+  * Connected UmpleOnline to our generator
 
 ## Week 19 (Term 2): October 31 - Nov 6
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
