@@ -32,13 +32,19 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
-## Week 21 (Term 2): Nov 7 - Nov 13
+
+## Week 21 (Term 2): Nov 14 - Nov 21
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
+  * Added some basic inheritance and polymorphism to the the generator.
   * Fixed interface bug; now interfaces will not crash the generator.
+  * Fixed * multiplicity bug, it is now correctly handled.
+  * Created random link generation - set this as the default.
+  * Added basic traits, but template traits still crash the generator
 
 ## Week 20 (Term 2): Nov 7 - Nov 13
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
   * Completed the association generation feature; now association links will be created between generated instances.
+  * You can now choose between generating minimum or maximum link generation for an association.
   * Completed the initial class randomness feature; added the option to randomly generate the initial number of instances in the diagram. (These values are effectively minimums for the number of instances)
 
 ## Week 19 (Term 2): October 31 - Nov 6
