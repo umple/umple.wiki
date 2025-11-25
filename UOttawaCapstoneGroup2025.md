@@ -32,8 +32,14 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
+## Week 21 (Term 2): Nov 21 - Nov 27
+* Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
+  * Fixed some trait and randomness bugs.
+  * Added handling for reflexive associations.
+  * Added checks for infinite loops on initialization and during inheritance resolution
 
-## Week 21 (Term 2): Nov 14 - Nov 21
+
+## Week 21 (Term 2): Nov 14 - Nov 20
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
   * Added some basic inheritance and polymorphism to the the generator.
   * Fixed interface bug; now interfaces will not crash the generator.
