@@ -37,6 +37,12 @@ Group Members:
   * Fixed some trait and randomness bugs.
   * Added handling for reflexive associations.
   * Added checks for infinite loops on initialization and during inheritance resolution
+* Jacques and Henry: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
+  * Added tests for failed diagram generation cases.
+  * Added manual page for instance digram generator
+  * Final fixes for gv generation such as Increased work bank size
+* Jacques: Found an infinite loop bug in the SampleFileWriter_Code.ump file's assertPartialFileContent method.
+  * Logged as Issue [#2266](https://github.com/umple/umple/issues/2266)
 
 
 ## Week 21 (Term 2): Nov 14 - Nov 20
