@@ -32,6 +32,10 @@ Group Members:
 
 **Summary of issues and contributions**: listed week-by-week below.
 
+## Week 21 (Term 2): Nov 28 - Dec 5
+* Ben: Made some finishing touches to Issue [#510](https://github.com/umple/umple/issues/510). 
+  * Added Suboptions
+
 ## Week 21 (Term 2): Nov 21 - Nov 27
 * Ben: Continued working on Issue [#510](https://github.com/umple/umple/issues/510). 
   * Fixed some trait and randomness bugs.
