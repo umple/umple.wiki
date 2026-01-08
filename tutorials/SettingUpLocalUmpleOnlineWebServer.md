@@ -42,12 +42,18 @@ Use apt or choco or brew, e.g.
    brew install graphviz
 ```
 
-## Step 2d1 Install yuicommpressor (which is needed by step 2e below). 
+## Step 2d1 Install esbuild (which is needed by step 2e below). 
 
-Use apt or choco or brew, e.g.
+You can obtain esbuild here: https://esbuild.github.io/getting-started/#download-a-build
+Make sure you install it in your path. This is not need to build the compiler, only for UmpleOnline
+
+On a mac you can use brew:
 ```
-  brew install yuicompressor 
+  brew install esbuld
 ```
+
+(note that previously the tool yuicompressor was used, but this was changed to esbuild in January 2026)
+
 
 ## Step 2d2 Install typescript (tsc) if not installed already on your computer. This is used in the UmpleCollaborationServer subsystem. 
 
@@ -57,7 +63,7 @@ Use apt or choco or brew, e.g.
 
 ## Step 2e (repeated after every local build as needed): Give UmpleOnline access to your changes
 
-When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using yuicompressor. The following does this.
+When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using esbuild. The following does this.
 
 ```
    ant -DshouldPackageUmpleOnline=true -Dmyenv=local -f build.umple.xml packageUmpleonline
