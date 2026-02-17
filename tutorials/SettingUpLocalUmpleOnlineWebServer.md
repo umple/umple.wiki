@@ -61,6 +61,25 @@ On a mac you can use brew:
   npm install typescript --save-dev
 ```
 
+## Step 2d3 Install pandoc needed as of Feb 2026 to build parts of the user manual that are sourced from .md files. 
+
+On Ubuntu
+```
+apt install pandsoc
+```
+
+On Windows
+```
+chocolatey install pandoc
+```
+
+On a Mac
+```
+  brew install pandoc
+```
+
+
+
 ## Step 2e (repeated after every local build as needed): Give UmpleOnline access to your changes
 
 When you modify UmpleOnline or the compiler, you will need to ensure that Jars are properly installed for your local version of UmpleOnline and that the Javascript is compressed using esbuild. The following does this.
