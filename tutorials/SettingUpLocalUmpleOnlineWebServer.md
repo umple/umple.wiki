@@ -65,7 +65,7 @@ On a mac you can use brew:
 
 On Ubuntu
 ```
-apt install pandsoc
+apt install pandoc
 ```
 
 On Windows
