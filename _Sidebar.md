@@ -1,6 +1,7 @@
 
 ## General
 
+* [Web shortcuts](https://github.com/umple/umple/wiki/WebSubdomainsUmpleOrg)
 * [Wiki Home](Home)
 * [FAQ Frequently asked questions](FAQ) 
 * [Examples](Examples) 
@@ -9,7 +10,6 @@
 * [Best practices for using Umple](BestUmpleUsePractices)
 * [Publications and theses](Publications)
 * [Tutorials](Tutorials)
-* [Installing Eclipse plugin](InstallEclipsePlugin)
 
 ## For developers using Umple to develop other software
 
