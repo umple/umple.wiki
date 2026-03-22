@@ -7,7 +7,7 @@ Key Umple top level pages
   * https://umple.org/dl  Download instructions to obtain official releases or continuous integration releases
 
   * https://manual.umple.org User manual introductory page (also https://umple.org/manual )
-  * https://umple.org/ord   Umple Github organization page, listing various repositories
+  * https://umple.org/org   Umple Github organization page, listing various repositories
 
 Quick links to Umple Manual pages on the major features of Umple
   * https://umple.org/tools  User manual page describing tools that can be used with Umple
