@@ -4,6 +4,8 @@ The purpose of this page is to list common commands that you may need to issue r
  
 Gradle : When working on WINDOWS, replace `./gradlew` with `gradlew.bat`
 
+Note: A cheat sheet for [web shortcuts is here](https://github.com/umple/umple/wiki/WebSubdomainsUmpleOrg)
+
 ## Re-generate files that are saved from build to build
 
 Some files, such as the compiler itself and a few other dependencies are saved from one build to the next. For new projects, or if you want to rebuild your system based on a stable release, then run the "first-build" target.  Or, to clean up your umple generated code (i.e. something went horribly wrong, the build crashed in the middle and left things in an unstable setate)
