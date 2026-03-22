@@ -7,8 +7,10 @@ Key Umple top level pages
   * https://umple.org/dl  Download instructions to obtain official releases or continuous integration releases
 
   * https://manual.umple.org User manual introductory page (also https://umple.org/manual )
+  * https://umple.org/ord   Umple Github organization page, listing various repositories
 
 Quick links to Umple Manual pages on the major features of Umple
+  * https://umple.org/tools  User manual page describing tools that can be used with Umple
   * https://umple.org/classes User manual page on class definition in Umple
   * https://umple.org/attributes User manual page on attributes  
   * https://umple.org/associations User manual page on associations
@@ -35,6 +37,12 @@ Umple Online, a tool to edit code or diagrams, and generate code from UML
 
   * https://try.umple.org Umple Online web app (also http://go.umple.org)
     * You can append [arguments to access specific examples and saved pages](http://cruise.site.uottawa.ca/umple/UsingUmpleOnline.html)
+
+Quick links to other tools for working with Umple
+  * https://umple.org/lsp Umple Language Server Protocol (LSP) repository used by many tools
+  * https://umple.org/zed  Umple Plugin for the Zed text editor
+  * https://umple.org/bbedit Umple installation instructions to use a language module and the LSP in the BBEdit text editor
+  * https://umple.org/skills  Umple page containing skills for Artificial Intelligence (Claude, etc)
 
 Quick links in the wiki
 
