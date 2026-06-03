@@ -62,7 +62,7 @@ This will run through simple steps for installing the prerequisites for developm
     * `C:\ProgramData\chocolatey\lib\ant`
   2. Create the `JAVA_HOME` and set it to be the location of your JDK installation, likely `C:\Program Files\Java\jdk1.8.0_65\` (the version number will be different, e.g. 11.something)
 
-1. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)]
+1. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] We have a cached version in case version XXX is not available.
 
 ### Mac OSX tips
 
@@ -96,7 +96,10 @@ Note 2: If you run into issues with the C++ tests using gcc it may be due to app
 
 4. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
 
-We have a cached version of TXL locked away for safety, so you can't access txl, then ask and we will get you the cached version.
+When working on Mac you can install TXL  from https://cruise.umple.org/txldl/txl10.8b.macosx64.tar.gz to use our cached version.
+
+Also for macOS, allow read/write access from settings > Privacy & Security > Application > Allow TXL.
+
 
 ### Linux
 
@@ -117,8 +120,9 @@ For Java, the jdk is going to be downloaded as you download the ant tool.
 Note: The above will install the latest versions of ruby and php. It is possible that the latest versions will result in emergent problems due to Umple using deprecated features. For Ruby, Umple is known to work on --version=2.0.0 up to at least 2.7 . For Php, Umple is known to work on --version=5.5.26 up to at least 7,4. For jdk, Umple is known to work on --version=8. The shell "csh" is useful when you want to use the commands in dev-tools. For example, while you are in dev-tools, we can enter "csh bumple".    
 
 
-3. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
-   For macOS, allow read/write access from settings > Privacy & Security > Application > Allow TXL.
+2. For TXL, follow the instructions at: [[Txl.ca](https://www.txl.ca)] You need version 10.8b (10.8a will not work)
+
+When working on Linux you can install TXL this URL https://cruise.umple.org/txldl/txl10.8b.linux64.tar.gz to use our cached version
 
 
 ## Step 2b: Set up your Umple git repository
