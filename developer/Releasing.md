@@ -100,6 +100,8 @@ Releases of Umple must be discussed and agreed to by project leaders. Generally 
 
   * Make sure the new version appears in dist/libs on the server
 
+  * Ensure the jars are also placed at at /home/ubuntu/homedir/dist/org.umple/umple/jars and at /home/ubuntu/homedir/dist/org.umple/umplesync/jars
+
 
 ## 6. Upload the newly built files to Github for the release
 
